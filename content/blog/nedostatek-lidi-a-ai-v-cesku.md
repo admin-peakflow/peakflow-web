@@ -1,16 +1,15 @@
 ---
 title: "AI a trh práce v Česku: bere práci, nebo chybí lidi?"
 description: "Česko má nejnižší nezaměstnanost v EU a lidí ubývá. Co AI podle ČNB a ČSÚ dělá s prací a co z toho plyne pro vaši firmu s obchodem a back-office."
-date: 2026-11-23
+date: 2026-11-30
 author: Tomáš Andrlík
 category: Automatizace
-draft: true
 ---
 
 AI v Česku lidem práci plošně nebere. Data ČNB i zahraniční studie zatím ukazují, že mění hlavně náplň kancelářské práce, a lidí v produktivním věku bude ubývat tak jako tak. Podle nás z toho pro firmu s obchodem a back-office plyne jednoduchý závěr: stejný tým bude muset zvládnout víc.
 
 :::kostka
-- Česko má podle Eurostatu nejnižší nezaměstnanost v EU (2,8 % v září 2026). Úřad práce ale eviduje 5 % a číslo mírně roste. Obě čísla platí, jen měří něco jiného.
+- Česko má podle Eurostatu nejnižší nezaměstnanost v EU (2,8 % v září 2026). Úřad práce ale eviduje 5 % (říjen 2026). Obě čísla platí, jen měří něco jiného.
 - Lidí ve věku 15–64 let ubude podle projekce ČSÚ do konce 50. let zhruba o 900 tisíc.
 - Mzdy letos podle prognózy ČNB porostou o 6,2 %, souhrnná produktivita práce o 0,4 %. Hodina práce zdražuje rychleji, než přibývá výkonu.
 - Současná AI se týká zhruba 23 % pracovních úkolů v Česku, hlavně administrativy a práce s textem. Autoři z ČNB výslovně píšou, že to není předpověď ztráty míst.
@@ -19,19 +18,19 @@ AI v Česku lidem práci plošně nebere. Data ČNB i zahraniční studie zatím
 
 ## Jak na tom český trh práce je
 
-Kolik je v Česku nezaměstnaných, záleží na tom, koho se zeptáte. Tři instituce, tři čísla, a všechna jsou správně. Tabulka ukazuje stav k říjnu 2026.
+Kolik je v Česku nezaměstnaných, záleží na tom, koho se zeptáte. Tři instituce, tři čísla, a všechna jsou správně. Tabulka ukazuje nejnovější čísla dostupná koncem listopadu 2026.
 
 | Zdroj | Číslo | Období | Co měří |
 |---|---|---|---|
 | [Eurostat](https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-30102026-bp) | 2,8 % | září 2026 | metodika ILO, věk 15–74, sezónně očištěno |
 | [ČSÚ](https://csu.gov.cz/rychle-informace/miry-zamestnanosti-nezamestnanosti-a-ekonomicke-aktivity-zari-2026) | 3,1 % | září 2026 | metodika ILO, věk 15–64, výběrové šetření |
-| [Úřad práce ČR](https://www.ceskenoviny.cz/zpravy/nezamestnanost-v-cesku-zustala-v-zari-na-peti-procentech/2884375) | 5,0 % | září 2026 | lidé registrovaní na úřadu práce, věk 15–64 |
+| [Úřad práce ČR](https://up.gov.cz/nezamestnanost-v-cesku-rijen-2026) | 5,0 % | říjen 2026 | lidé registrovaní na úřadu práce, věk 15–64 |
 
 „Nejnižší v EU“ platí jen pro číslo Eurostatu. Průměr EU je ve stejném měření 6,2 %. Úřad práce počítá všechny lidi ve své evidenci. Metodika ILO, kterou používá ČSÚ i Eurostat, bere jen ty, kdo práci aktivně hledají a mohou ji hned nastoupit. Proto je číslo z úřadu práce vyšší.
 
 Kterým směrem se trh hýbe, se z dat nedá říct jednoznačně. Podle [podzimní prognózy ČNB](https://www.cnb.cz/export/sites/cnb/cs/menova-politika/.galleries/zpravy_o_menove_politice/2026/podzim_2026/download/zomp_2026_podzim_makroindikatory.xlsx) obecná míra nezaměstnanosti mírně roste: z průměrných 2,67 % v roce 2024 na odhadovaných 3,14 % letos. Výběrové šetření ČSÚ ale za září ukazuje meziroční pokles.
 
-Na jedno volné místo nahlášené na úřad práce připadalo v září 3,5 uchazeče. Se staršími roky to ale nesrovnávejte. [Úřad práce od roku 2025](https://up.gov.cz/cms/documents/382c5bbf-bd31-ea45-e08a-3e6ece1a0d0a/TZ_nezamestnanost_LISTOPAD_25-fin.pdf) neobsazená místa po šesti měsících automaticky vyřazuje, takže řada je přerušená.
+Na jedno volné místo nahlášené na úřad práce připadalo [v říjnu](https://up.gov.cz/nezamestnanost-v-cesku-rijen-2026) 3,5 uchazeče. Se staršími roky to ale nesrovnávejte. [Úřad práce od roku 2025](https://up.gov.cz/cms/documents/382c5bbf-bd31-ea45-e08a-3e6ece1a0d0a/TZ_nezamestnanost_LISTOPAD_25-fin.pdf) neobsazená místa po šesti měsících automaticky vyřazuje, takže řada je přerušená.
 
 Co si z toho vzít: lidé na trhu jsou, jen často ne ti, které hledáte, a ne tam, kde je potřebujete.
 
