@@ -4,7 +4,6 @@ description: "Co přinesou NFC tagy ve firmě v době AI: telefon u zařízení 
 date: 2026-11-30
 author: Tomáš Andrlík
 category: Automatizace
-draft: true
 ---
 
 NFC tagy ve firmě nejsou novinka. Malý štítek, ke kterému technik přiloží telefon, existuje roky. Nové je to, co se stane potom. Telefon otevře správnou zakázku nebo zařízení a AI z pár nadiktovaných vět připraví protokol, odečet nebo zápis. Člověk ho jen zkontroluje a potvrdí. Pro firmy se servisem, montážemi, odečty nebo skladem je to jeden z nejlevnějších způsobů, jak zrušit přepisování z papíru do systému.

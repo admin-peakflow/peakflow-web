@@ -1,10 +1,9 @@
 ---
 title: "AI a trh práce v Česku: bere práci, nebo chybí lidi?"
 description: "Česko má nejnižší nezaměstnanost v EU a lidí ubývá. Co AI podle ČNB a ČSÚ dělá s prací a co z toho plyne pro vaši firmu s obchodem a back-office."
-date: 2026-11-23
+date: 2026-11-30
 author: Tomáš Andrlík
 category: Automatizace
-draft: true
 ---
 
 AI v Česku lidem práci plošně nebere. Data ČNB i zahraniční studie zatím ukazují, že mění hlavně náplň kancelářské práce, a lidí v produktivním věku bude ubývat tak jako tak. Podle nás z toho pro firmu s obchodem a back-office plyne jednoduchý závěr: stejný tým bude muset zvládnout víc.

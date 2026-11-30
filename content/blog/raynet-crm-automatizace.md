@@ -4,7 +4,6 @@ description: "Co jde v Raynet CRM nastavit automaticky: e-maily, zápisy po sch�
 date: 2026-11-30
 author: Tomáš Andrlík
 category: Automatizace
-draft: true
 ---
 
 V Raynet CRM jde dnes automaticky nastavit většinu práce, kterou obchodníci dělají ručně: zápis e-mailů ke klientovi, zápis po schůzce, follow-up po nabídce, poptávky z webu, kontrolu duplicit i čísla do reportu. Část toho Raynet umí sám, zbytek se dá doplnit na míru. Rozhodnutí o klientovi, obchodní komentář a odeslání čehokoli zákazníkovi ale patří dál člověku.
