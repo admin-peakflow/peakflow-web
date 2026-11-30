@@ -4,7 +4,6 @@ description: "Kdy smíte mít data firmy na serverech mimo EU, proč je Švýcar
 date: 2026-11-30
 author: Tomáš Andrlík
 category: Data a GDPR
-draft: true
 ---
 
 Data české firmy smí ležet na serverech mimo EU. Podmínkou je, že jde o zemi, které Evropská komise přiznala odpovídající ochranu osobních údajů, nebo že s dodavatelem máte uzavřené předepsané záruky a máte je podložené vlastním posouzením. Švýcarsko, Velká Británie nebo Japonsko jsou z pohledu GDPR skoro jako EU. USA jsou v pořádku jen u firem zapojených do zvláštního programu. U ostatních zemí na vás leží víc papírování i rizika.
@@ -59,7 +58,7 @@ Rozhodnutí o odpovídající ochraně se může změnit. Komise je pravidelně 
 
 Většina rozšířených cloudových služeb a AI nástrojů je od amerických firem, proto se otázka USA týká skoro každého. Stav k listopadu 2026 vypadá takhle:
 
-- Evropská komise 10. 7. 2023 přijala [rozhodnutí o EU-US Data Privacy Framework](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32023D1795). Platí ale **jen pro americké firmy, které se do programu přihlásily** a jsou na [veřejném seznamu](https://www.dataprivacyframework.gov/Program-Overview). U firmy mimo seznam potřebujete smluvní doložky.
+- Evropská komise 10. 7. 2023 přijala [rozhodnutí o EU-US Data Privacy Framework](https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX:32023D1795). Platí ale **jen pro americké firmy, které se do programu přihlásily** a jsou na [veřejném seznamu](https://www.dataprivacyframework.gov/list). U firmy mimo seznam potřebujete smluvní doložky.
 - Obě předchozí dohody soud zrušil: Safe Harbor v roce 2015 a Privacy Shield v roce 2020 (rozsudky Schrems I a Schrems II). Firmy, které na nich stavěly, musely přes noc hledat jiný právní základ.
 - Tribunál EU 3. 9. 2025 [žalobu proti současnému rámci zamítl](https://curia.europa.eu/site/upload/docs/application/pdf/2025-09/cp250106en.pdf). Žalobce se ale odvolal a [případ C-703/25 P](https://infocuria.curia.europa.eu/tabs/affair?lang=EN&searchTerm=%22C-703/25%20P%22) u Soudního dvora EU zatím běží.
 
@@ -67,7 +66,7 @@ Kolik může stát, když se předání nepovede ohlídat, ukazuje případ Mety
 
 ### Server v EU u americké firmy
 
-Velcí američtí poskytovatelé nabízejí servery v Evropě. Pro GDPR to pomáhá, protože data neleží v USA. Americký zákon CLOUD Act ale umožňuje úřadům USA požadovat data po americké firmě bez ohledu na to, kde leží. Ředitel pro právní záležitosti Microsoftu ve Francii v červnu 2025 [pod přísahou ve francouzském Senátu](https://www.senat.fr/compte-rendu-commissions/20250609/ce_commande_publique.html) potvrdil, že by na řádně podanou žádost amerických úřadů musel data vydat. Dodal, že se to podle jeho slov evropských firem zatím netýkalo.
+Velcí američtí poskytovatelé nabízejí servery v Evropě. Pro GDPR to pomáhá, protože data neleží v USA. Americký zákon CLOUD Act ale umožňuje úřadům USA požadovat data po americké firmě bez ohledu na to, kde leží. Ředitel pro veřejné a právní záležitosti Microsoftu ve Francii 10. 6. 2025 [pod přísahou před vyšetřovací komisí francouzského Senátu](https://www.senat.fr/compte-rendu-commissions/20250609/ce_commande_publique.html) potvrdil, že by na řádně podanou žádost amerických úřadů musel data vydat. Dodal, že se to podle jeho slov evropských firem zatím netýkalo.
 
 Pro běžnou firmu to obvykle není důvod americké služby odmítnout. Je to ale důvod vědět, která data kde leží, a nejcitlivější věci (zdravotní údaje, data o dětech, obchodní tajemství) držet u dodavatele, na kterého americké právo nedosáhne.
 
