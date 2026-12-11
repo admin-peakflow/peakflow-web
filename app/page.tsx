@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { RoiCalculator } from "@/components/home/RoiCalculator";
 import { Bento } from "@/components/home/Bento";
 import { Apps } from "@/components/home/Apps";
 import { LogoMarquee } from "@/components/home/LogoMarquee";
@@ -176,38 +175,10 @@ const STEPS = [
   },
 ];
 
-/**
- * Veřejné ceny jsou skryté (Tomáš, 2026-11-20). Zpátky je zapne `true`.
- * Sekce #cena pak ukáže ceník nad kalkulačkou úspor.
+/*
+ * Ceník (SHOW_PRICES) a kalkulačka úspor (#cena) jsou z homepage pryč
+ * (Tomáš, 2026-12-11). Původní verze je v gitu, commit ece3b38.
  */
-const SHOW_PRICES = false;
-
-const PRICES = [
-  {
-    name: "Úvodní hovor",
-    price: "Zdarma",
-    note: "30 minut",
-    body: "Projdeme jeden proces a řekneme vám, jestli se vyplatí ho automatizovat.",
-  },
-  {
-    name: "Mapa příležitostí",
-    price: "25 000 Kč",
-    note: "odečte se z realizace",
-    body: "Seznam automatizací s cenou a návratností. Víte, co dává smysl, ještě než cokoli objednáte.",
-  },
-  {
-    name: "První kolo automatizací",
-    price: "od 90 000 Kč",
-    note: "2–3 automatizace",
-    body: "Věci s největším přínosem, postavené, otestované a předané do provozu.",
-  },
-  {
-    name: "ERP / systém na míru",
-    price: "od 600 000 Kč",
-    note: "po etapách",
-    body: "Systém podle toho, jak firma funguje. Každá etapa má vlastní cenu a termín.",
-  },
-];
 
 const TEAM = [
   {
@@ -662,46 +633,6 @@ export default function HomePage() {
                 {BRAIN_CTA}
               </Link>
               <span className={styles.inlineCtaNote}>30 minut, zdarma a bez závazku</span>
-            </div>
-          </div>
-        </section>
-
-        {/* ===== VYPLATÍ SE TO ===== */}
-        <section id="cena" className={styles.section}>
-          <div className={styles.inner}>
-            {SHOW_PRICES ? (
-              <>
-                <div className={styles.head}>
-                  <h2 className={styles.h2}>Kolik to stojí</h2>
-                  <p className={styles.lead}>
-                    <span className={styles.leadStrong}>Ceny jsou bez DPH.</span> Přesnou nabídku
-                    dostanete po mapě příležitostí, provoz a další rozvoj podle rozsahu.
-                  </p>
-                </div>
-                <div className={styles.prices}>
-                  {PRICES.map((p, i) => (
-                    <div key={p.name} className={`${styles.price} ${i === 1 ? styles.priceStart : ""}`}>
-                      {i === 1 && <span className={styles.priceBadge}>Doporučený začátek</span>}
-                      <span className={styles.priceName}>{p.name}</span>
-                      <strong className={styles.priceValue}>{p.price}</strong>
-                      <span className={styles.priceNote}>{p.note}</span>
-                      <p className={styles.priceBody}>{p.body}</p>
-                    </div>
-                  ))}
-                </div>
-              </>
-            ) : (
-              <div className={styles.head}>
-                <h2 className={styles.h2}>Vyplatí se to?</h2>
-                <p className={styles.lead}>
-                  <span className={styles.leadStrong}>Spočítejte si, kolik vás dnes stojí ruční práce.</span>{" "}
-                  Cenu řešení vám řekneme po úvodním hovoru. Zavedení Second Brainu má pevnou cenu
-                  za potvrzený rozsah.
-                </p>
-              </div>
-            )}
-            <div className={SHOW_PRICES ? styles.roi : undefined}>
-              <RoiCalculator />
             </div>
           </div>
         </section>
