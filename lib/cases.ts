@@ -232,7 +232,7 @@ export const CASES: CaseStudy[] = [
         area: "Automatizace provozu",
         items: [
           "Interní webová aplikace pro tým v provozu, česky i ukrajinsky: docházka, zápis práce, šarže a expedice s dodacím listem.",
-          "Příjem materiálu s fotkou dodacího listu, směny, které si lidé sami zabírají, kontroly HACCP a školení s podpisem prstem.",
+          "Příjem materiálu s fotkou dodacího listu, směny, které si lidé sami zabírají, kontroly HACCP a školení s podpisem na displeji.",
           "Nábor s automaticky vygenerovanou dohodou o provedení práce.",
         ],
       },

@@ -9,12 +9,13 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
   gap: 56px;
-  align-items: center;
+  align-items: start;
   background: rgba(255, 255, 255, .04);
   border: 1px solid rgba(255, 255, 255, .1);
   border-radius: 28px;
   padding: 52px;
-  overflow: hidden;
+  /* clip, ne hidden: hidden by vypnul sticky u vizuálu */
+  overflow: clip;
 }
 .appAlt .copy { order: 2; }
 
@@ -96,23 +97,25 @@
 }
 
 /* ---------- Telefony (PackLabsApp) ---------- */
+.phoneStage { position: relative; padding-bottom: 104px; }
 .phones {
   display: flex;
   justify-content: center;
-  align-items: flex-end;
-  gap: 18px;
-  padding-top: 12px;
+  align-items: center;
+  padding-top: 8px;
 }
 .phone {
-  width: 31%;
-  max-width: 200px;
-  aspect-ratio: 1 / 2;
-  border-radius: 28px;
+  position: relative;
+  flex: none;
+  width: 45%;
+  max-width: 272px;
+  aspect-ratio: 390 / 844;
+  border-radius: 34px;
   padding: 7px;
-  background: #050B15;
-  border: 1px solid rgba(255, 255, 255, .14);
-  box-shadow: 0 30px 60px rgba(0, 0, 0, .45);
-  transition: transform .3s ease;
+  background: linear-gradient(160deg, #22344F 0%, #050B15 55%);
+  border: 1px solid rgba(255, 255, 255, .16);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, .5);
+  transition: transform .35s ease;
 }
 .phone img {
   display: block;
@@ -120,11 +123,15 @@
   height: 100%;
   object-fit: cover;
   object-position: top;
-  border-radius: 22px;
+  border-radius: 27px;
 }
-.phoneMid { transform: translateY(-28px); }
-.phones:hover .phone { transform: translateY(-6px); }
-.phones:hover .phoneMid { transform: translateY(-34px); }
+.phoneMid { z-index: 2; transform: translateY(-10px); }
+.phoneSide { width: 38%; max-width: 230px; z-index: 1; }
+.phoneSide:first-child { margin-right: -10%; transform: rotate(-3deg) translateY(26px); }
+.phoneSide:last-child { margin-left: -10%; transform: rotate(3deg) translateY(26px); }
+.phones:hover .phoneMid { transform: translateY(-16px); }
+.phones:hover .phoneSide:first-child { transform: rotate(-4deg) translate(-8px, 18px); }
+.phones:hover .phoneSide:last-child { transform: rotate(4deg) translate(8px, 18px); }
 
 .caption {
   margin: 20px 0 0;
@@ -256,7 +263,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .status i { animation: none; }
-  .phone, .phones:hover .phone { transition: none; }
+  .phone { transition: none; }
 }
 
 @media (max-width: 960px) {
@@ -269,9 +276,9 @@
 }
 
 @media (max-width: 560px) {
-  .phone:nth-child(3) { display: none; }
-  .phone { width: 46%; }
-  .phoneMid { transform: translateY(-20px); }
+  .phone { width: 54%; }
+  .phoneSide:last-child { display: none; }
+  .phoneSide:first-child { margin-right: -8%; width: 48%; }
   .stop { grid-template-columns: 28px minmax(0, 1fr); }
   .stop em { grid-column: 2; justify-self: start; }
   .routeHead { flex-direction: column; }
@@ -320,21 +327,287 @@
   border-bottom: 1px solid #ead9e2;
 }
 .screenBar i { width: 8px; height: 8px; border-radius: 50%; background: #d9c3cf; }
-.screen0 { top: 0; right: 0; width: 82%; z-index: 1; }
-.screen1 { left: 0; bottom: 0; width: 58%; z-index: 3; }
-.screen2 { right: 4%; bottom: 6%; width: 40%; z-index: 2; }
+.screen0 { top: 0; right: 0; width: 90%; z-index: 1; }
+.screen1 { left: 0; bottom: 8%; width: 66%; z-index: 2; }
 .screens:hover .screen0 { transform: translateY(-4px); }
 .screens:hover .screen1 { transform: translate(-4px, 4px); }
-.screens:hover .screen2 { transform: translate(4px, 4px); }
 @media (prefers-reduced-motion: reduce) {
   .screen, .screens:hover .screen { transition: none; transform: none; }
 }
 @media (max-width: 560px) {
   .screens { aspect-ratio: auto; display: grid; gap: 14px; }
   .screen { position: relative; inset: auto; width: 100%; }
-  .screen2 { display: none; }
 }
 
-/* DreamyApp: širší sloupec s obrazovkami */
-.appAlt { grid-template-columns: minmax(0, 1.25fr) minmax(0, .9fr); }
-@media (max-width: 960px) { .appAlt { grid-template-columns: minmax(0, 1fr); } }
+/* Vizuál dostane víc místa, u dlouhého textu zůstává v záběru. */
+.app:not(.appAlt) { grid-template-columns: minmax(0, .92fr) minmax(0, 1.18fr); }
+.appAlt { grid-template-columns: minmax(0, 1.2fr) minmax(0, .95fr); }
+.appAlt .visual { padding-bottom: 36px; }
+@media (min-width: 961px) {
+  .visual { position: sticky; top: 112px; }
+}
+@media (max-width: 960px) {
+  .app:not(.appAlt),
+  .appAlt { grid-template-columns: minmax(0, 1fr); }
+  .appAlt .visual { padding-bottom: 0; }
+}
+
+/* ---------- Příběh: Dřív → V aplikaci → Co s tím dělá AI ---------- */
+.story {
+  list-style: none;
+  margin: 30px 0 0;
+  padding: 0;
+}
+.step {
+  position: relative;
+  padding: 0 0 24px 32px;
+}
+.step:last-child { padding-bottom: 0; }
+.step::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 22px;
+  bottom: 2px;
+  width: 2px;
+  background: rgba(255, 255, 255, .12);
+}
+.step:last-child::before { display: none; }
+.step::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 3px;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, .3);
+  background: var(--navy);
+}
+.stepNow::after { border-color: var(--teal-bright); }
+.stepAi::after {
+  border-color: var(--teal-bright);
+  background: var(--teal-bright);
+  box-shadow: 0 0 0 5px rgba(18, 181, 163, .18);
+}
+.stepLabel {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  font-family: var(--font-outfit), sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.3;
+  color: #fff;
+}
+.stepBefore .stepLabel { color: var(--on-dark-dim); }
+.stepAi .stepLabel { color: var(--teal-light); }
+.step p {
+  margin: 6px 0 0;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--on-dark);
+}
+.stepBefore p { color: var(--on-dark-dim); }
+.aiStatus {
+  font-family: var(--font-dm-sans, inherit), sans-serif;
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(18, 181, 163, .16);
+  border: 1px solid rgba(18, 181, 163, .38);
+  border-radius: 6px;
+  padding: 2px 8px;
+}
+.aiList {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.aiList li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: #fff;
+}
+.aiList li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: .62em;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--teal-bright);
+}
+
+/* ---------- Karta AI přes obrazovky ---------- */
+.aiCard {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: 4;
+  width: min(330px, 72%);
+  margin: 0;
+  padding: 16px 18px;
+  border-radius: 16px;
+  color: var(--text);
+  background: rgba(255, 255, 255, .95);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  backdrop-filter: blur(14px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, .7);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, .45);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.aiCardRight { left: auto; right: -4px; bottom: -28px; width: min(318px, 54%); }
+.aiHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text);
+}
+.aiBadge {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 22px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: #fff;
+  background: linear-gradient(180deg, #22C3AE 0%, #0B8A7C 100%);
+}
+.aiSample {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1px 7px;
+}
+.aiFlow {
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+}
+.label {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 5px;
+  width: 52px;
+  height: 62px;
+  padding: 8px 7px;
+  box-sizing: border-box;
+  border-radius: 6px;
+  background: #fff;
+  border: 1px solid var(--border-strong, #D5DCE5);
+  box-shadow: 0 6px 14px rgba(14, 27, 46, .12);
+  transform: rotate(-4deg);
+}
+.label i { display: block; height: 4px; border-radius: 2px; background: #C9D3E0; }
+.label i:nth-child(2) { width: 70%; }
+.label i:nth-child(3) { width: 85%; }
+.label b {
+  display: block;
+  height: 14px;
+  margin-top: 3px;
+  background: repeating-linear-gradient(90deg, #0E1B2E 0 2px, transparent 2px 4px, #0E1B2E 4px 5px, transparent 5px 7px);
+  opacity: .8;
+}
+.aiArrow { color: var(--teal); font-weight: 700; font-size: 18px; }
+.aiFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 12px;
+  margin: 0;
+}
+.aiFields div { min-width: 0; }
+.aiFields dt { font-size: 11px; color: var(--text-muted); }
+.aiFields dd {
+  margin: 1px 0 0;
+  font-weight: 600;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.aiDone {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--divider, #E9EDF2);
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--teal-dark);
+}
+.aiAsk {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-radius: 12px 12px 12px 4px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  font-size: 13.5px;
+  color: var(--text);
+}
+.aiSteps {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.aiSteps li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+.aiSteps svg, .aiDone svg {
+  flex: none;
+  color: #fff;
+  background: var(--teal);
+  border-radius: 50%;
+  padding: 2px;
+  box-sizing: content-box;
+}
+.aiNote {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--divider, #E9EDF2);
+  font-size: 12.5px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 560px) {
+  .phoneStage { padding-bottom: 0; }
+  .aiCard,
+  .aiCardRight {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: auto;
+    margin-top: 18px;
+  }
+}
+
+/* Karta Claude přesahuje koláž, popisek musí být pod ní. */
+@media (min-width: 561px) {
+  .appAlt .caption { margin-top: 64px; }
+}

@@ -469,10 +469,16 @@ export default function HomePage() {
         <section id="aplikace" className={`${styles.section} ${styles.sectionDark}`}>
           <div className={styles.inner}>
             <div className={styles.head}>
-              <h2 className={`${styles.h2} ${styles.h2Light}`}>Aplikace, které už běží v provozu</h2>
+              <h2 className={`${styles.h2} ${styles.h2Light}`}>
+                Z papíru a Excelu do aplikace. Pak AI zvládne práci, na kterou byste přibírali lidi.
+              </h2>
               <p className={`${styles.lead} ${styles.leadLight}`}>
-                <span className={styles.leadStrong}>Žádné prototypy.</span> Systémy, které
-                denně používají lidé ve skladu, v obchodě a v logistice.
+                <span className={styles.leadStrong}>
+                  Dokud firma žije na papíře a v Excelu, AI nemá co číst ani kam zapisovat.
+                </span>{" "}
+                V aplikaci vzniká každý záznam rovnou v telefonu, se jménem, časem a fotkou. S takovými
+                daty AI pracuje naplno: přepisuje, dohledává, zapisuje a připravuje podklady. Dvě
+                aplikace, kde to tak běží:
               </p>
             </div>
             <Apps />
