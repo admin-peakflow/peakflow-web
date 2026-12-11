@@ -4,7 +4,6 @@ description: "Ekonomové z Anthropicu dávají víc než 50% šanci, že AI do k
 date: 2026-12-11
 author: Tomáš Andrlík
 category: AI novinky
-draft: true
 ---
 
 Na X se 10. prosince 2026 rozšířila věta „Anthropic research says there is a >50% chance of ASI by the end of 2028“. Za ní stojí pracovní studie šesti ekonomů, z nichž pět pracuje v Anthropicu. Jejich „subjektivní odhad“ zní, že bez dalšího brzdění vývoje je víc než poloviční šance, že AI bude do konce roku 2028 „mnohem schopnější než nejlepší lidé ve většině kognitivních úloh“. Slovo ASI ve studii nepadá. A podmínek je tam víc, než se vejde do jednoho příspěvku. V článku je projdeme a řekneme, co si z toho má vzít česká firma.

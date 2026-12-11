@@ -4,7 +4,6 @@ description: "Google shrnul deset let AI ve zdravotnictví. Model přesný jako 
 date: 2026-12-11
 author: Tomáš Andrlík
 category: AI novinky
-draft: true
 ---
 
 Google tento týden shrnul deset let práce s AI ve zdravotnictví a ohlásil nové stipendium pro výzkum rakoviny. Nejzajímavější na tom není žádný jednotlivý objev. Je to přiznání, které Google opakuje v několika textech: přesný model v laboratoři je teprve začátek. Skutečný dopad rozhodla data, pracovní postup a lidé, kteří AI nasadili. Totéž platí pro AI v každé firmě a proto o tom píšeme.

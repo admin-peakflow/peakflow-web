@@ -4,7 +4,6 @@ description: "OpenAI vznikl 11. 12. 2015 jako nezisková laboratoř. Dnes má Ch
 date: 2026-12-11
 author: Tomáš Andrlík
 category: AI novinky
-draft: true
 ---
 
 OpenAI dnes slaví 11 let. Za tu dobu se z malé neziskové laboratoře stala firma, jejíž ChatGPT podle vlastních čísel používá 1,2 miliardy lidí týdně. České firmy jsou ale teprve na začátku: umělou inteligenci v roce 2025 používalo 18 % podniků s deseti a více zaměstnanci. Mezi tím, co AI umí, a tím, co z ní firmy skutečně mají, zůstává velká mezera. A právě v ní je dnes nejvíc práce i nejvíc peněz.

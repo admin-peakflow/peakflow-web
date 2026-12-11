@@ -4,7 +4,6 @@ description: "Anthropic popsal interní Model 7, který zrychluje vývoj AI. Na 
 date: 2026-12-11
 author: Tomáš Andrlík
 category: AI novinky
-draft: true
 ---
 
 Anthropic, firma za AI Claude, 10. prosince 2026 zveřejnil dvě zprávy o interním modelu, kterému říká Model 7. Podle nich je to jeho dosud nejschopnější model a už znatelně zrychluje vývoj samotné AI. Veřejně dostupný není. Druhý den se na X objevila čísla typu „kódování až 93 %“. Ta ale Anthropic nezveřejnil, jsou to dopočty jednoho uživatele. V tomhle článku oddělujeme, co je doložené, co je odhad a co z toho plyne pro firmu, která AI používá dnes.

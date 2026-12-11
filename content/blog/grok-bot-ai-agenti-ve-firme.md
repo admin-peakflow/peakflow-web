@@ -4,7 +4,6 @@ description: "Grok Bot je AI agent s vlastním počítačem v cloudu, nově i na
 date: 2026-12-11
 author: Tomáš Andrlík
 category: AI novinky
-draft: true
 ---
 
 Grok Bot od firmy SpaceXSI (dříve xAI) je AI agent, kterému se zadává práce jako člověku. Má vlastní počítač v cloudu, přihlásí se do aplikací, které používáte, a ozve se, až potřebuje schválení. Od 10. prosince 2026 s ním můžete mluvit i z hodinek Apple Watch. Pro firmu je ale podstatnější něco jiného než hodinky. Agenti, kteří samostatně pracují ve firemních systémech, jsou běžně k mání a každá firma si bude muset odpovědět na tři otázky: co smí dělat sami, kde leží data a kdo za výsledek odpovídá.
