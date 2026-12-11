@@ -11,9 +11,9 @@ Grok Bot od firmy SpaceXSI (dříve xAI) je AI agent, kterému se zadává prác
 
 :::kostka
 - Grok Bot vyšel v srpnu 2026, verze 1.0 v listopadu. Od 10. 12. 2026 je i na Apple Watch.
-- Každý agent pracuje na počítači v cloudu s prohlížečem a souborovým systémem. Podle dokumentace tyto počítače běží v USA.
+- Agenti jednoho uživatele sdílejí jeho počítač v cloudu s prohlížečem a souborovým systémem. Podle dokumentace tyto počítače běží v USA.
 - Agenti se umí naučit postup tak, že jim ho jednou ukážete. Pak ho opakují sami, i podle plánu.
-- Riskantní kroky kontroluje druhý AI model. Výrobce sám píše, že jde o „úsudek modelu“ a má se doplnit pevnými pravidly.
+- Riskantní kroky kontroluje druhý AI model. Výrobce sám píše, že jde o „úsudek modelu“ a má se doplnit nastavením, které na modelu nezávisí.
 - Pro české firmy je hlavní otázkou ochrana osobních údajů: data zpracovává americký poskytovatel.
 :::
 
@@ -59,7 +59,7 @@ Agent, který „to prostě udělá“, je pohodlný, dokud se neplete. Než ho 
 
 ## Kde leží vaše data
 
-Pro českou firmu je to otázka GDPR. [Dokumentace Grok Bota](https://docs.grok.com/grok-bot/security/data-and-privacy) uvádí, že počítače agentů běží v USA. Na serverech výrobce se ukládají konverzace, paměť agenta, jeho postupy i soubory. V tarifu Enterprise jde zapnout volbu „pouze USA“, kdy v USA zůstává i zpracování a ukládání. Umístění dat v EU dokumentace nezmiňuje. Data se navíc posílají poskytovatelům AI modelů ze seznamu subdodavatelů. Podle dokumentace si je neukládají a netrénují na nich.
+Pro českou firmu je to otázka GDPR. [Dokumentace Grok Bota](https://docs.grok.com/grok-bot/security/data-and-privacy) uvádí, že počítače agentů běží v USA. Na serverech výrobce se ukládají konverzace, paměť agenta, jeho postupy i soubory. V tarifu Enterprise jde zapnout volbu „pouze USA“, kdy v USA zůstává i zpracování a ukládání. Umístění dat v EU dokumentace nezmiňuje. Data se navíc posílají poskytovatelům AI modelů ze seznamu subdodavatelů. Podle dokumentace si je neukládají a netrénují na nich. Obsah, který zachytí kontrola zneužití, si ale ponechat mohou.
 
 Pokud agent pracuje s osobními údaji zákazníků nebo zaměstnanců, potřebujete právní základ, smlouvu o zpracování a posouzení předání dat do USA. Podrobně to rozebíráme v článku [servery mimo EU a GDPR](/blog/servery-mimo-eu-gdpr/).
 

@@ -7,7 +7,7 @@ category: AI novinky
 draft: true
 ---
 
-Anthropic, firma za AI Claude, 10. prosince 2026 zveřejnil dvě zprávy o interním modelu, kterému říká Model 7. Podle nich je to jeho dosud nejschopnější model a už znatelně zrychluje vývoj samotné AI. Veřejně dostupný není. Během pár hodin se na X objevila čísla typu „kódování až 93 %“. Ta ale Anthropic nezveřejnil, jsou to dopočty jednoho uživatele. V tomhle článku oddělujeme, co je doložené, co je odhad a co z toho plyne pro firmu, která AI používá dnes.
+Anthropic, firma za AI Claude, 10. prosince 2026 zveřejnil dvě zprávy o interním modelu, kterému říká Model 7. Podle nich je to jeho dosud nejschopnější model a už znatelně zrychluje vývoj samotné AI. Veřejně dostupný není. Druhý den se na X objevila čísla typu „kódování až 93 %“. Ta ale Anthropic nezveřejnil, jsou to dopočty jednoho uživatele. V tomhle článku oddělujeme, co je doložené, co je odhad a co z toho plyne pro firmu, která AI používá dnes.
 
 :::kostka
 - Model 7 je interní model Anthropicu. Firma ho používá uvnitř a podle zprávy „není externě nasazený“.
@@ -23,7 +23,7 @@ Anthropic, firma za AI Claude, 10. prosince 2026 zveřejnil dvě zprávy o inter
 
 Hlavní závěr první zprávy: Model 7 podle Anthropicu překročil práh, který si firma sama stanovila ve svých bezpečnostních pravidlech. Jmenuje se „Automated R&D in key domains“ a znamená zhruba toto: AI zrychluje vývoj AI natolik, že pokrok běží aspoň dvakrát rychleji, než by běžel bez ní.
 
-Anthropic přitom výslovně píše, že modely neumí vývoj AI *plně* automatizovat. Jako doplněk lidí ho ale podle něj „výrazně zrychlují“. Riziko katastrofických následků, které v srpnu označil za nízké, teď označuje za „nejisté“. Hlavním důvodem je bezpečnost: firma připouští, že žádný vývojář dnes nedokáže spolehlivě zabránit nejschopnějším útočníkům, aby model ukradli.
+Anthropic přitom výslovně píše, že modely neumí vývoj AI *plně* automatizovat. Jako doplněk lidí ho ale podle něj „výrazně zrychlují“. Riziko katastrofických následků, které v srpnu označil za nízké, teď označuje za „nejisté“. Jedním z hlavních důvodů je bezpečnost: podle firmy je velmi těžké mít jistotu, že by kterýkoli vývojář dokázal zabránit vysoce sofistikovaným útočníkům, aby model ukradli.
 
 Co s tím Anthropic udělal:
 

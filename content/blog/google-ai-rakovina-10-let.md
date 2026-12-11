@@ -46,7 +46,7 @@ Nejvíc se dá naučit z textu Googlu o [deseti letech od studie o diabetické r
 Google k tomu píše, že vysoká přesnost v kontrolovaném prostředí je „only the starting point“ a že užitečnost AI v praxi závisí na „partnerships, workflows, and trust“. Konkrétně:
 
 - **Proces se musel přizpůsobit.** Snímek pořídí sestra, software ho vyhodnotí ještě během návštěvy a pacient s nálezem jde rovnou k odborníkovi. Dřív čekal na výsledek týdny.
-- **Nasazení vlastnili místní partneři.** Nemocnice, připojení k internetu, kamery a návaznost na odborníky se lišily místo od místa. Proto Google model licencoval místním firmám, které ho nasadily a získaly schválení.
+- **Nasazení vlastnili místní partneři.** Nemocnice, připojení k internetu, kamery a návaznost na odborníky se lišily místo od místa. Proto Google model licencoval místním partnerům, kteří nasazení vlastní. V Indii a Thajsku získali schválení úřadů, v Austrálii se model používá ve zvláštním režimu tamního regulátora TGA.
 - **Ověření na vlastních datech.** Partner v Austrálii model nejdřív ověřil na populaci, se kterou pracuje, a teprve pak ho nasadil v terénu.
 
 A stipendium v Cancer Research UK začíná stejným krokem jako většina firemních projektů. Než bude AI k užitku, je potřeba dát roztříštěná data do použitelné podoby.

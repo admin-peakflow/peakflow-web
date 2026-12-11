@@ -19,7 +19,7 @@ Na X se 10. prosince 2026 rozšířila věta „Anthropic research says there is
 
 ## Co studie skutečně říká
 
-[Pracovní studie č. 2026-04](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf) je ekonomický model. Popisuje, jak rychle se AI zlepšuje, když sama čím dál víc pomáhá vyvíjet své nástupce. Odborně se tomu říká rekurzivní sebezlepšování. Autory jsou Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti ze Stanfordu a Peter McCrory. Studie uvádí, že autoři jsou ze svých akademických pozic na volnu a že při práci „extensively“ používali Clauda.
+[Pracovní studie č. 2026-04](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf) je ekonomický model. Popisuje, jak rychle se AI zlepšuje, když sama čím dál víc pomáhá vyvíjet své nástupce. Odborně se tomu říká rekurzivní sebezlepšování. Autory jsou Charles I. Jones, Johannes Hermle, Benjamin F. Jones, Anton Korinek, Christopher Tonetti ze Stanfordu a Peter McCrory. Studie uvádí, že tři z autorů (C. Jones, B. Jones a Korinek) jsou ze svých akademických pozic na volnu a že autoři při práci „extensively“ používali Clauda.
 
 Hlavní výsledek je v abstraktu. Index AECI, kterým Anthropic měří celkovou schopnost modelů, je dnes „around 186“. Bez snahy vývoj zpomalit podle modelu překročí 300 bodů do konce roku 2028 v 69 % zkoumaných případů.
 
@@ -33,7 +33,7 @@ Všimněte si tří věcí:
 
 ## Co znamená 300 bodů
 
-Index AECI skládá výsledky modelu ze stovek testů do jednoho čísla. Podle [zprávy Anthropicu o zrychlení vývoje](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf) rostl do října 2025 asi o 15 bodů ročně a od té doby asi o 33. Podrobněji to rozebíráme v článku [Anthropic Model 7: co víme a co jsou jen odhady](/blog/anthropic-model-7-co-vime/).
+Index AECI skládá výsledky modelu z více než 200 testů do jednoho čísla. Podle [zprávy Anthropicu o zrychlení vývoje](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf) rostl do října 2025 asi o 15 bodů ročně a od té doby asi o 33. Podrobněji to rozebíráme v článku [Anthropic Model 7: co víme a co jsou jen odhady](/blog/anthropic-model-7-co-vime/).
 
 Autoři studie nabízí dvě srovnání:
 
@@ -58,7 +58,7 @@ Studie je k sobě kritická a vyjmenovává, kde se může mýlit:
 - **Index nemusí měřit dobře.** AECI skládá dohromady různé testy a způsob skládání může zkreslit celkový obraz.
 - **Kód a matematika nejsou všechno.** Pokrok v nich se nemusí přenést do oborů, kde se výsledek špatně měří.
 - **Chytrost není HDP.** AI může vymyslet lék, ale ten se pořád musí otestovat a schválit. Autoři píšou, že rychlá AI nemusí znamenat stejně rychlý růst produktivity nebo délky života.
-- **Brzdění vývoje.** Výsledky platí pro svět, kde nikdo vývoj nezpomaluje. Podle studie odklad nasazení nových modelů o 1 až 3 měsíce posune 300 bodů v mediánu o 3 až 9 měsíců.
+- **Brzdění vývoje.** Výsledky platí pro svět, kde nikdo vývoj nezpomaluje. Podle studie čekání 1 až 3 měsíce, než se nový model začne používat k vývoji dalších modelů, posune 300 bodů v mediánu o 3 až 9 měsíců.
 
 K tomu dvě poznámky od nás. Index i jeho data pocházejí od firmy, která AI vyvíjí. Autoři je dávají k dispozici a vyzývají ostatní, aby jejich předpoklady prověřili, nezávislé ověření ale zatím chybí. A předpovědi „velké AI za dva roky“ se v posledních letech objevily několikrát. Tahle má aspoň tu výhodu, že model i jeho předpoklady jsou veřejně popsané a dají se prověřit.
 

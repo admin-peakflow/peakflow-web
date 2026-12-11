@@ -10,10 +10,10 @@ draft: true
 OpenAI dnes slaví 11 let. Za tu dobu se z malé neziskové laboratoře stala firma, jejíž ChatGPT podle vlastních čísel používá 1,2 miliardy lidí týdně. České firmy jsou ale teprve na začátku: umělou inteligenci v roce 2025 používalo 18 % podniků s deseti a více zaměstnanci. Mezi tím, co AI umí, a tím, co z ní firmy skutečně mají, zůstává velká mezera. A právě v ní je dnes nejvíc práce i nejvíc peněz.
 
 :::kostka
-- OpenAI ohlásil svůj vznik 11. prosince 2015 jako nezisková výzkumná laboratoř. Zakladatelé přislíbili 1 miliardu dolarů.
+- OpenAI ohlásil svůj vznik 11. prosince 2015 jako nezisková výzkumná laboratoř. Zakladatelé a další dárci (mj. AWS a Infosys) přislíbili 1 miliardu dolarů.
 - ChatGPT vyšel 30. listopadu 2022 jako bezplatná ukázka. V září 2026 OpenAI uvedl 1,2 miliardy uživatelů týdně.
 - V Česku používalo AI v roce 2025 jen 18 % firem s 10+ zaměstnanci, průměr EU byl 20 %. Velkých firem už je 54 %.
-- Čeští podnikatelé používají AI hlavně na psaní textů. Do procesů, kde se šetří nejvíc času, ji pouští málokdo.
+- Nejčastější AI technologií v českých firmách je generování textu. Používá ji 13 % podniků.
 - Rozdíl mezi „zaměstnanci si píšou s ChatGPT“ a „AI dělá část práce v našem systému“ je to, co dnes rozhoduje.
 :::
 
@@ -23,7 +23,7 @@ Greg Brockman, jeden ze zakladatelů OpenAI, si výročí připomněl [krátkým
 
 Když se podíváte do [původního oznámení z 11. 12. 2015](https://openai.com/blog/introducing-openai/), čte se dnes skoro jako historický dokument. OpenAI se v něm popisuje jako nezisková výzkumná firma, jejíž výzkum „není svázaný potřebou vydělávat“. Výzkumníci měli publikovat, patenty sdílet se světem. Zakladatelé a dárci, mezi nimi Sam Altman, Elon Musk, Reid Hoffman nebo Peter Thiel, přislíbili celkem 1 miliardu dolarů. Hned dodali, že v příštích letech čekají, že utratí „jen nepatrný zlomek“.
 
-Oznámení také říká, že tehdejší AI systémy mají „působivé, ale úzké schopnosti“. Uměly rozpoznat obrázek nebo přeložit větu. Psát, počítat a plánovat dohromady neuměly.
+Oznámení také říká, že tehdejší AI systémy mají „působivé, ale úzké schopnosti“. Jako příklady uvádí rozpoznávání obrázků, strojový překlad a rozpoznávání řeči. To, co dnes AI dělá ve firmách, tedy číst, psát a pracovat v aplikacích, bylo tehdy daleko.
 
 Pro firmy začal příběh až o sedm let později. [ChatGPT vyšel 30. listopadu 2022](https://openai.com/index/chatgpt) jako výzkumná ukázka, kterou mohl kdokoli zdarma vyzkoušet. Na [konferenci DevDay 29. září 2026](https://openai.com/index/devday-2026-recap) mluvil OpenAI o 1,2 miliardě uživatelů týdně. A ve stejný den jako výročí, 11. 12. 2026, ohlásil [nový hlavní model GPT‑6.3 Astra](https://openai.com/news/?display=list).
 
@@ -40,12 +40,12 @@ Nejčerstvější oficiální čísla má Český statistický úřad. Podle [Č
 
 Zajímavější než celkové číslo je, kdo AI používá a na co:
 
-- **Velké firmy ano, malé zatím ne.** Z velkých podniků používá AI 54 %, celkově je to 18 %. Firmy s 10–200 lidmi, tedy většina českých obchodních a výrobních firem, jsou v průměru hluboko pod tím.
+- **Velké firmy ano, malé zatím ne.** Z velkých podniků používá AI 54 %, celkově je to 18 %. U malých firem s 10 až 49 lidmi je to 13 %, u středních s 50 až 249 lidmi 29 %.
 - **Psaní textů vede.** Generování textu, kódu nebo řeči používalo 13 % všech českých podniků, v EU 9 %. Tady jsme nad průměrem.
 - **Zpracování dokumentů zaostává.** Pokročilou analýzu textu, tedy třeba vytěžování dokumentů nebo shrnutí dlouhých textů, používá 41 % českých firem, které s AI pracují. V EU je to 59 %.
 - **Obory s nejvíc ruční prací jsou nejníž.** V dopravě a skladování používá AI 6 % podniků, ve stavebnictví 8 %.
 
-Pro firmu z toho plyne jednoduchá věc. Většina českého „používání AI“ znamená, že si někdo ve firmě nechá napsat text. To je užitečné, ale je to jen začátek. Čas se šetří až tam, kde AI převezme celý opakovaný krok: přečte poptávku, založí ji do systému, připraví podklad a člověk jen potvrdí.
+Pro firmu z toho plyne jednoduchá věc. Nejčastější podobou „používání AI“ v českých firmách je podle ČSÚ generování textu. To je užitečné, ale je to jen začátek. Čas se šetří až tam, kde AI převezme celý opakovaný krok: přečte poptávku, založí ji do systému, připraví podklad a člověk jen potvrdí.
 
 :::pozor
 „Naši lidé používají ChatGPT“ ještě neznamená, že firma používá AI. Pokud každý vkládá do chatu jiná data a výsledek pak ručně přepisuje do systému, ušetříte jen zlomek času. Navíc nevíte, jaká firemní data kam odcházejí.
