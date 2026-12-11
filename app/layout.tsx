@@ -11,6 +11,7 @@ import { MobileCtaBar } from "@/components/MobileCtaBar";
 import { site } from "@/lib/site";
 import "./globals.css";
 import "./ui.css";
+import "./brain.css";
 
 // Self-hosted at build time by next/font — no render-blocking request to
 // fonts.googleapis.com, which the prototype still had in its <head>.
@@ -31,7 +32,7 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name} — AI pro firmy: ERP na míru, automatizace a AI asistenti`,
+    default: `${site.name} Second Brain — AI, která zná vaši firmu | ERP, automatizace, AI asistenti`,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -39,7 +40,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "cs_CZ",
     siteName: site.name,
-    title: `${site.name} — AI pro firmy: ERP na míru, automatizace a AI asistenti`,
+    title: `${site.name} Second Brain — AI, která zná vaši firmu`,
     description: site.description,
     url: site.url,
   },

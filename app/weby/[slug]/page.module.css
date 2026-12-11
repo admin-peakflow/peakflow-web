@@ -1,7 +1,7 @@
 /* ---------- Hero ---------- */
 .hero {
-  background: linear-gradient(180deg, var(--navy) 0%, var(--navy-grad-end) 100%);
-  color: #fff;
+  background: transparent;
+  color: var(--text);
   padding-bottom: 160px;
 }
 
@@ -15,17 +15,17 @@
   display: flex;
   gap: 10px;
   font-size: 14px;
-  color: var(--on-dark-dim);
+  color: var(--text-dim);
   margin-bottom: 48px;
 }
-.crumbs a { color: var(--on-dark); }
-.crumbs a:hover { color: #fff; }
+.crumbs a { color: var(--text-muted); }
+.crumbs a:hover { color: var(--teal); }
 
 .field {
   margin: 0 0 14px;
-  color: var(--teal-light);
+  color: var(--teal);
   font-size: 16px;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .h1 {
@@ -44,7 +44,7 @@
   line-height: 1.25;
   letter-spacing: -0.015em;
   font-weight: 400;
-  color: var(--on-dark);
+  color: var(--text-muted);
   text-wrap: balance;
 }
 
@@ -59,14 +59,14 @@
   align-items: center;
   min-height: 44px;
   gap: 6px;
-  color: #fff;
+  color: var(--text);
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: rgba(255, 255, 255, .3);
+  text-decoration-color: var(--teal-100);
   text-underline-offset: 5px;
   text-decoration-thickness: 2px;
 }
-.heroLinks a:hover { text-decoration-color: var(--teal-light); color: #fff; }
+.heroLinks a:hover { text-decoration-color: var(--teal); color: var(--text); }
 
 /* ---------- Screenshot (overlaps the hero) ---------- */
 .shotWrap {

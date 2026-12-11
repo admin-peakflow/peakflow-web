@@ -8,7 +8,7 @@ import styles from "../subpage.module.css";
 export const metadata: Metadata = {
   title: "O nás",
   description:
-    "PeakFlow jsou Tomáš Andrlík a Jirka Brtník. AI-first tým, který do firem staví ERP, automatizace a AI asistenty a předává je až po kontrole.",
+    "PeakFlow jsou Tomáš Andrlík a Jirka Brtník, Second Brain stavíme s partnery Pavlem Asmusem a Martinem Süssem. AI-first tým, který staví a provozuje.",
 };
 
 const PEOPLE = [
@@ -25,6 +25,20 @@ const PEOPLE = [
     body: "Datový analytik. Python, SQL, BigQuery a Looker dělá na denní bázi. U nás má na starosti datovou vrstvu: napojení, čištění a přehledy pro vedení.",
     photo: null,
     initials: "JB",
+  },
+  {
+    name: "Pavel Asmus",
+    role: "Partner pro Second Brain",
+    body: "Léta vedl ve velké mezinárodní poradenské společnosti projekty automatizace a AI. Ví, jak vypadají procesy a data ve firmách s tisíci lidí.",
+    photo: null,
+    initials: "PA",
+  },
+  {
+    name: "Martin Süss",
+    role: "Partner pro Second Brain",
+    body: "Zaváděl automatizaci a AI pro banky, pojišťovny, výrobu, farmacii a energetiku. Druhý AI mozek s Pavlem nejdřív postavili pro sebe.",
+    photo: null,
+    initials: "MS",
   },
 ];
 
@@ -51,11 +65,11 @@ export default function ONasPage() {
       <main>
         <section className={styles.hero} data-track-location="hero">
           <div className={styles.heroInner}>
-            <h1 className={styles.h1}>Dva lidi a AI agenti</h1>
+            <h1 className={styles.h1}>Malý tým a AI agenti</h1>
             <p className={styles.heroLead}>
-              <strong>Jsme AI‑first tým.</strong> Do firem stavíme ERP, automatizace
-              a AI asistenty, kteří opravdu pracují. Neradíme do šuplíku a neškolíme,
-              stavíme a provozujeme.
+              <strong>Jsme AI‑first tým.</strong> Do firem stavíme Second Brain, ERP,
+              automatizace a AI asistenty, kteří opravdu pracují. Neradíme do šuplíku
+              a neškolíme, stavíme a provozujeme.
             </p>
           </div>
         </section>

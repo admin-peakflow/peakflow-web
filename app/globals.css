@@ -16,8 +16,8 @@
   --teal-ink: #06231F;
   --teal-wash: #D6F5F0;
 
-  /* Surfaces */
-  --bg: #F5F7FA;
+  /* Surfaces (Liquid Glass, 2026-12-11: light wallpaper + frosted panels, same as secondbrain.peakflow.cz) */
+  --bg: #EEF2F7;
   --surface: #fff;
   --surface-input: #F9FAFC;
   --border: #E3E8EF;
@@ -42,9 +42,22 @@
   --container: 1180px;
   --gutter: 24px;
   --section-y: 88px;
-  --radius-card: 18px;
-  --radius-panel: 24px;
-  --radius-pill: 999px;
+  --radius-card: 20px;
+  --radius-panel: 26px;
+  /* Buttons and chips are rounded rectangles, not pills (Tomáš, 2026-12-11: "less AI look"). */
+  --radius-pill: 10px;
+
+  /* Glass */
+  --glass: rgba(255, 255, 255, .58);
+  --glass-strong: rgba(255, 255, 255, .8);
+  --glass-border: rgba(255, 255, 255, .72);
+  --sep: rgba(20, 35, 60, .09);
+  --fill: rgba(120, 135, 160, .11);
+  --fill-2: rgba(120, 135, 160, .18);
+  --blur: blur(24px) saturate(180%);
+  --glass-shadow: 0 1px 1px rgba(14, 27, 46, .04), 0 8px 24px -6px rgba(14, 27, 46, .12), 0 24px 48px -24px rgba(14, 27, 46, .16);
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --spring: cubic-bezier(.34, 1.56, .64, 1);
 }
 
 *,
@@ -62,6 +75,35 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  /* clip, ne hidden: hidden udělá z body scroll kontejner a sticky hlavička pak nedrží. */
+  overflow-x: clip;
+}
+
+/* Liquid Glass wallpaper: soft colour fields behind every page. Panels on top are
+   frosted glass (var(--glass) + backdrop-filter), text sits on calm areas. */
+body { position: relative; z-index: 0; }
+body::before {
+  content: "";
+  position: fixed;
+  inset: -10vmax;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(38vmax 34vmax at 6% 4%, rgba(18, 181, 163, .28), transparent 70%),
+    radial-gradient(42vmax 36vmax at 98% 8%, rgba(98, 112, 255, .16), transparent 70%),
+    radial-gradient(40vmax 40vmax at 82% 96%, rgba(255, 168, 92, .14), transparent 70%),
+    radial-gradient(36vmax 34vmax at 10% 92%, rgba(14, 60, 110, .13), transparent 70%),
+    var(--bg);
+}
+
+/* Shared glass panel (global so any page or component can use className="glass"). */
+.glass {
+  position: relative;
+  background: linear-gradient(150deg, rgba(255, 255, 255, .5) 0%, rgba(255, 255, 255, .08) 38%, rgba(255, 255, 255, 0) 60%, rgba(255, 255, 255, .14) 100%), var(--glass);
+  -webkit-backdrop-filter: var(--blur);
+  backdrop-filter: var(--blur);
+  border: 1px solid var(--glass-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), var(--glass-shadow);
 }
 
 a {

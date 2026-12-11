@@ -12,7 +12,7 @@ export const site = {
   domain: "peakflow.cz",
   url: "https://peakflow.cz",
   description:
-    "AI-first tým pro firmy. Stavíme ERP na míru a AI asistenty, zavádíme Raynet CRM a automatizujeme obchod a back-office. Napojíme se na to, co už máte.",
+    "PeakFlow Second Brain: AI, která zná vaši firmu. Propojí ERP, CRM, účetnictví a dokumenty a zapisuje jen po schválení. Stavíme i ERP a automatizace.",
 } as const;
 
 export const contact: {
@@ -34,6 +34,9 @@ export const contact: {
  * (vzor inizio.cz, 2026-11-22). Hlavička má kvůli místu kratší „Domluvit 30 minut“.
  */
 export const MAIN_CTA = "Chci vědět, co jde zautomatizovat";
+
+/** Výzva u Second Brainu (homepage od 2026-12-11, hlavní produkt). */
+export const BRAIN_CTA = "Chci ukázku Second Brainu";
 
 /**
  * Lákadlo za e-mail pro ty, kdo ještě nechtějí volat: katalog v PDF.

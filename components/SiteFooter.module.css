@@ -1,6 +1,8 @@
 .footer {
-  border-top: 1px solid var(--border);
-  background: var(--surface);
+  border-top: 1px solid var(--glass-border);
+  background: var(--glass);
+  -webkit-backdrop-filter: var(--blur);
+  backdrop-filter: var(--blur);
 }
 
 /* --- Full variant (Home) --- */
@@ -26,8 +28,8 @@
 .mark {
   width: 28px;
   height: 28px;
-  border-radius: 8px;
-  background: linear-gradient(135deg, var(--teal), var(--teal-bright));
+  border-radius: 9px;
+  background: linear-gradient(145deg, #2DD4BF 0%, var(--teal) 70%);
   display: grid;
   place-items: center;
   color: #fff;

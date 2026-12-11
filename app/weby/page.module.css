@@ -1,7 +1,7 @@
 /* ---------- Hero ---------- */
 .hero {
-  background: linear-gradient(180deg, var(--navy) 0%, var(--navy-grad-end) 100%);
-  color: #fff;
+  background: transparent;
+  color: var(--text);
 }
 
 .heroInner {
@@ -27,12 +27,12 @@
   margin: 24px 0 0;
   max-width: 540px;
   font-size: 18px;
-  color: var(--on-dark);
+  color: var(--text-muted);
 }
 
 .jump {
   display: grid;
-  border-top: 1px solid rgba(255, 255, 255, .14);
+  border-top: 1px solid var(--border-strong);
 }
 
 .jumpLink {
@@ -42,14 +42,14 @@
   gap: 16px;
   padding: 13px 2px;
   min-height: 44px;
-  border-bottom: 1px solid rgba(255, 255, 255, .14);
-  color: #fff;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
   font-size: 15px;
   transition: color .2s, padding .2s;
 }
 .jumpLink strong { font-weight: 600; }
-.jumpLink span { color: var(--on-dark-dim); font-size: 14px; text-align: right; }
-.jumpLink:hover { color: var(--teal-light); padding-left: 8px; }
+.jumpLink span { color: var(--text-muted); font-size: 14px; text-align: right; }
+.jumpLink:hover { color: var(--teal); padding-left: 8px; }
 
 /* ---------- Project rows ---------- */
 .project {
@@ -57,9 +57,9 @@
 }
 
 .projectAlt {
-  background: var(--surface);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  background: var(--glass);
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--sep);
 }
 
 .projectInner {

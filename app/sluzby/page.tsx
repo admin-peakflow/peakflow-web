@@ -128,6 +128,19 @@ export default function SluzbyPage() {
           </div>
         </section>
 
+        {/* Hlavní produkt (2026-12-11): Second Brain je vrstva nad službami níž. */}
+        <section className="wrap wrapTight" aria-label="PeakFlow Second Brain" style={{ paddingTop: 0 }}>
+          <Link href="/#second-brain" className={styles.brain}>
+            <span className={styles.brainKicker}>Hlavní produkt</span>
+            <strong className={styles.brainTitle}>PeakFlow Second Brain</strong>
+            <span className={styles.brainBody}>
+              Vrstva nad všemi službami níž: AI, která zná vaši firmu. Propojí ERP, CRM, účetnictví
+              a dokumenty, agenti hlídají provoz a do systémů zapisují jen po schválení.
+            </span>
+            <span className={styles.brainMore}>Jak Second Brain funguje →</span>
+          </Link>
+        </section>
+
         {SERVICES.map((s) => {
           const content = (
             <div className={styles.pillar}>

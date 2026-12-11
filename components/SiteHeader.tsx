@@ -20,6 +20,12 @@ const LINKS = [
  * labels plus a CTA wrap onto three lines otherwise. No JS needed.
  */
 export function SiteHeader({ active = "home" }: { active?: Page }) {
+  // Hlavní produkt má v navigaci první místo (2026-12-11).
+  const product = (
+    <Link key="second-brain" href="/#second-brain" className={`${styles.link} ${styles.product}`}>
+      Second Brain
+    </Link>
+  );
   const links = LINKS.map((link) => (
     <Link
       key={link.href}
@@ -42,6 +48,7 @@ export function SiteHeader({ active = "home" }: { active?: Page }) {
         </Link>
 
         <nav className={styles.navDesktop} aria-label="Hlavní navigace">
+          {product}
           {links}
           {/* On the contact page the CTA would just link to itself. */}
           {active !== "kontakt" && (
@@ -56,6 +63,7 @@ export function SiteHeader({ active = "home" }: { active?: Page }) {
             <span className={styles.burgerBars} aria-hidden="true" />
           </summary>
           <nav className={styles.mobilePanel} aria-label="Hlavní navigace">
+            {product}
             {links}
             {active !== "kontakt" && (
               <Link href="/kontakt/" className={styles.cta} data-cta>

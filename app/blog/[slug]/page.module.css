@@ -1,9 +1,7 @@
 /* ---------- Hero ---------- */
 .hero {
-  background:
-    radial-gradient(800px 420px at 85% -20%, rgba(18, 181, 163, .18), transparent 60%),
-    linear-gradient(180deg, var(--navy) 0%, var(--navy-grad-end) 100%);
-  color: #fff;
+  background: transparent;
+  color: var(--text);
 }
 
 .heroInner {
@@ -16,11 +14,11 @@
   display: flex;
   gap: 10px;
   font-size: 14px;
-  color: var(--on-dark-dim);
+  color: var(--text-dim);
   margin-bottom: 48px;
 }
-.crumbs a { color: var(--on-dark); }
-.crumbs a:hover { color: #fff; }
+.crumbs a { color: var(--text-muted); }
+.crumbs a:hover { color: var(--teal); }
 
 .h1 {
   margin: 0;
@@ -35,7 +33,7 @@
 .meta {
   margin: 24px 0 0;
   font-size: 15px;
-  color: var(--on-dark-dim);
+  color: var(--text-muted);
 }
 
 /* ---------- Tělo: obsah vlevo, text vpravo ---------- */

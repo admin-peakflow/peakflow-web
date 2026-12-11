@@ -47,9 +47,9 @@
 
 /* --- Surfaces --- */
 .surfaceWhite {
-  background: var(--surface);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  background: var(--glass);
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--sep);
 }
 
 .surfaceDark {
@@ -57,42 +57,63 @@
   color: #fff;
 }
 
-/* --- Buttons --- */
+/* --- Buttons: rounded rectangles, solid fills, no glow (2026-12-11) --- */
 .btn {
   display: inline-block;
   text-align: center;
-  border-radius: var(--radius-pill);
+  border-radius: 10px;
+  border: 1px solid transparent;
   font-weight: 600;
   font-size: 16px;
-  padding: 15px 26px;
-  transition: background .2s, color .2s;
+  line-height: 1.25;
+  padding: 14px 24px;
+  transition: background .2s, color .2s, border-color .2s, transform .12s;
 }
+.btn:active { transform: translateY(1px); }
 
 .btnAccent {
   background: var(--teal-bright);
+  border-color: var(--teal-bright);
   color: var(--teal-ink);
-  box-shadow: 0 10px 24px rgba(18, 181, 163, .3);
 }
 .btnAccent:hover {
   background: var(--teal-light);
+  border-color: var(--teal-light);
   color: var(--teal-ink);
 }
 
 .btnPrimary {
   background: var(--teal);
+  border-color: var(--teal);
   color: #fff;
+  box-shadow: 0 1px 2px rgba(7, 94, 85, .25);
 }
 .btnPrimary:hover {
   background: var(--teal-dark);
+  border-color: var(--teal-dark);
   color: #fff;
+}
+
+/* Secondary on light backgrounds. */
+.btnLight {
+  background: #fff;
+  border-color: rgba(14, 27, 46, .18);
+  color: var(--text);
+  box-shadow: 0 1px 2px rgba(14, 27, 46, .06);
+}
+.btnLight:hover {
+  border-color: rgba(14, 27, 46, .42);
+  color: var(--text);
 }
 
 .btnDark {
   background: var(--navy);
+  border-color: var(--navy);
   color: #fff;
 }
 .btnDark:hover {
   background: #000;
+  border-color: #000;
   color: #fff;
 }
 
@@ -100,7 +121,7 @@
   color: #fff;
   border: 1px solid rgba(255, 255, 255, .3);
   font-weight: 500;
-  padding: 15px 24px;
+  padding: 14px 24px;
 }
 .btnOnDark:hover {
   background: rgba(255, 255, 255, .1);

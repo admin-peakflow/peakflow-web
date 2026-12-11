@@ -1,6 +1,6 @@
 .hero {
-  background: linear-gradient(180deg, var(--navy) 0%, var(--navy-grad-end) 100%);
-  color: #fff;
+  background: transparent;
+  color: var(--text);
 }
 
 .heroInner {
@@ -25,7 +25,7 @@
   margin: 20px 0 0;
   max-width: 560px;
   font-size: 18px;
-  color: var(--on-dark);
+  color: var(--text-muted);
 }
 
 .jump {
@@ -38,16 +38,18 @@
   display: flex;
   justify-content: space-between;
   gap: 16px;
-  background: rgba(255, 255, 255, .07);
-  border: 1px solid rgba(255, 255, 255, .12);
-  border-radius: 14px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  box-shadow: inset 0 0 0 1px var(--sep), 0 6px 18px -12px rgba(14, 27, 46, .3);
+  border-radius: 12px;
   padding: 14px 18px;
-  color: #fff;
-  transition: background .2s;
+  color: var(--text);
+  transition: background .2s, box-shadow .2s;
 }
 .jumpLink:hover {
-  background: rgba(255, 255, 255, .14);
-  color: #fff;
+  background: var(--glass-strong);
+  box-shadow: inset 0 0 0 1px rgba(11, 122, 110, .35), 0 8px 22px -12px rgba(14, 27, 46, .35);
+  color: var(--text);
 }
 
 /* --- Pillar sections --- */
@@ -280,4 +282,43 @@
   font-size: 15px;
   line-height: 1.5;
   color: var(--text-slate);
+}
+/* --- Second Brain: hlavní produkt nad službami --- */
+.brain {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px 40px;
+  align-items: end;
+  padding: 36px 40px;
+  border-radius: var(--radius-panel);
+  color: #fff;
+  background:
+    radial-gradient(520px 260px at 100% 100%, rgba(18, 181, 163, .32), transparent 70%),
+    linear-gradient(160deg, var(--navy) 0%, var(--navy-grad-end) 100%);
+  box-shadow: 0 30px 60px -32px rgba(14, 27, 46, .6);
+  transition: transform .35s var(--ease), box-shadow .35s var(--ease);
+}
+.brain:hover { color: #fff; transform: translateY(-2px); box-shadow: 0 36px 70px -32px rgba(14, 27, 46, .7); }
+.brainKicker {
+  grid-column: 1 / -1;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+  color: #5EEAD4;
+}
+.brainTitle {
+  grid-column: 1 / -1;
+  font-family: var(--font-outfit), sans-serif;
+  font-weight: 600;
+  font-size: clamp(26px, 3vw, 36px);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+.brainBody { max-width: 680px; font-size: 17px; line-height: 1.6; color: var(--on-dark); }
+.brainMore { font-weight: 600; color: var(--teal-light); white-space: nowrap; }
+@media (max-width: 760px) {
+  .brain { grid-template-columns: minmax(0, 1fr); padding: 28px 24px; }
 }

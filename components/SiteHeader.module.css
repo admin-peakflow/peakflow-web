@@ -1,21 +1,29 @@
+/* Floating glass bar (Liquid Glass, same as secondbrain.peakflow.cz). */
 .header {
   position: sticky;
-  top: 0;
-  z-index: 20;
-  background: rgba(245, 247, 250, .85);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
+  top: 12px;
+  z-index: 30;
+  margin-top: 12px;
+  padding: 0 16px;
+  pointer-events: none;
 }
 
 .inner {
   position: relative;
-  max-width: var(--container);
+  pointer-events: auto;
+  max-width: calc(var(--container) + 2 * var(--gutter) - 32px);
   margin: 0 auto;
-  padding: 16px var(--gutter);
+  padding: 9px 9px 9px 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .64);
+  -webkit-backdrop-filter: var(--blur);
+  backdrop-filter: var(--blur);
+  border: 1px solid var(--glass-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .85), var(--glass-shadow);
 }
 
 .brand {
@@ -30,8 +38,9 @@
 .mark {
   width: 32px;
   height: 32px;
-  border-radius: 9px;
-  background: linear-gradient(135deg, var(--teal), var(--teal-bright));
+  border-radius: 10px;
+  background: linear-gradient(145deg, #2DD4BF 0%, var(--teal) 70%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 4px 12px -4px rgba(11, 122, 110, .5);
   display: grid;
   place-items: center;
   color: #fff;
@@ -49,28 +58,51 @@
 
 .navDesktop {
   display: flex;
-  gap: 20px;
+  gap: 4px;
   align-items: center;
   font-size: 15px;
   font-weight: 500;
   white-space: nowrap;
 }
 
-.link { color: var(--text-slate); }
-.link:hover { color: var(--text); }
+.link,
+.linkActive {
+  color: var(--text-slate);
+  padding: 8px 12px;
+  border-radius: 9px;
+  transition: background .2s var(--ease), color .2s;
+}
+.link:hover { color: var(--text); background: var(--fill); }
 
 .linkActive {
   color: var(--text);
+  background: rgba(255, 255, 255, .75);
+  box-shadow: inset 0 0 0 1px var(--sep);
+}
+
+.product {
+  color: var(--teal-dark);
   font-weight: 600;
+}
+.product::before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 8px;
+  border-radius: 2px;
+  background: var(--teal-bright);
+  vertical-align: 1px;
 }
 
 .cta {
+  margin-left: 8px;
   color: #fff;
   background: var(--teal);
-  padding: 10px 18px;
-  border-radius: var(--radius-pill);
+  padding: 10px 16px;
+  border-radius: 10px;
   font-weight: 600;
-  box-shadow: 0 6px 16px rgba(11, 122, 110, .25);
+  box-shadow: 0 1px 2px rgba(7, 94, 85, .25);
   white-space: nowrap;
 }
 .cta:hover {
@@ -124,10 +156,12 @@
 
 .mobilePanel {
   position: absolute;
-  right: var(--gutter);
-  left: var(--gutter);
+  right: 0;
+  left: 0;
   top: calc(100% + 8px);
-  background: var(--surface);
+  background: rgba(255, 255, 255, .94);
+  -webkit-backdrop-filter: var(--blur);
+  backdrop-filter: var(--blur);
   border: 1px solid var(--border);
   border-radius: 16px;
   box-shadow: 0 20px 45px rgba(14, 27, 46, .16);
@@ -152,7 +186,7 @@
   padding: 13px 18px;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 1000px) {
   .navDesktop { display: none; }
   .mobileNav { display: block; }
 }

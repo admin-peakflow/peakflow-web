@@ -1,10 +1,8 @@
 /* Sdílený vzhled jednodušších podstránek (/reference/, /o-nas/). */
 
 .hero {
-  background:
-    radial-gradient(800px 420px at 85% -20%, rgba(18, 181, 163, .2), transparent 60%),
-    linear-gradient(180deg, var(--navy) 0%, var(--navy-grad-end) 100%);
-  color: #fff;
+  background: transparent;
+  color: var(--text);
 }
 
 .heroInner {
@@ -28,15 +26,15 @@
   max-width: 600px;
   font-size: 19px;
   line-height: 1.6;
-  color: var(--on-dark-dim);
+  color: var(--text-muted);
 }
-.heroLead strong { color: #fff; font-weight: 500; }
+.heroLead strong { color: var(--text); font-weight: 500; }
 
 .section { padding: 112px 0; }
 .sectionWhite {
-  background: var(--surface);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  background: var(--glass);
+  border-top: 1px solid var(--glass-border);
+  border-bottom: 1px solid var(--sep);
 }
 
 .inner {
@@ -130,11 +128,12 @@
   gap: 24px;
   align-items: start;
 }
-.person + .person {
+.person:nth-child(even) {
   padding-left: 40px;
   padding-right: 0;
   border-left: 1px solid var(--border);
 }
+.person:nth-child(n + 3) { border-top: 1px solid var(--border); }
 .avatar {
   width: 96px;
   height: 96px;
@@ -205,7 +204,7 @@
   .people,
   .principles { grid-template-columns: minmax(0, 1fr); }
   .person,
-  .person + .person {
+  .person:nth-child(even) {
     padding: 32px 0;
     border-left: 0;
   }
