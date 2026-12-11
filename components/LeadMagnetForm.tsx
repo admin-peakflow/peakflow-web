@@ -130,7 +130,7 @@ export function LeadMagnetForm({ location, onDark = false }: Props) {
         <input type="checkbox" name="consent" />
         <span>Pošlete mi i 3 krátké e‑maily s příklady z praxe. Odhlásit se můžu kdykoli.</span>
       </label>
-      <p className={styles.legal}>PDF si stáhnete hned po odeslání. E‑mail nikomu nepředáme.</p>
+      <p className={styles.legal}>PDF si stáhnete hned po odeslání. E‑mail použijeme jen pro katalog a e‑maily, se kterými souhlasíte.</p>
     </form>
   );
 }
