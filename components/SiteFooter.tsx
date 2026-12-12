@@ -13,8 +13,37 @@ function CookieSettingsLink() {
   );
 }
 
+/** Anglická patička (PF-1011): jen stránky, které anglicky existují. */
+function EnFooter() {
+  return (
+    <footer className={styles.footer}>
+      <div className={styles.compact}>
+        <span>© {year} {site.legalName}</span>
+        <div className={styles.compactLinks}>
+          <a href={`mailto:${contact.email}`}>{contact.email}</a>
+          <a href={`tel:${contact.phone.replace(/\s/g, "")}`}>{contact.phone}</a>
+          <Link href="/en/">Home</Link>
+          <Link href="/en/#second-brain">Second Brain</Link>
+          <Link href="/en/services/">Services</Link>
+          <Link href="/en/contact/">Contact</Link>
+          <button type="button" data-cc="show-preferencesModal" className={styles.cookieLink}>
+            Cookie settings
+          </button>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
 /** Home uses the three-column footer; sub-pages use the single-row one. */
-export function SiteFooter({ variant = "compact" }: { variant?: "full" | "compact" }) {
+export function SiteFooter({
+  variant = "compact",
+  lang = "cs",
+}: {
+  variant?: "full" | "compact";
+  lang?: "cs" | "en";
+}) {
+  if (lang === "en") return <EnFooter />;
   if (variant === "compact") {
     return (
       <footer className={styles.footer}>

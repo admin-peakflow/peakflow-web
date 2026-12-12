@@ -8,6 +8,7 @@ import { Analytics } from "@/components/Analytics";
 import { ConsentModeDefault } from "@/components/ConsentModeDefault";
 import { CookieConsentBanner } from "@/components/CookieConsentBanner";
 import { MobileCtaBar } from "@/components/MobileCtaBar";
+import { LangOffer } from "@/components/LangOffer";
 import { site } from "@/lib/site";
 import "./globals.css";
 import "./ui.css";
@@ -51,6 +52,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
+    // lang="cs" je výchozí; stránky pod /en/ přepíše scripts/set-html-lang.mjs po buildu (PF-1011).
     <html lang="cs" className={`${outfit.variable} ${dmSans.variable}`}>
       <head>
         {/* Pořadí je důležité: výchozí souhlas musí být v dataLayer dřív než GTM. */}
@@ -61,6 +63,7 @@ export default function RootLayout({
         <GoogleTagManagerNoScript />
         {children}
         <MobileCtaBar />
+        <LangOffer />
         <CookieConsentBanner />
         <Analytics />
       </body>

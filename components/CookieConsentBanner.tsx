@@ -75,6 +75,8 @@ export function CookieConsentBanner() {
       },
       language: {
         default: "cs",
+        // Jazyk podle <html lang> (stránky pod /en/ mají "en", PF-1011).
+        autoDetect: "document",
         translations: {
           cs: {
             consentModal: {
@@ -107,6 +109,11 @@ export function CookieConsentBanner() {
                         name: CONSENT_COOKIE,
                         provider: "PeakFlow",
                         purpose: "Uloží vaši volbu cookies (6 měsíců)",
+                      },
+                      {
+                        name: "pf_lang",
+                        provider: "PeakFlow",
+                        purpose: "Zapamatuje si zvolený jazyk webu (1 rok)",
                       },
                     ],
                   },
@@ -162,6 +169,69 @@ export function CookieConsentBanner() {
                   title: "Dotazy",
                   description:
                     'Ke zpracování cookies a osobních údajů nám napište na <a href="mailto:info@peakflow.cz">info@peakflow.cz</a>.',
+                },
+              ],
+            },
+          },
+          en: {
+            consentModal: {
+              title: "Cookies on PeakFlow.cz",
+              description:
+                "Necessary cookies keep the site working. With your consent we also use analytics cookies (to see what works on the site) and marketing cookies (Sklik, Meta, TikTok — to show you relevant ads). You can change your choice at any time in the footer.",
+              acceptAllBtn: "Accept all",
+              acceptNecessaryBtn: "Necessary only",
+              showPreferencesBtn: "Settings",
+            },
+            preferencesModal: {
+              title: "Cookie settings",
+              acceptAllBtn: "Accept all",
+              acceptNecessaryBtn: "Necessary only",
+              savePreferencesBtn: "Save choice",
+              closeIconLabel: "Close",
+              sections: [
+                {
+                  description:
+                    "Choose which cookies we may use. Necessary cookies are always on, the rest only with your consent. You can withdraw consent at any time via “Cookie settings” in the footer.",
+                },
+                {
+                  title: "Necessary",
+                  description: "The site does not work without them. They store, for example, your cookie choice.",
+                  linkedCategory: "necessary",
+                  cookieTable: {
+                    headers: { name: "Cookie", provider: "Provider", purpose: "Purpose" },
+                    body: [
+                      { name: CONSENT_COOKIE, provider: "PeakFlow", purpose: "Stores your cookie choice (6 months)" },
+                      { name: "pf_lang", provider: "PeakFlow", purpose: "Remembers your language choice (1 year)" },
+                    ],
+                  },
+                },
+                {
+                  title: "Analytics",
+                  description: "Anonymous traffic statistics, so we know which pages are useful and what to improve.",
+                  linkedCategory: "analytics",
+                  cookieTable: {
+                    headers: { name: "Cookie", provider: "Provider", purpose: "Purpose" },
+                    body: [{ name: "_ga, _ga_*", provider: "Google Analytics", purpose: "Distinguishing visitors and sessions" }],
+                  },
+                },
+                {
+                  title: "Marketing",
+                  description: "Measuring ad performance and showing relevant ads on other sites and networks.",
+                  linkedCategory: "marketing",
+                  cookieTable: {
+                    headers: { name: "Cookie", provider: "Provider", purpose: "Purpose" },
+                    body: [
+                      { name: "Seznam cookies", provider: "Seznam.cz (Sklik)", purpose: "Conversion tracking and retargeting" },
+                      { name: "_fbp, _fbc", provider: "Meta (Facebook, Instagram)", purpose: "Conversion tracking and retargeting" },
+                      { name: "_ttp", provider: "TikTok", purpose: "Conversion tracking and retargeting" },
+                      { name: "_gcl_*", provider: "Google Ads", purpose: "Conversion tracking" },
+                    ],
+                  },
+                },
+                {
+                  title: "Questions",
+                  description:
+                    'For questions about cookies and personal data, email <a href="mailto:info@peakflow.cz">info@peakflow.cz</a>.',
                 },
               ],
             },

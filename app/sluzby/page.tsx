@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { langAlternates } from "@/lib/i18n";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
+  alternates: langAlternates("/sluzby/", "cs"),
   title: "Služby",
   description:
     "ERP na míru, automatizace obchodu a back-office nad Raynetem, AI asistenti a boti a datový reporting. Napojíme se na to, co máte, a předáváme až po kontrole.",

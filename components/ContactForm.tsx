@@ -15,6 +15,57 @@ const TOPICS = [
   "Nevím, poradíte",
 ];
 
+/** Texty formuláře v obou jazycích (PF-1011). Data jdou na stejný Web3Forms klíč. */
+const COPY = {
+  cs: {
+    topics: TOPICS,
+    messageLabel: "Jaké systémy používáte a co vás trápí",
+    messagePlaceholder: "ERP, e‑shop, CRM… a co byste rádi vyřešili",
+    subject: "Nová poptávka z PeakFlow.cz",
+    sent: "Děkujeme. Ozveme se do 2 pracovních dnů s návrhem termínu.",
+    error: "Odeslání se nepodařilo. Zkuste to prosím znovu, nebo nám napište přímo na",
+    name: "Jméno a příjmení",
+    namePh: "Jan Novák",
+    company: "Firma",
+    companyPh: "Firma s.r.o.",
+    email: "E‑mail",
+    emailPh: "jan@firma.cz",
+    phone: "Telefon",
+    phonePh: "+420",
+    topic: "Co vás zajímá",
+    sending: "Odesílám…",
+    submit: "Odeslat a domluvit termín\u00a0→",
+    legal: "Odesláním souhlasíte se zpracováním údajů za účelem kontaktu. Ceny sdělujeme až po poptání.",
+  },
+  en: {
+    topics: [
+      "Second Brain for our company",
+      "Custom ERP or internal system",
+      "Sales and back-office automation",
+      "AI assistant or chatbot",
+      "Data and reporting",
+      "Not sure yet — advise us",
+    ],
+    messageLabel: "Which systems you use and what slows you down",
+    messagePlaceholder: "ERP, e‑shop, CRM… and what you would like to fix",
+    subject: "New enquiry from PeakFlow.cz (EN)",
+    sent: "Thank you. We will reply within 2 business days with a proposed time.",
+    error: "Sending failed. Please try again, or email us directly at",
+    name: "Full name",
+    namePh: "Jane Smith",
+    company: "Company",
+    companyPh: "Company Ltd.",
+    email: "Email",
+    emailPh: "jane@company.com",
+    phone: "Phone",
+    phonePh: "+44 …",
+    topic: "What are you interested in",
+    sending: "Sending…",
+    submit: "Send and book a call\u00a0→",
+    legal: "By sending this form you agree that we process your details to get back to you. We quote prices after a first call.",
+  },
+};
+
 type Props = {
   /** Volby v roletce „Co vás zajímá“. */
   topics?: string[];
@@ -22,14 +73,20 @@ type Props = {
   messagePlaceholder?: string;
   /** Odkud poptávka přišla — jde do předmětu e-mailu. */
   source?: string;
+  lang?: "cs" | "en";
 };
 
 export function ContactForm({
-  topics = TOPICS,
-  messageLabel = "Jaké systémy používáte a co vás trápí",
-  messagePlaceholder = "ERP, e‑shop, CRM… a co byste rádi vyřešili",
+  lang = "cs",
+  topics,
+  messageLabel,
+  messagePlaceholder,
   source,
 }: Props = {}) {
+  const t = COPY[lang];
+  topics = topics ?? t.topics;
+  messageLabel = messageLabel ?? t.messageLabel;
+  messagePlaceholder = messagePlaceholder ?? t.messagePlaceholder;
   const [status, setStatus] = useState<Status>("idle");
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
@@ -68,7 +125,7 @@ export function ContactForm({
         },
         body: JSON.stringify({
           access_key: web3formsKey,
-          subject: `Nová poptávka z PeakFlow.cz${source ? ` (${source})` : ""} — ${name}`,
+          subject: `${t.subject}${source ? ` (${source})` : ""} — ${name}`,
           from_name: "PeakFlow.cz",
           // Reply in the mail client goes straight to the lead.
           replyto: email,
@@ -79,6 +136,7 @@ export function ContactForm({
           topic: data.get("topic"),
           message: data.get("message") || "—",
           source: source ?? "kontakt",
+          language: lang,
         }),
       });
 
@@ -113,64 +171,63 @@ export function ContactForm({
     <form className={styles.form} onSubmit={handleSubmit} data-track-form={source ?? "kontakt"}>
       {status === "sent" && (
         <div className={styles.notice} role="status">
-          Děkujeme. Ozveme se do 2 pracovních dnů s návrhem termínu.
+          {t.sent}
         </div>
       )}
       {status === "error" && (
         <div className={styles.error} role="alert">
-          Odeslání se nepodařilo. Zkuste to prosím znovu, nebo nám napište přímo na{" "}
-          <a href={`mailto:${contact.email}`}>{contact.email}</a>.
+          {t.error} <a href={`mailto:${contact.email}`}>{contact.email}</a>.
         </div>
       )}
 
       <div className={styles.pair}>
         <label className={styles.field}>
-          Jméno a příjmení
+          {t.name}
           <input
             className={styles.input}
             name="name"
             required
             autoComplete="name"
-            placeholder="Jan Novák"
+            placeholder={t.namePh}
           />
         </label>
         <label className={styles.field}>
-          Firma
+          {t.company}
           <input
             className={styles.input}
             name="company"
             autoComplete="organization"
-            placeholder="Firma s.r.o."
+            placeholder={t.companyPh}
           />
         </label>
       </div>
 
       <div className={styles.pair}>
         <label className={styles.field}>
-          E‑mail
+          {t.email}
           <input
             className={styles.input}
             name="email"
             type="email"
             required
             autoComplete="email"
-            placeholder="jan@firma.cz"
+            placeholder={t.emailPh}
           />
         </label>
         <label className={styles.field}>
-          Telefon
+          {t.phone}
           <input
             className={styles.input}
             name="phone"
             type="tel"
             autoComplete="tel"
-            placeholder="+420"
+            placeholder={t.phonePh}
           />
         </label>
       </div>
 
       <label className={styles.field}>
-        Co vás zajímá
+        {t.topic}
         <select className={styles.select} name="topic" defaultValue={topics[0]}>
           {topics.map((topic) => (
             <option key={topic}>{topic}</option>
@@ -198,12 +255,9 @@ export function ContactForm({
       />
 
       <button type="submit" className={styles.submit} disabled={status === "sending"}>
-        {status === "sending" ? "Odesílám…" : "Odeslat a domluvit termín\u00a0→"}
+        {status === "sending" ? t.sending : t.submit}
       </button>
-      <p className={styles.legal}>
-        Odesláním souhlasíte se zpracováním údajů za účelem kontaktu. Ceny sdělujeme
-        až po poptání.
-      </p>
+      <p className={styles.legal}>{t.legal}</p>
     </form>
   );
 }
