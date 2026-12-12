@@ -4,9 +4,11 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { ContactForm } from "@/components/ContactForm";
 import { contact, site } from "@/lib/site";
 import { getAllLandings } from "@/lib/landings";
+import { langAlternates } from "@/lib/i18n";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
+  alternates: langAlternates("/kontakt/", "cs"),
   title: "Kontakt",
   description:
     "Ukažte nám jeden proces, který vás zdržuje. Za 30 minut řekneme, jestli a jak ho zautomatizovat. Bez prezentace a bez závazku.",

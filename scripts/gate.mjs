@@ -53,7 +53,8 @@ step("service landing JSON parses", () => {
 step("redesigned service landings: texts (check-landings-redesign)", () => run("node scripts/check-landings-redesign.mjs"));
 step("typecheck", () => run("npx tsc --noEmit"));
 // Build zároveň validuje content/sluzby/*.json (lib/landings.ts hodí chybu u chybějícího pole).
-step("build", () => run("npx next build"));
+// `npm run build` = next build + scripts/set-html-lang.mjs (lang="en" pod /en/, PF-1011).
+step("build", () => run("npm run build"));
 
 const OUT = "out";
 const htmlFiles = [];
@@ -161,6 +162,74 @@ step("GTM import is consistent with lib/analytics.ts", () => {
   if (missing.length) errs.push(`undefined variables: ${missing.join(", ")}`);
   if (noVar.length) errs.push(`params without GTM variable: ${noVar.join(", ")}`);
   if (errs.length) throw new Error(errs.join("; "));
+});
+
+// 9. Jazykové verze (PF-1011): <html lang>, hreflang oboustranně v hlavičce
+//    i v sitemapě, x-default = čeština, a nikde žádné přesměrování podle jazyka.
+const PAIRS = [
+  ["/", "/en/"],
+  ["/sluzby/", "/en/services/"],
+  ["/kontakt/", "/en/contact/"],
+];
+const SITE = "https://peakflow.cz";
+const pageHtml = (p) => readFileSync(join(OUT, p, "index.html"), "utf8");
+const hreflangs = (html) =>
+  Object.fromEntries(
+    [...html.matchAll(/<link rel="alternate" hrefLang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], m[2]]),
+  );
+
+step("html lang matches the route", () => {
+  const bad = [];
+  for (const file of htmlFiles) {
+    const rel = file.slice(OUT.length).replace(/\\/g, "/");
+    const want = rel.startsWith("/en/") ? "en" : "cs";
+    const got = readFileSync(file, "utf8").match(/<html lang="([^"]+)"/)?.[1];
+    if (got !== want) bad.push(`${rel}: lang=${got}, want ${want}`);
+  }
+  if (bad.length) throw new Error(bad.slice(0, 10).join("; "));
+});
+
+step("hreflang cs/en/x-default reciprocal in <head>", () => {
+  const bad = [];
+  for (const [cs, en] of PAIRS) {
+    const want = { cs: SITE + cs, en: SITE + en, "x-default": SITE + cs };
+    for (const [path, canon] of [[cs, SITE + cs], [en, SITE + en]]) {
+      const html = pageHtml(path);
+      const got = hreflangs(html);
+      for (const k of Object.keys(want)) if (got[k] !== want[k]) bad.push(`${path}: hreflang ${k}=${got[k]}`);
+      if (!html.includes(`<link rel="canonical" href="${canon}"`)) bad.push(`${path}: canonical != ${canon}`);
+    }
+  }
+  if (bad.length) throw new Error(bad.join("; "));
+});
+
+step("sitemap carries the same hreflang pairs", () => {
+  const xml = readFileSync(join(OUT, "sitemap.xml"), "utf8");
+  const bad = [];
+  for (const [cs, en] of PAIRS) {
+    for (const loc of [cs, en]) {
+      const block = xml.split("<url>").find((b) => b.includes(`<loc>${SITE}${loc}</loc>`));
+      if (!block) { bad.push(`${loc}: not in sitemap`); continue; }
+      for (const [k, v] of [["cs", cs], ["en", en], ["x-default", cs]])
+        if (!block.includes(`hreflang="${k}" href="${SITE}${v}"`)) bad.push(`${loc}: sitemap hreflang ${k}`);
+    }
+  }
+  if (bad.length) throw new Error(bad.join("; "));
+});
+
+step("no language redirect anywhere", () => {
+  const bad = [];
+  for (const file of htmlFiles) {
+    const html = readFileSync(file, "utf8");
+    if (/http-equiv="refresh"/i.test(html)) bad.push(`${file}: meta refresh`);
+  }
+  for (const f of ["components/LangOffer.tsx", "components/LangSwitch.tsx", "lib/i18n.ts"]) {
+    const src = readFileSync(f, "utf8");
+    if (/location\.(assign|replace)|location\.href\s*=|router\.(push|replace)|redirect\(/.test(src)) bad.push(`${f}: redirects`);
+  }
+  if (existsSync(join(OUT, "_redirects")) && /\/en/.test(readFileSync(join(OUT, "_redirects"), "utf8"))) bad.push("_redirects touches /en");
+  if (/"main"\s*:/.test(readFileSync("wrangler.jsonc", "utf8"))) bad.push("wrangler.jsonc has a Worker entrypoint (main)");
+  if (bad.length) throw new Error(bad.join("; "));
 });
 
 if (failures.length) {

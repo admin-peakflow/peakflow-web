@@ -7,7 +7,7 @@ import { MAIN_CTA, contact } from "@/lib/site";
 import styles from "./MobileCtaBar.module.css";
 
 /** Stránky, které mají vlastní formulář. Lišta by tam jen překážela. */
-const HIDDEN_ON = ["/kontakt", "/katalog"];
+const HIDDEN_ON = ["/kontakt", "/katalog", "/en/contact"];
 
 /**
  * Spodní lišta s hlavní výzvou, jen na mobilu (CSS ji nad 760 px schová).
@@ -48,6 +48,7 @@ export function MobileCtaBar() {
 
   if (off) return null;
   const shown = scrolled && !blocked;
+  const en = pathname.startsWith("/en/");
 
   return (
     <div
@@ -56,13 +57,13 @@ export function MobileCtaBar() {
       aria-hidden={!shown}
       inert={!shown}
     >
-      <Link href="/kontakt/" className={styles.cta} data-cta>
-        {MAIN_CTA}
+      <Link href={en ? "/en/contact/" : "/kontakt/"} className={styles.cta} data-cta>
+        {en ? "Book a 30-minute call" : MAIN_CTA}
       </Link>
       <a
         href={`tel:${contact.phone.replace(/\s/g, "")}`}
         className={styles.phone}
-        aria-label={`Zavolat na ${contact.phone}`}
+        aria-label={en ? `Call ${contact.phone}` : `Zavolat na ${contact.phone}`}
       >
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           <path

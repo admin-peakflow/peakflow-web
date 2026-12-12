@@ -14,7 +14,12 @@ import { CatalogCover } from "@/components/CatalogCover";
 import { CASES } from "@/lib/cases";
 import { RUNNING } from "@/lib/running";
 import { BRAIN_CTA, MAIN_CTA, contact, magnet } from "@/lib/site";
+import { langAlternates } from "@/lib/i18n";
+import type { Metadata } from "next";
 import styles from "./page.module.css";
+
+// Titulek a popis dědí z app/layout.tsx; tady jen canonical + hreflang (PF-1011).
+export const metadata: Metadata = { alternates: langAlternates("/", "cs") };
 
 /*
  * Homepage, verze 2026-12-11: hlavní produkt je PeakFlow Second Brain.
