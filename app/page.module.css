@@ -1066,3 +1066,24 @@
   }
   .showcaseCompact .shotCard { scroll-snap-align: start; }
 }
+
+/* Terminál „npm run gate“ na úzkém telefonu: řádky „ok … po schválení“ narážely na okraj. */
+@media (max-width: 560px) {
+  .terminal .gate { padding: 16px 14px; font-size: 12.5px; }
+}
+@media (max-width: 380px) {
+  .proof { padding: 28px 18px; }
+}
+
+/* Dotyk: „nebo volejte +420…“ pod hlavním tlačítkem měl 22 px. */
+@media (pointer: coarse) {
+  .ctaPhone { display: block; padding: 10px 0; }
+}
+
+/* Notebook 1366×768 (v prohlížeči ~650 px výšky): hlavní tlačítko v hero bylo těsně pod okrajem. */
+@media (min-width: 961px) and (max-height: 800px) {
+  .heroInner { padding-top: 36px; padding-bottom: 72px; }
+  .h1 { font-size: clamp(40px, 3.9vw, 54px); }
+  .heroLead { margin-top: 20px; font-size: 18px; }
+}
+

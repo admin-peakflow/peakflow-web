@@ -332,3 +332,9 @@
 @media (prefers-reduced-motion: reduce) {
   .galleryFrame, .galleryFrame:hover { transition: none; transform: none; }
 }
+
+/* Dotyk: drobečková navigace měla odkazy 22 px vysoké. */
+@media (pointer: coarse) {
+  .crumbs { align-items: center; }
+  .crumbs a { display: inline-block; padding: 11px 0; margin: -11px 0; }
+}

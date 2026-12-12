@@ -422,10 +422,21 @@
 @media (max-width: 480px) {
   .kanban { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .colHideXs { display: none; }
+  /* Karty jsou tu jen ~60 px široké: název se zalomí místo „BD Žabovře…“. */
+  .col { padding: 6px; }
+  .card { padding: 6px 7px; }
+  .card strong { white-space: normal; overflow-wrap: break-word; line-height: 1.25; }
+  .fields strong { white-space: normal; line-height: 1.3; }
   .nodes { gap: 4px; grid-template-columns: auto minmax(10px, 1fr) auto minmax(10px, 1fr) auto; }
   .node { padding: 6px 8px; font-size: 12px; gap: 4px; }
   .raynet { width: 46px; }
   .fields li { grid-template-columns: 48px minmax(0, 1fr) 14px; }
+}
+
+/* 320 px: o něco užší okraje, ať se „Žabovřesky“ vejde na řádek celé. */
+@media (max-width: 340px) {
+  .tile { padding: 18px; }
+  .mock { padding: 10px; }
 }
 
 .ref {

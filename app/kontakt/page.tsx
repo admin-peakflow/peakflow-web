@@ -45,7 +45,7 @@ export default function KontaktPage() {
                 rel="noopener"
                 data-contact-method="booking"
               >
-                Vybrat termín v kalendáři →
+                Vybrat termín v kalendáři →
               </a>
             </div>
           )}

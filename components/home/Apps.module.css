@@ -607,6 +607,17 @@
   }
 }
 
+/* Úzké telefony: pole „Produkt / Kusy / LOT / BBE“ se jinak nevešla a „Panko 35 g“
+   přetékalo přes „600“. Šipka pryč, hodnoty se smí zalomit, pod 350 px jeden sloupec. */
+@media (max-width: 420px) {
+  .aiFlow { grid-template-columns: auto minmax(0, 1fr); align-items: start; gap: 14px; }
+  .aiArrow { display: none; }
+  .aiFields dd { white-space: normal; overflow-wrap: anywhere; }
+}
+@media (max-width: 350px) {
+  .aiFields { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+}
+
 /* Karta Claude přesahuje koláž, popisek musí být pod ní. */
 @media (min-width: 561px) {
   .appAlt .caption { margin-top: 64px; }

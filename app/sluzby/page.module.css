@@ -284,6 +284,14 @@
   color: var(--text-slate);
 }
 /* --- Second Brain: hlavní produkt nad službami --- */
+/* Banner Second Brain: bez horního odsazení; na telefonu bylo pod ním ~220 px prázdna. */
+section.brainWrap { padding-top: 0; }
+@media (max-width: 760px) {
+  section.brainWrap { padding-bottom: 8px; }
+  /* 112 px nahoře i dole u každé služby = na telefonu přes 200 px prázdna mezi službami. */
+  .pillar { padding: 64px var(--gutter); }
+}
+
 .brain {
   position: relative;
   overflow: hidden;

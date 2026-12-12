@@ -198,7 +198,7 @@ export function ContactForm({
       />
 
       <button type="submit" className={styles.submit} disabled={status === "sending"}>
-        {status === "sending" ? "Odesílám…" : "Odeslat a domluvit termín →"}
+        {status === "sending" ? "Odesílám…" : "Odeslat a domluvit termín\u00a0→"}
       </button>
       <p className={styles.legal}>
         Odesláním souhlasíte se zpracováním údajů za účelem kontaktu. Ceny sdělujeme

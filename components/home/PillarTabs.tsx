@@ -120,7 +120,7 @@ export function PillarTabs() {
             ))}
           </div>
           <Link href="/sluzby/" className={styles.detailLink}>
-            Detail služby →
+            Detail služby →
           </Link>
         </div>
 

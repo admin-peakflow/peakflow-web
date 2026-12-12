@@ -109,7 +109,7 @@ export default async function PostPage({ params }: Props) {
       </main>
 
       <section className="wrap wrapTight" style={{ paddingBottom: 48 }}>
-        <div className="ctaBand" style={{ padding: "56px 48px" }}>
+        <div className="ctaBand ctaBandTight" data-hide-cta-bar>
           <div>
             <h2 className="ctaTitle">Kolik času by šlo vrátit u vás?</h2>
             <p className="ctaBody">

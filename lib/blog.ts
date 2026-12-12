@@ -149,11 +149,33 @@ function render(body: string) {
       },
     },
   });
-  // Tabulky na mobilu jen posouváme do strany, nerozbíjíme layout.
-  const html = (marked.parse(body, { async: false }) as string)
+  // Tabulky se 3+ sloupci dostanou u buněk data-label a na telefonu se z řádků stanou
+  // karty (CSS v app/blog/[slug]/page.module.css). Užší tabulky se jen posouvají do strany.
+  const html = labelTables(marked.parse(body, { async: false }) as string)
+    .replace(/<table class="tableCards">/g, '<div class="tableWrap tableWrapCards"><table class="tableCards">')
     .replace(/<table>/g, '<div class="tableWrap"><table>')
     .replace(/<\/table>/g, "</table></div>");
   return { html, headings };
+}
+
+function labelTables(html: string): string {
+  return html.replace(/<table>([\s\S]*?)<\/table>/g, (whole, inner: string) => {
+    const head = /<thead>([\s\S]*?)<\/thead>/.exec(inner);
+    if (!head) return whole;
+    const labels = Array.from(head[1].matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g), (m) =>
+      m[1].replace(/<[^>]+>/g, "").replace(/"/g, "&quot;").trim(),
+    );
+    if (labels.length < 3) return whole;
+    const body = inner.replace(/<tr>([\s\S]*?)<\/tr>/g, (_row: string, cells: string) => {
+      let i = 0;
+      const labelled = cells.replace(
+        /<td(\s[^>]*)?>/g,
+        (_m: string, attrs?: string) => `<td${attrs ?? ""} data-label="${labels[i++] ?? ""}">`,
+      );
+      return `<tr>${labelled}</tr>`;
+    });
+    return `<table class="tableCards">${body}</table>`;
+  });
 }
 
 const SHOW_DRAFTS = process.env.BLOG_DRAFTS === "1";

@@ -166,6 +166,19 @@
   max-width: 520px;
 }
 
+/* Odkaz v textu výzvy: na tyrkysovém pásu musí být bílý (teal na teal byl skoro nečitelný). */
+.ctaBody a {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 255, 255, .55);
+  text-underline-offset: 3px;
+}
+.ctaBody a:hover { color: #fff; text-decoration-color: #fff; }
+
+/* Užší varianta pro články a case studies (na mobilu platí padding z media query níž). */
+.ctaBandTight { padding: 56px 48px; }
+
 .ctaActions {
   display: flex;
   flex-direction: column;

@@ -214,10 +214,54 @@
 .more a:hover { color: var(--teal); }
 
 @media (max-width: 960px) {
-  .layout { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 48px; }
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 0; padding-top: 32px; }
   .toc { display: none; }
   .prose { font-size: 17px; }
   .prose > p:first-child { font-size: 19px; }
+  /* Mezi meta řádkem a textem bylo na mobilu ~130 px prázdna. */
+  .heroInner { padding: 32px var(--gutter) 24px; }
+  .crumbs { margin-bottom: 28px; }
+}
+
+/* Telefon: tabulky se 3+ sloupci jako karty (sloupce se jinak drtily na „2,8 / %“). */
+@media (max-width: 640px) {
+  .prose :global(.tableWrapCards) { overflow: visible; border: 0; border-radius: 0; background: transparent; }
+  .prose :global(.tableCards),
+  .prose :global(.tableCards) tbody,
+  .prose :global(.tableCards) tr,
+  .prose :global(.tableCards) td { display: block; width: 100%; }
+  .prose :global(.tableCards) thead { display: none; }
+  .prose :global(.tableCards) tr {
+    margin: 0 0 12px;
+    padding: 8px 0;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--surface);
+  }
+  .prose :global(.tableCards) tr + tr td { border-top: 0; }
+  .prose :global(.tableCards) td {
+    display: grid;
+    grid-template-columns: minmax(0, 36%) minmax(0, 1fr);
+    gap: 12px;
+    padding: 5px 16px;
+    font-size: 15px;
+  }
+  .prose :global(.tableCards) td::before {
+    content: attr(data-label);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: var(--text-muted);
+  }
+  .prose :global(.tableCards) td:first-child {
+    display: block;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .prose :global(.tableCards) td:first-child::before { content: none; }
 }
 
 /* ---------- :::banner (výzva ke stažení / vyzkoušení) ---------- */
@@ -251,3 +295,9 @@
   text-decoration: none;
 }
 .prose :global(.box-banner) a:hover { background: var(--teal-light); color: var(--teal-ink); }
+
+/* Dotyk: drobečková navigace měla odkazy 22 px vysoké. */
+@media (pointer: coarse) {
+  .crumbs { align-items: center; }
+  .crumbs a { display: inline-block; padding: 11px 0; margin: -11px 0; }
+}

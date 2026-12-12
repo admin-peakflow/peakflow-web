@@ -256,7 +256,7 @@ export default function WebyPage() {
           </div>
         </section>
 
-        <section id="poptavka" className={styles.inquiry} aria-labelledby="poptavka-title">
+        <section id="poptavka" className={styles.inquiry} aria-labelledby="poptavka-title" data-hide-cta-bar>
           <div className={styles.inquiryInner} data-reveal>
             <div>
               <h2 id="poptavka-title" className={styles.inquiryTitle}>

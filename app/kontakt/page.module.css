@@ -135,3 +135,8 @@
   }
   .timeline { margin-top: 8px; }
 }
+
+/* Dotyk: e-mail a telefon ve vizitce měly 23 px; řádky dostanou větší plochu. */
+@media (pointer: coarse) {
+  .vcard a { padding: 8px 0; }
+}

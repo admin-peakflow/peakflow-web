@@ -159,9 +159,10 @@
   right: 0;
   left: 0;
   top: calc(100% + 8px);
-  background: rgba(255, 255, 255, .94);
-  -webkit-backdrop-filter: var(--blur);
-  backdrop-filter: var(--blur);
+  /* Plné pozadí, žádný backdrop-filter: panel je uvnitř skleněné hlavičky a vnořený
+     backdrop-filter v Chrome/Safari nerozmaže stránku -> menu bylo průhledné a přes
+     položky prosvítal text stránky. */
+  background: #fff;
   border: 1px solid var(--border);
   border-radius: 16px;
   box-shadow: 0 20px 45px rgba(14, 27, 46, .16);

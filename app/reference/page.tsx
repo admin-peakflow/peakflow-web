@@ -38,7 +38,7 @@ export default function ReferencePage() {
                 <li key={app.id} className={styles.row}>
                   <div>
                     <h3 className={styles.rowTitle}>
-                      <Link href={`/#${app.id}`}>{app.name}</Link>: {app.title.toLowerCase()}
+                      <Link href={`/#${app.id}`}>{app.name}</Link>: {app.title.charAt(0).toLowerCase() + app.title.slice(1)}
                     </h3>
                     <p className={styles.rowBody}>
                       {app.client}. {app.points.slice(0, 2).join(". ")}.
@@ -101,7 +101,7 @@ export default function ReferencePage() {
         </section>
 
         <section className="wrap wrapTight" style={{ paddingBottom: 112 }} data-track-location="final_cta">
-          <div className="ctaBand">
+          <div className="ctaBand" data-hide-cta-bar>
             <div>
               <h2 className="ctaTitle">Chcete být na tomhle seznamu?</h2>
               <p className="ctaBody">

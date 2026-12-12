@@ -103,3 +103,14 @@
   cursor: pointer;
 }
 .cookieLink:hover { color: var(--teal); }
+
+/* Dotyk: odkazy v patičce byly 22 px vysoké a těsně u sebe. Na dotykových zařízeních
+   dostanou ~42 px vysokou plochu, desktop zůstává beze změny. */
+@media (pointer: coarse) {
+  .col { gap: 0; }
+  .col a { display: block; padding: 10px 0; }
+  .compactLinks { gap: 0 22px; }
+  .compactLinks a,
+  .compactLinks .cookieLink { display: inline-block; padding: 10px 0; }
+  .copyright .cookieLink { padding: 10px 0; }
+}

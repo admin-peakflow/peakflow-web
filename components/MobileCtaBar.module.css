@@ -51,6 +51,12 @@
 }
 .phone:hover { color: var(--teal); }
 
+/* Telefon na šířku (výška ~320–430 px): hlavička + lišta by zabraly třetinu obrazovky.
+   Výzva je dál v menu i v obsahu. */
+@media (max-width: 760px) and (max-height: 480px) {
+  .bar { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .bar { transition: none; }
 }

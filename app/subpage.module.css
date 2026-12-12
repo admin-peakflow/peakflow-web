@@ -216,3 +216,32 @@
   .person { grid-template-columns: 72px minmax(0, 1fr); gap: 18px; }
   .avatar { width: 72px; height: 72px; font-size: 22px; }
 }
+
+/* ---------- 404 ---------- */
+.notFoundCode {
+  margin: 0 0 18px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--teal-dark);
+}
+.notFoundActions {
+  margin-top: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 28px;
+}
+.notFoundLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 22px;
+  font-weight: 600;
+}
+.notFoundLinks a { display: inline-block; padding: 10px 0; }
+
+/* Dotyk: „Všechny weby s ukázkami“ apod. měly 21 px vysokou plochu. */
+@media (pointer: coarse) {
+  .more a { display: inline-block; padding: 11px 0; margin: -11px 0; }
+}

@@ -129,7 +129,7 @@ export default function SluzbyPage() {
         </section>
 
         {/* Hlavní produkt (2026-12-11): Second Brain je vrstva nad službami níž. */}
-        <section className="wrap wrapTight" aria-label="PeakFlow Second Brain" style={{ paddingTop: 0 }}>
+        <section className={`wrap wrapTight ${styles.brainWrap}`} aria-label="PeakFlow Second Brain">
           <Link href="/#second-brain" className={styles.brain}>
             <span className={styles.brainKicker}>Hlavní produkt</span>
             <strong className={styles.brainTitle}>PeakFlow Second Brain</strong>
@@ -212,7 +212,7 @@ export default function SluzbyPage() {
         </section>
 
         <section className="wrap wrapTight" style={{ paddingBottom: 112 }} data-track-location="final_cta">
-          <div className="ctaBand">
+          <div className="ctaBand" data-hide-cta-bar>
             <div>
               <h2 className="ctaTitle">Nevíte, čím začít?</h2>
               <p className="ctaBody">

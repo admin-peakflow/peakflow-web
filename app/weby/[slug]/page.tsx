@@ -205,7 +205,7 @@ export default async function CasePage({ params }: Props) {
         </section>
 
         <section className="wrap wrapTight" style={{ paddingBottom: 48 }}>
-          <div className="ctaBand" style={{ padding: "56px 48px" }}>
+          <div className="ctaBand ctaBandTight" data-hide-cta-bar>
             <div>
               <h2 className="ctaTitle">Chcete podobný výsledek?</h2>
               <p className="ctaBody">

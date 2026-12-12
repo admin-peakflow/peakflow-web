@@ -124,7 +124,7 @@ export default function ONasPage() {
         </section>
 
         <section className="wrap wrapTight" style={{ paddingBottom: 112, paddingTop: 0 }} data-track-location="final_cta">
-          <div className="ctaBand">
+          <div className="ctaBand" data-hide-cta-bar>
             <div>
               <h2 className="ctaTitle">Ukažte nám jeden proces.</h2>
               <p className="ctaBody">

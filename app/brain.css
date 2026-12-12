@@ -157,8 +157,8 @@
 .sb-sy-ic svg { width: 18px; height: 18px; display: block; }
 .sb-mono { font-family: var(--font-outfit), sans-serif; font-weight: 600; font-size: 12.5px; }
 .sb-sy-t { min-width: 0; }
-.sb-sy-t b { display: block; font-size: 14.5px; font-weight: 600; color: var(--text); line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.sb-sy-t small { display: block; font-size: 12.5px; color: var(--text-muted); line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sb-sy-t b { display: block; font-size: 14.5px; font-weight: 600; color: var(--text); line-height: 1.25; overflow-wrap: break-word; }
+.sb-sy-t small { display: block; font-size: 12.5px; color: var(--text-muted); line-height: 1.3; overflow-wrap: break-word; }
 .sb-sys-g li.sb-sy-more { background: transparent; box-shadow: none; border: 1.5px dashed rgba(30, 45, 70, .22); }
 .sb-sys-g li.sb-sy-more:hover { transform: none; background: rgba(255, 255, 255, .35); box-shadow: none; }
 .sb-sys-g li.sb-sy-more .sb-sy-ic { background: transparent; color: var(--teal); }
@@ -192,8 +192,22 @@
   .sb-sys-g h3 { padding-top: 0; }
   .sb-sys-g ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media (max-width: 380px) {
-  .sb-sys-g ul { grid-template-columns: minmax(0, 1fr); }
+/* Telefony: 58 systémů v jednom sloupci bylo ~8 obrazovek scrollu. Dva kompaktní sloupce
+   až do 320 px, názvy se zalomí (žádné useknutí výpustkou). */
+@media (max-width: 560px) {
+  .sb-sys { gap: 22px; }
+  .sb-sys-g { padding-top: 18px; gap: 12px; }
+  .sb-sys-g ul { gap: 8px; }
+  .sb-sys-g li { gap: 8px; padding: 9px; border-radius: 11px; }
+  .sb-sy-ic { width: 28px; height: 28px; border-radius: 8px; }
+  .sb-sy-ic svg { width: 16px; height: 16px; }
+  .sb-sy-t b { font-size: 13.5px; }
+  .sb-sy-t small { font-size: 12px; }
+}
+/* 320 px (iPhone SE): bez ikon, jinak se „WooCommerce“ nebo „OpenRouter“ láme uprostřed slova. */
+@media (max-width: 340px) {
+  .sb-sy-ic { display: none; }
+  .sb-sys-g li { padding: 9px 11px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .sb-log > *, .sb-feed li.fresh { animation: none; }
