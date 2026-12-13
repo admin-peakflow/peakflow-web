@@ -11,7 +11,6 @@ export function CatalogCover({ compact = false }: { compact?: boolean }) {
       <div className={styles.sheetBack} aria-hidden="true" />
       <div className={styles.sheet} aria-hidden="true">
         <div className={styles.brand}>
-          <span className={styles.mark}>P</span>
           PeakFlow
         </div>
         <span className={styles.number}>15</span>

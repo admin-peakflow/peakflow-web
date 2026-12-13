@@ -43,9 +43,9 @@ export function SiteFooter({ variant = "compact" }: { variant?: "full" | "compac
     <footer className={styles.footer}>
       <div className={styles.grid}>
         <div>
+          {/* Logo = nápis PeakFlow (bez „P“). Firma je v řádku s copyrightem. */}
           <div className={styles.brandRow}>
-            <span className={styles.mark} aria-hidden="true">P</span>
-            <span className={styles.wordmark}>{site.legalName}</span>
+            <span className={styles.wordmark}>{site.name}</span>
           </div>
           <p className={styles.blurb}>{site.description.split(".")[0]}.</p>
         </div>

@@ -30,22 +30,10 @@
 }
 
 .brand {
-  display: flex;
-  align-items: center;
-  gap: 8px;
   font-family: var(--font-outfit), sans-serif;
   font-weight: 600;
-  font-size: 15px;
-}
-.mark {
-  width: 24px;
-  height: 24px;
-  border-radius: 7px;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(135deg, var(--teal), var(--teal-bright));
-  font-size: 12px;
-  font-weight: 700;
+  font-size: 17px;
+  letter-spacing: -0.02em;
 }
 
 .number {

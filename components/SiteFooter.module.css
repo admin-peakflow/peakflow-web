@@ -25,23 +25,12 @@
   margin-bottom: 12px;
 }
 
-.mark {
-  width: 28px;
-  height: 28px;
-  border-radius: 9px;
-  background: linear-gradient(145deg, #2DD4BF 0%, var(--teal) 70%);
-  display: grid;
-  place-items: center;
-  color: #fff;
-  font-family: var(--font-outfit), sans-serif;
-  font-weight: 700;
-  font-size: 13px;
-}
 
 .wordmark {
   font-family: var(--font-outfit), sans-serif;
   font-weight: 600;
-  font-size: 18px;
+  font-size: 21px;
+  letter-spacing: -0.02em;
 }
 
 .blurb {

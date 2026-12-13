@@ -41,9 +41,6 @@ export function SiteHeader({ active = "home" }: { active?: Page }) {
     <header className={styles.header}>
       <div className={styles.inner}>
         <Link href="/" className={styles.brand}>
-          <span className={styles.mark} aria-hidden="true">
-            P
-          </span>
           <span className={styles.wordmark}>{site.name}</span>
         </Link>
 
