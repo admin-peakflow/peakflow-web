@@ -1,0 +1,234 @@
+{
+  "slug": "vytezovani-faktur",
+  "draft": true,
+  "navTitle": "Vytěžování faktur",
+  "title": "Vytěžování faktur s párováním na objednávky | PeakFlow",
+  "description": "Vytěžování faktur na míru: doklad z e-mailu se přečte, spáruje s objednávkou a připraví k zaúčtování (POHODA, ABRA a další). Co nesedí, rozhodne člověk.",
+  "kicker": "Vytěžování faktur · pro firmy se stovkami dokladů měsíčně",
+  "h1": "Vytěžování faktur: přijaté doklady v účetnictví bez přepisování",
+  "lead": "Faktury dodavatelů z e-mailu se samy přečtou, porovnají s objednávkou a připraví k zaúčtování ve vašem účetním systému. Co nesedí, dostane člověk ke schválení i s vysvětlením, v čem je rozdíl. Účetní pak neopisuje, jen kontroluje a rozhoduje. Řešení stavíme na míru vašim dokladům, objednávkám a účetnímu systému.",
+  "hero": {
+    "points": [
+      "Faktury ze schránky se přečtou samy, včetně položek a splatnosti",
+      "Každá se porovná s objednávkou a hlídá se, aby nepřišla dvakrát",
+      "Připravené k zaúčtování v POHODĚ, ABRA nebo jiném účetním systému",
+      "Do účetnictví jde **jen to, co člověk schválí**"
+    ]
+  },
+  "pains": {
+    "title": "Stovky přijatých faktur měsíčně. Poznáváte se?",
+    "items": [
+      {
+        "title": "Opisování z PDF",
+        "body": "Dodavatel, IČO, číslo faktury, variabilní symbol, částky po sazbách DPH, splatnost. U každé faktury znovu a ručně. Při stovkách dokladů měsíčně je to práce na celé dny."
+      },
+      {
+        "title": "Faktury roztroušené po poště",
+        "body": "Jedna přišla na info@, druhá obchodníkovi, třetí jako odkaz ke stažení. Na konci měsíce je účetní loví po schránkách a obíhá kolegy, jestli jim něco nezapadlo."
+      },
+      {
+        "title": "Kdo to objednal?",
+        "body": "Faktura je v účetnictví, ale nikdo neví, ke které objednávce patří a jestli cena sedí s tím, co se domluvilo. Účetní píše e-maily a čeká na odpověď."
+      },
+      {
+        "title": "Zaplaceno dvakrát",
+        "body": "Dodavatel pošle fakturu e-mailem a za týden znovu jako upomínku. Obě skončí v účetnictví a obě odejdou k úhradě. Přijde se na to při odsouhlasení salda, pokud vůbec."
+      },
+      {
+        "title": "Zaplaceno pozdě",
+        "body": "Faktura ležela v něčí schránce, než ji někdo přeposlal. Splatnost mezitím uplynula a dodavatel volá. Nebo jste přišli o skonto za včasnou platbu."
+      },
+      {
+        "title": "Schvalování po chodbě",
+        "body": "Vytištěná faktura na stole vedoucího, podpis, zpátky do účtárny. Když je vedoucí týden pryč, faktura čeká s ním."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak vytěžování faktur funguje: od e-mailu po zaúčtování",
+    "intro": "Pro firmu se mění hlavně to, že účetní přestane opisovat a začne kontrolovat. Co přesně se z faktury čte a jaké chyby se při tom dělají, rozebírá článek [jak funguje vytěžování faktur](/blog/vytezovani-faktur-jak-funguje/).",
+    "steps": [
+      {
+        "title": "Faktura přijde",
+        "body": "Do jedné schránky na faktury, kam ji posílají dodavatelé nebo kam ji přepošlou kolegové. PDF, ISDOC, sken i odkaz ke stažení."
+      },
+      {
+        "title": "Přečte se",
+        "body": "Dodavatel, IČO, DIČ, číslo dokladu, variabilní symbol, bankovní účet, data, částky po sazbách DPH a u faktur, kde to dává smysl, i jednotlivé položky."
+      },
+      {
+        "title": "Porovná se",
+        "body": "S objednávkou, dodacím listem nebo smlouvou. Sedí množství, cena, sazba? Nepřišla už stejná faktura dřív? Sedí IČO a DIČ dodavatele a je bankovní účet stejný jako na minulých fakturách?"
+      },
+      {
+        "title": "Výjimka jde člověku",
+        "body": "Co nesedí, se nezapíše naslepo. Odpovědný člověk dostane zprávu, v čem je rozdíl a proč si ho všiml, a rozhodne: schválit, opravit, nebo vrátit dodavateli."
+      },
+      {
+        "title": "Připraveno k zaúčtování",
+        "body": "Faktura je ve vašem účetním systému s vyplněnými údaji a přiloženým PDF, se střediskem a návrhem předkontace. Účetní ji projde a zaúčtuje."
+      }
+    ]
+  },
+  "features": {
+    "title": "Párování faktur s objednávkami a co dalšího hlídáme",
+    "intro": "Samotné přečtení faktury dnes umí leckterý program, někdy i účetní program, který už máte. Čas a peníze ušetří až kontrola kolem ní. Jak spočítat, jestli se vám to vyplatí, popisuje článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/).",
+    "items": [
+      {
+        "title": "Duplicity",
+        "body": "Stejná faktura poslaná podruhé, jako upomínka nebo jiným kolegou, se pozná a do účetnictví znovu nepůjde. Člověk uvidí obě a odkud přišly."
+      },
+      {
+        "title": "Rozdíl proti objednávce",
+        "body": "Jiná cena za kus, víc kusů, než se objednalo, položka navíc. Rozdíl se ukáže konkrétně, řádek proti řádku."
+      },
+      {
+        "title": "Splatnosti a skonta",
+        "body": "Přehled, co je splatné tento týden, a upozornění na faktury, které čekají na schválení a blíží se jejich splatnost. Nic neleží v něčí schránce."
+      },
+      {
+        "title": "Schvalovací kolečko",
+        "body": "Faktura nad limit nebo mimo objednávku jde ke schválení vedoucímu, který ji objednal, do e-mailu nebo do firemního chatu. Schválí jedním kliknutím, i z mobilu. Kdo, kdy a co schválil, zůstane dohledatelné."
+      },
+      {
+        "title": "Kontrola dodavatele",
+        "body": "Údaje o dodavateli se porovnají s veřejnými rejstříky (ARES, registr plátců DPH). Když se bankovní účet liší od minulých faktur, dostane to člověk k ověření dřív, než faktura půjde k úhradě."
+      },
+      {
+        "title": "Smlouvy a pravidelné platby",
+        "body": "U nájmu, servisu nebo licencí se faktura porovná se smlouvou: sedí částka, období, cenová doložka? Když měsíční faktura nepřijde, dozvíte se to taky."
+      },
+      {
+        "title": "Střediska a předkontace",
+        "body": "Návrh střediska, zakázky a předkontace podle dodavatele a podle toho, jak jste podobné faktury účtovali dřív. Účetní návrh potvrdí nebo opraví."
+      },
+      {
+        "title": "Přehled toho, co se zaseklo",
+        "body": "Jedno místo, kde účetní vidí, co prošlo kontrolou bez výjimky, co čeká na schválení a co bylo vráceno dodavateli. Uzávěrka bez honění kolegů."
+      }
+    ]
+  },
+  "table": {
+    "title": "Jak si spočítat, kolik času vytěžování vrátí",
+    "head": ["Co dosadit", "Kde to vzít", "Příklad (ilustrační čísla, dosaďte svá)"],
+    "rows": [
+      ["Počet přijatých faktur za měsíc", "Z účetního systému, kniha přijatých faktur za poslední 3 měsíce, průměr", "400 faktur"],
+      ["Minut na fakturu", "Změřte stopkami na 20 fakturách: dohledání, opsání, dohledání objednávky, schválení", "6 minut"],
+      ["Hodin měsíčně", "faktury × minuty ÷ 60", "400 × 6 ÷ 60 = 40 hodin"],
+      ["Podíl, který odpadne", "Váš odhad. Výjimky a kontrola zůstávají na člověku, skutečný podíl ukáže až souběh", "70 % → zhruba 28 hodin měsíčně"],
+      ["Náklad na hodinu", "(hrubá mzda + odvody zaměstnavatele) ÷ odpracované hodiny", "500 Kč → zhruba 14 000 Kč měsíčně"],
+      ["Co ve vzorci není", "Faktura zaplacená dvakrát, propadlé skonto, úrok z prodlení, uzávěrka závislá na jednom člověku", "Jedna dvakrát zaplacená faktura může převážit měsíc opisování. Spočítejte zvlášť"]
+    ]
+  },
+  "ai": {
+    "title": "AI a Second Brain: vytěžování jako první práce agenta Faktury",
+    "body": "[Second Brain](/second-brain/) je vrstva AI nad systémy firmy, které se ptáte běžnou řečí. Vytěžování je v něm první práce agenta Faktury. Ten čte e-mail, objednávky v ERP i smlouvy, poradí si s fakturou, která nemá standardní tvar, a výjimku vysvětlí tak, aby jí rozuměl i neúčetní. Do účetnictví nezapíše nic, co člověk neschválí, a data zpracováváme v EU. Agenta Faktury **stavíme na míru**.",
+    "items": [
+      {
+        "title": "Faktura, která nevypadá jako faktura",
+        "body": "Sken z mobilu, vyúčtování na pěti stranách, faktura v angličtině nebo v němčině. AI z ní vytáhne, co je potřeba, a údaje, kterými si není jistá, označí k ověření člověkem."
+      },
+      {
+        "title": "Výjimka i s vysvětlením",
+        "body": "Například: „Cena za kus je o 8 % vyšší než v objednávce z 3. 11., smlouva umožňuje navýšení jen od ledna.“ Schvalovatel ví, o co jde, bez otevírání tří systémů."
+      },
+      {
+        "title": "Návrh dalšího kroku",
+        "body": "U sporné faktury připraví e-mail dodavateli nebo podklad k reklamaci. Odešle ho až člověk."
+      },
+      {
+        "title": "Otázky nad doklady",
+        "body": "„Kolik jsme letos zaplatili tomuhle dodavateli a kolik faktur bylo mimo objednávku?“ Odpověď se zdrojem, bez sestavy v Excelu."
+      }
+    ]
+  },
+  "systems": {
+    "title": "Import faktur do účetnictví: na co vytěžování napojujeme",
+    "items": [
+      "[POHODA](/pohoda/)",
+      "[ABRA](/abra/)",
+      "E-mailová schránka na faktury",
+      "Objednávky v ERP",
+      "Objednávky v tabulce",
+      "Smlouvy a dodací listy",
+      "ARES a registr plátců DPH",
+      "Schvalování v e-mailu",
+      "Schvalování ve firemním chatu",
+      "[ERP na míru](/erp/)",
+      "[Další systémy firmy](/propojeni-systemu/)"
+    ]
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Chodí vám pár desítek faktur měsíčně. Ručně je zapíšete za odpoledne a vytěžování na míru by se nevrátilo. Řekneme vám to na rovinu.",
+      "Váš účetní nebo fakturační program vytěžování nabízí a vám stačí. Pak ho jen zapněte a nastavte s účetní, stavět nic nemusíme.",
+      "Faktury nemáte s čím porovnávat: objednávky se nikde nevedou a schvaluje se ústně. Pak je lepší začít evidencí objednávek, třeba v [ERP na míru](/erp/), a vytěžování přidat potom.",
+      "Hledáte nový účetní program. Začněte výběrem programu. Pomůže srovnání [POHODA, Money, nebo ABRA](/blog/pohoda-money-abra-srovnani/)."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá",
+    "steps": [
+      {
+        "title": "30 minut nad vašimi fakturami",
+        "body": "Ukážete nám, odkud faktury chodí, kde se vedou objednávky a kdo co schvaluje. Řekneme, jestli vám nestačí funkce, kterou už máte, a co by se vyplatilo."
+      },
+      {
+        "title": "Návrh s vaší účetní",
+        "body": "S účetní, interní i externí, dohodneme, co se kontroluje, kdy jde faktura ke schválení a komu, jaká střediska a předkontace. Rozsah, cenu a termín dostanete předem a písemně."
+      },
+      {
+        "title": "Souběh na skutečných fakturách",
+        "body": "Vytěžování nejdřív běží vedle ručního zpracování. Účetní porovná výsledky na vašich fakturách a uvidí, kde se dělají chyby. Přesnost změříme na vašich dokladech."
+      },
+      {
+        "title": "Kontrola a předání",
+        "body": "Co má fungovat, sepíšeme na začátku. Hotovo je, až to projde kontrolou na vašich datech. Bez toho nepředáváme. Přístupy i data zůstávají vám."
+      },
+      {
+        "title": "Provoz a další kroky",
+        "body": "Hlídáme, že faktury dál chodí, kam mají, i po aktualizacích účetního systému. Pak můžete přidat další [automatizace](/automatizace/) nebo další agenty Second Brainu."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Co je vytěžování faktur?",
+      "a": "Vytěžování faktur, někdy též vytěžování dokladů, je automatické zpracování faktur od dodavatelů: údaje z PDF nebo skenu se přečtou a zapíšou do účetního systému, takže je účetní neopisuje, jen kontroluje. Samotná digitalizace přijatých faktur ale ušetří jen část práce. Víc vrátí porovnání s objednávkou, hlídání duplicit a schvalování."
+    },
+    {
+      "q": "Je to hotový program, nebo řešení na míru?",
+      "a": "Řešení na míru. Krabicový program neprodáváme: napojíme se na schránku, objednávky a účetní systém, které už máte, a kontroly nastavíme podle toho, jak u vás faktury chodí a kdo je schvaluje. Proto začínáme souběhem na vašich skutečných fakturách."
+    },
+    {
+      "q": "Jak přesné je automatické vytěžování faktur?",
+      "a": "Záleží na tom, jak faktury vypadají: čisté PDF od velkého dodavatele se čte jinak než sken z mobilu. Proto přesnost neslibujeme dopředu číslem. Změříme ji při souběhu na vašich fakturách a nejisté údaje vždy kontroluje člověk."
+    },
+    {
+      "q": "Jde přijaté faktury importovat do POHODY automaticky?",
+      "a": "Ano. Faktury patří mezi doklady, které jde do POHODY importovat ([seznam dokladů pro import od Stormware](https://www.stormware.cz/pohoda/xml/dokladyimport/), stav k 14. 12. 2026). Vytěžená a zkontrolovaná faktura se tak v POHODĚ objeví připravená k zaúčtování. Víc o napojení najdete na stránce [napojení na POHODU](/pohoda/)."
+    },
+    {
+      "q": "Umíte párovat faktury s objednávkami?",
+      "a": "Ano. Faktura se porovná s objednávkou v ERP nebo v tabulce, případně s dodacím listem nebo smlouvou, a rozdíly v ceně či množství se ukážou po řádcích. Když objednávky nikde vedené nemáte, začínáme tam."
+    },
+    {
+      "q": "Zapíše vytěžování do účetnictví něco samo?",
+      "a": "Jen to, na čem se dohodneme, a jen po souhlasu člověka. Faktura se připraví k zaúčtování, zaúčtuje ji účetní. Odpovědnost za účetnictví nese dál vaše firma jako účetní jednotka, i když ho vede externí účetní."
+    },
+    {
+      "q": "Kolik stojí vytěžování faktur?",
+      "a": "Záleží na počtu faktur, na tom, s čím se mají porovnávat, a na počtu výjimek. Ceník na webu nemáme. Cenu za konkrétní rozsah dostanete po úvodním hovoru, předem a písemně. Jak o nákladech na automatizaci přemýšlet, popisuje článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/)."
+    }
+  ],
+  "related": {
+    "landings": ["pohoda", "abra", "automatizace", "second-brain"],
+    "articles": ["vytezovani-faktur-jak-funguje", "pohoda-automatizace", "kolik-stoji-automatizace", "co-automatizovat-ve-firme"]
+  },
+  "cta": {
+    "title": "Kolik faktur u vás měsíčně někdo opisuje?",
+    "body": "Pošlete poptávku nebo zavolejte. Stačí vědět, kolik faktur vám měsíčně chodí a v čem účtujete. Za 30 minut projdeme, odkud faktury chodí, s čím je porovnávat a jestli vám nestačí funkce, kterou už máte. Klidně přizvěte i účetní. **Bez prezentace a bez závazku.**",
+    "button": "Probrat naše přijaté faktury"
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "slug": "tvorba-webu",
+  "draft": true,
+  "navTitle": "Tvorba webu",
+  "title": "Tvorba webu pro firmy s napojením na CRM | PeakFlow",
+  "description": "Tvorba webu pro firmy: rychlý web v jednom i pěti jazycích, který zákazníci najdou v Googlu i v AI odpovědích. Poptávky jdou rovnou do CRM. Šest webů naostro.",
+  "kicker": "Tvorba webu · obsah, SEO a poptávky do CRM",
+  "h1": "Tvorba webu pro firmy: web, který přivádí poptávky a posílá je rovnou do CRM",
+  "lead": "Postavíme firemní web na míru, který srozumitelně řekne, co děláte, dá se najít v Googlu, na Seznamu i v odpovědích AI asistentů a každou poptávku pošle rovnou do CRM. Texty píšeme s vámi, měříme, co funguje, a po spuštění web dál rozšiřujeme. Šest našich webů běží naostro.",
+  "hero": {
+    "points": [
+      "Struktura a texty podle toho, co hledají vaši zákazníci, klidně v pěti jazycích",
+      "Poptávka z formuláře nebo dotazníku rovnou v CRM, ne v jedné schránce",
+      "Rychlý web, který umějí přečíst Google, Seznam i AI asistenti",
+      "U jednoho výrobce znal Google v září 4 stránky webu, v listopadu 209"
+    ]
+  },
+  "pains": {
+    "title": "Poznáváte se?",
+    "items": [
+      {
+        "title": "Web jako vizitka",
+        "body": "Pár stránek, kontakt a fotka haly. Web vznikl před lety, nikdo do něj nesahá a nikdo neví, jestli přivedl aspoň jednu zakázku."
+      },
+      {
+        "title": "Poptávky v jedné schránce",
+        "body": "Formulář chodí na info@. Někdo ho přepošle obchodníkovi, někdo ho přehlédne. Do CRM se poptávka dostane, až si na ni někdo vzpomene, a odkud přišla, už nikdo nedohledá."
+      },
+      {
+        "title": "Google zná pár stránek",
+        "body": "Máte desítky produktů a několik jazyků, ale v Googlu je vidět sotva homepage a kontakt. U dvou výrobců, kterým jsme dělali web, měl Google v září 2026 v indexu po čtyřech stránkách."
+      },
+      {
+        "title": "Zahraniční zákazník nenajde, co hledá",
+        "body": "Technolog z Německa hledá řešení podle normy, a to německy. Najde obecný anglický text, nebo vůbec nic, a poptá jinde."
+      },
+      {
+        "title": "Obchodník se ptá na všechno znovu",
+        "body": "Z formuláře přijde jméno a „pošlete nabídku“. Obchodník pak volá kvůli rozměrům, množství a termínu. Než začne vůbec počítat, jsou pryč dva dny."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak to funguje: od struktury webu po poptávku v CRM",
+    "intro": "Web stavíme od konce. Nejdřív je jasné, co má návštěvník udělat a kam jeho poptávka dojde. Vzhled přichází až potom.",
+    "steps": [
+      {
+        "title": "Co hledají vaši zákazníci",
+        "body": "Projdeme, s čím za vámi lidé chodí a jak to hledají: obor, problém, norma, typ zakázky, jazyk. Z toho vznikne mapa stránek."
+      },
+      {
+        "title": "Texty a obsah",
+        "body": "Píšeme je s vámi, z vašich podkladů a vaší řečí. Každá stránka odpovídá na jednu otázku zákazníka a vede k jednomu dalšímu kroku."
+      },
+      {
+        "title": "Rychlý web, který jde přečíst",
+        "body": "Každá stránka i jazyková verze má pro vyhledávač vlastní titulek a popis. Načte se rychle i na mobilu a obsah přečtou i AI asistenti."
+      },
+      {
+        "title": "Poptávka na správné místo",
+        "body": "Formulář nebo dotazník pošle poptávku obchodníkovi e-mailem a zároveň ji založí v CRM, označenou podle zdroje. Nic nezapadne v jedné schránce."
+      },
+      {
+        "title": "Měření a další stránky",
+        "body": "Po spuštění sledujeme, kolik stránek Google zná, na co vás lidé hledají a odkud přišly poptávky. Podle toho přidáváme obsah."
+      }
+    ]
+  },
+  "features": {
+    "title": "Co dostanete: webové stránky, které přivádějí poptávky",
+    "intro": "Web pro firmu, která prodává, sbírá poptávky nebo hledá lidi. Každá položka níže běží na některém z našich webů naostro.",
+    "items": [
+      {
+        "title": "Návrh a obsah na míru",
+        "body": "Stránky podle oborů a problémů zákazníků, tak jak je lidé hledají. Hlavní tlačítko vede tam, kam má: k poptávce, k technikovi, k objednání."
+      },
+      {
+        "title": "Vícejazyčnost",
+        "body": "Jeden jazyk, nebo pět, včetně přeložených adres stránek. Každou verzi Google najde samostatně, takže vás Francouz najde francouzsky."
+      },
+      {
+        "title": "Rychlost na mobilu",
+        "body": "Lehké stránky a obrázky v moderních formátech. Rychlost měříme před spuštěním i po něm, ať víte, co jste dostali."
+      },
+      {
+        "title": "SEO základ",
+        "body": "Titulky a popisy, mapa stránek, přesměrování starých adres, aby se při přechodu neztratily odkazy ani pozice. Web ověříme v Google Search Console a hlídáme, které stránky jsou v indexu."
+      },
+      {
+        "title": "Formuláře a technické dotazníky",
+        "body": "Krátká poptávka na rychlý dotaz, nebo podrobný dotazník s rozměry, materiálem, výkonem a přílohami včetně výkresů. Obchodník dostane zadání, se kterým může rovnou počítat."
+      },
+      {
+        "title": "Poptávka rovnou v CRM",
+        "body": "Každá poptávka se založí v CRM i s označením, odkud přišla. Kdyby zápis do CRM selhal, poptávka i tak dorazí obchodníkovi e-mailem. Neztratí se. [Raynet](/raynet/) zavádíme a rozšiřujeme, napojit jde i jiné CRM nebo [CRM na míru](/crm/)."
+      },
+      {
+        "title": "Měření návštěvnosti",
+        "body": "Kolik lidí přišlo, na které stránky a kolik z nich poslalo poptávku. U menších webů měříme i bez cookies."
+      },
+      {
+        "title": "Blog a obsah, který roste",
+        "body": "Články, stránky oborů, case studies. U výrobce sklolaminátových profilů 16 článků v pěti jazycích a na web jde jen text, který prošel kontrolou faktů."
+      },
+      {
+        "title": "Kontrola před každou změnou",
+        "body": "Rozbité odkazy, chybějící titulky, stránky bez popisu. Web projde automatickou kontrolou dřív, než se cokoli změní naostro."
+      }
+    ]
+  },
+  "ai": {
+    "title": "Web, AI a Second Brain: co se děje s poptávkou dál",
+    "body": "Web je u nás první článek řetězce. Poptávka z formuláře nebo od chatbota jde do CRM a odtud do [Second Brainu](/second-brain/), vrstvy nad vašimi systémy, která zná celou firmu. Obsah webu zároveň stavíme tak, aby mu rozuměly a mohly ho citovat AI vyhledávače. Do systémů AI zapisuje jen to, co schválí člověk, a data zpracováváme v EU.",
+    "items": [
+      {
+        "title": "Chatbot a poradce na webu",
+        "body": "Odpoví návštěvníkovi z vašich podkladů i večer a o víkendu a z dotazu založí poptávku. Kdy se [AI chatbot na web](/blog/ai-chatbot-na-web/) vyplatí a kdy ne, rozebíráme zvlášť, víc o asistentech na stránce [AI asistenti](/ai-asistenti/)."
+      },
+      {
+        "title": "Příprava na AI vyhledávání",
+        "body": "Část lidí se místo Googlu ptá ChatGPT. Web píšeme tak, aby AI asistenti poznali, kdo jste, co děláte a pro koho, a časté otázky měli v podobě, kterou umějí převzít. Na jednom webu pravidelně měříme, jestli ho ChatGPT a Google AI Mode zmiňují."
+      },
+      {
+        "title": "Poptávky jako data",
+        "body": "Kolik poptávek přišlo z kterého jazyka a stránky, co se poptává nejčastěji, kolik skončilo zakázkou. Zeptáte se běžnou řečí a u odpovědi vidíte, odkud čísla jsou."
+      },
+      {
+        "title": "Podklad pro obchodníka",
+        "body": "Z poptávky a historie firmy v CRM připraví Second Brain podklad a návrh odpovědi. Co se zákazníkovi pošle, rozhoduje obchodník."
+      }
+    ]
+  },
+  "systems": {
+    "title": "Na co web napojujeme",
+    "items": [
+      "Raynet CRM",
+      "Jiné CRM",
+      "Shoptet",
+      "Google Search Console",
+      "Měření návštěvnosti",
+      "Firemní e-mail",
+      "Sdílené tabulky",
+      "Chatbot a produktový poradce",
+      "Second Brain"
+    ]
+  },
+  "proof": {
+    "title": "Z praxe: šest webů naostro",
+    "body": "**Výrobce sklolaminátových profilů:** web v pěti jazycích, který dřív Google četl špatně. V září 2026 měl v indexu 4 stránky, v listopadu 209. Poptávka jde obchodníkovi e-mailem a zároveň jako lead do CRM, označená podle zdroje. **Výrobce strojů**, který prodává po celém světě: web v pěti jazycích, technický poptávkový dotazník s výkresy v přílohách a každá poptávka rovnou v CRM. V indexu Googlu ze 4 stránek na 21 za stejné období. **Svatební a portrétní fotografka:** portfolio a čtyři stránky podle typu focení, aby ji lidé našli, když hledají konkrétní focení. Všechny weby i se jmény najdete v [ukázkách webů](/weby/) a v [referencích](/reference/)."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Potřebujete jednostránkovou vizitku do týdne. Poslouží vám šablona a hotový editor webu, zvládnete to sami a levněji.",
+      "Chcete velký e-shop na vlastní platformě. To neděláme. E-shopy upravujeme a propojujeme na [Shoptetu](/shoptet/).",
+      "Web máte v pořádku a chybí vám jen pravidelná péče, aktualizace a hosting. Pak stačí [správa webu a hostingu](/sprava-webu-a-hostingu/).",
+      "Jste škola, školka nebo obec. Pro vás máme [weby pro instituce](/weby-pro-instituce/) s povinnými informacemi."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá",
+    "steps": [
+      {
+        "title": "30 minut nad vaším webem",
+        "body": "[Domluvte si 30 minut](/kontakt/). Ukážete nám současný web, nebo jen to, co děláte a komu prodáváte. Řekneme, co dává smysl, co nechat být a jestli vám nestačí šablona. Bez prezentace a bez závazku."
+      },
+      {
+        "title": "Struktura, rozsah a cena předem",
+        "body": "Mapa stránek, jazyky, formuláře a napojení na CRM. Rozsah, cenu a termín dostanete písemně."
+      },
+      {
+        "title": "Obsah a návrh",
+        "body": "Texty a podklady připravujeme s vámi. Návrh a texty schvalujete po stránkách, nic nejde ven bez vás."
+      },
+      {
+        "title": "Kontrola a spuštění",
+        "body": "Co má fungovat, sepíšeme na začátku: poptávka dojde do CRM, staré adresy se přesměrují, stránky se rychle načtou. Hotovo je, až to projde kontrolou. Web, data i přístupy patří vám."
+      },
+      {
+        "title": "Po spuštění",
+        "body": "Web běží u vás, nebo ho necháte u nás ve [správě](/sprava-webu-a-hostingu/). Podle toho, co lidé hledají a odkud chodí poptávky, přidáváme stránky a články. Chatbota nebo poradce jde připojit kdykoli později."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Kolik stojí tvorba webu pro firmu?",
+      "a": "Záleží na počtu stránek a jazyků, na tom, kdo píše texty, a na napojení formulářů na CRM. Ceník na webu nemáme. Co všechno do ceny vstupuje, rozebíráme v článku [kolik stojí web](/blog/kolik-stoji-web/). Cenu za váš rozsah dostanete po [úvodním hovoru](/kontakt/), předem a písemně."
+    },
+    {
+      "q": "Jak dlouho trvá tvorba firemního webu?",
+      "a": "Nejvíc rozhoduje obsah: kolik stránek a jazyků a jestli máte podklady. Nejčastěji se čeká na texty a podklady, proto je připravujeme s vámi. Termín dostanete písemně spolu s rozsahem, ještě než začneme."
+    },
+    {
+      "q": "Jak napojit poptávkový formulář z webu na CRM?",
+      "a": "Poptávka se při odeslání formuláře zároveň založí jako záznam v CRM, i s označením, odkud přišla, a obchodník dostane e-mail. S Raynetem to běží na dvou webech výrobců, napojit jde i jiné CRM. Kdyby zápis do CRM selhal, poptávka i tak dorazí obchodníkovi e-mailem. Neztratí se."
+    },
+    {
+      "q": "Proč není můj web vidět v Googlu?",
+      "a": "Častá příčina je, že Google web špatně čte a místo desítek stránek vidí jednu prázdnou. Další jsou chybějící titulky, staré adresy, které vracejí chybu, a souboj verze s www a bez www. Kolik stránek je v indexu a proč ostatní ne, ukáže Google Search Console."
+    },
+    {
+      "q": "Co znamená web připravený na AI vyhledávání?",
+      "a": "Web, ze kterého AI asistenti jako ChatGPT nebo AI odpovědi Googlu snadno poznají, kdo jste, co nabízíte a kde působíte. Obsah musí jít přečíst i bez složitého načítání a časté otázky mají mít jasné odpovědi. Zaručit, že vás AI zmíní, nejde. Dá se to ale měřit."
+    },
+    {
+      "q": "Vyplatí se vícejazyčný web pro výrobní firmu?",
+      "a": "Když prodáváte do zahraničí, většinou ano. Zákazníci hledají ve svém jazyce a často podle norem a konkrétních aplikací. U výrobce sklolaminátových profilů přichází nejvíc zobrazení z dotazů bez názvu firmy právě z němčiny. Každá jazyková verze ale potřebuje skutečný obsah, ne jen přeložené menu."
+    },
+    {
+      "q": "Komu patří web po dokončení?",
+      "a": "Vám. Kód, obsah, data i přístupy zůstávají u vás. Správu a hosting můžete nechat u nás, nebo je mít jinde."
+    }
+  ],
+  "related": {
+    "landings": ["weby-pro-instituce", "sprava-webu-a-hostingu", "shoptet", "ai-asistenti"],
+    "articles": ["kolik-stoji-web", "sprava-webu-co-obnasi", "ai-chatbot-na-web", "web-skoly-povinne-informace"]
+  },
+  "cta": {
+    "title": "Co má umět váš nový web?",
+    "body": "Pošlete poptávku nebo zavolejte. Za 30 minut probereme, pro koho web je, kam mají chodit poptávky a co klidně nechat být. Když vám bude stačit šablona, řekneme vám to. **Bez prezentace a bez závazku.**",
+    "button": "Probrat nový web"
+  }
+}

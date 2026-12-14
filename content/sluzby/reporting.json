@@ -1,0 +1,231 @@
+{
+  "slug": "reporting",
+  "draft": true,
+  "navTitle": "Data a reporting",
+  "title": "Reporting pro vedení firmy bez ručního Excelu | PeakFlow",
+  "description": "Reporting pro vedení firmy bez opisování do Excelu. Data z ERP, e-shopu, CRM a účetnictví na jednom místě, každé ráno aktuální. Domluvte si úvodní hovor.",
+  "kicker": "Data a reporting",
+  "h1": "Reporting pro vedení firmy: přehledy, které se poskládají samy",
+  "lead": "Pro majitele, finanční a obchodní ředitele, kteří čísla vidí až na konci měsíce nebo je někdo před poradou půl dne opisuje do tabulky. Data z ERP, e-shopu, CRM a účetnictví spojíme na jedno místo, vyčistíme je a postavíme přehledy, kterým vedení věří. Každé ráno aktuální a bez ruční práce.",
+  "hero": {
+    "points": [
+      "Ranní přehled v e-mailu nebo v mobilu, čísla rovnou ze systémů",
+      "Jedna definice marže, obratu i zakázky pro celou firmu",
+      "Report na poradu se předvyplní sám, komentář píšete vy",
+      "Vaše systémy zůstávají, jak jsou, nic neměníte"
+    ]
+  },
+  "pains": {
+    "title": "Poznáváte se?",
+    "items": [
+      {
+        "title": "Čísla vidíte až po uzávěrce",
+        "body": "Jak se dařilo v říjnu, víte v polovině listopadu. To už se nedá nic dohnat, jen vysvětlit."
+      },
+      {
+        "title": "Tři verze pravdy",
+        "body": "Obrat z účetnictví, z CRM a z tabulky obchodního ředitele. Každé číslo je jiné a porada se točí kolem toho, které platí, místo co s ním udělat."
+      },
+      {
+        "title": "Report skládá jeden člověk",
+        "body": "Ví, odkud co vytáhnout a které řádky vyhodit. Když je na dovolené nebo nemocný, report prostě nevyjde. A když odejde, odejde s ním i postup."
+      },
+      {
+        "title": "Půl dne kopírování před každou poradou",
+        "body": "Export z ERP, export z e-shopu, vložit do tabulky, opravit vzorec, který se zase rozbil. Každý týden znovu, a pořád s rizikem, že se někde posune řádek."
+      },
+      {
+        "title": "Marži po zakázkách nikdo nezná",
+        "body": "Tržby jsou v jednom systému, náklady v druhém a práce lidí v třetím. Kterou zakázku děláte se ztrátou, zjistíte náhodou, pokud vůbec."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak reporting funguje: ze zdrojů na jedno místo a do přehledů",
+    "intro": "Systémy, ve kterých lidé pracují, necháváme beze změny. Data z nich se každou noc sejdou na jednom místě a ráno máte připravené přehledy i souhrn. Samotné [propojení systémů](/propojeni-systemu/) je první krok, reporting na něm stojí.",
+    "steps": [
+      {
+        "title": "Zdroje",
+        "body": "ERP, Shoptet, Raynet nebo jiné CRM, účetnictví v systému POHODA, ABRA nebo Money, reklamní nástroje i tabulky, které dnes žijí vedle nich."
+      },
+      {
+        "title": "Jedno místo",
+        "body": "Data se pravidelně stahují na jedno místo a spojí se dohromady. Zákazník z e-shopu, z CRM i z účetnictví je pak jeden zákazník, ne tři."
+      },
+      {
+        "title": "Úklid a definice",
+        "body": "Duplicity, chybějící údaje a rozdíly mezi systémy se zachytí dřív, než se dostanou do čísel. U každého čísla je sepsáno, co znamená, z čeho se počítá a kdo za něj ve firmě ručí. Obrat je pak jeden, ať se na něj dívá obchod, nebo účetní."
+      },
+      {
+        "title": "Přehledy",
+        "body": "Firemní dashboard pro vedení, obchod a provoz. Každý vidí svoje čísla a může jít o úroveň níž, až ke konkrétní zakázce nebo faktuře."
+      },
+      {
+        "title": "Ranní souhrn",
+        "body": "Každé ráno přijde do e-mailu nebo do mobilu krátký přehled: co přibylo, co je po termínu a co se odchyluje od plánu."
+      }
+    ]
+  },
+  "features": {
+    "title": "Co dostanete",
+    "intro": "Neskládáme stovku grafů, které nikdo nečte. Začínáme pár čísly, podle kterých firmu opravdu řídíte, a přidáváme podle toho, co vedení používá. Na čem [manažerský reporting v Excelu](/blog/manazersky-reporting-bez-excelu/) dřív nebo později narazí, je pokaždé stejné: ruční skládání a jeden člověk, který ví jak.",
+    "items": [
+      {
+        "title": "Ranní přehled pro vedení",
+        "body": "Nové zakázky, tržby, rozjednané obchody a co je po termínu. Přijde každé ráno a čísla jdou přímo ze systémů, ne z něčí tabulky."
+      },
+      {
+        "title": "Slovník čísel",
+        "body": "Marže, obrat, zakázka, nový zákazník. Každý pojem má jednu písemnou definici a jméno člověka, který za něj ručí. Když se definice změní, ví o tom všichni, kdo číslo čtou."
+      },
+      {
+        "title": "Obchodní pipeline",
+        "body": "Rozjednané obchody podle fáze, obchodníka a pravděpodobnosti, nabídky před vypršením a klienti, kteří utichli. Když máte Raynet, čteme z něj. Raynet také zavádíme a rozšiřujeme, víc na stránce [Raynet CRM](/raynet/)."
+      },
+      {
+        "title": "Marže a náklady",
+        "body": "Marže po zakázkách, zákaznících a produktových řadách. Náklady proti plánu po střediscích. Uvidíte, kde vyděláváte a kde jen točíte peníze."
+      },
+      {
+        "title": "Automatický report na poradu",
+        "body": "Týdenní nebo měsíční report na poradu má čísla vyplněná dřív, než ho otevřete. Komentář, co se stalo a co s tím, dál píše člověk vlastními slovy."
+      },
+      {
+        "title": "E-shop a reklama na jednom místě",
+        "body": "Objednávky a tržby z e-shopu vedle nákladů na reklamu a vratek. Kolik vás doopravdy stojí zákazník, nezjišťujete ze tří různých přehledů."
+      },
+      {
+        "title": "Pohledávky a peníze",
+        "body": "Neuhrazené faktury po splatnosti, kdo platí pozdě a co přijde v příštích týdnech. Bez čekání, až to účetní na konci měsíce vytáhne."
+      },
+      {
+        "title": "Upozornění na odchylky",
+        "body": "Když tržby za týden spadnou pod obvyklou úroveň nebo marže zakázky klesne pod hranici, kterou určíte, dozví se to ten, kdo to má řešit. Nečeká se na poradu."
+      },
+      {
+        "title": "Každý vidí, co má vidět",
+        "body": "Obchodník svoje obchody, vedoucí provozu svoje zakázky, vedení celek. Mzdy a citlivá čísla zůstávají jen těm, kdo k nim mají přístup i dnes."
+      },
+      {
+        "title": "Data z ERP i ze starých tabulek",
+        "body": "Když stavíte [ERP na míru](/erp/), přehledy na něj navážou. Když jedete na starším systému a tabulkách, napojíme se na ně tak, jak jsou."
+      }
+    ]
+  },
+  "ai": {
+    "title": "AI nad daty a Second Brain: ptáte se běžnou řečí, odpověď má zdroj",
+    "body": "Vyčištěná data s jasnými definicemi jsou podmínka, aby AI odpovídala správně. Reporting je proto datový základ [Second Brainu](/second-brain/), vrstvy nad systémy firmy, které se ptáte běžnou řečí. Čísla v odpovědi nejdou z odhadu AI, ale ze stejných definovaných výpočtů, jaké vidíte v ranním přehledu. Do systémů Second Brain zapisuje jen to, co schválí člověk, a data zpracováváme v EU.",
+    "items": [
+      {
+        "title": "Otázka místo hledání v grafech",
+        "body": "„Proč klesla marže u stavebních zakázek ve třetím čtvrtletí?“ Dostanete odpověď s čísly a zakázkami, ze kterých vychází."
+      },
+      {
+        "title": "U každého čísla zdroj a datum",
+        "body": "Vidíte, ze kterého systému číslo pochází a k jakému dni platí. Když číslo nemá oporu v datech, poznáte to podle chybějícího zdroje."
+      },
+      {
+        "title": "Podklad na poradu z hotových čísel",
+        "body": "Second Brain připraví shrnutí týdne a k odchylkám navrhne, na co se podívat. Komentář a závěry zůstávají na vás: návrh přečtete, přepíšete a rozešlete. Bez vašeho souhlasu se nic neodešle ani nezapíše."
+      }
+    ]
+  },
+  "systems": {
+    "title": "Odkud data bereme",
+    "items": [
+      "ERP",
+      "Shoptet",
+      "Raynet CRM",
+      "další CRM",
+      "POHODA",
+      "ABRA",
+      "Money",
+      "reklamní systémy",
+      "analytika webu",
+      "Excel a sdílené tabulky",
+      "sklad a doprava",
+      "starší firemní systémy"
+    ]
+  },
+  "proof": {
+    "title": "Kdo za daty stojí",
+    "body": "Datovou vrstvu u nás vede Jirka Brtník, datový analytik. Má na starosti napojení systémů, čištění dat a přehledy pro vedení. Platí u nás, že hotovo znamená důkaz: každý přehled má automatickou kontrolu a bez ní ho nepředáme. Data, přístupy i přehledy zůstávají vám. Víc o týmu najdete na stránce [O nás](/o-nas/)."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Všechna čísla máte v jednom systému a jeho vestavěné přehledy vám stačí. Pak je škoda stavět další vrstvu, spíš si v systému nastavte pár sestav.",
+      "Ještě není jasné, podle čeho firmu řídíte. Pak začněte třemi čísly na papíře a sledujte je měsíc. Až budete vědět, které vám chybějí, [ozvěte se](/kontakt/).",
+      "Potřebujete jen roční čísla pro banku nebo valnou hromadu. To vám připraví účetní z účetnictví, přehledy každé ráno k tomu nepotřebujete."
+    ]
+  },
+  "process": {
+    "title": "Průběh spolupráce",
+    "steps": [
+      {
+        "title": "Úvodní hovor",
+        "body": "Na [úvodním hovoru](/kontakt/) nám ukážete, jak dnes report vzniká, kdo ho skládá a čemu na něm nevěříte. Řekneme vám, jestli dává smysl něco stavět, nebo stačí upravit to, co máte."
+      },
+      {
+        "title": "Čísla a definice písemně",
+        "body": "Sepíšeme s vámi, která čísla chcete vidět, jak se počítají a kdo za každé ručí. Návrh první etapy, cenu i termín dostanete písemně dřív, než začneme."
+      },
+      {
+        "title": "První přehled na vašich datech",
+        "body": "Napojíme první zdroje a postavíme přehled, který vás nejvíc pálí. Čísla porovnáme s tím, co dnes počítáte ručně, a každý rozdíl vysvětlíme."
+      },
+      {
+        "title": "Předání s důkazem",
+        "body": "Co má fungovat, sepíšeme předem. Přehledy mají automatickou kontrolu, a dokud neprojde, nepředáváme. Data, přístupy i přehledy zůstávají vám."
+      },
+      {
+        "title": "Další zdroje a přehledy",
+        "body": "Přidáváme podle toho, co vedení skutečně čte. Co nikdo neotevírá, rušíme."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Co by měl obsahovat reporting pro vedení firmy?",
+      "a": "Pár čísel, podle kterých se rozhoduje: tržby, marže, rozjednané obchody, pohledávky po splatnosti a co je po termínu. Každé číslo potřebuje jasnou definici a člověka, který za něj ručí. Radši méně čísel, kterým všichni rozumí, než dlouhá stránka, kterou nikdo nečte."
+    },
+    {
+      "q": "Potřebuje menší firma kvůli reportingu business intelligence a drahé licence?",
+      "a": "Velký BI projekt většinou ne. Menší firmě stačí pár přehledů nad daty, která už má. Data bereme ze systémů, které používáte, a nic kvůli tomu neměníte. Co a za kolik je potřeba, uvidíte v návrhu dřív, než začneme. Kód, data i přístupy zůstávají u vás."
+    },
+    {
+      "q": "Jak propojit data z e-shopu a účetnictví do jednoho přehledu?",
+      "a": "Objednávky z e-shopu a doklady z účetnictví se sejdou na jednom místě, takže u každé objednávky vidíte i fakturu a úhradu. Pak vedle sebe vidíte tržby, náklady i úhrady. Stejně to funguje třeba pro [Shoptet](/shoptet/) a účetnictví v systému [POHODA](/pohoda/)."
+    },
+    {
+      "q": "Jak často se čísla aktualizují?",
+      "a": "Běžně jednou denně přes noc, aby byl ranní přehled aktuální. Kde to dává smysl, třeba u objednávek z e-shopu, i častěji. Frekvenci určíme podle toho, jak rychle na čísla potřebujete reagovat."
+    },
+    {
+      "q": "Můžeme report dál mít v Excelu?",
+      "a": "Ano. Když je vedení zvyklé na tabulku, čísla se do ní předvyplní sama a nikdo je neopisuje. Excel zůstane jako výstup, jen přestane být místem, kde se data ručně skládají."
+    },
+    {
+      "q": "Co když jsou data v systémech špatně?",
+      "a": "To je obvyklé a začínáme právě tím. Duplicitní zákazníci, chybějící údaje a rozdíly mezi systémy se ukážou hned při prvním napojení. Opravy navrhneme a sporné případy schvalujete vy."
+    },
+    {
+      "q": "Kolik stojí reporting na míru a jak dlouho trvá?",
+      "a": "Ceník na webu nemáme, protože rozsah se firmu od firmy liší. Cenu i termín určují tři věci: kolik systémů se napojuje, v jakém stavu v nich data jsou a kolik přehledů chcete na začátku. Po úvodním hovoru dostanete písemně návrh první etapy s cenou a termínem. Stavíme po etapách, takže první přehled používáte dřív, než je hotové všechno ostatní."
+    }
+  ],
+  "related": {
+    "landings": ["second-brain", "erp", "propojeni-systemu"],
+    "articles": [
+      "manazersky-reporting-bez-excelu",
+      "kdy-excel-nestaci",
+      "co-automatizovat-ve-firme",
+      "ai-ve-firme-kde-zacit"
+    ]
+  },
+  "cta": {
+    "title": "Ukažte nám, jak dnes vzniká váš report",
+    "body": "Zavolejte nebo pošlete poptávku. Projdeme, odkud čísla berete a čemu na nich nevěříte, a řekneme vám, jak by u vás vypadal ranní přehled. **Bez obchodní prezentace a bez závazku.**",
+    "button": "Chci přehled, kterému budu věřit"
+  }
+}

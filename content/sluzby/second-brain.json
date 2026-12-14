@@ -1,0 +1,247 @@
+{
+  "slug": "second-brain",
+  "draft": true,
+  "navTitle": "Second Brain",
+  "title": "AI nad firemními daty z ERP a CRM | Second Brain PeakFlow",
+  "description": "AI nad firemními daty: Second Brain čte z ERP, CRM, účetnictví i e-mailů, odpovídá se zdrojem a zapisuje jen po schválení. Ukázka na 30 minut, nezávazně.",
+  "kicker": "Second Brain · AI nad firemními daty",
+  "h1": "Second Brain: AI, která zná vaši firmu a pracuje nad vašimi systémy",
+  "lead": "Second Brain je AI nad firemními daty. Čte z ERP, CRM, účetnictví i e-mailů, které už máte, a lidé se ho ptají běžnou řečí v aplikaci, kterou znají. Dostanou odpověď se zdrojem a hotovou práci: podklad na poradu, e-mail, úkol do CRM. AI agenti mezitím hlídají termíny a výjimky. Data v ERP, CRM ani účetnictví nezmění nic, co člověk neschválí.",
+  "hero": {
+    "points": [
+      "Odpověď běžnou řečí, u každé vidíte zdroj a stáří dat",
+      "Napojíme ERP, Raynet, účetnictví (POHODA, ABRA, Money), e-mail i dokumenty",
+      "Do systémů zapisuje **jen po schválení** člověkem",
+      "Data zpracováváme v EU, každý vidí jen to, co smí"
+    ]
+  },
+  "pains": {
+    "title": "Kde firma ztrácí čas a know-how",
+    "items": [
+      {
+        "title": "Podklady chodí pozdě",
+        "body": "Čísla pro vedení se skládají z exportů ERP, CRM a pár tabulek. Než je přehled hotový, porada proběhla a rozhodlo se bez něj."
+      },
+      {
+        "title": "Know-how je v hlavách",
+        "body": "Proč má klient zvláštní cenu, jak se počítá marže, co se minule osvědčilo. Ví to pár lidí. Nový kolega se to učí tak, že je vyrušuje, a když někdo odejde, odejde to s ním."
+      },
+      {
+        "title": "Problémy se zjistí pozdě",
+        "body": "Zpožděná dodávka, nabídka těsně před vypršením, rozpočet nad plán. Data o tom ve firmě byla. Jen je nikdo nehlídal."
+      },
+      {
+        "title": "AI zůstala u chatu",
+        "body": "Lidé kopírují tabulky do chatu a odpověď zpátky do e-mailu. Jednotlivcům to pomůže, firmě jako celku ne. A co všechno se do chatu vložilo, nikdo neví."
+      },
+      {
+        "title": "Jedna otázka, tři čísla",
+        "body": "Obrat za kvartál z účetnictví, z CRM a z Excelu obchodního ředitele. Na poradě se pak řeší, které číslo platí. Na to, co s ním, už nezbude čas."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak to funguje: lidé, jedna vrstva, vaše systémy",
+    "intro": "Second Brain sedí mezi vašimi lidmi a systémy, které už používáte. Zná firemní pojmy, postupy a dřívější rozhodnutí, hlídá, kdo se ptá a co smí vidět, a čte přímo z vašich systémů. Nic z nich kvůli tomu měnit nemusíte.",
+    "steps": [
+      {
+        "title": "Zeptáte se tam, kde pracujete",
+        "body": "V Teams, v Outlooku, v mobilu nebo ve webovém chatu. Běžnou řečí a bez hledání, ve kterém systému co leží."
+      },
+      {
+        "title": "Ověří, kdo se ptá",
+        "body": "Obchodník uvidí své klienty, účetní faktury, vedení celek. Mzdy a smlouvy zůstanou jen těm, kdo k nim mají přístup i dnes."
+      },
+      {
+        "title": "Přečte aktuální data",
+        "body": "Z ERP, CRM, účetnictví, e-mailu a dokumentů. U odpovědi ukáže, odkud čísla jsou a k jakému dni."
+      },
+      {
+        "title": "Připraví práci",
+        "body": "Podklad na poradu, odpověď klientovi, úkol do CRM, fakturu k zaúčtování. Dostanete hotový návrh k úpravě."
+      },
+      {
+        "title": "Zapíše až po schválení",
+        "body": "Ukáže přesně co a kam chce zapsat. Člověk potvrdí, opraví, nebo zamítne. Každý zápis zůstane v auditním záznamu."
+      }
+    ]
+  },
+  "features": {
+    "title": "Co Second Brain umí",
+    "intro": "Odpovídá jen tak dobře, jak dobré jsou podklady pod ním. Proto začínáme daty a znalostmi. Proč na tom tolik záleží, popisuje článek [firemní znalostní báze pro AI](/blog/firemni-znalostni-baze-pro-ai/).",
+    "items": [
+      {
+        "title": "Odpovědi se zdrojem",
+        "body": "„Proč klesla marže u klienta X?“ Odpověď ukáže čísla, odkud jsou a k jakému dni. Když odpověď v podkladech není, je nastavený tak, aby řekl, že neví."
+      },
+      {
+        "title": "Čísla podle vašich definic",
+        "body": "Marže, obrat nebo zpoždění dodávky se počítají pokaždé stejně, podle definic, které s vámi sepíšeme."
+      },
+      {
+        "title": "Podklady a e-maily",
+        "body": "Přehled před poradou, shrnutí klienta před schůzkou, návrh odpovědi dodavateli s odkazem na smlouvu. Člověk upraví a odešle."
+      },
+      {
+        "title": "Hlídání termínů a výjimek",
+        "body": "Agenti sledují, co dnes nehlídá nikdo: nabídky před vypršením, dodávky po termínu, náklady nad rozpočtem. Vlastníkovi dají vědět dřív, než se na to přijde na poradě."
+      },
+      {
+        "title": "Znalosti s vlastníkem",
+        "body": "Postupy, ceníky a rozhodnutí mají vlastníka, který je drží aktuální. Otázky, na které Second Brain neuměl odpovědět, se sbírají a vzniká z nich seznam, co doplnit."
+      },
+      {
+        "title": "Schvalování, záznam a oprávnění",
+        "body": "Každý zápis má schvalovatele, čas a zdroj, takže zpětně dohledáte, kdo co potvrdil. Každý vidí jen to, co smí vidět i dnes. Co do Second Brainu vůbec nepatří, třeba mzdy nebo osobní spisy, rozhodujete vy."
+      },
+      {
+        "title": "Model si vyberete",
+        "body": "Pravidla určí, který AI model smí vidět která data. Na výběr jsou modely, které lze provozovat se zpracováním v EU. Kde to model neumožňuje, nedostane osobní ani interní data. Když model vyměníte, znalosti i napojení zůstanou a nový model musí nejdřív projít stejnými testovacími otázkami."
+      },
+      {
+        "title": "Data v EU a ve vašich účtech",
+        "body": "Zpracování držíme v EU a řešení běží v účtech, které patří vám. Začínáme jen čtením, zápis přidáváme až po ověření. Smlouvu s poskytovatelem modelu máte na sebe a klíče jsou vaše."
+      }
+    ]
+  },
+  "table": {
+    "title": "Agenti podle oddělení: co běží, co stavíme na míru a co je návrh",
+    "head": ["Agent", "Co dělá", "Z čeho čte", "Po schválení", "Stav"],
+    "rows": [
+      ["Obchod a CRM", "Zapisuje e-maily k obchodním případům. Na míru přidáme podklad před schůzkou a hlídání klientů, kteří utichli.", "Raynet nebo jiné CRM, e-mail", "zápis do CRM, e-maily klientům", "**První část běží:** u ECOTERM s.r.o. se e-maily z obchodní schránky automaticky ukládají k obchodním případům v Raynetu, od října 2026, jako samostatná automatizace. Jde o archivaci komunikace, data se tím nemění. Podklad před schůzkou a hlídání klientů stavíme na míru."],
+      ["Firemní znalosti", "Odpovídá týmu z firemních dokumentů a postupů. Nové znalosti navrhuje sám, do paměti je pustí člověk.", "dokumenty, postupy, sdílené disky", "doplnění znalostí", "**Běží** ve vlastní firmě PackLabs"],
+      ["Faktury", "Spáruje přijaté faktury s objednávkami, dodacími listy a smlouvami. Výjimky vysvětlí a připraví k zaúčtování.", "e-mail, ERP, smlouvy", "zaúčtování, reklamace", "Stavíme na míru"],
+      ["Dodávky", "Sleduje zásilky a odhadne, jestli dorazí včas. Ohroženou dodávku nahlásí dřív, i s možnostmi řešení.", "dopravci, ERP, sklad", "převodky, zprávy zákazníkům", "Stavíme na míru"],
+      ["Náklady", "Hlídá výdaje proti rozpočtu podle kategorií, klientů a lidí. Najde duplicity, chybějící doklady a cesty bez zápisu.", "účetnictví, platební karty, CRM", "výzvy kolegům", "Stavíme na míru"],
+      ["Podklady pro vedení", "Odpovídá na otázky vedení se zdrojem a chystá pondělní přehled i podklady k rozhodnutí.", "ERP, CRM, účetnictví", "rozeslání vedení", "Stavíme na míru"],
+      ["Řídicí přehled", "Ukazuje, co agenti dělají, co čeká na schválení, jak dopadly testovací otázky a kolik stojí AI. Když data nesedí, agenty zastaví.", "napojení, testy, náklady", "nic, jen hlásí a pozastaví", "Návrh, zatím jen jako ukázka"]
+    ]
+  },
+  "ai": {
+    "title": "Čím začít: CRM, ERP, reporting a propojení jako základ Second Brainu",
+    "body": "Každá další služba PeakFlow je buď zdroj, ze kterého Second Brain čte, nebo místo, kam po schválení zapisuje. Začít můžete kteroukoli z nich a Second Brain přidat, až bude na čem stavět.",
+    "items": [
+      {
+        "title": "CRM: kdo je klient",
+        "body": "Historie komunikace, nabídky a co se klientům slíbilo. [Raynet](/raynet/) zavádíme a rozšiřujeme, kde se obchod do krabice nevejde, stavíme [CRM na míru](/crm/). Second Brain z CRM čte a po schválení do něj zapisuje úkoly a zápisy."
+      },
+      {
+        "title": "ERP a účetnictví: zakázky, sklad a peníze",
+        "body": "[ERP na míru](/erp/) nebo napojení na POHODU, ABRU a Money. Odtud jsou marže, stavy skladu a neuhrazené faktury. [Vytěžování faktur](/vytezovani-faktur/) do nich posílá doklady, které člověk zkontroloval a schválil."
+      },
+      {
+        "title": "Reporting: čísla, kterým vedení věří",
+        "body": "[Reporting](/reporting/) sjednotí definice a data z více systémů. Second Brain pak odpovídá ze stejných čísel, jaká vedení vidí v ranním přehledu."
+      },
+      {
+        "title": "Propojení a automatizace: rutina podle pravidel",
+        "body": "[Propojení systémů](/propojeni-systemu/) a [automatizace](/automatizace/) přenášejí data mezi systémy a dělají rutinu podle pravidel. Second Brain k tomu přidá porozumění e-mailům a dokumentům a ví, kdy se zeptat člověka."
+      }
+    ]
+  },
+  "systems": {
+    "title": "AI napojená na ERP, CRM a účetnictví, které už používáte",
+    "items": [
+      "ERP",
+      "Raynet CRM",
+      "další CRM",
+      "POHODA",
+      "ABRA",
+      "Money",
+      "Google Workspace",
+      "Microsoft 365",
+      "Teams a Outlook",
+      "e-mail a kalendář",
+      "dokumenty a sdílené disky",
+      "sklad",
+      "dopravci",
+      "firemní chat"
+    ]
+  },
+  "proof": {
+    "title": "Co už běží",
+    "body": "Firemní AI asistent nad dokumenty a postupy běží ve vlastní firmě PackLabs. Pro ECOTERM s.r.o. jsme zavedli [Raynet](/raynet/) a e-maily z obchodní schránky se od října 2026 automaticky ukládají k obchodním případům. Jde o archivaci komunikace, data v Raynetu se tím nemění. Je to první stavební kámen, celý Second Brain tam zatím neběží. Second Brain stavíme s partnery Pavlem Asmusem a Martinem Süssem. Pavel léta vedl projekty automatizace a AI ve velké mezinárodní poradenské společnosti, Martin je zaváděl pro banky, pojišťovny, výrobu, farmacii a energetiku. Druhý AI mozek nejdřív postavili sami pro sebe. Jak vypadá v práci, si projděte v [interaktivní ukázce](https://secondbrain.peakflow.cz/) (anglicky, fiktivní data)."
+  },
+  "notFor": {
+    "title": "Pro koho Second Brain není",
+    "items": [
+      "Jste do deseti lidí a všechno podstatné máte v jednom systému. Odpověď tam najdete rychle i bez Second Brainu.",
+      "Stačí vám, aby jednotlivci psali texty a e-maily s běžným AI chatem. Na to Second Brain nepotřebujete, stačí dobré nastavení a jasná pravidla, co do chatu nevkládat.",
+      "Data ve zdrojových systémech nejsou v pořádku: duplicitní firmy, neúplné zakázky, tři verze ceníku. Pak začínáme úklidem. Second Brain by špatná data jen rychleji roznášel dál."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá: ukázka, první oblast, další oblasti",
+    "steps": [
+      {
+        "title": "Ukázka na 30 minut",
+        "body": "Ukážeme Second Brain na fiktivních datech a vy nám řeknete, jak pracují vaše týmy, jaké systémy máte a kde to drhne. Nic nepřipravujete a k ničemu se nezavazujete."
+      },
+      {
+        "title": "Úvodní rozhovory a mapa",
+        "body": "Poznáme firmu, systémy a lidi, kteří drží know-how. Vybereme první oblast a sepíšeme testovací otázky, na které má Second Brain správně odpovědět. Obvykle několik dní až 2 týdny, zdarma. Na konci dostanete pevnou cenu."
+      },
+      {
+        "title": "První oblast",
+        "body": "Napojíme systémy pro jeden tým nebo oddělení a nasadíme 2–3 agenty. Nejdřív jen čtou, zápis po schválení přidáme po ověření. Pilot běží v řádu týdnů, zaběhnutí trvá 3–6 měsíců."
+      },
+      {
+        "title": "Další oblasti",
+        "body": "Další týmy a agendy podle toho, co ukáže používání. O každé rozhodujete podle výsledků. Jde to rychleji, protože napojení a pravidla už existují."
+      },
+      {
+        "title": "Provoz",
+        "body": "Provoz hlídáme my: před každou změnou testovací otázky, opravy a pravidelná revize s vaším týmem. Nebo ho předáme vašemu IT. Napojení, pravidla i znalosti zůstávají vám."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Co je second brain pro firmy neboli firemní mozek?",
+      "a": "Firemní mozek je AI napojená na ERP, CRM a další firemní systémy, která zná vaše pojmy, postupy a data. Lidé se jí ptají běžnou řečí a dostanou odpověď se zdrojem nebo připravenou práci. AI agenti nad ní hlídají termíny a výjimky a do systémů zapisují jen po schválení člověkem."
+    },
+    {
+      "q": "Jaký je rozdíl mezi Second Brainem a ChatGPT nebo Copilotem?",
+      "a": "ChatGPT a Copilot jsou dobrý začátek a umíme je využít. Firemní verze už umí číst e-maily, dokumenty a některé připojené aplikace. Na české ERP, účetnictví nebo Raynet se ale samy nenapojí, čísla nepočítají podle vašich definic a nemají schvalování zápisů do vašich systémů. To jim Second Brain dodá, včetně oprávnění podle role. Víc v článku [ChatGPT ve firmě a firemní data](/blog/chatgpt-ve-firme-firemni-data/)."
+    },
+    {
+      "q": "Jaký je rozdíl mezi AI asistentem a Second Brainem?",
+      "a": "[AI asistent](/ai-asistenti/) odpovídá zákazníkům na webu a kolegům ve firmě z vašich dokumentů, ceníků a postupů a z poptávky založí záznam v CRM. Second Brain spojuje víc systémů a oddělení, počítá čísla podle firemních definic a má agenty, kteří hlídají termíny. Asistentem se dá začít a Second Brain na něj navázat."
+    },
+    {
+      "q": "Kde jsou naše data a kdo k nim má přístup?",
+      "a": "Zpracování držíme v EU a řešení běží v účtech, které patří vám. Každý vidí jen to, k čemu má oprávnění. AI modelům posíláme jen to, co daná úloha potřebuje."
+    },
+    {
+      "q": "Může AI sama zapisovat do ERP nebo CRM?",
+      "a": "Jen po schválení. Agent ukáže, co přesně a kam chce zapsat, a člověk potvrdí, opraví, nebo zamítne. V auditním záznamu je u každého zápisu schvalovatel a čas. Víc samostatnosti dostávají agenti postupně a jen tam, kde se to ověřilo."
+    },
+    {
+      "q": "Co když AI odpoví špatně?",
+      "a": "U každé odpovědi vidíte zdroj, takže ji hned ověříte. Čísla se počítají podle definic, na kterých se s vámi dohodneme. Kvalitu měříme na testovacích otázkách z vaší praxe a změna, která jimi neprojde, se nenasadí."
+    },
+    {
+      "q": "Jak dlouho trvá zavedení Second Brainu?",
+      "a": "Úvodní rozhovory a mapa trvají několik dní až 2 týdny. V první oblasti běží pilot v řádu týdnů a zaběhnutí trvá 3–6 měsíců. Další týmy a oblasti přibývají zhruba do roka a o každé rozhodujete podle výsledků."
+    },
+    {
+      "q": "Kolik Second Brain stojí?",
+      "a": "Ceník na webu nemáme, protože každá firma má jiné systémy a jiný rozsah. Úvodní rozhovory a mapa jsou zdarma a na jejich konci dostanete pevnou cenu za první oblast, předem a písemně. Poplatky za AI modely platíte přímo poskytovateli, na vlastní smlouvu."
+    }
+  ],
+  "related": {
+    "landings": ["ai-asistenti", "reporting", "propojeni-systemu", "automatizace"],
+    "articles": [
+      "ai-ve-firme-kde-zacit",
+      "firemni-znalostni-baze-pro-ai",
+      "chatgpt-ve-firme-firemni-data",
+      "raynet-ai",
+      "manazersky-reporting-bez-excelu"
+    ]
+  },
+  "cta": {
+    "title": "Ukážeme vám Second Brain za 30 minut",
+    "body": "Zavolejte nebo pošlete poptávku. Za 30 minut ukážeme, jak Second Brain odpovídá a připravuje práci, a vy nám řeknete, kde u vás drhnou podklady a know-how. Pak navrhneme, čím začít. **Nic nepřipravujete a k ničemu se nezavazujete.**",
+    "button": "Chci ukázku Second Brainu"
+  }
+}

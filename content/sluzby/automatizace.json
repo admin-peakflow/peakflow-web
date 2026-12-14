@@ -1,0 +1,253 @@
+{
+  "slug": "automatizace",
+  "draft": true,
+  "navTitle": "Automatizace procesů",
+  "title": "Automatizace firemních procesů bez přepisování",
+  "description": "Automatizace firemních procesů nad vaším CRM, účetnictvím a e-mailem. Poptávky, faktury a reporty bez přepisování. Za 30 minut řekneme, čím začít.",
+  "kicker": "Automatizace · obchod a back-office",
+  "h1": "Automatizace firemních procesů: obchod a back-office bez přepisování",
+  "lead": "Vybereme s vámi procesy, které žerou nejvíc času, a postavíme automatizace napojené na systémy, které už máte. Poptávka se založí v CRM, faktura se vytěží a čísla do reportu se poskládají, aniž by je někdo přepisoval. Výjimky dál schvaluje člověk a **každé řešení má automatickou kontrolu**.",
+  "hero": {
+    "points": [
+      "Napojíme se na Raynet, POHODU, ABRU, Money, Shoptet i e-mail",
+      "Začínáme jedním procesem, který vrátí nejvíc času",
+      "Co si automatizace není jistá, schválí člověk",
+      "Kód, data i přístupy zůstávají u vás"
+    ]
+  },
+  "pains": {
+    "title": "Kde ve firmě utíká čas",
+    "items": [
+      {
+        "title": "Poptávka čeká v e-mailu",
+        "body": "Přijde ve čtvrtek odpoledne. V pondělí ji někdo přepíše do CRM, zjistí, že firmu už má kolega, a zákazník mezitím poptal jinde."
+      },
+      {
+        "title": "Nabídka odešla a dál nic",
+        "body": "Obchodník poslal nabídku, chtěl se ozvat za týden a pak přišly tři další zakázky. Za měsíc už nikdo neví, jak to s ní je."
+      },
+      {
+        "title": "Pondělní report v Excelu",
+        "body": "Před poradou někdo půl dne opisuje čísla z CRM a účetnictví do tabulky. Na poradě se pak řeší hlavně to, které číslo je správně."
+      },
+      {
+        "title": "Faktury přepisované z PDF",
+        "body": "Dodavatel pošle fakturu e-mailem. Účetní ji otevře, opíše do účetnictví položku po položce a hledá, ke které objednávce patří."
+      },
+      {
+        "title": "Historie klienta v cizí schránce",
+        "body": "Komunikace s klientem je jen v osobní poště obchodníka. Když odejde nebo je na dovolené, kolega začíná od nuly."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak automatizace procesů ve firmě funguje v běžném dni",
+    "intro": "Signál, že proces zdržuje, je skoro vždycky stejný: někdo něco přepisuje z jednoho místa na druhé, nebo se na něco čeká. Hotová automatizace pak tu práci dělá na pozadí a člověk řeší jen to, co vyžaduje jeho rozhodnutí.",
+    "steps": [
+      {
+        "title": "Přijde vstup",
+        "body": "E-mail, PDF faktura, objednávka v Excelu, formulář z webu nebo pár vět nadiktovaných po schůzce. Dodavatelé ani zákazníci nic měnit nemusí."
+      },
+      {
+        "title": "Automatizace ho přečte",
+        "body": "Vytáhne z něj, co je potřeba: firmu, IČO, částky, položky, termín, další krok."
+      },
+      {
+        "title": "Porovná s tím, co už máte",
+        "body": "Jestli firma v CRM už není, jestli faktura sedí s objednávkou, jestli IČO odpovídá rejstříku."
+      },
+      {
+        "title": "Zapíše, nebo se zeptá",
+        "body": "Co je jasné, zapíše do správného systému. Co nesedí, pošle člověku ke schválení i s důvodem."
+      },
+      {
+        "title": "Kontrola a dohled",
+        "body": "Každá automatizace má automatickou kontrolu. Když napojení vypadne, stavíme ho tak, aby se zameškané po obnovení dohnalo."
+      }
+    ]
+  },
+  "features": {
+    "title": "Co automatizujeme v obchodu a v back-office",
+    "intro": "Automatizace obchodu a automatizace administrativy, se kterými za námi firmy chodí nejčastěji. Podrobně je popisuje [katalog 15 automatizací](/katalog/) a článek [co automatizovat ve firmě jako první](/blog/co-automatizovat-ve-firme/).",
+    "items": [
+      {
+        "title": "Obchod: poptávky rovnou do CRM",
+        "body": "Poptávka z webu, e-mailu nebo reklamy se sama založí v CRM. Systém pozná, jestli firmu už někdo z vás nemá, a obchodník dostane zprávu hned. Nejčastěji stavíme nad [Raynetem](/raynet/)."
+      },
+      {
+        "title": "Obchod: e-maily samy u obchodního případu",
+        "body": "Komunikace z obchodní schránky se každý den zapíše k firmě a obchodnímu případu. Historie klienta zůstane ve firmě, i když obchodník odejde."
+      },
+      {
+        "title": "Obchod: zápis po schůzce hlasem",
+        "body": "Obchodník po schůzce nadiktuje pár vět do telefonu. Vznikne zápis, návrh úkolů a termínů a po potvrzení se všechno uloží do CRM."
+      },
+      {
+        "title": "Obchod: follow-up, který se nezapomene",
+        "body": "Když odejde nabídka, sám se založí úkol a připomínka v rytmu, který si obchodník nastaví. Běží, dokud obchod neuzavřete."
+      },
+      {
+        "title": "Obchod: nabídky a smlouvy ze šablony",
+        "body": "Z údajů v CRM vznikne návrh nabídky nebo smlouvy ze správné šablony. Obchodník ho zkontroluje a odešle, nic se ručně neslepuje."
+      },
+      {
+        "title": "Back-office: přijaté faktury bez přepisování",
+        "body": "Faktury z e-mailu se vytěží, spárují s objednávkou a připraví pro účetní nebo k importu do účetního programu. Víc na stránce [vytěžování faktur](/vytezovani-faktur/)."
+      },
+      {
+        "title": "Back-office: objednávky z e-mailu do systému",
+        "body": "Objednávky od odběratelů v e-mailu, PDF nebo Excelu se načtou do ERP, e-shopu nebo tabulky a odběratel dostane potvrzení. Jak spolu systémy mluví, popisuje [propojení systémů](/propojeni-systemu/)."
+      },
+      {
+        "title": "Back-office: report na poradu bez opisování",
+        "body": "Čísla z CRM a účetnictví se před poradou poskládají do jednoho přehledu. Půl dne v Excelu odpadne a na poradě se řeší obchod. Víc na stránce [reporting](/reporting/)."
+      },
+      {
+        "title": "Back-office: údaje z veřejných rejstříků",
+        "body": "IČO, sídlo, obor a jednatele doplní do CRM z ARES a obchodního rejstříku. Jednou hromadně, pak u každé nové firmy."
+      },
+      {
+        "title": "Back-office: docházka a výkazy z telefonu",
+        "body": "Lidé zapíšou docházku a hotovou práci v telefonu, vedoucí vidí výkon proti normě a nikdo už nepřepisuje papíry do Excelu. Lidé předem vědí, co se eviduje a kdo to vidí."
+      }
+    ]
+  },
+  "ai": {
+    "title": "AI čte to, co dřív musel přečíst člověk",
+    "body": "Pravidla zvládnou data, která už jsou v tabulce. Jenže většina práce začíná v e-mailu, v PDF nebo v hlavě obchodníka po schůzce. Tam nastupuje AI: přečte nestrukturovaný vstup a připraví návrh, který člověk potvrdí. A protože každá automatizace zároveň čistí a propojuje data, skládáte tím kus po kuse základ pro [Second Brain](/second-brain/), vrstvu nad systémy firmy, které se zeptáte na klienta, zakázku nebo čísla a nemusíte je dohledávat ve třech programech.",
+    "items": [
+      {
+        "title": "E-mail, PDF i hlas",
+        "body": "Poptávka napsaná volně, faktura od nového dodavatele, zápis nadiktovaný v autě. AI z toho vytáhne údaje bez šablony pro každý typ dokumentu."
+      },
+      {
+        "title": "Návrh, ne rozhodnutí",
+        "body": "AI připraví zápis, úkol nebo fakturu k zaúčtování. Do systémů jde jen to, co člověk schválí, a u každého zápisu je vidět, kdo ho potvrdil."
+      },
+      {
+        "title": "Čistá data jako vedlejší produkt",
+        "body": "Bez duplicitních firem, s doplněným IČO a oborem, s e-maily u správného případu. Přesně taková data potřebuje Second Brain, aby odpovídal správně."
+      },
+      {
+        "title": "Data v EU",
+        "body": "Data zpracováváme v EU a vaše systémy zůstávají, jak jsou. Automatizace i Second Brain pracují nad nimi."
+      }
+    ]
+  },
+  "systems": {
+    "title": "Napojíme se na systémy, které už máte",
+    "items": [
+      "Raynet CRM",
+      "POHODA",
+      "ABRA",
+      "Money",
+      "Shoptet",
+      "Google Workspace",
+      "Microsoft 365",
+      "e-mailové schránky",
+      "Excel a tabulky",
+      "ARES a obchodní rejstřík"
+    ]
+  },
+  "table": {
+    "title": "Jak si spočítat, jestli se to vyplatí",
+    "head": ["Položka", "Co dosadit", "Příklad (ilustrační čísla, dosaďte vlastní)"],
+    "rows": [
+      ["Hodin týdně", "Čas všech lidí, kteří to dnes dělají, dohromady. Malá věc, kterou dělá pět lidí každý den, je velká věc.", "Tři obchodníci přepisují e-maily a zápisy do CRM, dohromady 10 hodin týdně"],
+      ["Podíl, který jde podle pravidel", "Kolik z té práce se dá popsat jako „když přijde X, udělej Y“. Zbytek dál dělá člověk.", "60 %"],
+      ["Týdnů v měsíci", "52 ÷ 12", "4,33"],
+      ["Náklad na hodinu", "Hrubá mzda × 1,338 (pojistné, které platí zaměstnavatel: [24,8 % sociální](https://www.cssz.gov.cz/web/cz/placeni-pojistneho-snadne-a-prehledne) a [9 % zdravotní](https://www.vzp.cz/platci/informace/zamestnavatel/povinnosti-zamestnavatele/odvod-pojistneho-za-zamestnance)) ÷ odpracované hodiny za měsíc", "500 Kč"],
+      ["**Úspora za měsíc**", "hodin týdně × podíl × 4,33 × náklad na hodinu", "10 × 0,6 × 4,33 ≈ 26 hodin. 26 × 500 Kč je zhruba **13 000 Kč měsíčně**, ročně kolem 156 000 Kč"],
+      ["Co ve vzorci není", "Rychlost (poptávka vyřízená do hodiny, ne za tři dny), méně chyb z přepisování a firma, která nestojí na jednom člověku.", "Poptávka z příkladu je v CRM týž den, ne až v pondělí"],
+      ["S čím úsporu porovnat", "Cena řešení a jeho provozu. Dostanete ji od nás předem a písemně.", "Z čeho se cena skládá, rozebírá článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/)"]
+    ]
+  },
+  "proof": {
+    "title": "Co už běží",
+    "body": "**ECOTERM s.r.o.**: zavedli jsme Raynet CRM a od října 2026 se do něj e-maily z obchodní schránky zapisují samy, každý den, k obchodním případům. Když napojení vypadne, zameškané se dožene. Pro poradenskou firmu s 11 obchodníky na Raynetu jsme připravili analýzu a katalog automatizací. Realizace je před startem, úspory uvedeme, až budou změřené. U každé zakázky s vámi předem sepíšeme, co má fungovat. Řešení má automatickou kontrolu a dokud jí neprojde, nepředáváme. Víc v [referencích](/reference/) a v článku [co jde automatizovat v Raynetu](/blog/raynet-crm-automatizace/)."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Proces děláte párkrát do měsíce. Ruční práce vás vyjde levněji než jakákoli automatizace.",
+      "Proces se pokaždé dělá jinak a nejde popsat pravidly. Nejdřív je potřeba ho ustálit, automatizace chaos jen zrychlí.",
+      "Stačí zapnout funkci, kterou váš systém už má a platíte ji. Účetní programy i CRM toho umí víc, než se běžně využívá. Když je to váš případ, řekneme vám to rovnou na prvním hovoru."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá: jeden proces, kontrola, další kolo",
+    "steps": [
+      {
+        "title": "30 minut nad jedním procesem",
+        "body": "Ukážete nám, co vás zdržuje. Řekneme, jestli a jak to zautomatizovat a čím začít. Bez prezentace a bez závazku."
+      },
+      {
+        "title": "Rozbor a návrh",
+        "body": "Projdeme proces s lidmi, kteří ho dělají, spočítáme čas a sepíšeme, co přesně má fungovat. Cenu a rozsah dostanete předem a písemně."
+      },
+      {
+        "title": "První automatizace v provozu",
+        "body": "Postavíme ji nad vašimi systémy. Nejdřív běží vedle dnešního postupu, ověří se na skutečných datech a teprve pak ji předáme."
+      },
+      {
+        "title": "Kontrola před předáním",
+        "body": "Automatizace musí projít kontrolou podle toho, co jsme sepsali na začátku. Výsledek kontroly vidíte i vy."
+      },
+      {
+        "title": "Další kolo",
+        "body": "Až první automatizace běží, vybereme s vámi další proces. Každý další jde rychleji, protože napojení a čistá data už máte."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Co se ve firmě vyplatí automatizovat jako první?",
+      "a": "Proces, který se opakuje podle pravidel, dělá ho víc lidí a data pro něj už někde leží, třeba v e-mailu nebo v CRM. Typicky přepisování poptávek, zápis komunikace do CRM nebo přijaté faktury. Podrobněji v článku [co automatizovat ve firmě](/blog/co-automatizovat-ve-firme/)."
+    },
+    {
+      "q": "Jaký je rozdíl mezi digitalizací a automatizací firemních procesů?",
+      "a": "Digitalizace převede papír a tabulky do systému. Automatizace jde o krok dál: práci mezi systémy udělá sama a člověku nechá jen výjimky. Kdo má data v CRM a účetnictví, digitalizaci má za sebou a může rovnou automatizovat."
+    },
+    {
+      "q": "Kolik stojí automatizace firemních procesů?",
+      "a": "Záleží na tom, kolik systémů se propojuje a kolik výjimek proces má. Ceník na webu nemáme, protože dvě firmy nejsou stejné. Cenu za konkrétní rozsah dostanete po rozboru, předem a písemně. Z čeho se cena skládá, rozebírá článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/)."
+    },
+    {
+      "q": "Musíme kvůli automatizaci měnit CRM nebo účetní program?",
+      "a": "Ne. Stavíme nad tím, co máte, ať je to Raynet, POHODA, ABRA, Money, Shoptet nebo Excel. Pokud CRM zatím nemáte, s výběrem tarifu a zavedením [Raynetu](/raynet/) pomůžeme."
+    },
+    {
+      "q": "Zapisuje AI do našich systémů sama?",
+      "a": "Jen to, co je jasné a co jste předem schválili jako pravidlo. Všechno nejisté jde člověku ke schválení i s důvodem. U každého zápisu je vidět, odkud přišel a kdo ho potvrdil."
+    },
+    {
+      "q": "Co když automatizace přestane fungovat?",
+      "a": "Každá automatizace má automatickou kontrolu a bez ní ji nepředáváme. Napojení stavíme tak, aby se po výpadku zameškané dohnalo, jako to dnes běží u ECOTERM."
+    },
+    {
+      "q": "Nahradí automatizace administrativní pracovníky?",
+      "a": "Převezme rutinu. Pozice zůstávají. Lidé přestanou přepisovat a mají čas na práci, kterou automatizace neudělá: jednání s klienty, výjimky, rozhodování. V době, kdy je těžké sehnat lidi, je to často hlavní důvod, proč firmy začínají, viz [nedostatek lidí a AI v Česku](/blog/nedostatek-lidi-a-ai-v-cesku/)."
+    },
+    {
+      "q": "Komu patří hotová automatizace a data?",
+      "a": "Vám. Kód, data i přístupy zůstávají u vás a na jednom AI dodavateli vás nenecháme závislé."
+    }
+  ],
+  "related": {
+    "landings": ["raynet", "vytezovani-faktur", "propojeni-systemu", "second-brain"],
+    "articles": [
+      "raynet-crm-automatizace",
+      "co-automatizovat-ve-firme",
+      "kolik-stoji-automatizace",
+      "automatizace-obchodu",
+      "vytezovani-faktur-jak-funguje",
+      "kdy-excel-nestaci",
+      "nedostatek-lidi-a-ai-v-cesku"
+    ]
+  },
+  "cta": {
+    "title": "Ukažte nám jeden proces, který vás zdržuje",
+    "body": "Zavolejte nebo napište. Za 30 minut řekneme, jestli a jak ho zautomatizovat a čím začít. Raději si nejdřív v klidu počtete? Stáhněte si [katalog 15 automatizací](/katalog/).",
+    "button": "Chci vědět, co jde zautomatizovat"
+  }
+}

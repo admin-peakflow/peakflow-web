@@ -1,0 +1,121 @@
+{
+  "slug": "erp",
+  "draft": true,
+  "navTitle": "ERP na míru",
+  "title": "ERP na míru pro montážní a výrobní firmy | PeakFlow",
+  "description": "ERP na míru pro montážní a výrobní firmy. Zakázka od poptávky po fakturu v jednom systému, technici v telefonu. Stavíme po etapách, kód i data jsou vaše.",
+  "kicker": "ERP a systémy na míru",
+  "h1": "ERP na míru: jeden systém od poptávky po fakturu, stavěný po etapách",
+  "lead": "Pro montážní, servisní a výrobní firmy, kterým krabicové ERP nesedí a které dnes jedou na tabulkách, telefonu a papíře. Obchod, plánování, realizaci a vyúčtování spojíme do jednoho systému postaveného podle vašeho provozu. Stavíme ho po etapách, takže první část používáte dřív, než je hotový celek.",
+  "hero": {
+    "points": [
+      "Zakázka od poptávky po fakturu bez přepisování mezi tabulkami",
+      "Technici mají plán, podklady a protokol v telefonu",
+      "První etapa v provozu dřív, než je hotové všechno",
+      "Účetnictví zůstává v systému POHODA, ABRA nebo Money, ERP se na něj napojí"
+    ]
+  },
+  "pains": {
+    "title": "Poznáváte se?",
+    "items": [
+      { "title": "Plán montáží žije v Excelu", "body": "Jedna tabulka, kterou umí upravovat jen dispečerka. Když je nemocná, nikdo pořádně neví, kdo kam zítra jede." },
+      { "title": "Každá změna znamená obvolat půl firmy", "body": "Zákazník posune termín a začne kolečko telefonů: technikovi, skladu, obchodníkovi, zpátky zákazníkovi. Polovina dne je pryč a stejně se někdo dozví pozdě." },
+      { "title": "Stejná zakázka na pěti místech", "body": "Poptávka v e-mailu, nabídka ve Wordu, termín v tabulce, materiál na papíře a faktura v účetnictví. Co platí, ví jen ten, kdo zakázku vede." },
+      { "title": "Protokoly se přepisují z papíru", "body": "Technik vyplní protokol na místě rukou, večer ho vyfotí a v kanceláři ho někdo přepíše. Faktura pak odchází až za dva týdny, a když se papír ztratí, chybí k ní podklad." },
+      { "title": "Ve výrobě se píše na papír", "body": "Kdo co udělal a kolik kusů, se zapisuje na lístky a do formulářů. Vedoucí to večer sčítá a stav zakázky zjistí jen obchůzkou dílny." },
+      { "title": "Krabicové ERP jste zkusili", "body": "Koupili jste licence, jenže systém neumí vaše montáže ani odečty. Lidé ho obcházejí a vrátili se k tabulkám." }
+    ]
+  },
+  "how": {
+    "title": "Jak ERP na míru funguje: zakázka od poptávky po fakturu v jednom toku",
+    "intro": "Každý údaj se zapíše jednou a dál ho vidí všichni, kdo ho potřebují. Obchodník nepřepisuje poptávku pro dispečink a účetní nečeká na papír od technika.",
+    "steps": [
+      { "title": "Poptávka", "body": "Přijde z webu, e-mailu nebo telefonu a založí se jako zakázka s kontaktem a historií. Když zákazníka už máte, zakázka se přiřadí k němu a nevznikne duplicita." },
+      { "title": "Nabídka a objednávka", "body": "Nabídka vznikne z ceníku a položek zakázky. Když ji zákazník potvrdí, zakázka jde rovnou do plánu." },
+      { "title": "Plán a materiál", "body": "Dispečer přiřadí technika a termín, sklad vidí, co má připravit. Zákazník dostane oznámení o termínu." },
+      { "title": "Realizace v terénu", "body": "Technik má v telefonu adresu, podklady a historii místa. Na místě vyfotí, zapíše práci a materiál a zákazník podepíše protokol na displeji." },
+      { "title": "Vyúčtování a faktura", "body": "Ze zakázky, výkazu a materiálu se připraví podklad k fakturaci. Faktura vznikne v účetním systému, který používáte, a úhrada se vrátí k zakázce." }
+    ]
+  },
+  "features": {
+    "title": "Moduly ERP podle vašeho provozu",
+    "intro": "Nemusíte mít všechno. Skládáme jen moduly, které váš provoz používá. Jak vypadají, určuje vaše práce.",
+    "items": [
+      { "title": "Obchod a CRM", "body": "Poptávky, nabídky a obchodní případy u zakázek. Když už používáte Raynet, napojíme ho. Když se vaše prodeje do běžného CRM nevejdou, postavíme ho jako součást ERP, víc na stránce [CRM na míru](/crm/)." },
+      { "title": "Plánování a montáže", "body": "ERP pro montážní firmy stojí na plánu: kalendář techniků a čet, přehled volných kapacit a přeplánování jedním tahem. Změna termínu se propíše technikovi i zákazníkovi." },
+      { "title": "Technici v terénu", "body": "Mobilní aplikace s dnešními úkoly, navigací, podklady a fotkami. Protokol s podpisem zákazníka na displeji se uloží rovnou k zakázce. Elektronický podpis dokumentů řešíme i samostatně, viz [Elektronický podpis](/elektronicky-podpis/)." },
+      { "title": "Sklad a materiál", "body": "Co je na skladě, co je rezervované pro zakázku a co vzal technik do auta. Spotřebovaný materiál se dostane do vyúčtování bez přepisování." },
+      { "title": "Odečty a vyúčtování", "body": "Pro firmy, které měří a rozúčtovávají: registr měřidel, odečty z terénu a podklady pro vyúčtování na jednom místě místo v tabulkách." },
+      { "title": "Výroba a docházka", "body": "ERP pro výrobu nemusí být velký systém. Zakázky ve výrobě, zápis hotové práce a kusů, docházka a kontroly z telefonu. Vedoucí vidí stav zakázky i výkon bez obcházení dílny. Takhle to používáme ve vlastní firmě PackLabs." },
+      { "title": "Fakturace", "body": "Podklady k fakturaci se poskládají ze zakázky. Faktury, úhrady a dobropisy se přenesou do účetnictví, které vede vaše účetní." },
+      { "title": "Přehledy pro vedení", "body": "Rozpracované zakázky, vytížení techniků, nevyfakturované práce a marže po zakázkách. Jak z dat udělat přehled, kterému vedení věří, popisujeme na stránce [Reporting](/reporting/)." }
+    ]
+  },
+  "table": {
+    "title": "Krabicové ERP, nebo ERP na míru? Kdy co dává smysl",
+    "head": ["Situace", "Krabicové ERP", "ERP na míru"],
+    "rows": [
+      ["Obchodujete se zbožím, prodáváte a fakturujete standardně", "Obvykle lepší volba. Zavedete ho rychleji a platíte licence", "Většinou se nevyplatí"],
+      ["Montáže, výjezdy, servis nebo odečty v terénu", "Často chybí nebo se dokupuje jako modul, který vaši práci neumí", "Postaví se podle toho, jak vaši technici pracují"],
+      ["Postup, kterým se lišíte od konkurence", "Postup ohnete podle toho, co systém umí", "Systém kopíruje postup, na kterém vyděláváte"],
+      ["Účetnictví a mzdy", "Obvykle součást systému, podle varianty nebo jako modul", "Necháváme je v účetním systému, ERP se na něj napojí"],
+      ["Rozšiřování a změny", "Podle plánu výrobce", "Podle vašich priorit, po etapách"],
+      ["Kód a data", "Kód patří výrobci, platíte licenci. Data jsou vaše, export záleží na systému", "Kód i data patří vám"]
+    ]
+  },
+  "ai": {
+    "title": "AI v ERP a Second Brain nad ním",
+    "body": "V ERP jsou údaje o zakázkách a provozu na jednom místě a aktuální. [Second Brain](/second-brain/) nad ním čte živá data, odpovídá vedení, hlídá termíny a výjimky a připravuje doklady ke schválení. Do systému zapisuje jen to, co schválí člověk. V logistické aplikaci pro e-shop s matracemi to tak funguje od října 2026: obchodník zadá práci jednou větou a do systému se zapíše, až ji sám potvrdí. Data zpracováváme v EU.",
+    "items": [
+      { "title": "Odpovědi pro vedení", "body": "Zeptáte se třeba „Které zakázky jsou hotové a ještě nevyfakturované?“ a dostanete odpověď i s odkazem na zakázky, ze kterých vychází." },
+      { "title": "Hlídá termíny a výjimky", "body": "Montáž bez materiálu, protokol bez podpisu, zakázka po termínu. Upozorní toho, kdo to má řešit, dřív než se ozve zákazník." },
+      { "title": "Připraví doklady ke schválení", "body": "Podklad k faktuře, objednávku materiálu nebo e-mail zákazníkovi. Člověk zkontroluje, opraví a schválí." },
+      { "title": "Každý zápis dohledatelný", "body": "U každé změny je vidět, co AI navrhla, kdo ji schválil a kdy. Nic se nezapíše bez vědomí člověka." }
+    ]
+  },
+  "systems": {
+    "title": "Napojení na to, co máte",
+    "items": ["POHODA", "ABRA", "Money", "Raynet CRM", "Shoptet", "PeakFlow Podpis", "Mobilní telefony techniků", "Google Workspace", "Excel a sdílené tabulky", "Webové formuláře", "Starší firemní systémy"]
+  },
+  "proof": {
+    "title": "Z praxe",
+    "body": "Pro montážní firmu stavíme po etapách systém, který nahrazuje tabulky: obchod je **připravený k nasazení**, montáže, odečty a sklad na něj navazují. Ve vlastní firmě PackLabs od listopadu 2026 používáme aplikaci na docházku, zápis výroby a kontroly v telefonu. Pro e-shop s matracemi běží v ostrém provozu logistická aplikace s týdenním plánem závozů. Další projekty najdete v [referencích](/reference/)."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Váš provoz odpovídá standardnímu krabicovému systému a nic navíc nepotřebujete. Pak je krabicové ERP levnější a rychlejší.",
+      "Hledáte účetní a mzdový program. Ten necháváme účetnímu systému a ERP se na něj napojí.",
+      "Potřebujete jen propojit dva systémy, které už máte a které vám jinak vyhovují. Na to stačí [propojení systémů](/propojeni-systemu/), nové ERP ne."
+    ]
+  },
+  "process": {
+    "title": "Průběh spolupráce: jak poznáte, že je hotovo",
+    "steps": [
+      { "title": "Úvodní hovor nad vaším provozem", "body": "Ukážete nám, jak dnes zakázka putuje firmou a kde se zasekává. Řekneme vám, jestli ERP na míru dává smysl, nebo vám stačí něco menšího." },
+      { "title": "Návrh první etapy písemně", "body": "Co bude hotové jako první, kdo to bude používat a podle čeho poznáme, že to funguje. Cenu i termín znáte dřív, než začneme." },
+      { "title": "První etapa do provozu", "body": "Obvykle část, která vás nejvíc pálí, třeba plán montáží nebo zakázky v telefonu. Lidé s ní pracují na skutečných datech, zatímco stavíme další. Staré tabulky mezitím běží dál, takže se firma nezastaví a nepřechází na nový systém přes noc." },
+      { "title": "Předání s důkazem", "body": "Co má fungovat, sepíšeme s vámi předem. Každá etapa má automatickou kontrolu a dokud neprojde, nepředáváme. Proč na ověření tolik záleží, popisujeme v článku [AI přepsala systém, rozhodlo ověření](/blog/ai-prepsala-system-rozhodlo-overeni/)." },
+      { "title": "Rozšiřování po etapách", "body": "Další moduly přidáváme podle toho, co se vyplatí." }
+    ]
+  },
+  "faq": [
+    { "q": "Kolik stojí ERP na míru?", "a": "Záleží na počtu modulů, napojených systémů a na stavu dat, která se převádějí. Protože stavíme po etapách, platíte nejdřív za první část, kterou hned používáte. Konkrétní návrh dostanete po úvodním hovoru." },
+    { "q": "Jak dlouho trvá vývoj ERP na míru?", "a": "Celý systém nevzniká najednou. Termín první etapy dostanete písemně v návrhu a záleží hlavně na tom, kolik systémů se napojuje a v jakém stavu jsou data. Nejdřív vyjde první etapa, další se přidávají za provozu." },
+    { "q": "Musíme kvůli ERP měnit účetní program?", "a": "Ne. Účetnictví a mzdy zůstávají v systému POHODA, ABRA, Money nebo v tom, co používá vaše účetní. ERP do nich posílá podklady a z nich bere zpátky úhrady." },
+    { "q": "Komu patří kód a data?", "a": "Vám. Kód, data i přístupy zůstávají u vás, takže systém může dál rozvíjet i někdo jiný než my." },
+    { "q": "Hodí se ERP na míru pro malou firmu?", "a": "Ano, pokud máte provoz, který krabicový systém neumí, typicky montáže, výjezdy nebo odečty. Když prodáváte a fakturujete standardně, vystačíte s hotovým systémem." },
+    { "q": "Půjde ERP napojit na Raynet a e-shop?", "a": "Ano. Raynet, Shoptet, účetní systémy i starší firemní programy propojíme tak, aby se údaje nepřepisovaly ručně. Když Raynet ještě nemáte, s výběrem tarifu, licencí a zavedením vám pomůžeme, víc na stránce [Raynet CRM](/raynet/)." },
+    { "q": "Co bude s daty z tabulek a starého systému?", "a": "Převedeme je. Před převodem s vámi projdeme, co je v nich platné a co už ne, a po převodu zkontrolujeme, že nic nechybí. Staré tabulky zůstanou k nahlédnutí." },
+    { "q": "Jaký je rozdíl mezi ERP a informačním systémem na míru?", "a": "V praxi žádný. Někdo tomu říká ERP, někdo informační nebo zakázkový systém pro firmu. Jde o jedno místo, kde je zakázka od poptávky po fakturu. Název neřešíme, důležité je, které části provozu má pokrýt." }
+  ],
+  "related": {
+    "landings": ["crm", "propojeni-systemu", "reporting", "second-brain"],
+    "articles": ["kolik-stoji-erp-na-miru", "erp-pro-malou-firmu", "kdy-excel-nestaci", "automatizace-skladu", "pohoda-money-abra-srovnani", "ai-prepsala-system-rozhodlo-overeni"]
+  },
+  "cta": {
+    "title": "Ukažte nám, jak u vás putuje zakázka",
+    "body": "Zavolejte nebo pošlete poptávku. Projdeme, kde se dnes zakázka zasekává, a ukážeme vám, jak by vypadala první etapa ERP právě u vás. **Bez obchodní prezentace a bez závazku.**",
+    "button": "Chci vidět, jak by ERP vypadalo u nás"
+  }
+}

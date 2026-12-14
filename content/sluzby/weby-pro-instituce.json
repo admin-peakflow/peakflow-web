@@ -1,0 +1,249 @@
+{
+  "slug": "weby-pro-instituce",
+  "draft": true,
+  "navTitle": "Weby pro instituce",
+  "title": "Weby pro školy, školky, ordinace a instituce",
+  "description": "Web pro školu, školku nebo ordinaci, který zvládne aktualizovat kdokoli z vašich lidí. Obsah převedeme ze starého webu a ukázku na něm uvidíte předem.",
+  "kicker": "Weby pro instituce · školy, školky, ordinace, organizace",
+  "h1": "Weby pro instituce: školy, školky, ordinace a neziskové organizace",
+  "lead": "Postavíme web, na kterém rodiče, pacienti nebo občané najdou hodiny, kontakty a dokumenty do dvou kliků. Obsah převedeme ze starého webu, ukázku uvidíte dřív, než se rozhodnete, a aktualitu pak zvládne přidat kdokoli z vašich lidí. Na povinné informace a přístupnost myslíme od začátku.",
+  "hero": {
+    "points": [
+      "Ukázka na vašem vlastním obsahu dřív, než se rozhodnete",
+      "Aktualitu přidá i kolega, který web nikdy nespravoval",
+      "Čitelné na mobilu i se čtečkou obrazovky",
+      "Doména i přístupy jsou psané na vaši instituci"
+    ]
+  },
+  "pains": {
+    "title": "Poznáváte se?",
+    "items": [
+      {
+        "title": "Na úvodní stránce visí pozvánka z loňska",
+        "body": "Nahoře pořád svítí besídka z minulého června a jídelníček je o tři týdny starší. Rodiče pak volají do kanceláře, jestli v pátek opravdu odpadá odpoledka."
+      },
+      {
+        "title": "Web umí upravit jen jeden člověk",
+        "body": "Přihlášení zná paní učitelka, která web kdysi zakládala, nebo zdravotní sestra, co to „nějak umí“. Když je nemocná nebo na dovolené, na webu se nic nezmění. Někdy celé týdny."
+      },
+      {
+        "title": "Na mobilu se nedá číst",
+        "body": "Rodiče a pacienti web často otevírají v telefonu. Tabulka s ordinačními hodinami se rozpadne, menu přeteče přes okraj a písmo je tak malé, že se musí zvětšovat prsty."
+      },
+      {
+        "title": "Školní řád jako naskenovaný obrázek",
+        "body": "Dokumenty jsou nafocené nebo naskenované do PDF. Nejde v nich hledat, v mobilu se špatně čtou a nevidomý rodič se čtečkou obrazovky z nich nepřečte ani slovo."
+      },
+      {
+        "title": "Změna hodin se řeší po telefonu",
+        "body": "Ordinace má v srpnu dovolenou a zástup, jenže na webu o tom nic není. Sestra to celé dopoledne vysvětluje do telefonu místo toho, aby se věnovala pacientům v čekárně."
+      },
+      {
+        "title": "Doména je psaná na někoho, kdo už u vás není",
+        "body": "Web před lety udělal ochotný tatínek nebo bývalý kolega. Doména i hosting běží na jeho jméno a nikdo neví, kdy co vyprší a kdo má hesla."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak to funguje pro instituci",
+    "intro": "Nezačínáte prázdnou stránkou. Vezmeme to, co už na webu máte, a uděláme z toho nový web, který si nejdřív prohlédnete. Rozhodujete se nad hotovou ukázkou, ne nad slibem.",
+    "steps": [
+      {
+        "title": "Projdeme současný web",
+        "body": "Sepíšeme stránky, dokumenty, kontakty a odkazy, které dnes máte. Ukážeme, co je zastaralé, co chybí a co rodiče, pacienti nebo občané hledají nejčastěji."
+      },
+      {
+        "title": "Převedeme obsah",
+        "body": "Texty a dokumenty přeneseme do nové struktury, aby se to hlavní dalo najít do dvou kliků. Opisování za vás odpadá. Co je zastaralé, označíme a rozhodnete vy, jestli to zůstane."
+      },
+      {
+        "title": "Ukázka předem",
+        "body": "Nový web s vaším obsahem uvidíte na zkušební adrese, v počítači i v telefonu. Ukážete ho kolegům, zřizovateli nebo radě a teprve potom se rozhodnete."
+      },
+      {
+        "title": "Doplnění a spuštění",
+        "body": "S vámi projdeme povinné informace a prohlášení o přístupnosti, doplníte, co chybí, krátce zaškolíme lidi, kteří budou psát aktuality, a web spustíme. Staré adresy přesměrujeme, aby odkazy z e-mailů a vyhledávače dál fungovaly."
+      },
+      {
+        "title": "Roční provoz",
+        "body": "Hosting, zálohy, aktualizace a dohled nad tím, že web běží. Obsah si měníte sami. Co správa webu obnáší, popisujeme u [správy webu a hostingu](/sprava-webu-a-hostingu/)."
+      }
+    ]
+  },
+  "features": {
+    "title": "Co web pro školu, školku nebo ordinaci obsahuje",
+    "intro": "Základ je pro všechny stejný, liší se obsah. Škola potřebuje jídelníček a třídy, ordinace hodiny a zástupy, organizace akce a výroční zprávy.",
+    "items": [
+      {
+        "title": "Aktuality, které přidá kdokoli",
+        "body": "Nadpis, pár vět, případně fotka nebo příloha. Žádné kódy ani složité menu. Aktualitu přidá i kolega, který web nikdy nespravoval, a web tak nestojí na jednom člověku."
+      },
+      {
+        "title": "Kontakty a hodiny na jednom místě",
+        "body": "Telefon, e-mail, adresa, mapa a úřední nebo ordinační hodiny na jedné stránce. Dovolenou nebo zástup oznámíte aktualitou, kterou zvládne přidat kdokoli z vás."
+      },
+      {
+        "title": "Dokumenty ke stažení, které jdou přečíst",
+        "body": "Školní řád, směrnice, ceník nehrazených výkonů nebo výroční zpráva jako čitelný text nebo přehledný soubor, ne jako sken. Dá se v nich hledat a přečte je i čtečka obrazovky."
+      },
+      {
+        "title": "Kalendář akcí",
+        "body": "Když už akce plánujete ve sdíleném kalendáři v Google Workspace nebo Microsoft 365, může se zobrazovat přímo na webu. Kdo s kalendáři ve firmě nebo škole teprve začíná, najde víc u [Google Workspace](/google-workspace/)."
+      },
+      {
+        "title": "Odkazy na vaše další systémy",
+        "body": "Objednávání pacientů, přihlášky na obědy, rozvrh nebo školní informační systém běží u vašeho dodavatele. Na webu k nim vede jasné tlačítko, přihlašování a citlivá data zůstávají tam."
+      },
+      {
+        "title": "Formuláře, které se na citlivé údaje neptají",
+        "body": "Kontaktní formulář nebo dotaz rodiče chce jen jméno, kontakt a zprávu. Zdravotní údaje, rodná čísla ani diagnózy formulář nikdy nežádá, ani když by se to zdálo praktické."
+      },
+      {
+        "title": "Povinné informace a prohlášení o přístupnosti",
+        "body": "Školy a veřejné instituce mají povinnost zveřejňovat určité informace a [prohlášení o přístupnosti](https://www.dia.gov.cz/media/2132/download/Zakon_c._99_2019_Sb._o_pristupnosti_internetovych_stranek_a_mobilnich_aplikaci_od_1._dubna_2023.pdf). Připravíme pro ně místo ve struktuře webu a při předání je s vámi projdeme. Podrobněji pro školy v článku [co musí být na webu školy](/blog/web-skoly-povinne-informace/)."
+      },
+      {
+        "title": "Čitelné na mobilu i se čtečkou",
+        "body": "Velké písmo, dostatečný kontrast, popisky u obrázků a ovládání i z klávesnice. Hodí se to nevidomým a slabozrakým, ale stejně tak babičce, která hledá hodiny v telefonu na zastávce."
+      }
+    ]
+  },
+  "table": {
+    "title": "Přístupnost a povinné informace: co se koho týká",
+    "head": ["Instituce", "Zákon o přístupnosti (č. 99/2019 Sb.)", "Co dál patří na web"],
+    "rows": [
+      [
+        "Škola a školské zařízení",
+        "Ano, ale jen u obsahu, který musí zveřejňovat podle jiného předpisu nebo podle zákona o svobodném přístupu k informacím ([§ 3 odst. 3](https://www.dia.gov.cz/media/2132/download/Zakon_c._99_2019_Sb._o_pristupnosti_internetovych_stranek_a_mobilnich_aplikaci_od_1._dubna_2023.pdf)).",
+        "Povinně zveřejňované informace a prohlášení o přístupnosti. Přesný výčet pro váš typ školy ověřte u zřizovatele."
+      ],
+      [
+        "Příspěvková organizace obce nebo kraje mimo školy (knihovna, muzeum, kulturní středisko)",
+        "Zpravidla ano, pro celý web, s výjimkami podle § 1 odst. 3 a 4 (například archiválie nebo mapy).",
+        "Prohlášení o přístupnosti na webu a jeho aktualizace podle § 8."
+      ],
+      [
+        "Soukromá ordinace",
+        "Soukromá ordinace mezi vyjmenované subjekty zpravidla nepatří. Zařízení zřízené krajem nebo obcí, například jako příspěvková organizace, zpravidla ano (§ 3 odst. 1 písm. d)).",
+        "Ordinační hodiny, zástupy, kontakty a ceník nehrazených výkonů, tedy to, co pacienti hledají nejčastěji. Co musíte zveřejnit povinně, ověřte u své komory nebo krajského úřadu. Na webu tomu najdeme místo."
+      ],
+      [
+        "Spolek, nadace, nezisková organizace",
+        "Zpravidla ne, pokud ji převážně nefinancuje nebo neřídí stát, kraj či obec (§ 3 odst. 1 písm. e).",
+        "Povinnost nemáte, přístupný web se ale vyplatí. Čtou ho i dárci a dobrovolníci s horším zrakem."
+      ],
+      [
+        "Než se o tabulku opřete",
+        "Shrnutí podle znění zákona k 14. 12. 2026, není to právní rada. Na dodržování dohlíží Digitální a informační agentura (§ 10).",
+        "Když si nejste jistí, jestli se vás povinnost týká, zeptejte se zřizovatele nebo právníka. Web pak připravíme podle odpovědi."
+      ]
+    ]
+  },
+  "proof": {
+    "title": "Co máme za sebou a co zatím ne",
+    "body": "Weby stavíme a provozujeme pro firmy, [šest jich běží naostro](/weby/). Weby pro školky a ordinace právě připravujeme, hotovou referenci z instituce vám proto zatím neukážeme. I proto dostanete ukázku na vlastním obsahu dřív, než cokoli podepíšete."
+  },
+  "ai": {
+    "title": "AI a Second Brain: méně opisování, rychlejší údržba",
+    "body": "U malé školky nebo ordinace AI hlavně ušetří práci s převodem a údržbou obsahu, a tím i náklady. U větších institucí dává smysl jít dál: [AI asistent](/ai-asistenti/), který odpovídá zaměstnancům ze směrnic a interních dokumentů. To je první krok k [Second Brainu](/second-brain/), společné paměti instituce, ve které se dá ptát běžnou řečí.",
+    "items": [
+      {
+        "title": "Převod obsahu bez opisování",
+        "body": "AI projde starý web, roztřídí texty a dokumenty do nové struktury a označí, co vypadá zastarale. Člověk výsledek zkontroluje, než ho uvidíte v ukázce."
+      },
+      {
+        "title": "Aktualita z pár řádků",
+        "body": "Ze dvou vět, třeba „v pátek zavřeno, zástup MUDr. …“, může AI připravit návrh aktuality. Na web jde až po vašem schválení."
+      },
+      {
+        "title": "Asistent nad směrnicemi pro větší instituce",
+        "body": "Zaměstnanec se zeptá, jak se vyúčtuje služební cesta nebo kdo schvaluje nákup. Asistent odpoví z platné směrnice a ukáže, odkud odpověď vzal. Pracuje jen s interními dokumenty, ne s údaji žáků nebo pacientů."
+      },
+      {
+        "title": "Zápis jen po schválení, data v EU",
+        "body": "AI navrhuje, rozhoduje člověk. Nic se nezveřejní ani nezapíše bez souhlasu odpovědné osoby a zpracování dat držíme v EU."
+      }
+    ]
+  },
+  "systems": {
+    "title": "S čím web pracuje",
+    "items": [
+      "stávající web instituce",
+      "dokumenty ve Wordu a PDF",
+      "Google Workspace",
+      "Microsoft 365",
+      "sdílený kalendář akcí",
+      "objednávací systém ordinace (odkazem)",
+      "školní informační systém (odkazem)",
+      "objednávání obědů (odkazem)",
+      "mapa a kontakty",
+      "e-mail instituce"
+    ]
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Zřizovatel nebo obec vám poskytuje jednotný web a redakční systém zdarma a vám vyhovuje. Pak je lepší zůstat u něj a obsah jen pravidelně aktualizovat.",
+      "Potřebujete rozsáhlý portál s agendami, přihlašováním občanů a elektronickým podáním. To je jiná velikost projektu, než na kterou jsou weby pro instituce stavěné.",
+      "Hledáte hlavně objednávací systém pro pacienty. Ten nestavíme, používejte nástroj, který na to máte, a z webu na něj odkážeme.",
+      "Web máte aktuální, na mobilu se dobře čte a stará se o něj někdo, kdo to umí. Měnit ho jen kvůli novému vzhledu nedoporučíme.",
+      "Jste firma a web má hlavně přivádět poptávky. Na to máme [tvorbu webu pro firmy](/tvorba-webu/)."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá",
+    "steps": [
+      {
+        "title": "30 minut na telefonu",
+        "body": "Pošlete adresu současného webu a řekněte, co vás na něm trápí. My řekneme, jestli dává smysl nový web, nebo stačí upravit ten stávající. Bez závazku."
+      },
+      {
+        "title": "Nabídka písemně",
+        "body": "Po ukázce dostanete písemně rozsah, termín a cenu spuštění i ročního provozu. Teprve pak se rozhodujete."
+      },
+      {
+        "title": "Provoz a předání přístupů",
+        "body": "Staráme se o hosting, zálohy a aktualizace. Doména a přístupy patří vám."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Musí mít web školy prohlášení o přístupnosti?",
+      "a": "Školy a školská zařízení jsou podle [§ 3 zákona č. 99/2019 Sb.](https://www.dia.gov.cz/media/2132/download/Zakon_c._99_2019_Sb._o_pristupnosti_internetovych_stranek_a_mobilnich_aplikaci_od_1._dubna_2023.pdf) povinným subjektem u obsahu, který musí zveřejňovat podle jiných předpisů nebo zákona o svobodném přístupu k informacím. Povinný subjekt pak podle § 8 zveřejňuje a aktualizuje prohlášení o přístupnosti. Přesný rozsah pro vaši školu ověřte u zřizovatele, místo pro prohlášení na webu připravíme."
+    },
+    {
+      "q": "Kolik stojí web pro školu nebo školku?",
+      "a": "Záleží hlavně na tom, kolik obsahu převádíme a kolik lidí bude web upravovat. Cenu spuštění i ročního provozu dostanete předem a písemně, a to až nad hotovou ukázkou. Z čeho se cena webu skládá, popisuje článek [kolik stojí web](/blog/kolik-stoji-web/)."
+    },
+    {
+      "q": "Může se pacient objednat přes web ordinace?",
+      "a": "Objednávání řeší ordinace svým objednávacím systémem a z webu na něj vede jasný odkaz. Kontaktní formulář na webu chce jen jméno, kontakt a zprávu. Údaje o zdravotním stavu patří podle [čl. 9 GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=cs) mezi zvláštní kategorie osobních údajů. Formulář se na zdravotní stav neptá a u pole zprávy pacienta upozorní, ať do něj údaje o zdraví nepíše."
+    },
+    {
+      "q": "Zvládne aktuality přidávat i učitelka, která nikdy web nespravovala?",
+      "a": "Ano, s tímhle cílem web stavíme. Aktualita je nadpis, text a případně fotka nebo příloha. Při spuštění krátce zaškolíme každého, kdo bude psát."
+    },
+    {
+      "q": "Co se stane s dokumenty a odkazy ze starého webu?",
+      "a": "Dokumenty převedeme do nového webu a ty, které jsou jen naskenované, označíme k nahrazení čitelnou verzí. Staré adresy přesměrujeme na nové stránky, takže odkazy z e-mailů, letáků i vyhledávače dál fungují."
+    },
+    {
+      "q": "Komu bude patřit web a doména?",
+      "a": "Vaší instituci. Doména je psaná na vás a přístupy dostanete při předání. Když s námi spolupráci ukončíte, web i obsah si odnesete. Na co si dát u domény a hostingu pozor, rozebírá článek [správa webu: co obnáší](/blog/sprava-webu-co-obnasi/)."
+    },
+    {
+      "q": "Děláte weby i pro neziskové organizace a spolky?",
+      "a": "Ano. Postup je stejný jako u škol: převod obsahu, ukázka předem, roční provoz. Zákon o přístupnosti se na spolky většinou nevztahuje, přístupný web ale stejně stavíme."
+    }
+  ],
+  "related": {
+    "landings": ["tvorba-webu", "sprava-webu-a-hostingu", "google-workspace"],
+    "articles": ["web-skoly-povinne-informace", "kolik-stoji-web", "sprava-webu-co-obnasi"]
+  },
+  "cta": {
+    "title": "Chcete vidět, jak by mohl vypadat nový web vaší instituce?",
+    "body": "Pošlete adresu současného webu nebo zavolejte. Za 30 minut probereme, co vás na webu trápí, a domluvíme ukázku na vašem vlastním obsahu. Pokud nás nepotřebujete, řekneme vám to. **Bez závazku.**",
+    "button": "Chci ukázku webu pro naši instituci"
+  }
+}

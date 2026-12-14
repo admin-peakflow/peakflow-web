@@ -1,0 +1,250 @@
+{
+  "slug": "ai-asistenti",
+  "draft": true,
+  "navTitle": "AI asistenti",
+  "title": "AI asistent pro firmy a chatbot na web z vašich podkladů",
+  "description": "AI asistent pro firmy odpovídá zákazníkům i kolegům z vašich dokumentů a ceníků, poptávku z webu založí v CRM. Za 30 minut řekneme, jestli se vám vyplatí.",
+  "kicker": "AI asistenti · web, tým a e-shop",
+  "h1": "AI asistent pro firmy: odpovídá týmu i zákazníkům z vašich podkladů",
+  "lead": "Asistent odpovídá zákazníkům na webu i kolegům ve firmě z vašich dokumentů, ceníků a postupů. Co neví, předá člověku, a z poptávky na webu rovnou založí záznam v CRM.",
+  "hero": {
+    "points": [
+      "Odpovídá z vašich podkladů a ukáže, z čeho vychází",
+      "Co neví nebo nesmí slíbit, předá člověku",
+      "Zákazník dostane odpověď hned, i v pátek večer, a poptávka čeká v CRM",
+      "Do paměti si nic neuloží bez schválení člověkem"
+    ]
+  },
+  "pains": {
+    "title": "Kde by firemní AI asistent ulevil nejvíc",
+    "items": [
+      {
+        "title": "Stejná otázka popáté za týden",
+        "body": "Jaká je dodací lhůta, jestli posíláte na Slovensko, jak se reklamuje. Odpověď na webu nebo v ceníku je, jenže ji zákazník nenašel. Tak píše nebo volá."
+      },
+      {
+        "title": "Nováček se ptá těch nejvytíženějších",
+        "body": "Kde je aktuální ceník, jak se zakládá zakázka, komu volat kvůli reklamaci. Každá otázka je drobnost. Dohromady jsou to hodiny lidí, kteří mají práce nejvíc."
+      },
+      {
+        "title": "Poptávka přišla v pátek v devět večer",
+        "body": "Zákazník na webu nenašel odpověď, nechal e-mail a šel dál. V pondělí mu obchodník volá a zjistí, že už nakoupil jinde."
+      },
+      {
+        "title": "Obchodník v terénu bez podkladů",
+        "body": "Stojí u klienta a potřebuje vědět, jestli jdou dvě varianty kombinovat a jaké podmínky měl klient minule. Volá do kanceláře, kde zrovna nikdo nezvedá telefon."
+      },
+      {
+        "title": "Pět verzí ceníku na disku",
+        "body": "Každý odpovídá z jiné. Zákazník dostane od dvou lidí dvě různé ceny a pak se dlouho řeší, která vlastně platí."
+      },
+      {
+        "title": "Zákazník neví, co si vybrat",
+        "body": "V e-shopu jsou desítky podobných produktů a v prodejně by mu poradil prodavač. Online váhá, srovnává a nákup odloží."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak AI asistent funguje: otázka, odpověď z podkladů, předání člověku",
+    "intro": "Pro zákazníka i kolegu to vypadá stejně. Napíše otázku běžnou řečí tam, kde je zvyklý, a dostane odpověď. Za tím je pár kroků, které rozhodují, jestli se na asistenta dá spolehnout.",
+    "steps": [
+      {
+        "title": "Někdo se zeptá",
+        "body": "Zákazník v okně na webu, kolega ve firemním chatu, v e-mailu nebo v mobilu. Nemusí vědět, ve které složce co leží ani jak se dokument jmenuje."
+      },
+      {
+        "title": "Asistent hledá ve vašich podkladech",
+        "body": "V dokumentech, cenících, postupech a odpovědích, které jste schválili. Kolega uvidí jen to, k čemu mu nastavíte přístup. Zákazník jen to, co je určené ven."
+      },
+      {
+        "title": "Odpoví a ukáže zdroj",
+        "body": "Krátce, česky a s odkazem na dokument, ze kterého vychází. U důležitých věcí si ho člověk otevře a ověří."
+      },
+      {
+        "title": "Co neví, předá člověku",
+        "body": "Když odpověď v podkladech není nebo jde o cenu na míru, asistent to řekne a předá dotaz správnému člověku i s tím, co už zákazník napsal. Nikdo se nemusí ptát znovu."
+      },
+      {
+        "title": "Z rozhovoru vznikne další krok",
+        "body": "Poptávka v CRM, úkol pro obchodníka nebo návrh nové odpovědi do znalostí firmy."
+      }
+    ]
+  },
+  "features": {
+    "title": "Chatbot na web, interní asistent, produktový poradce. A co umějí všichni tři",
+    "intro": "První tři karty jsou podoby asistenta, často začínají nad stejnými podklady a liší se tím, kdo se ptá a co smí vidět. Dalších pět věcí platí pro všechny.",
+    "items": [
+      {
+        "title": "Chatbot na web",
+        "body": "Odpovídá návštěvníkům na otázky o službách, sortimentu, dodání a reklamacích, i v noci a o víkendu. Když se z dotazu stane poptávka, založí ji v CRM. Aby [AI chatbot na web](/blog/ai-chatbot-na-web/) neodpovídal nesmysly, potřebuje vaše podklady, ne obecné znalosti z internetu."
+      },
+      {
+        "title": "Interní asistent pro tým",
+        "body": "Interní chatbot nad dokumenty, postupy a ceníky. Odpovídá kolegům tam, kde pracují, a nováček se zeptá jeho, ne nejvytíženějšího kolegy. Ve vlastní firmě PackLabs ho používáme denně."
+      },
+      {
+        "title": "Produktový poradce pro e-shop",
+        "body": "Poradce pro e-shop, který zákazníka provede výběrem pár otázkami a doporučí konkrétní produkt i s alternativami a odkazem přímo na správnou variantu. Ptá se na to, na co by se ptal dobrý prodavač."
+      },
+      {
+        "title": "Odpovídá ze zdroje",
+        "body": "U odpovědi je vidět dokument, ze kterého vychází. Když v podkladech nic není, je asistent nastavený tak, aby řekl, že neví, a dotaz předal dál."
+      },
+      {
+        "title": "Učí se pod dohledem",
+        "body": "Co člověk opraví nebo doplní, asistent navrhne jako novou znalost. Do paměti ji pustí až ten, kdo za danou oblast odpovídá. Od zákazníků se potají nic nenaučí."
+      },
+      {
+        "title": "Ceny a termíny jen s podkladem",
+        "body": "Cenu řekne z platného ceníku. Slevu, cenu na míru nebo termín, který nikde nestojí, neslíbí. Sebere zadání a předá ho obchodníkovi."
+      },
+      {
+        "title": "Každý vidí jen to, co smí",
+        "body": "Zákazník na webu dostane jen informace určené ven, kolega jen to, k čemu má přístup. Co do asistenta vůbec nepatří, třeba mzdy nebo osobní spisy, rozhodujete vy."
+      },
+      {
+        "title": "Seznam otázek, na které neuměl odpovědět",
+        "body": "Součástí provozu je přehled dotazů, na které asistent neuměl odpovědět. Hned je vidět, co chybí na webu, v cenících a v postupech."
+      }
+    ]
+  },
+  "ai": {
+    "title": "Z odpovědi poptávka, úkol nebo zápis. A první krok k Second Brainu",
+    "body": "Asistent, který jen odpovídá, ušetří čas. Asistent napojený na vaše systémy z rozhovoru rovnou udělá práci: založí poptávku v [Raynetu](/raynet/), připraví úkol pro obchodníka nebo návrh zápisu do znalostí firmy. Je to zároveň nejmenší první krok k [Second Brainu](/second-brain/). Začíná nad dokumenty a postupy, později se dá rozšířit o živá data ze systémů a o agenty, kteří sami hlídají provoz. Do systémů se zapisuje jen to, co schválí člověk.",
+    "items": [
+      {
+        "title": "Poptávka rovnou v CRM",
+        "body": "Kdo píše, za jakou firmu, co poptává a celý rozhovor. Obchodník dostane zprávu hned a nemusí se zákazníka ptát znovu. Raynet zavádíme a rozšiřujeme, napojit jde i jiné CRM."
+      },
+      {
+        "title": "Aktuální sortiment z e-shopu",
+        "body": "Poradce a chatbot čerpají z produktů a parametrů v e-shopu, třeba na [Shoptetu](/shoptet/). Nedoporučí tak něco, co už neprodáváte."
+      },
+      {
+        "title": "Úkol místo přeposlaného e-mailu",
+        "body": "Když se v rozhovoru ukáže, že je potřeba něco udělat, asistent připraví úkol nebo zápis. Člověk ho jedním potvrzením uloží tam, kam patří. Co má proběhnout úplně bez člověka, řeší [automatizace](/automatizace/)."
+      },
+      {
+        "title": "Později živá data a agenti",
+        "body": "Na začátku odpovídá z dokumentů. Časem i na stav zakázky nebo faktury a agenti začnou sami hlídat to, co dnes nehlídá nikdo. Schválené znalosti se při tom neztratí."
+      }
+    ]
+  },
+  "systems": {
+    "title": "Kde asistent odpovídá a odkud bere podklady",
+    "items": [
+      "Web a e-shop (Shoptet)",
+      "Raynet CRM",
+      "Google Disk a sdílené disky",
+      "SharePoint a OneDrive",
+      "Dokumenty a PDF",
+      "Ceníky v Excelu",
+      "Gmail",
+      "Outlook",
+      "Microsoft Teams",
+      "Firemní chat, který tým používá",
+      "Mobilní telefon"
+    ]
+  },
+  "table": {
+    "title": "Co asistent udělá sám a co nechává lidem",
+    "head": ["Situace", "Co udělá asistent", "Co zůstává na člověku"],
+    "rows": [
+      ["Zákazník se ptá na dodání, rozměry nebo reklamaci", "Odpoví z podkladů a ukáže zdroj", "Hlídá, aby podklady platily"],
+      ["Zákazník chce cenu na míru nebo slevu", "Sebere zadání a založí poptávku v CRM", "Obchodník spočítá a pošle nabídku"],
+      ["Zákazník chce termín dodání nebo montáže", "Řekne termín, jen když ho má v podkladech", "Termín, který v podkladech není, potvrdí obchodník"],
+      ["Kolega se ptá na postup", "Odpoví z postupu a odkáže na dokument", "Vlastník postupu ho drží aktuální"],
+      ["Odpověď v podkladech není", "Řekne, že neví, a dotaz předá", "Odpoví a rozhodne, jestli se odpověď uloží"],
+      ["Někdo opraví špatnou odpověď", "Navrhne novou znalost", "Schválí ji, teprve pak ji asistent používá"],
+      ["Stížnost nebo citlivá věc", "Předá ji hned člověku", "Řeší ji od začátku do konce"]
+    ]
+  },
+  "proof": {
+    "title": "Co už běží u nás a u klienta",
+    "body": "Firemní AI asistent běží ve vlastní firmě PackLabs a používáme ho denně. Zná firemní dokumenty a postupy a odpovídá týmu. Pro e-shop s matracemi a postelemi jsme postavili produktového poradce. Po pár otázkách vybere z **34 matrací a 21 řad polštářů** jednu matraci nebo polštář a dvě alternativy. Před spuštěním prošel automatickým testem všech 545 112 kombinací odpovědí. Podrobnosti jsou v [case study](/weby/dreamy/)."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Zákazníci se vás ptají na pár věcí měsíčně. Stačí dobře napsaná stránka s častými otázkami, s tou pomůžeme při [tvorbě webu](/tvorba-webu/).",
+      "Podklady, ze kterých má asistent odpovídat, neexistují ani v hlavě jednoho člověka. Asistent si je nevymyslí. Nejdřív je potřeba [sepsat, jak věci děláte](/blog/firemni-znalostni-baze-pro-ai/).",
+      "Potřebujete odpovědi z pár dokumentů jen pro sebe nebo malý tým. Na to často stačí AI nástroj, který už platíte. Když je to váš případ, řekneme vám to na prvním hovoru."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá",
+    "steps": [
+      {
+        "title": "30 minut nad vašimi otázkami",
+        "body": "Ukážete nám, na co se lidé ptají nejčastěji a kde leží podklady. Řekneme, jestli dává smysl asistent, nebo stačí něco jednoduššího. Bez prezentace a bez závazku."
+      },
+      {
+        "title": "Podklady a sada otázek",
+        "body": "Projdeme dokumenty, ceníky a postupy a s vašimi lidmi sepíšeme skutečné otázky, na které má asistent umět odpovědět. Co chybí, doplníme spolu. Rozsah a cenu dostanete předem a písemně."
+      },
+      {
+        "title": "Pilot na jednom místě",
+        "body": "Jeden tým, nebo jedna část webu. Asistent odpovídá na reálné otázky a vy vidíte, kde odpověděl dobře a kde ne."
+      },
+      {
+        "title": "Kontrola před předáním",
+        "body": "Asistent musí projít sadou otázek, kterou jsme sepsali na začátku. Dokud neprojde, nepředáváme. Výsledek vidíte i vy."
+      },
+      {
+        "title": "Provoz a další kolo",
+        "body": "Dostáváte přehled otázek bez odpovědi a návrhy nových znalostí ke schválení. Až asistent běží, dá se napojit na další systémy nebo pustit k dalšímu týmu."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Co je AI asistent pro firmy?",
+      "a": "Program, kterého se zákazník nebo kolega zeptá běžnou řečí a on odpoví z podkladů vaší firmy: dokumentů, ceníků a postupů. Obecný chatbot odpovídá z toho, co se naučil jinde. Firemní asistent z toho, co jste mu dali a schválili, a co neví, předá člověku."
+    },
+    {
+      "q": "Jaký je rozdíl mezi chatbotem na web a interním asistentem?",
+      "a": "Chatbot na web mluví se zákazníky, vidí jen veřejné informace a jeho hlavní práce je odpovědět a založit poptávku. Interní asistent odpovídá kolegům a smí pracovat i s interními postupy a ceníky, vždy jen v rozsahu, k jakému má tazatel přístup. Často začínají nad stejnými podklady."
+    },
+    {
+      "q": "Může AI chatbot na webu říkat zákazníkům ceny?",
+      "a": "Ty, které máte v platném ceníku, ano. Cenu na míru, slevu nebo termín, který nikde nestojí, neslíbí. Sebere zadání a předá ho obchodníkovi jako poptávku v CRM."
+    },
+    {
+      "q": "Co když asistent odpoví špatně?",
+      "a": "U odpovědi je odkaz na zdroj, takže se dá hned ověřit. Když odpověď v podkladech chybí, je asistent nastavený tak, aby řekl, že neví. Chybu úplně vyloučit nejde, proto citlivé věci a sliby zákazníkům nechává lidem."
+    },
+    {
+      "q": "Učí se asistent sám z rozhovorů?",
+      "a": "Sám ne. Nové znalosti navrhuje, do paměti je ale pustí až člověk, který za danou oblast odpovídá. Díky tomu si do paměti neuloží nic, co by mu kdokoli podstrčil v chatu."
+    },
+    {
+      "q": "Kde jsou naše data a kdo k nim má přístup?",
+      "a": "Asistenta stavíme tak, aby běžel v účtech, které patří vám. Každý vidí jen to, k čemu mu nastavíte přístup. AI modelům posíláme jen to, co daná otázka potřebuje, a zpracování držíme v EU. Co do asistenta nepatří, třeba mzdy nebo osobní spisy, rozhodujete vy. Proč na umístění serverů záleží, popisuje článek [servery mimo EU a GDPR](/blog/servery-mimo-eu-gdpr/)."
+    },
+    {
+      "q": "Jak dlouho trvá zavedení AI asistenta?",
+      "a": "Nejvíc rozhoduje stav podkladů. Když máte ceníky a postupy sepsané a aktuální, začíná se pilotem v jednom týmu nebo na jedné části webu. Když se musí nejdřív sepsat, trvá to déle a řekneme vám to hned na začátku. Termín pilotu dostanete písemně spolu s rozsahem."
+    },
+    {
+      "q": "Kolik stojí AI asistent pro firmu?",
+      "a": "Záleží na tom, z kolika podkladů odpovídá, kde všude běží a na které systémy se napojuje. Ceník na webu nemáme, protože dvě firmy nejsou stejné. Cenu za konkrétní rozsah dostanete po prvním rozboru, předem a písemně."
+    }
+  ],
+  "related": {
+    "landings": ["second-brain", "automatizace", "tvorba-webu", "raynet"],
+    "articles": [
+      "servery-mimo-eu-gdpr",
+      "ai-chatbot-na-web",
+      "ai-ve-firme-kde-zacit",
+      "firemni-znalostni-baze-pro-ai",
+      "diktovani-hlasem-ve-firme",
+      "chatgpt-ve-firme-firemni-data",
+      "grok-bot-ai-agenti-ve-firme"
+    ]
+  },
+  "cta": {
+    "title": "Ukažte nám, na co se vás lidé ptají pořád dokola",
+    "body": "Zavolejte nebo napište. Za 30 minut řekneme, jestli by vám asistent ulevil, z jakých podkladů by odpovídal a čím začít. Když vám bude stačit stránka s častými otázkami, řekneme vám to taky.",
+    "button": "Chci vědět, co by asistent zvládl u nás"
+  }
+}

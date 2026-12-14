@@ -1,0 +1,121 @@
+{
+  "slug": "crm",
+  "draft": true,
+  "navTitle": "CRM na míru",
+  "title": "CRM na míru bez licencí za uživatele",
+  "description": "CRM na míru podle toho, jak prodáváte. Naváže na montáže, servis i fakturaci, bez licencí za uživatele. Za 30 minut řekneme, jestli se vám vyplatí.",
+  "kicker": "CRM na míru · vývoj a převod dat",
+  "h1": "CRM na míru: systém pro obchod postavený podle toho, jak prodáváte",
+  "lead": "Krabicové CRM je postavené pro obchod, jaký má většina firem. Když u vás obchod pokračuje montáží, servisem nebo výrobou, část práce se z něj přesune do tabulek a e-mailů. CRM na míru kopíruje váš obchodní proces a navazuje na realizaci i fakturaci. Neplatíte licence za každého uživatele, data ze stávajícího systému převedeme a kód i data patří vám.",
+  "hero": {
+    "points": [
+      "Fáze, pole a obrazovky ve vašich pojmech, ne v pojmech výrobce",
+      "Bez licencí za uživatele, kód i data ve vašem vlastnictví",
+      "Převod dat ze stávajícího CRM s kontrolou, že nic nechybí",
+      "Navazuje na montáže, servis, sklad a fakturaci, po etapách až k ERP"
+    ]
+  },
+  "pains": {
+    "title": "Kdy krabicové CRM přestává stačit",
+    "items": [
+      { "title": "CRM máte, práce běží jinde", "body": "Obchodní případ je v CRM, ale termín montáže v Excelu, zaměření v e-mailu a fakturace v účetnictví. Kdo chce vědět, jak je na tom zakázka, obvolá tři lidi." },
+      { "title": "Vlastních polí je víc než standardních", "body": "Počty zařízení, typ objektu, termín servisu, číslo smlouvy. Každé nové pole je další záložka a obchodník stejně neví, co má vyplnit." },
+      { "title": "Fáze nesedí na to, jak prodáváte", "body": "Váš obchod má kroky, se kterými hotové CRM nepočítá: zaměření, technický návrh, schválení u investora. Případ proto stojí v obecné fázi „Jednání“ celé měsíce." },
+      { "title": "Licence rostou s každým člověkem", "body": "Technik se potřebuje jen podívat na adresu a kontakt, a přesto za něj platíte plnou licenci. Nebo mu radši pošlete výpis do e-mailu." },
+      { "title": "Nabídku skládáte ručně", "body": "Údaje o klientovi i položky v CRM jsou, ale nabídka a smlouva vznikají kopírováním do Wordu. Chyby v IČO a cenách pak hledá klient." },
+      { "title": "Vedení se ptá, odpověď trvá den", "body": "Kolik je rozjednáno, co se fakturuje příští měsíc, které zakázky se zasekly. Data na to existují, jen každé v jiném systému." }
+    ]
+  },
+  "how": {
+    "title": "Jak CRM systém na míru funguje ve vaší firmě",
+    "intro": "Základ je stejný jako u každého CRM: firmy, kontakty, obchodní případy, nabídky a úkoly. Rozdíl je v tom, že se jmenují a chovají tak, jak u vás opravdu pracujete. Obecně o zavádění píšeme v článku [Jak zavést CRM do firmy](/blog/jak-zavest-crm-do-firmy/).",
+    "steps": [
+      { "title": "Firmy a kontakty", "body": "Jeden adresář pro obchod, realizaci i fakturaci. IČO a sídlo se doplní z ARES a duplicitní firmu systém nepustí." },
+      { "title": "Obchodní případy ve vašich fázích", "body": "Od poptávky přes zaměření a nabídku po podpis. Každá fáze má jen ta pole, která v ní dávají smysl, a jasně daného odpovědného člověka." },
+      { "title": "Nabídky a smlouvy z dat", "body": "Nabídka vznikne z údajů o klientovi a položek případu podle vaší šablony. Obchodník ji zkontroluje a odešle, smlouva jde k podpisu elektronicky." },
+      { "title": "Aktivity a úkoly", "body": "Hovory, schůzky a e-maily u případu, kam patří. Po odeslané nabídce se sám založí úkol na follow-up, takže nic nevisí v paměti obchodníka." },
+      { "title": "Předání do realizace", "body": "Podepsaný případ se předá dál: montáži, servisu nebo výrobě. Se všemi údaji, bez přepisování a bez předávacího e-mailu." }
+    ]
+  },
+  "features": {
+    "title": "Co vlastní CRM pro firmu umí",
+    "intro": "Začneme tím, co dnes nejvíc obchází systém. Další části přidáváme, až když se první osvědčí. Co jde řešit i bez nového systému, najdete na stránce [Automatizace](/automatizace/).",
+    "items": [
+      { "title": "Vlastní fáze a pole", "body": "Fáze, pole, číselníky a povinné údaje podle vašeho procesu. Když se proces změní, upravíme systém, ne lidi." },
+      { "title": "Nabídky a smlouvy ze šablon", "body": "Dokument se vyplní daty z CRM, verze se ukládají k případu. Smlouva jde klientovi k elektronickému podpisu a podepsaná se uloží k případu." },
+      { "title": "E-maily u obchodních případů", "body": "Komunikace z obchodní schránky se sama zapíše k firmě a případu. Historie s klientem nezůstane v Outlooku jednoho obchodníka." },
+      { "title": "Poptávky z webu rovnou v CRM", "body": "Formulář na webu založí poptávku se zdrojem a odpovědným obchodníkem. Předtím se ověří, jestli firmu už nemáte." },
+      { "title": "Přehledy pro vedení", "body": "Rozjednané obchody podle fází, výhled fakturace, zaseknuté případy a výkon obchodníků. Aktuální každé ráno, bez exportu do Excelu." },
+      { "title": "Role a práva", "body": "Obchodník vidí své klienty, technik jen to, co potřebuje k zakázce, vedení všechno. Za další uživatele nic navíc neplatíte." },
+      { "title": "Mobil v terénu", "body": "Kontakt, adresa, historie a úkoly v telefonu. Zápis ze schůzky nebo fotka z místa se uloží rovnou k případu." },
+      { "title": "Napojení na účetnictví", "body": "Faktury a úhrady z POHODY, ABRY nebo Money vidí obchodník u klienta. Kdo nezaplatil, zjistí bez volání do účtárny." }
+    ]
+  },
+  "table": {
+    "title": "CRM na míru, nebo Raynet?",
+    "head": ["", "Raynet", "CRM na míru od PeakFlow"],
+    "rows": [
+      ["Jak se platí", "Licence za uživatele a měsíc: START 449 Kč, PROFESSIONAL 949 Kč, ULTIMATE 1 199 Kč bez DPH ([ceník Raynetu](https://raynet.cz/cenik/) platný od 4. 12. 2026, stav k 14. 12. 2026).", "Vývoj po etapách a potom provoz a podpora. Bez licencí za uživatele, takže technik nebo asistentka nic navíc nestojí."],
+      ["Jak rychle začnete", "Systém je hotový. Nastaví se, převedou se data a tým může pracovat.", "První etapu (obvykle obchod) používáte dřív, než je hotové všechno. Pořád je to ale vývoj, ne nastavení."],
+      ["Přizpůsobení", "Fáze, vlastní pole a záložky v mezích produktu.", "Fáze, pole, obrazovky i vazby mezi daty podle vašeho procesu."],
+      ["Návaznost na realizaci", "Montáže, sklad a výroba obvykle běží v jiném systému a propojují se.", "Jeden systém od poptávky po fakturu, s cestou k [ERP na míru](/erp/)."],
+      ["Vývoj a aktualizace", "Stará se výrobce. Nové funkce přicházejí s aktualizacemi, některé jen ve vyšších tarifech nebo jako placený doplněk.", "Změny děláme podle vás. Kód i data jsou vaše, údržbu může převzít i jiný dodavatel."],
+      ["Kdy se hodí víc", "Standardní obchod s nabídkami a obchodními případy, menší tým. [Raynet zavádíme a rozšiřujeme](/raynet/).", "Obchod navazuje na zakázky a v hotovém CRM byste většinu práce dělali bokem."]
+    ]
+  },
+  "ai": {
+    "title": "AI v CRM a Second Brain",
+    "body": "CRM je pro [Second Brain](/#second-brain) hlavní zdroj toho, co se děje s klienty. AI asistent z něj čte, připraví podklady a navrhne další krok. Do CRM zapisuje jen to, co člověk schválí. Data zpracováváme v EU.",
+    "items": [
+      { "title": "Zápis po schůzce", "body": "Obchodník nadiktuje pár vět do telefonu. Asistent z toho udělá zápis, navrhne úkoly a termíny a po potvrzení je uloží k případu." },
+      { "title": "Návrh dalšího kroku", "body": "U případu, který se dva týdny nehnul, asistent připomene follow-up a připraví návrh e-mailu. Odeslat ho musí obchodník." },
+      { "title": "Vedení se ptá běžnou řečí", "body": "„Které zakázky z minulého měsíce ještě nemají termín montáže?“ Odpověď přijde i s odkazy na případy, ze kterých vychází." },
+      { "title": "Nic se nezapíše bez schválení", "body": "Asistent ukáže, co a kam chce zapsat. Člověk potvrdí, opraví, nebo zamítne a každý zápis je dohledatelný." }
+    ]
+  },
+  "systems": {
+    "title": "S čím CRM na míru propojíme",
+    "items": ["POHODA", "ABRA", "Money", "Google Workspace", "Microsoft 365", "E-mail a kalendář", "Web a poptávkové formuláře", "PeakFlow Podpis", "ARES", "Raynet (převod dat)", "Excel a tabulky (převod dat)", "Second Brain"]
+  },
+  "proof": {
+    "title": "Z praxe: jeden systém pro firmu s montážemi a odečty",
+    "body": "Pro firmu, která kromě obchodu dělá montáže a odečty, stavíme jeden systém od poptávky po odečet. Obchodní část převezme stávající data, fáze a vlastní pole i každodenní práci obchodu včetně zápisu e-mailů. Montáže, odečty a sklad na ni navazují v dalších etapách. **Stav: rozpracováno.**"
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Hledáte alternativu ke krabicovému CRM, ale máte pár obchodníků a standardní obchodní proces. Pak je rychlejší a levnější Raynet nebo jiné hotové CRM. [Raynet zavádíme a rozšiřujeme](/raynet/) a rádi vám ho nastavíme.",
+      "CRM vám vyhovuje a chybí jen pár automatizací kolem něj. To vyřeší [automatizace](/automatizace/) bez výměny systému.",
+      "Hledáte hlavně adresář kontaktů a připomínky. Na to vlastní vývoj nedává smysl."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá",
+    "steps": [
+      { "title": "30 minut nad vaším obchodem", "body": "Ukážete nám, jak dnes prodáváte a kde práce utíká mimo systém. Řekneme vám rovnou, jestli se CRM na míru vyplatí, nebo stačí hotové CRM." },
+      { "title": "Návrh předem a písemně", "body": "Co bude v první etapě, co se převede a co přijde později. Cenu i termín znáte dřív, než začneme." },
+      { "title": "První etapa: obchod", "body": "Firmy, kontakty, případy a nabídky ve vašich fázích. Starý systém zatím běží dál." },
+      { "title": "Převod dat na zkoušku", "body": "Převedeme firmy, kontakty, obchodní případy, aktivity i vlastní pole. Počty záznamů porovnáme se starým systémem a vzorek projdete s námi. Starý systém vypnete, až když všechno souhlasí." },
+      { "title": "Kontrola, přechod a zaškolení", "body": "Co má fungovat, sepíšeme s vámi předem a dokud to neprojde kontrolou, nepředáváme. Tým zaškolíme na vlastních datech." },
+      { "title": "Další etapy", "body": "Realizace, sklad, fakturace nebo AI asistent. Přidáváme jen to, co se vyplatí." }
+    ]
+  },
+  "faq": [
+    { "q": "Kolik stojí CRM na míru?", "a": "Záleží na rozsahu první etapy, počtu napojených systémů a stavu dat, která se převádějí. Platíte vývoj a pak provoz s podporou, licence za uživatele odpadají. Po úvodním hovoru dostanete písemný návrh s cenou. Z jakých položek se cena CRM skládá, rozebíráme v článku [Kolik stojí CRM](/blog/kolik-stoji-crm/)." },
+    { "q": "Jak dlouho trvá vývoj CRM na míru?", "a": "Déle než nastavení hotového CRM, s tím je potřeba počítat. Nejvíc rozhoduje, kolik fází a vlastních polí má váš obchod, v jakém stavu jsou data k převodu a kolik systémů se napojuje. Stavíme po etapách, takže obchodní část používáte dřív, než je hotové všechno. Termín první etapy dostanete písemně spolu s návrhem." },
+    { "q": "Je lepší CRM na míru, nebo Raynet?", "a": "Pro běžný obchod s nabídkami a menším týmem je obvykle lepší Raynet. CRM na míru dává smysl, když obchod navazuje na montáže, servis nebo výrobu a v hotovém CRM byste většinu práce dělali bokem. Podrobné srovnání najdete v článku [Raynet, nebo CRM na míru](/blog/raynet-nebo-crm-na-miru/)." },
+    { "q": "Převedete data z našeho současného CRM?", "a": "Ano. Firmy, kontakty, obchodní případy, aktivity i vlastní pole převedeme z Raynetu, jiného CRM nebo z Excelu. Převod nejdřív proběhne na zkoušku a počty záznamů porovnáme se starým systémem. Starý systém vypnete, až když souhlasí." },
+    { "q": "Komu patří kód a data?", "a": "Vám. Kód, data i přístupy zůstávají ve firmě a údržbu může převzít i jiný dodavatel. Na nás ani na jednom AI dodavateli závislí nebudete." },
+    { "q": "Dá se CRM na míru později rozšířit na ERP?", "a": "Ano, s tím od začátku počítáme. Na obchod navazují montáže, servis, sklad a fakturace jako další etapy ve stejném systému, takže se data nepřevádějí podruhé." },
+    { "q": "Můžeme do CRM napojit AI?", "a": "Ano. AI asistent připraví zápis ze schůzky, navrhne další krok a vedení odpoví na otázky položené běžnou řečí. Do CRM zapisuje jen to, co člověk schválí, a data zpracováváme v EU." }
+  ],
+  "related": {
+    "landings": ["raynet", "erp", "automatizace", "second-brain"],
+    "articles": ["raynet-nebo-crm-na-miru", "kolik-stoji-crm", "jak-zavest-crm-do-firmy", "raynet-crm-zkusenosti", "automatizace-obchodu"]
+  },
+  "cta": {
+    "title": "Vyplatí se vám CRM na míru?",
+    "body": "Pošlete poptávku nebo zavolejte. Stačí vědět, kolik lidí se systémem pracuje a co dnes vedete v tabulkách. Za 30 minut řekneme, jestli se vám CRM na míru vyplatí, nebo vám stačí hotové. **Bez prezentace a bez závazku.**",
+    "button": "Domluvit 30 minut nad naším obchodem"
+  }
+}
