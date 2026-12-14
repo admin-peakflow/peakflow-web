@@ -131,6 +131,8 @@ step("service landings: one h1, Service + FAQPage JSON-LD", () => {
 step("consent default runs before GTM on every page", () => {
   const bad = [];
   for (const file of htmlFiles) {
+    // Zástupná 404 servisních stránek (jen dokud žádná nevyšla, viz app/[landing]/page.tsx) nemá layout.
+    if (file.includes("_404-sluzby")) continue;
     const html = readFileSync(file, "utf8");
     const consent = html.indexOf('<script id="consent-default">');
     const gtm = html.indexOf("googletagmanager.com/gtm.js");
