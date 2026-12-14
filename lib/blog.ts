@@ -13,6 +13,7 @@
 import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { Marked } from "marked";
+import { isLive } from "./published";
 
 const DIR = join(process.cwd(), "content", "blog");
 
@@ -140,6 +141,8 @@ function render(body: string) {
       },
       link({ href, title, tokens }) {
         const text = this.parser.parseInline(tokens);
+        // Odkaz na článek/službu, která ještě nevyšla: zatím jen text (lib/published.ts).
+        if (!isLive(href)) return text;
         const external = /^https?:\/\//.test(href) && !href.includes("peakflow.cz");
         // [text](url "affiliate") = partnerský odkaz: rel="sponsored" podle Googlu, title se nevypisuje.
         const sponsored = title === "affiliate";

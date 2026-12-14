@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Fragment, type ReactNode } from "react";
+import { isLive } from "@/lib/published";
 
 /**
  * Minimální inline markdown pro texty z content/sluzby/*.json → React elementy
@@ -37,6 +38,8 @@ function parse(text: string, keyPrefix: string): ReactNode[] {
 function link(label: string, href: string, title: string | undefined, key: string): ReactNode {
   const children = parse(label, `${key}-`);
   if (href.startsWith("/") && !href.startsWith("//")) {
+    // Cíl ještě nevyšel (postupné zveřejňování): zatím jen text.
+    if (!isLive(href)) return <>{children}</>;
     return <Link href={href}>{children}</Link>;
   }
   if (href.startsWith("#") || href.startsWith("mailto:") || href.startsWith("tel:")) {
