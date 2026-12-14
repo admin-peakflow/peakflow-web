@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { getAllLandings, shorten } from "@/lib/landings";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -104,6 +105,7 @@ const STACK: Card[] = [
 ];
 
 export default function SluzbyPage() {
+  const landings = getAllLandings();
   return (
     <>
       <SiteHeader active="sluzby" />
@@ -210,6 +212,26 @@ export default function SluzbyPage() {
             ))}
           </div>
         </section>
+
+        {/* Rozcestník na servisní landingy (content/sluzby/*.json) — interní odkazy pro SEO. */}
+        {landings.length > 0 && (
+          <section className="wrap wrapTight" aria-labelledby="vsechny-sluzby">
+            <div className={styles.stackHead}>
+              <h2 id="vsechny-sluzby" className={styles.stackTitle}>
+                Všechny služby
+              </h2>
+            </div>
+            <div className={styles.allGrid}>
+              {landings.map((l) => (
+                <Link key={l.slug} href={`/${l.slug}/`} className={styles.allCard}>
+                  <strong>{l.navTitle}</strong>
+                  <span>{shorten(l.lead, 110)}</span>
+                  <span className={styles.allMore}>Více →</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
 
         <section className="wrap wrapTight" style={{ paddingBottom: 112 }} data-track-location="final_cta">
           <div className="ctaBand" data-hide-cta-bar>

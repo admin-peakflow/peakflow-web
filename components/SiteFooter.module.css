@@ -81,6 +81,21 @@
 .compactLinks a { color: var(--text-muted); }
 .compactLinks a:hover { color: var(--teal); }
 
+/* Řádek „Služby“ nad kompaktní patičkou (odkazy na servisní landingy). */
+.services {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 32px var(--gutter) 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.services a { color: var(--text-muted); }
+.services a:hover { color: var(--teal); }
+.services + .compact { padding-top: 20px; }
+
 /* „Nastavení cookies" — tlačítko, které vypadá jako odkaz v patičce. */
 .cookieLink {
   appearance: none;
@@ -99,6 +114,8 @@
   .col { gap: 0; }
   .col a { display: block; padding: 10px 0; }
   .compactLinks { gap: 0 22px; }
+  .services { gap: 0 22px; align-items: center; }
+  .services a { display: inline-block; padding: 10px 0; }
   .compactLinks a,
   .compactLinks .cookieLink { display: inline-block; padding: 10px 0; }
   .copyright .cookieLink { padding: 10px 0; }

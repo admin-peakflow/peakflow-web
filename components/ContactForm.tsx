@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { track } from "@/lib/analytics";
 import { WEB3FORMS_ENDPOINT, contact, web3formsKey } from "@/lib/site";
 import styles from "./ContactForm.module.css";
@@ -22,6 +22,11 @@ type Props = {
   messagePlaceholder?: string;
   /** Odkud poptávka přišla — jde do předmětu e-mailu. */
   source?: string;
+  /**
+   * Servisní landingy (slug → název). Když stránka přijde s `?sluzba=<slug>`
+   * (tlačítka na /<slug>/), služba se pošle ve skrytém poli a předvyplní se zpráva.
+   */
+  services?: Record<string, string>;
 };
 
 export function ContactForm({
@@ -29,8 +34,22 @@ export function ContactForm({
   messageLabel = "Jaké systémy používáte a co vás trápí",
   messagePlaceholder = "ERP, e‑shop, CRM… a co byste rádi vyřešili",
   source,
+  services,
 }: Props = {}) {
   const [status, setStatus] = useState<Status>("idle");
+  const [service, setService] = useState<{ slug: string; name: string } | null>(null);
+  const messageRef = useRef<HTMLTextAreaElement>(null);
+
+  // ?sluzba=<slug> čteme až v prohlížeči (statický export, useSearchParams by chtěl Suspense).
+  // Bereme jen známé slugy, ať do zprávy nejde libovolný text z URL.
+  useEffect(() => {
+    const slug = new URLSearchParams(window.location.search).get("sluzba");
+    const name = slug && services && Object.prototype.hasOwnProperty.call(services, slug) ? services[slug] : null;
+    if (!slug || !name) return;
+    setService({ slug, name });
+    const message = messageRef.current;
+    if (message && !message.value) message.value = `Mám zájem o: ${name}\n\n`;
+  }, [services]);
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -68,7 +87,9 @@ export function ContactForm({
         },
         body: JSON.stringify({
           access_key: web3formsKey,
-          subject: `Nová poptávka z PeakFlow.cz${source ? ` (${source})` : ""} — ${name}`,
+          subject: `Nová poptávka z PeakFlow.cz${source ? ` (${source})` : ""}${
+            service ? ` [${service.name}]` : ""
+          } — ${name}`,
           from_name: "PeakFlow.cz",
           // Reply in the mail client goes straight to the lead.
           replyto: email,
@@ -79,6 +100,7 @@ export function ContactForm({
           topic: data.get("topic"),
           message: data.get("message") || "—",
           source: source ?? "kontakt",
+          ...(service ? { sluzba: `${service.name} (/${service.slug}/)` } : {}),
         }),
       });
 
@@ -183,10 +205,13 @@ export function ContactForm({
         <textarea
           className={styles.textarea}
           name="message"
+          ref={messageRef}
           rows={5}
           placeholder={messagePlaceholder}
         />
       </label>
+
+      {service && <input type="hidden" name="sluzba" value={service.slug} />}
 
       <input
         type="checkbox"

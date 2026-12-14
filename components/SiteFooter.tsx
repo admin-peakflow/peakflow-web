@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { contact, site } from "@/lib/site";
+import { getAllLandings } from "@/lib/landings";
 import styles from "./SiteFooter.module.css";
 
 const year = 2026;
@@ -15,9 +16,23 @@ function CookieSettingsLink() {
 
 /** Home uses the three-column footer; sub-pages use the single-row one. */
 export function SiteFooter({ variant = "compact" }: { variant?: "full" | "compact" }) {
+  // Servisní landingy (content/sluzby/*.json): interní odkazy ze všech stránek.
+  const landings = getAllLandings();
+  const serviceLinks = landings.map((l) => (
+    <Link key={l.slug} href={`/${l.slug}/`}>
+      {l.navTitle}
+    </Link>
+  ));
+
   if (variant === "compact") {
     return (
       <footer className={styles.footer}>
+        {landings.length > 0 && (
+          <nav className={styles.services} aria-label="Služby">
+            <strong className={styles.colTitle}>Služby</strong>
+            {serviceLinks}
+          </nav>
+        )}
         <div className={styles.compact}>
           <span>© {year} {site.legalName}</span>
           <div className={styles.compactLinks}>
@@ -61,6 +76,12 @@ export function SiteFooter({ variant = "compact" }: { variant?: "full" | "compac
           <Link href="/o-nas/">O nás</Link>
           <Link href="/kontakt/">Kontakt</Link>
         </div>
+        {landings.length > 0 && (
+          <div className={styles.col}>
+            <strong className={styles.colTitle}>Služby</strong>
+            {serviceLinks}
+          </div>
+        )}
         <div className={styles.col}>
           <strong className={styles.colTitle}>Kontakt</strong>
           <a href={`mailto:${contact.email}`}>{contact.email}</a>

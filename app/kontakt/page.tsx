@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { ContactForm } from "@/components/ContactForm";
 import { contact, site } from "@/lib/site";
+import { getAllLandings } from "@/lib/landings";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -55,7 +56,9 @@ export default function KontaktPage() {
           {contact.bookingUrl && (
             <p className={styles.formAlt}>Raději napíšete? Ozveme se do 2 pracovních dnů.</p>
           )}
-          <ContactForm />
+          <ContactForm
+            services={Object.fromEntries(getAllLandings().map((l) => [l.slug, l.navTitle]))}
+          />
         </div>
 
         <div className={styles.details}>

@@ -9,6 +9,9 @@
 // 6. výchozí Consent Mode v2 je na každé stránce a v <head> před GTM
 // 8. BLOG_DRAFTS=1 (náhled konceptů článků) není nasaditelný build
 // 7. GTM import: každá {{proměnná}} v tazích existuje a každý parametr z lib/analytics.ts má proměnnou
+// 9. servisní landingy (content/sluzby/*.json): validaci dělá lib/landings.ts při buildu (rozbitý
+//    soubor build shodí); tady jen JSON parse a pak každá publikovaná stránka out/<slug>/index.html
+//    má právě jeden <h1> a JSON-LD Service + FAQPage
 //
 // Lint zatím není: `next lint` v projektu nemá ESLint konfiguraci.
 import { execSync } from "node:child_process";
@@ -30,7 +33,23 @@ const run = (cmd) => execSync(cmd, { stdio: "inherit" });
 step("no blog drafts in a deployable build", () => {
   if (process.env.BLOG_DRAFTS === "1") throw new Error("BLOG_DRAFTS=1 shows unreviewed articles, preview only");
 });
+const LANDINGS_DIR = join("content", "sluzby");
+const landings = [];
+step("service landing JSON parses", () => {
+  if (!existsSync(LANDINGS_DIR)) return;
+  const bad = [];
+  for (const f of readdirSync(LANDINGS_DIR).filter((f) => f.endsWith(".json"))) {
+    try {
+      const data = JSON.parse(readFileSync(join(LANDINGS_DIR, f), "utf8"));
+      if (data.draft !== true) landings.push(f.replace(/\.json$/, ""));
+    } catch (e) {
+      bad.push(`${f}: ${e.message}`);
+    }
+  }
+  if (bad.length) throw new Error(bad.join("; "));
+});
 step("typecheck", () => run("npx tsc --noEmit"));
+// Build zároveň validuje content/sluzby/*.json (lib/landings.ts hodí chybu u chybějícího pole).
 step("build", () => run("npx next build"));
 
 const OUT = "out";
@@ -78,6 +97,33 @@ step("every page has title, description, one h1", () => {
     if (!/<title>[^<]+<\/title>/.test(html)) bad.push(`${file}: no <title>`);
     if (!/<meta name="description" content="[^"]+"/.test(html)) bad.push(`${file}: no description`);
     if (h1 !== 1) bad.push(`${file}: ${h1}× <h1>`);
+  }
+  if (bad.length) throw new Error(bad.join("; "));
+});
+
+step("service landings: one h1, Service + FAQPage JSON-LD", () => {
+  const bad = [];
+  for (const slug of landings) {
+    const file = join(OUT, slug, "index.html");
+    if (!existsSync(file)) {
+      bad.push(`${file}: missing`);
+      continue;
+    }
+    const html = readFileSync(file, "utf8");
+    const h1 = (html.match(/<h1[\s>]/g) || []).length;
+    if (h1 !== 1) bad.push(`${file}: ${h1}× <h1>`);
+    const ld = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .flatMap((m) => {
+        try {
+          const d = JSON.parse(m[1]);
+          return Array.isArray(d) ? d : [d];
+        } catch {
+          return [];
+        }
+      })
+      .map((d) => d["@type"]);
+    if (!ld.includes("Service")) bad.push(`${file}: no Service JSON-LD`);
+    if (!ld.includes("FAQPage")) bad.push(`${file}: no FAQPage JSON-LD`);
   }
   if (bad.length) throw new Error(bad.join("; "));
 });

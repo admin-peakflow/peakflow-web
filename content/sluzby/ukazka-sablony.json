@@ -1,0 +1,109 @@
+{
+  "slug": "ukazka-sablony",
+  "draft": true,
+  "navTitle": "Ukázka šablony",
+  "title": "Ukázka šablony: automatizace přijatých faktur",
+  "description": "Ukázková landing stránka šablony služeb PeakFlow. Faktury z e‑mailu se samy vytěží, spárují s objednávkou a do účetnictví jdou až po schválení.",
+  "kicker": "Ukázka šablony · automatizace back‑office",
+  "h1": "Přijaté faktury se zpracují samy, vy jen schválíte výjimky",
+  "lead": "Tohle je **ukázková stránka** šablony servisních landingů. Text je smyšlený, ale věrohodný: faktury z e‑mailu vytěžíme, spárujeme s objednávkou a připravíme do účetnictví. Víc o tom, jak pracujeme, najdete [na stránce Služby](/sluzby/).",
+  "hero": {
+    "points": [
+      "Faktury z e‑mailu i PDF bez ručního přepisování",
+      "Párování s objednávkou a kontrola rozdílů v ceně",
+      "Do účetnictví jde jen to, co **člověk schválí**",
+      "Napojení na systémy, které už používáte"
+    ]
+  },
+  "pains": {
+    "title": "Kde dnes back‑office ztrácí čas",
+    "items": [
+      { "title": "Ruční přepisování", "body": "Účetní přepisuje desítky faktur týdně z PDF do systému. Každá chyba se hledá až při uzávěrce." },
+      { "title": "Faktura bez objednávky", "body": "Nikdo neví, kdo zboží objednal a jestli cena sedí. Faktura leží v e‑mailu a čeká." },
+      { "title": "Zapomenutá splatnost", "body": "Platby se řeší na poslední chvíli, nebo pozdě. Penále a nervy u dodavatelů." },
+      { "title": "Vše v hlavě jednoho člověka", "body": "Když je účetní na dovolené, faktury se hromadí. Postup není nikde sepsaný." }
+    ]
+  },
+  "how": {
+    "title": "Od e‑mailu po zaúčtování ve čtyřech krocích",
+    "intro": "Automatizace běží na pozadí a **nic nezapisuje sama**. Co si není jistá, ukáže člověku.",
+    "steps": [
+      { "title": "Faktura dorazí", "body": "Do sdílené schránky jako PDF, sken nebo ISDOC. Nic se nemění na straně dodavatele." },
+      { "title": "AI ji přečte", "body": "Dodavatel, IČO, částky, DPH, splatnost a položky. Funguje i u horších skenů." },
+      { "title": "Systém ji spáruje", "body": "Najde objednávku a příjemku, porovná ceny a množství a označí rozdíly." },
+      { "title": "Člověk schválí", "body": "Jedním klikem. Až potom jde faktura do účetnictví a do příkazu k úhradě." }
+    ]
+  },
+  "features": {
+    "title": "Co dostanete",
+    "intro": "Ukázkové karty funkcí. V ostré stránce sem patří jen to, co umíme doložit.",
+    "items": [
+      { "title": "Vytěžení dokladů", "body": "Údaje z PDF, skenů i e‑mailů bez šablon pro každého dodavatele." },
+      { "title": "Párování s objednávkou", "body": "Kontrola ceny, množství a dodacího listu. Rozdíly vidíte hned." },
+      { "title": "Hlídání splatnosti", "body": "Přehled, co je potřeba zaplatit tento týden, a upozornění předem." },
+      { "title": "Schvalování v mobilu", "body": "Vedoucí schválí fakturu z telefonu, i když je zrovna mimo kancelář." },
+      { "title": "Záznam o každém kroku", "body": "Kdo co schválil a kdy. Při kontrole nic nehledáte." },
+      { "title": "Kód a data patří vám", "body": "Žádná licence za uživatele. Běží ve vašem cloudu, v EU." }
+    ]
+  },
+  "ai": {
+    "title": "Faktury jsou jen začátek. Second Brain zná celou firmu.",
+    "body": "Stejná AI vrstva, která čte faktury, umí odpovídat na otázky nad ERP, CRM a dokumenty. Agenti hlídají provoz a **zapisují jen po schválení**.",
+    "items": [
+      { "title": "Odpovědi z vašich dat", "body": "„Kolik jsme letos zaplatili dodavateli X?“ Odpověď i s odkazem na doklady." },
+      { "title": "Agent na splatnosti", "body": "Každé ráno pošle přehled, co je po splatnosti a proč." },
+      { "title": "Učí se z oprav", "body": "Co účetní opraví, si zapamatuje. Do paměti to pustí až člověk." },
+      { "title": "Model podle úlohy", "body": "Claude, GPT nebo Gemini. Kdykoli vyměnitelné bez přestavby." }
+    ]
+  },
+  "systems": {
+    "title": "Napojíme se na to, co už máte",
+    "items": ["Pohoda", "Money S3", "ABRA Flexi", "Helios", "Raynet CRM", "Google Workspace", "Microsoft 365", "Vlastní ERP"]
+  },
+  "table": {
+    "title": "Ručně vs. s automatizací",
+    "head": ["Krok", "Dnes ručně", "S automatizací"],
+    "rows": [
+      ["Přepis faktury", "3–5 minut na doklad", "Hotovo do minuty, člověk jen zkontroluje"],
+      ["Párování s objednávkou", "Dohledávání v e‑mailech", "Automaticky, rozdíly **zvýrazněné**"],
+      ["Hlídání splatnosti", "Tabulka nebo paměť", "Přehled a upozornění předem"],
+      ["Schválení", "Papír na stole vedoucího", "Jeden klik v mobilu"]
+    ]
+  },
+  "proof": {
+    "title": "Ukázkový doklad z praxe",
+    "body": "Sem patří konkrétní a doložitelný výsledek, například: firma z Moravy zpracuje **300 faktur měsíčně** za dvě hodiny místo dvou dnů. V ukázce je text smyšlený, v ostré stránce jen se souhlasem klienta. Nástroj na OCR můžete vyzkoušet třeba [u partnera](https://example.com/ocr \"affiliate\") nebo si přečíst [dokumentaci](https://example.com/docs)."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Máte méně než 20 faktur měsíčně. Ruční zpracování je levnější.",
+      "Váš účetní systém už vytěžování umí a tým ho používá.",
+      "Hledáte hotovou krabici bez napojení na vaše procesy."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá",
+    "steps": [
+      { "title": "30 minut nad jedním procesem", "body": "Ukážete nám, jak dnes faktury zpracováváte. Řekneme, jestli se automatizace vyplatí." },
+      { "title": "Návrh a cena", "body": "Do týdne pošleme návrh s cenou a tím, co bude hotové v první etapě." },
+      { "title": "První etapa v provozu", "body": "Typicky do 2–4 týdnů. Běží vedle dnešního postupu, nic se nevypíná." },
+      { "title": "Ladění a předání", "body": "Doladíme výjimky, zaškolíme tým a předáme dokumentaci." }
+    ]
+  },
+  "faq": [
+    { "q": "Je tohle skutečná služba?", "a": "Ne, je to **ukázka šablony** pro test všech sekcí. Ostré služby najdete [na stránce Služby](/sluzby/)." },
+    { "q": "Zapisuje automatizace do účetnictví sama?", "a": "Ne. Všechno připraví, ale do účetnictví jde faktura až po schválení člověkem." },
+    { "q": "Co když AI fakturu přečte špatně?", "a": "Nejisté údaje označí a ukáže člověku. Co opraví, si zapamatuje pro příště." },
+    { "q": "Kde běží data?", "a": "Ve vašem cloudu v EU. Víc o tom píšeme v článku [o serverech mimo EU a GDPR](/blog/servery-mimo-eu-gdpr/)." }
+  ],
+  "related": {
+    "landings": ["neexistujici-sluzba"],
+    "articles": ["raynet-crm-automatizace", "servery-mimo-eu-gdpr", "neexistujici-clanek"]
+  },
+  "cta": {
+    "title": "Ukažte nám, jak dnes zpracováváte faktury",
+    "body": "Za 30 minut řekneme, jestli se automatizace vyplatí a co by běželo v první etapě. **Bez prezentace a bez závazku.**",
+    "button": "Chci vědět, co jde zautomatizovat"
+  }
+}

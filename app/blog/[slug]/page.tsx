@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { formatDate, getAllPosts, getPost } from "@/lib/blog";
+import { getLanding, shorten } from "@/lib/landings";
 import { MAIN_CTA, magnet, site } from "@/lib/site";
 import styles from "./page.module.css";
 
@@ -37,7 +38,15 @@ export default async function PostPage({ params }: Props) {
   const p = getPost((await params).slug);
   if (!p) notFound();
 
-  const others = getAllPosts().filter((x) => x.slug !== p.slug).slice(0, 3);
+  // Další články: nejdřív stejná kategorie, pak nejnovější (getAllPosts je seřazené od nejnovějších).
+  const rest = getAllPosts().filter((x) => x.slug !== p.slug);
+  const others = [
+    ...rest.filter((x) => x.category === p.category),
+    ...rest.filter((x) => x.category !== p.category),
+  ].slice(0, 4);
+
+  // `service: <slug>` ve frontmatteru → karta se související službou (neexistující/koncept se přeskočí).
+  const service = p.service ? getLanding(p.service) : null;
 
   const jsonLd: object[] = [
     {
@@ -107,6 +116,16 @@ export default async function PostPage({ params }: Props) {
 
         <article className={styles.prose} dangerouslySetInnerHTML={{ __html: p.html }} />
       </main>
+
+      {service && (
+        <aside className={styles.service} aria-label="Související služba">
+          <Link href={`/${service.slug}/`} className={styles.serviceCard}>
+            <span className={styles.serviceLabel}>Související služba: {service.navTitle}</span>
+            <span className={styles.serviceBody}>{shorten(service.lead, 160)}</span>
+            <span className={styles.serviceMore}>Jak to u vás uděláme →</span>
+          </Link>
+        </aside>
+      )}
 
       <section className="wrap wrapTight" style={{ paddingBottom: 48 }}>
         <div className="ctaBand ctaBandTight" data-hide-cta-bar>

@@ -4,6 +4,7 @@
  *
  * Frontmatter (jednoduché `klíč: hodnota`, bez vnořování):
  *   title, description, date (RRRR-MM-DD), author, category
+ *   service: <slug>  → nad výzvou karta „Související služba“ (landing z content/sluzby/)
  *   draft: true  → článek se nevykreslí ani neobjeví v sitemapě
  *                  (náhled konceptů: BLOG_DRAFTS=1 npm run build — nikdy nenasazovat)
  *
@@ -27,6 +28,8 @@ export type Post = {
   headings: { id: string; text: string }[];
   /** Otázky ze sekce „## Časté otázky“ (### otázka + odpověď) pro FAQPage schema. */
   faq: { q: string; a: string }[];
+  /** Volitelné `service: <slug>` = související landing z content/sluzby/. */
+  service?: string;
 };
 
 function extractFaq(body: string): Post["faq"] {
@@ -200,6 +203,7 @@ function load(slug: string): (Post & { draft: boolean }) | null {
     html,
     headings,
     faq: extractFaq(body),
+    service: data.service || undefined,
     draft: data.draft === "true",
   };
 }
