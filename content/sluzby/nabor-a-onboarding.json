@@ -2,439 +2,301 @@
   "slug": "nabor-a-onboarding",
   "draft": true,
   "navTitle": "Nábor a onboarding",
-  "title": "Automatizace náboru a onboardingu nových zaměstnanců",
-  "description": "Automatizace onboardingu zaměstnanců: přihlášky v jedné frontě, smlouva a DPP ze vzoru, podklady pro účetní včas. Za 30 minut řekneme, co má smysl u vás.",
+  "title": "Nábor a onboarding zaměstnanců bez opisování údajů",
+  "description": "Nábor a onboarding zaměstnanců: dohoda o provedení práce vznikne z přihlášky, školení BOZP nováček podepíše v telefonu, i ukrajinsky. O lidech rozhodujete vy.",
+  "pageType": "proces",
+  "accent": "green",
   "kicker": "Nábor a onboarding · od přihlášky po první směnu",
-  "h1": "Nábor a onboarding bez přepisování: od přihlášky po první směnu",
-  "lead": "Přihlášky na jednom místě, smlouva připravená před prvním dnem, údaje pro mzdovou účetní včas a účty i školení nachystané v den nástupu. Postavíme to nad e-mailem, kalendářem a mzdovým programem, které už máte. **O lidech rozhodujete vy**, podání úřadům dělá účetní.",
-  "hero": {
-    "points": [
-      "Každý uchazeč dostane potvrzení, že přihláška dorazila",
-      "Smlouva nebo DPP z vašeho vzoru, hotová před nástupem",
-      "Účty, přístupy a školení připravené na první den",
-      "Při odchodu se přístupy zruší a nic nezůstane viset"
-    ]
-  },
-  "demo": {
-    "label": "Second Brain · nástupy",
-    "ask": "Co ještě chybí, aby pondělní nástupy proběhly bez zdržení?",
-    "tools": [
-      "**Fronta nástupů** · 4 lidé nastupují v pondělí",
-      "**Osobní dotazníky** · vyplněno 3 ze 4",
-      "**Google Workspace** · účty a sdílené složky",
-      "**Kalendář** · školení BOZP a uvítací schůzky"
-    ],
-    "answer": [
-      "**V pondělí nastupují 4 lidé, 2 na HPP a 2 na DPP**",
-      "- 3 smlouvy jsou vyplněné ze vzoru a čekají na váš podpis.",
-      "- Jednomu brigádníkovi chybí v dotazníku číslo účtu, připomínka mu odešla včera.",
-      "- Účetní má úplné údaje u 3 lidí. Přihlášku na ČSSZ podá před nástupem.",
-      "**Doporučuji:** odeslat 3 smlouvy k podpisu a připravit účty na pondělí 7:00."
-    ],
-    "sources": [
-      [
-        "Fronta nástupů · dnes 8:10",
-        "4 nástupy k 21. 12., stav u každého"
-      ],
-      [
-        "Dotazníky · před 20 min",
-        "3 kompletní, 1 bez čísla účtu"
-      ],
-      [
-        "Vzory smluv",
-        "HPP sklad, DPP brigáda (vzor od vašeho advokáta)"
-      ],
-      [
-        "Kalendář provozu",
-        "BOZP pondělí 7:30, zasedačka"
+  "h1": "Nábor a onboarding: dohoda z přihlášky, školení podepsané v telefonu",
+  "lead": "Pro firmy, které nabírají brigádníky a lidi na směny ve vlnách. U nás v PackLabs, vlastní balírně, vzniká dohoda o provedení práce rovnou z přihlášky a školení BOZP podepisuje nováček na displeji telefonu, třeba v ukrajinštině.",
+  "heroVisual": {
+    "kind": "compare",
+    "before": {
+      "label": "Nástup dnes",
+      "items": [
+        "Přihlášky v e-mailu a v hlavě vedoucího",
+        "Dohoda se píše až v den nástupu",
+        "Proškolení BOZP na papírovém archu",
+        "Ukrajinský kolega podepisuje text, kterému nerozumí"
       ]
-    ],
-    "approval": {
-      "title": "Poslat 3 smlouvy k podpisu a připravit účty?",
-      "rows": [
-        [
-          "Smlouvy",
-          "2× HPP, 1× DPP k elektronickému podpisu (koncept)"
-        ],
-        [
-          "Účty",
-          "3 firemní e-maily a složky podle pozice, aktivní od pondělí 7:00 (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Odesláno po vašem schválení · zapsáno v auditním záznamu"
+    },
+    "after": {
+      "label": "Nástup u PackLabs",
+      "items": [
+        "Údaje z přihlášky se propíšou do dohody o provedení práce",
+        "Školení člověk podepíše prstem na displeji svého telefonu",
+        "Záznam o proškolení leží u jeho jména",
+        "Aplikaci si každý přepne do češtiny, nebo ukrajinštiny"
+      ]
     }
   },
+  "sampleLabel": "ukázka s vymyšlenými daty",
+  "proofBar": {
+    "note": "PackLabs je balírna, kterou sami vlastníme: nábor začíná na jejím webu a školení se podepisují v PackLabsApp."
+  },
   "pains": {
-    "title": "Nástup zaměstnance bez papírů? Zatím spíš takhle",
+    "kicker": "Co řešíme",
+    "title": "Člověk nastoupí dřív než jeho papíry",
     "items": [
       {
-        "title": "60 reakcí, polovina bez odpovědi",
-        "body": "Inzerát vyšel v pondělí, ve středu máte v e-mailu šedesát životopisů z portálů i z webu. Polovině lidí se nikdo neozval, protože se neví, kdo už odpověď dostal."
+        "title": "Šedesát životopisů a nikdo neví, komu se odpovědělo",
+        "body": "Inzerát vyšel v pondělí, ve středu je ve schránce šedesát reakcí z portálů a z webu. Polovina uchazečů nedostala ani potvrzení, protože to měl dělat „někdo z provozu“."
       },
       {
-        "title": "Ozvali jste se za týden",
-        "body": "Dobrý kandidát poslal přihlášku, termín pohovoru se domlouval přes pět e-mailů. Než jste se domluvili, nastoupil jinde."
+        "title": "Brigádník na vrátnici, dohoda v e-mailu",
+        "body": "Údaje poslal minulý týden. Do vzoru je nikdo nepřepsal, takže se dohoda tiskne v pondělí v sedm a rodné číslo má o jednu číslici víc."
       },
       {
-        "title": "Brigádník přišel, smlouva ne",
-        "body": "Pondělí ráno, nový člověk stojí na vrátnici. Údaje posílal minulý týden e-mailem, smlouvu ale nikdo nepřepsal do vzoru. Podepisuje se na koleně a s překlepem v rodném čísle."
+        "title": "Mzdová účetní se to dozví z docházky",
+        "body": "Přihláška na ČSSZ se od července 2026 podává před nástupem. Vedoucí provozu ale nástup hlásí až na konci měsíce, spolu s hodinami."
       },
       {
-        "title": "Účetní se to dozví z docházky",
-        "body": "O nástupu ví vedoucí provozu, mzdová účetní až na konci měsíce. Přihláška na ČSSZ se přitom podává před nástupem, ne po něm."
-      },
-      {
-        "title": "Nováček čeká na heslo",
-        "body": "První den sedí u stolu bez e-mailu, bez přístupu do systému a s otázkami, na které mu odpovídají ti nejvytíženější kolegové."
-      },
-      {
-        "title": "Odešel, přístup zůstal",
-        "body": "Kolega odešel před půl rokem a pořád má přístup na sdílený disk i do firemního e-mailu. Nikdo nemá seznam, kam všude ho kdy pustil."
-      }
-    ]
-  },
-  "story": {
-    "title": "Tři situace, které znáte z nástupů",
-    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
-    "tabs": [
-      {
-        "label": "Vlna přihlášek",
-        "before": "Inzerát vyšel v pondělí a ve středu je v e-mailu šedesát životopisů. Polovině lidí se nikdo neozval a termín pohovoru se s dobrým kandidátem domlouvá přes pět e-mailů.",
-        "after": "Přihlášky z portálů, webu i e-mailu jsou v **jedné frontě** bez duplicit. Každý dostane potvrzení a termín pohovoru si vybere sám z volných časů v kalendáři.",
-        "ai": [
-          "Shrne životopisy podle kritérií pozice a navrhne pořadí s vysvětlením",
-          "Nikoho sama nevyřadí, o pozvání a přijetí rozhodujete vy"
-        ]
-      },
-      {
-        "label": "Smlouva do pondělí",
-        "before": "Nový brigádník stojí v pondělí na vrátnici. Údaje poslal e-mailem, smlouvu nikdo nepřepsal a účetní se o nástupu dozví až z docházky.",
-        "after": "Údaje z online dotazníku se doplní do **vašeho vzoru** smlouvy nebo DPP. Vy ji zkontrolujete a podepíšete, účetní má podklady s předstihem.",
-        "ai": [
-          "Upozorní, komu chybí povinný údaj nebo podpis",
-          "Připomene účetní termín přihlášky na ČSSZ před nástupem"
-        ]
-      },
-      {
-        "label": "Odchod kolegy",
-        "before": "Kolega odešel před půl rokem a pořád má přístup na sdílený disk i do e-mailu. Nikdo neví, kam všude ho kdy pustil.",
-        "after": "Při odchodu přijde **seznam kroků** podle toho, co člověk dostal při nástupu. Účty se pozastaví po potvrzení vedoucího.",
-        "ai": [
-          "Najde bývalé zaměstnance, kterým zůstal přístup",
-          "Ráno pošle odpovědnému člověku, co u odchodů visí"
-        ]
+        "title": "Kontrola chce záznam z března",
+        "body": "Inspektor se ptá na školení BOZP u člověka, který nastoupil na jaře. Podepsaný list je v jednom ze tří šanonů, možná."
       }
     ]
   },
   "how": {
-    "title": "Automatizace onboardingu zaměstnanců krok za krokem",
-    "intro": "Celý nástup na jedné časové ose, od přihlášky po 90. den. Rutinu, tedy přepisování, připomínky a kontrolu úplnosti, přebírá systém. Rozhodnutí o lidech, podpis a podání úřadům zůstávají lidem.",
+    "kicker": "Jak to funguje",
+    "title": "Údaje se zadají jednou, u uchazeče",
+    "intro": "Dnes se údaje nováčka opisují na třech místech: v dohodě, ve mzdovém programu a v evidenci školení. Po zavedení je vyplní uchazeč a dál putují bez opisování.",
     "steps": [
       {
-        "title": "Přihláška a pohovor",
-        "body": "Reakce z portálů, webu i e-mailu přistanou v jedné frontě. Kandidát hned dostane potvrzení a termín pohovoru si vybere sám z volných časů v kalendáři. Koho pozvat a koho přijmout, rozhodujete vy."
+        "title": "Přihláška s potvrzením",
+        "body": "Reakce z webu, z portálů i z e-mailu se sejdou ve frontě. Uchazeč hned dostane potvrzení, že přihláška dorazila, a dozví se, dokdy se mu ozvete."
       },
       {
-        "title": "Před nástupem: dotazník a smlouva",
-        "body": "Přijatý člověk vyplní osobní dotazník v telefonu. Údaje se doplní do vašeho vzoru pracovní smlouvy, DPP nebo DPČ. Vy smlouvu zkontrolujete a podepíšete. Jde to i elektronicky, za podmínek, které popisujeme v otázkách níže."
+        "title": "Koho přijmout, rozhodne vedoucí",
+        "body": "Systém ukáže, kdo je ve frontě a jak dlouho čeká. Pozvánku na pohovor i konečné ano nebo ne odesílá vedoucí. AI uchazeče nehodnotí ani nevyřazuje.",
+        "human": true
       },
       {
-        "title": "Podklady pro mzdovou účetní",
-        "body": "Údaje o nástupu dostane účetní nebo mzdový program kompletní a s předstihem. Od 1. 7. 2026 se nový zaměstnanec přihlašuje na ČSSZ [před nástupem do práce](https://jmhz.mpsv.cz/web/jmhz). Přihlášku podá účetní, systém jen hlídá, aby měla vše včas."
-      },
-      {
-        "title": "Den nástupu",
-        "body": "Firemní e-mail, přístupy podle pozice a seznam školení jsou připravené ráno. Vedoucí má checklist prvního dne, nováček ví, kde začít."
-      },
-      {
-        "title": "Od prvního týdne po 90. den",
-        "body": "Vedoucí dostane připomínku na rozhovor po týdnu, měsíci a třech měsících, nováček krátký dotazník. Když něco drhne, víte to dřív než z výpovědi."
-      },
-      {
-        "title": "Odchod",
-        "body": "Při odchodu přijde seznam kroků: zrušit přístupy, převzít vybavení, předat agendu a informovat účetní. Odškrtává se, dokud není hotovo všechno."
-      }
-    ]
-  },
-  "feed": {
-    "title": "Co se v náboru děje, zatímco řešíte provoz",
-    "intro": "Agenti připraví, zkontrolují a připomenou. O lidech rozhodujete vy a do systémů se zapisuje **jen po schválení**.",
-    "agents": [
-      {
-        "name": "Příjem přihlášek",
-        "owner": "vedoucí provozu",
-        "level": "L1"
-      },
-      {
-        "name": "Smlouvy a dotazníky",
-        "owner": "personální oddělení",
-        "level": "L2"
-      },
-      {
-        "name": "Účty a přístupy",
-        "owner": "správce IT",
-        "level": "L2"
-      },
-      {
-        "name": "Podklady pro mzdy",
-        "owner": "mzdová účetní",
-        "level": "L1"
-      }
-    ],
-    "events": [
-      {
-        "who": "Příjem přihlášek",
-        "text": "23 nových reakcí z portálů a webu, všichni dostali potvrzení",
-        "tone": "ok"
-      },
-      {
-        "who": "Příjem přihlášek",
-        "text": "Shrnutí 23 životopisů podle kritérií pozice čeká na vedoucího",
-        "tone": "info"
-      },
-      {
-        "who": "Kalendář",
-        "text": "5 uchazečů si vybralo termín pohovoru na čtvrtek",
-        "tone": "ok"
-      },
-      {
-        "who": "Smlouvy a dotazníky",
-        "text": "Brigádníkovi chybí číslo účtu, smlouva se vrátila k doplnění",
-        "tone": "warn"
-      },
-      {
-        "who": "Podklady pro mzdy",
-        "text": "Údaje o 3 pondělních nástupech předány účetní",
-        "tone": "ok"
-      },
-      {
-        "who": "Účty a přístupy",
-        "text": "3 firemní účty připravené na pondělí po schválení",
-        "tone": "ok"
-      },
-      {
-        "who": "Účty a přístupy",
-        "text": "Bývalý řidič má stále přístup na sdílený disk, čeká na potvrzení",
-        "tone": "warn"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "23",
-        "label": "přihlášek dnes"
-      },
-      {
-        "value": "0",
-        "label": "uchazečů bez odpovědi"
-      },
-      {
-        "value": "3/4",
-        "label": "nástupů připraveno"
-      },
-      {
-        "value": "1",
-        "label": "přístup ke zrušení"
-      }
-    ]
-  },
-  "features": {
-    "title": "Co umíme postavit",
-    "intro": "Nemusíte brát všechno najednou. Začneme tím, co vás pálí nejvíc, a další části přidáme, až se první osvědčí.",
-    "items": [
-      {
-        "title": "Přihlášky v jedné frontě",
-        "body": "Odpovědi z pracovních portálů, z formuláře na webu i z e-mailu na jednom místě a bez duplicit. U každého kandidáta je vidět, v jakém je stavu a kdo ho má na starost."
-      },
-      {
-        "title": "Termíny pohovorů bez dopisování",
-        "body": "Kandidát si vybere volný termín z vašeho kalendáře a den předem mu přijde připomínka. Kdo nepřišel, se zapíše."
-      },
-      {
-        "title": "Osobní dotazník online",
-        "body": "Adresa, pojišťovna, číslo účtu a další údaje se vyplní jednou, v telefonu nebo počítači. Rodné číslo a číslo účtu se zkontrolují hned při zadání, ne až u účetní."
-      },
-      {
-        "title": "Smlouva a DPP ze vzoru",
-        "body": "Údaje se doplní do vzoru, který dodá vaše firma nebo váš advokát. Text vzoru neměníme. Když chybí povinný údaj, smlouva nevznikne a vrátí se k doplnění. Podepsané smlouvy se můžou rovnou uložit k zaměstnanci."
+        "title": "Dohoda ze vzoru",
+        "body": "Přijatý uchazeč doplní v telefonu adresu, pojišťovnu a číslo účtu. Údaje se propíšou do vašeho vzoru DPP, DPČ nebo pracovní smlouvy. Když povinný údaj chybí, dohoda k podpisu neodejde a uchazeč dostane výzvu k doplnění."
       },
       {
         "title": "Podklad pro mzdy",
-        "body": "Mzdová účetní nebo externí kancelář dostane údaje o nástupu strukturovaně a včas, ne jako přeposlaný e-mail s fotkou občanky. Rodná čísla a čísla účtů neputují e-mailem."
+        "body": "Mzdová účetní dostane úplné údaje dřív, než člověk nastoupí, a přihlášku podá včas."
       },
       {
-        "title": "Účty a přístupy podle pozice",
-        "body": "Firemní e-mail v Google Workspace nebo Microsoft 365, sdílené složky a skupiny podle toho, kam člověk nastupuje. Připravené den předem, ne až po první kávě."
-      },
-      {
-        "title": "Školení a první den",
-        "body": "Checklist nástupu podle pozice: BOZP, provozní řád, předání vybavení. Absolvované školení člověk potvrdí podpisem na displeji a záznam se uloží k jeho kartě. Jestli taková forma stačí pro vaše BOZP, ověřte u své odborně způsobilé osoby."
-      },
-      {
-        "title": "Adaptace",
-        "body": "Úkoly a připomínky pro vedoucího po týdnu, měsíci a třech měsících a krátký dotazník pro nováčka. Když navíc plánujete směny, napojí se na [plánování směn](/planovani-smen/) a nový člověk se v rozpisu objeví až s hotovou smlouvou."
-      },
-      {
-        "title": "Odchod a zrušení přístupů",
-        "body": "Offboarding podle stejného seznamu jako nástup, jen obráceně. Účty se pozastaví, vybavení se odškrtá a životopisy nepřijatých uchazečů se po lhůtě, kterou si určíte, samy smažou."
+        "title": "Školení v telefonu",
+        "body": "První den má nováček v telefonu seznam školení. Každé si přečte v jazyce, kterému rozumí, a potvrdí podpisem na displeji."
       }
     ]
   },
-  "table": {
-    "title": "Kdo co dělá při nástupu",
-    "head": [
-      "Krok",
-      "Co připraví systém",
-      "Co zůstává na vás"
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "V pondělí ráno se na vrátnici nic netiskne",
+    "items": [
+      {
+        "title": "Dohoda o provedení práce čeká na podpis dřív, než člověk dorazí.",
+        "body": "Vznikla z údajů, které uchazeč vyplnil, takže v ní nejsou překlepy z opisování. Takhle nabírá vlastní firma PackLabs."
+      },
+      {
+        "title": "Záznam o školení BOZP najdete u jména zaměstnance.",
+        "body": "Podpis prstem na displeji, datum a název školení. Šanon s podpisovými archy můžete zavřít."
+      },
+      {
+        "ref": "packlabs-app.jazyky",
+        "title": "Kdo nečte česky, podepisuje text, kterému rozumí.",
+        "body": "V PackLabs je druhým jazykem ukrajinština. Další jazyk znamená přeložit texty školení."
+      },
+      {
+        "title": "Mzdová účetní má údaje o nástupu před termínem přihlášky na ČSSZ.",
+        "body": "Ve stejném tvaru pokaždé, ne jako přeposlaný e-mail s fotkou občanky."
+      }
+    ]
+  },
+  "sample": {
+    "kicker": "Ukázka výstupu",
+    "title": "Koncept dohody a záznam o školení, jak je uvidí vedoucí",
+    "intro": "Jméno, adresu i pozici jsme vymysleli. Tvar odpovídá tomu, co vzniká z přihlášky.",
+    "documents": [
+      {
+        "title": "Dohoda o provedení práce · koncept",
+        "meta": "vyplněno z přihlášky 9. 12., vzor od vašeho advokáta",
+        "rows": [
+          ["Zaměstnanec", "Olena Kovalenko, nar. 14. 3. 1994"],
+          ["Druh práce", "balení a kompletace zboží"],
+          ["Rozsah", "nejvýše 300 hodin v kalendářním roce"],
+          ["Odměna", "190 Kč za hodinu"],
+          ["Vyhotovení odeslat na", "soukromý e-mail uvedený v přihlášce"]
+        ],
+        "highlight": "Chybí číslo zdravotní pojišťovny. Uchazečka dostala výzvu k doplnění, dohoda zatím k podpisu neodešla."
+      },
+      {
+        "title": "Záznam o proškolení",
+        "meta": "Olena Kovalenko · rozhraní v ukrajinštině",
+        "rows": [
+          ["Školení BOZP pro balírnu", "podepsáno prstem 15. 12. v 7:12"],
+          ["Provozní řád a hygiena", "podepsáno prstem 15. 12. v 7:20"],
+          ["Obsluha páskovačky", "čeká, proškolí vedoucí směny"]
+        ],
+        "highlight": "Na páskovačku smí až po podpisu posledního školení. Vedoucí směny to vidí u jejího jména."
+      }
+    ]
+  },
+  "references": {
+    "kicker": "Reference",
+    "title": "Takhle nabíráme ve vlastní balírně PackLabs",
+    "intro": "Obě reference jsou z PackLabs, naší vlastní firmy. Brigádníci a lidé na směny tam takhle nastupují. Nábor u klienta jsme zatím nestavěli.",
+    "items": [
+      {
+        "key": "packlabs-app",
+        "angle": "V PackLabsApp má provoz docházku i směny. Nováček v ní podepíše školení BOZP na displeji a jazyk si přepne na ukrajinštinu.",
+        "numbers": ["packlabs-app.jazyky"],
+        "image": "/aplikace/packlabsapp-v2-dnes.webp"
+      },
+      {
+        "key": "packlabs-web",
+        "angle": "Na webu PackLabs začíná nábor. Zájemce vyplní přihlášku a dohoda o provedení práce se z jeho údajů vygeneruje automaticky.",
+        "numbers": [],
+        "image": "/weby/packlabs-full.webp"
+      }
+    ]
+  },
+  "midCta": {
+    "text": "Co web a aplikace PackLabs dělají pro provoz, včetně náboru s dohodou z přihlášky, shrnuje případová studie.",
+    "button": "Otevřít studii PackLabs",
+    "href": "/weby/packlabs/"
+  },
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "AI uchazeče nehodnotí. Hlídá nedodělky a odpovídá nováčkům",
+    "body": "U náboru dáváme AI úzkou roli. Třídit uchazeče jí nedovolíme: [AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ces) řadí hodnocení uchazečů mezi vysoce rizikové použití a [GDPR v čl. 22](https://eur-lex.europa.eu/eli/reg/2016/679/oj/ces) dává uchazeči právo, aby o něm nerozhodl jen automat. Tři věci níže nabízíme jako doplněk, asistenta nad firemními postupy používáme v PackLabs.",
+    "can": [
+      {
+        "title": "Odpovědi z firemních postupů",
+        "body": "Kde je provozní řád a komu nahlásit nemoc. V PackLabs odpovídá týmu [interní asistent](/ai-asistenti/) nad firemními dokumenty a nové znalosti do něj pouští správce."
+      },
+      {
+        "title": "Hlídání nedodělků",
+        "body": "Ráno pošle vedoucímu seznam, komu chybí podpis dohody nebo školení. A kterému uchazeči se tři dny po přihlášce nikdo neozval."
+      },
+      {
+        "title": "Překlad pokynů",
+        "body": "Návrh ukrajinské verze provozního řádu nebo pokynu k prvnímu dni. Do aplikace ji pustí člověk, který jazyk ovládá."
+      }
     ],
-    "rows": [
-      [
-        "**Přihlášky**",
-        "Sběr do jedné fronty, potvrzení kandidátovi, u větších vln shrnutí podle vašich kritérií",
-        "Kdo půjde na pohovor a koho přijmete"
-      ],
-      [
-        "**Smlouva nebo DPP**",
-        "Vyplnění vašeho vzoru z dotazníku, kontrola povinných údajů, odeslání k podpisu",
-        "Vzor smlouvy, kontrola a podpis za firmu"
-      ],
-      [
-        "**Přihláška na ČSSZ a mzdy**",
-        "Úplné údaje pro účetní s předstihem a připomínka termínu",
-        "Účetní nebo mzdový program přihlášku podá"
-      ],
-      [
-        "**První den**",
-        "Účty, přístupy a checklist školení podle pozice",
-        "Proškolení BOZP a předání vybavení"
-      ],
-      [
-        "**Odchod**",
-        "Seznam kroků, pozastavení účtů po vašem potvrzení, upozornění účetní",
-        "Rozhovor, převzetí agendy a vybavení"
-      ]
-    ]
+    "needsApproval": [
+      "Pozvání na pohovor, odmítnutí i přijetí uchazeče.",
+      "Odeslání dohody k podpisu a předání údajů mzdové účetní."
+    ],
+    "never": [
+      "Seřadit nebo vyřadit uchazeče podle životopisu.",
+      "Ukázat osobní údaje uchazeče někomu, kdo k náboru nemá přístup."
+    ],
+    "labels": {
+      "can": "Práce pro asistenta",
+      "needsApproval": "Klikne vedoucí",
+      "never": "Zakázáno",
+      "log": "Kdo koho přijal",
+      "data": "Osobní údaje"
+    },
+    "log": "U každého uchazeče zůstává záznam, kdo ho pozval, kdo přijal a kdy odešla dohoda.",
+    "data": "Údaje uchazečů leží jen ve vašich systémech a údaje nepřijatých se po lhůtě, kterou určíte, smažou. Běžet to může na vašem serveru, nebo v datacentru v EU, výběr je na vás.",
+    "status": "nabizime"
   },
-  "ai": {
-    "title": "AI a Second Brain: shrnuje, odpovídá a hlídá, rozhodujete vy",
-    "body": "V náboru a nástupu dělá AI tři věci: shrne přihlášky, odpoví nováčkovi a ohlídá, co visí. [Second Brain](/second-brain/) je vrstva nad vašimi systémy, která zná postupy, směrnice i stav každého nástupu. O lidech nerozhoduje. Do systémů zapisuje jen to, co člověk schválí, a data zpracováváme v EU.",
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Pod náborem zůstanou vaše nástroje",
+    "intro": "Nový program pro personalistiku nekupujete. Nábor postavíme nad e-mailem, kalendářem a mzdovým programem, které už máte. Přihlášku na úřady dál podává účetní.",
+    "principles": ["role", "log", "vlastnictvi"],
     "items": [
       {
-        "title": "Shrnutí přihlášek s pravidly",
-        "body": "Při vlně stovek reakcí AI shrne životopisy podle kritérií pozice, třeba řidičák, směny nebo praxe, a navrhne pořadí s vysvětlením. Nikoho sama nevyřadí. Důvod je i právní: [AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ces) řadí AI pro třídění žádostí a hodnocení uchazečů mezi vysoce rizikové systémy (příloha III) a [GDPR v čl. 22](https://eur-lex.europa.eu/eli/reg/2016/679/oj/ces) dává uchazeči až na výjimky právo, aby o něm nerozhodl jen automat bez účasti člověka. Pravidla nastavíme s vámi, právní výklad nedáváme."
+        "name": "Provozní aplikace v telefonu",
+        "body": "Stejný základ jako PackLabsApp: školení k podpisu ve dvou jazycích. Na plochu telefonu se přidá bez obchodu s aplikacemi.",
+        "provenBy": "packlabs-app"
       },
       {
-        "title": "Nováček se ptá asistenta",
-        "body": "Kde je provozní řád, jak se zapisuje přesčas, koho volat, když nejde tiskárna. [Interní AI asistent](/ai-asistenti/) odpovídá z vašich postupů a směrnic, takže otázky nekončí u nejvytíženějších kolegů. Jak připravit podklady, popisuje článek [firemní znalostní báze pro AI](/blog/firemni-znalostni-baze-pro-ai/)."
+        "name": "Cloudflare",
+        "logo": "/logos/cloudflare.svg",
+        "body": "Na jeho serverech a databázích běží web i provozní aplikace PackLabs. V kanceláři kvůli tomu žádný počítač nestojí.",
+        "provenBy": "packlabs-web"
       },
       {
-        "title": "Hlídání nástupů a odchodů",
-        "body": "Second Brain ví, komu chybí podepsaná smlouva, kdo nemá účet a kdo odešel, ale pořád má přístup. Ráno dostane odpovědný člověk seznam toho, co visí."
+        "name": "Google Workspace nebo Microsoft 365",
+        "body": "E-mail a kalendář pro potvrzení přihlášek a termíny pohovorů. Zakládání účtů nováčkům řeší [správa Google Workspace](/sprava-google-workspace/)."
       },
       {
-        "title": "Co AI navrhla a kdo rozhodl",
-        "body": "U každého návrhu je zapsané, z čeho vycházel a kdo ho potvrdil nebo zamítl. Když se uchazeč zeptá, proč neprošel, máte odpověď."
+        "name": "Mzdový program nebo externí účetní",
+        "body": "Údaje o nástupu dostanou ve tvaru, který jejich program načte. Napojení domluvíme podle toho, co používají."
+      },
+      {
+        "name": "PeakFlow Podpis",
+        "body": "Když má dohoda odejít k podpisu na dálku, jde přes [náš elektronický podpis](/elektronicky-podpis/) a podepsané PDF se uloží ke kartě zaměstnance.",
+        "badge": "naše služba"
+      },
+      {
+        "name": "Claude",
+        "logo": "/logos/claude.svg",
+        "body": "Jazykový model pro asistenta na otázky nováčků. Dnes nejčastěji Claude, jde vyměnit za jiný.",
+        "badge": "používáme"
       }
     ]
   },
-  "systems": {
-    "title": "Napojíme to na to, co už používáte",
-    "items": [
-      "pracovní portály a náborové systémy",
-      "formulář na vašem webu",
-      "e-mail a kalendář",
-      "[Google Workspace](/google-workspace/)",
-      "Microsoft 365",
-      "mzdový program nebo externí účetní",
-      "[PeakFlow Podpis](/elektronicky-podpis/)",
-      "sdílené úložiště dokumentů"
-    ]
-  },
-  "proof": {
-    "title": "Z praxe: školení s podpisem na displeji ve vlastní firmě",
-    "body": "Celý tok nástupu u klienta zatím nemáme a vymýšlet referenci nebudeme. Co běží: ve vlastní firmě PackLabs (balení a kompletace potravin) používáme provozní aplikaci v telefonu. Lidé v ní stvrzují absolvovaná školení podpisem na displeji, takže záznam o proškolení nehledáme v šanonu. Ve stejné firmě odpovídá týmu interní AI asistent nad firemními dokumenty a postupy. Nové znalosti navrhuje sám, do paměti je pustí až člověk. Víc v [referencích](/reference/)."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
-    "items": [
-      "Nabíráte pár lidí ročně. Stačí checklist nástupu, dobré vzory smluv a připomínka v kalendáři.",
-      "Váš personální systém nábor a onboarding umí. Pak stačí ho zapnout. Napojíme jen to, co v něm chybí, třeba podklady pro mzdy nebo firemní účty.",
-      "Potřebujete lidi najít. Nejsme personální agentura ani headhunter, kandidáty za vás nehledáme. Postaráme se, aby se neztratil nikdo, kdo se přihlásí.",
-      "Potřebujete napsat nebo zkontrolovat vzor smlouvy. To je práce advokáta nebo mzdové účetní. My vzor vyplňujeme, právní text nepíšeme."
-    ]
-  },
-  "process": {
-    "title": "Jak spolupráce probíhá",
-    "steps": [
-      {
-        "title": "30 minut nad vašimi nástupy",
-        "body": "Kolik lidí nabíráte a kdy, na jaké smlouvy, kam chodí přihlášky a kdo vede mzdy. Řekneme, jestli vám pomůžeme, nebo stačí něco jednoduššího."
-      },
-      {
-        "title": "Mapa nástupu",
-        "body": "Projdeme cestu od inzerátu po první výplatu a odchod: kdo co zadává, kde se údaje přepisují a kde hrozí, že něco nestihnete. Rozsah a cenu dostanete předem a písemně."
-      },
-      {
-        "title": "Pilot na jedné pozici",
-        "body": "Jedna pozice nebo jedna vlna brigádníků. Vzory smluv dodáváte vy, ostrá data jdou do systému až po vašem odsouhlasení."
-      },
-      {
-        "title": "Rozjetí",
-        "body": "Zaškolíme vedoucí a mzdovou účetní a připravíme krátký návod pro kandidáty."
-      },
-      {
-        "title": "Provoz",
-        "body": "Hlídáme, že nástupy běží, a když se změní vzor smlouvy nebo pravidla, tok upravíme."
-      }
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Kde se nástupy vyplatí svázat",
+    "forLabel": "Vyplatí se, když",
+    "notForLabel": "Stačí checklist, když",
+    "for": [
+      "Nabíráte brigádníky a směnové lidi ve vlnách, třeba před sezónou nebo s novou zakázkou.",
+      "Část lidí nemluví česky a školení dnes podepisují, aniž mu rozumějí.",
+      "Mzdy vede externí účetní a údaje o nástupech jí dnes chodí e-mailem."
+    ],
+    "notFor": [
+      "Přijímáte pár lidí za rok. Vystačíte si s dobrým vzorem smlouvy a připomínkou v kalendáři.",
+      "Hledáte, kdo vám lidi najde. Personální agentura nejsme, staráme se o ty, kdo se už přihlásili.",
+      "Potřebujete sepsat nebo zkontrolovat vzor smlouvy. Na to je advokát, my do hotového vzoru jen doplňujeme údaje."
     ]
   },
   "faq": [
     {
       "q": "Jak automatizovat onboarding zaměstnanců?",
-      "a": "Začněte tím, co se opakuje u každého nástupu: sběr údajů, smlouva ze vzoru, podklady pro účetní, účty a školení. Tyhle kroky jde svázat do jednoho toku, ve kterém se údaje zadají jednou a dál se nepřepisují. Rozhodnutí o lidech a podpis zůstávají člověku."
+      "a": "Vezměte kroky, které se opakují u každého nástupu: sběr údajů, dohoda nebo smlouva ze vzoru, podklady pro mzdy, školení. Údaje ať vyplní uchazeč jednou a dál se jen propisují. Rozhodnutí o přijetí a podpis za firmu zůstávají člověku. Celý postup od podpisu po 90. den rozepisuje [checklist onboardingu](/blog/onboarding-zamestnancu-checklist/)."
     },
     {
       "q": "Dá se DPP uzavřít elektronicky?",
-      "a": "Ano. [Zákoník práce v § 21](https://www.e-sbirka.cz/sb/2006/262) umožňuje uzavřít elektronicky pracovní smlouvu, DPP i DPČ, má ale svá pravidla, například pro doručení vyhotovení zaměstnanci a pro odstoupení. Co elektronický podpis smluv obnáší, popisuje článek [elektronický podpis smluv](/blog/elektronicky-podpis-smluv/). Jaký typ podpisu použít, doporučujeme probrat s vaším právníkem."
+      "a": "Ano. [Zákoník práce v § 21](https://www.e-sbirka.cz/sb/2006/262) dovoluje elektronicky uzavřít pracovní smlouvu, DPP i DPČ. Vyhotovení musí odejít na soukromý e-mail zaměstnance. Ten může do 7 dnů od doručení písemně odstoupit, dokud nezačal pracovat. Podrobnosti najdete v článku [DPP elektronicky](/blog/dpp-elektronicky/), typ podpisu probírejte se svým právníkem."
     },
     {
-      "q": "Jde pracovní smlouvy podepisovat elektronicky rovnou z nástupu?",
-      "a": "Na tok nástupu napojíme [elektronický podpis](/elektronicky-podpis/), aby smlouva vznikla z dotazníku a podepsaná se uložila k zaměstnanci. U každého typu dokumentu s vámi na začátku projdeme, jestli zvolený podpis stačí. Když už podpisovou službu máte, zapojíme do toku tu."
+      "q": "Kdy přihlásit brigádníka na DPP na ČSSZ?",
+      "a": "Od 1. 7. 2026 [před nástupem do práce](https://jmhz.mpsv.cz/web/jmhz), i u dohody o provedení práce. U cizinců to platí už od 1. 4. 2026. Přihlášku podává účetní nebo mzdový program, ne my. Náš díl je, aby měli úplné údaje s předstihem."
     },
     {
-      "q": "Podáváte za nás přihlášku zaměstnance na ČSSZ?",
-      "a": "Ne. Přihlášku podává mzdový program nebo účetní. My se staráme o to, aby měli úplné údaje včas, protože od 1. 7. 2026 se nový zaměstnanec přihlašuje [před nástupem do práce](https://jmhz.mpsv.cz/web/jmhz)."
+      "q": "Smí AI vybírat uchazeče podle životopisu?",
+      "a": "Zákon to nezakazuje, ale malé firmě to nedoporučujeme. Třídění životopisů spadá pod vysoce rizikové použití AI a uchazeč má právo, aby o něm rozhodl člověk. U nás proto AI uchazeče netřídí. Pomáhá přijatým lidem a vedoucímu s nedodělky."
     },
     {
-      "q": "Smí AI třídit životopisy uchazečů?",
-      "a": "Ano, s pravidly. AI Act ji řadí mezi vysoce rizikové systémy a GDPR dává uchazeči až na výjimky právo, aby o něm nerozhodl jen automat bez účasti člověka. U nás proto AI shrnuje a navrhuje, nikoho sama nevyřadí a zapisuje se, kdo rozhodl. Právní výklad pro konkrétní případ nedáváme."
+      "q": "Platí podpis školení BOZP prstem na displeji?",
+      "a": "V PackLabs tak záznamy o proškolení vedeme. Jestli taková forma stačí pro vaše rizika a typy školení, ověřte u své odborně způsobilé osoby v BOZP. Záznam obsahuje jméno, název školení, datum a čas podpisu."
     },
     {
       "q": "Jak zajistit, aby bývalý zaměstnanec neměl přístup k firemním datům?",
-      "a": "Mít seznam, kam všude člověk při nástupu dostal přístup, a při odchodu ho projít. Když účty vznikají podle pozice ze stejného toku, seznam vzniká sám. Při odchodu se účty pozastaví po potvrzení vedoucího a nic se nezapomene."
+      "a": "Vést seznam, kam všude člověk při nástupu dostal přístup, a při odchodu ho projít položku po položce. U firemních účtů v Google Workspace to umíme převzít jako součást [správy Google Workspace](/sprava-google-workspace/)."
     },
     {
       "q": "Kolik stojí automatizace náboru a onboardingu?",
-      "a": "Ceník na webu nemáme, záleží na počtu nástupů, systémech a tom, kolik kroků chcete zautomatizovat. Cenu za konkrétní rozsah dostanete předem a písemně, po úvodních 30 minutách nad vašimi nástupy."
+      "a": "Cenu určuje počet nástupů za rok, počet vzorů smluv a to, jestli se napojuje mzdový program. První etapou bývá přihláška s dohodou ze vzoru a nabídku na ni dostanete s částkou i termínem, než se začne. Jak se cena počítá obecně, je v článku [kolik stojí automatizace](/blog/kolik-stoji-automatizace/)."
     }
   ],
   "related": {
-    "landings": [
-      "planovani-smen",
-      "elektronicky-podpis",
-      "ai-asistenti",
-      "second-brain"
-    ],
+    "landings": ["planovani-smen", "elektronicky-podpis", "ai-asistenti", "sprava-google-workspace"],
     "articles": [
+      "onboarding-zamestnancu-checklist",
+      "dpp-elektronicky",
       "elektronicky-podpis-smluv",
-      "firemni-znalostni-baze-pro-ai",
-      "co-automatizovat-ve-firme"
+      "firemni-znalostni-baze-pro-ai"
     ]
   },
   "cta": {
-    "title": "Ukažte nám, jak dnes vypadá váš nástup",
-    "body": "Zavolejte nebo napište. Za 30 minut projdeme, kudy u vás jde člověk od přihlášky po první směnu a kde se údaje přepisují. Řekneme, co má smysl zautomatizovat, a taky kdy vám stačí checklist.",
-    "button": "Probrat naše nástupy"
+    "title": "Kolik lidí nastupuje u vás před příští sezónou?",
+    "body": "Stačí pár vět o tom, kam dnes chodí přihlášky a kdo vede mzdy. Ukážeme, jak by nástup vypadal u vás. Při pár nástupech za rok dostanete místo nabídky seznam, co mít v papírovém checklistu.",
+    "button": "Připravit nástupy na sezónu",
+    "heroLink": {
+      "text": "Jak to běží v PackLabs",
+      "href": "#reference"
+    }
   }
 }
