@@ -1,0 +1,275 @@
+{
+  "slug": "nabor-a-onboarding",
+  "draft": true,
+  "navTitle": "Nábor a onboarding",
+  "title": "Automatizace náboru a onboardingu nových zaměstnanců",
+  "description": "Automatizace onboardingu zaměstnanců: přihlášky v jedné frontě, smlouva a DPP ze vzoru, podklady pro účetní včas. Za 30 minut řekneme, co má smysl u vás.",
+  "kicker": "Nábor a onboarding · od přihlášky po první směnu",
+  "h1": "Nábor a onboarding bez přepisování: od přihlášky po první směnu",
+  "lead": "Přihlášky na jednom místě, smlouva připravená před prvním dnem, údaje pro mzdovou účetní včas a účty i školení nachystané v den nástupu. Postavíme to nad e-mailem, kalendářem a mzdovým programem, které už máte. **O lidech rozhodujete vy**, podání úřadům dělá účetní.",
+  "hero": {
+    "points": [
+      "Každý uchazeč dostane potvrzení, že přihláška dorazila",
+      "Smlouva nebo DPP z vašeho vzoru, hotová před nástupem",
+      "Účty, přístupy a školení připravené na první den",
+      "Při odchodu se přístupy zruší a nic nezůstane viset"
+    ]
+  },
+  "pains": {
+    "title": "Nástup zaměstnance bez papírů? Zatím spíš takhle",
+    "items": [
+      {
+        "title": "60 reakcí, polovina bez odpovědi",
+        "body": "Inzerát vyšel v pondělí, ve středu máte v e-mailu šedesát životopisů z portálů i z webu. Polovině lidí se nikdo neozval, protože se neví, kdo už odpověď dostal."
+      },
+      {
+        "title": "Ozvali jste se za týden",
+        "body": "Dobrý kandidát poslal přihlášku, termín pohovoru se domlouval přes pět e-mailů. Než jste se domluvili, nastoupil jinde."
+      },
+      {
+        "title": "Brigádník přišel, smlouva ne",
+        "body": "Pondělí ráno, nový člověk stojí na vrátnici. Údaje posílal minulý týden e-mailem, smlouvu ale nikdo nepřepsal do vzoru. Podepisuje se na koleně a s překlepem v rodném čísle."
+      },
+      {
+        "title": "Účetní se to dozví z docházky",
+        "body": "O nástupu ví vedoucí provozu, mzdová účetní až na konci měsíce. Přihláška na ČSSZ se přitom podává před nástupem, ne po něm."
+      },
+      {
+        "title": "Nováček čeká na heslo",
+        "body": "První den sedí u stolu bez e-mailu, bez přístupu do systému a s otázkami, na které mu odpovídají ti nejvytíženější kolegové."
+      },
+      {
+        "title": "Odešel, přístup zůstal",
+        "body": "Kolega odešel před půl rokem a pořád má přístup na sdílený disk i do firemního e-mailu. Nikdo nemá seznam, kam všude ho kdy pustil."
+      }
+    ]
+  },
+  "how": {
+    "title": "Automatizace onboardingu zaměstnanců krok za krokem",
+    "intro": "Celý nástup na jedné časové ose, od přihlášky po 90. den. Rutinu, tedy přepisování, připomínky a kontrolu úplnosti, přebírá systém. Rozhodnutí o lidech, podpis a podání úřadům zůstávají lidem.",
+    "steps": [
+      {
+        "title": "Přihláška a pohovor",
+        "body": "Reakce z portálů, webu i e-mailu přistanou v jedné frontě. Kandidát hned dostane potvrzení a termín pohovoru si vybere sám z volných časů v kalendáři. Koho pozvat a koho přijmout, rozhodujete vy."
+      },
+      {
+        "title": "Před nástupem: dotazník a smlouva",
+        "body": "Přijatý člověk vyplní osobní dotazník v telefonu. Údaje se doplní do vašeho vzoru pracovní smlouvy, DPP nebo DPČ. Vy smlouvu zkontrolujete a podepíšete. Jde to i elektronicky, za podmínek, které popisujeme v otázkách níže."
+      },
+      {
+        "title": "Podklady pro mzdovou účetní",
+        "body": "Údaje o nástupu dostane účetní nebo mzdový program kompletní a s předstihem. Od 1. 7. 2026 se nový zaměstnanec přihlašuje na ČSSZ [před nástupem do práce](https://jmhz.mpsv.cz/web/jmhz). Přihlášku podá účetní, systém jen hlídá, aby měla vše včas."
+      },
+      {
+        "title": "Den nástupu",
+        "body": "Firemní e-mail, přístupy podle pozice a seznam školení jsou připravené ráno. Vedoucí má checklist prvního dne, nováček ví, kde začít."
+      },
+      {
+        "title": "Od prvního týdne po 90. den",
+        "body": "Vedoucí dostane připomínku na rozhovor po týdnu, měsíci a třech měsících, nováček krátký dotazník. Když něco drhne, víte to dřív než z výpovědi."
+      },
+      {
+        "title": "Odchod",
+        "body": "Při odchodu přijde seznam kroků: zrušit přístupy, převzít vybavení, předat agendu a informovat účetní. Odškrtává se, dokud není hotovo všechno."
+      }
+    ]
+  },
+  "features": {
+    "title": "Co umíme postavit",
+    "intro": "Nemusíte brát všechno najednou. Začneme tím, co vás pálí nejvíc, a další části přidáme, až se první osvědčí.",
+    "items": [
+      {
+        "title": "Přihlášky v jedné frontě",
+        "body": "Odpovědi z pracovních portálů, z formuláře na webu i z e-mailu na jednom místě a bez duplicit. U každého kandidáta je vidět, v jakém je stavu a kdo ho má na starost."
+      },
+      {
+        "title": "Termíny pohovorů bez dopisování",
+        "body": "Kandidát si vybere volný termín z vašeho kalendáře a den předem mu přijde připomínka. Kdo nepřišel, se zapíše."
+      },
+      {
+        "title": "Osobní dotazník online",
+        "body": "Adresa, pojišťovna, číslo účtu a další údaje se vyplní jednou, v telefonu nebo počítači. Rodné číslo a číslo účtu se zkontrolují hned při zadání, ne až u účetní."
+      },
+      {
+        "title": "Smlouva a DPP ze vzoru",
+        "body": "Údaje se doplní do vzoru, který dodá vaše firma nebo váš advokát. Text vzoru neměníme. Když chybí povinný údaj, smlouva nevznikne a vrátí se k doplnění. Podepsané smlouvy se můžou rovnou uložit k zaměstnanci."
+      },
+      {
+        "title": "Podklad pro mzdy",
+        "body": "Mzdová účetní nebo externí kancelář dostane údaje o nástupu strukturovaně a včas, ne jako přeposlaný e-mail s fotkou občanky. Rodná čísla a čísla účtů neputují e-mailem."
+      },
+      {
+        "title": "Účty a přístupy podle pozice",
+        "body": "Firemní e-mail v Google Workspace nebo Microsoft 365, sdílené složky a skupiny podle toho, kam člověk nastupuje. Připravené den předem, ne až po první kávě."
+      },
+      {
+        "title": "Školení a první den",
+        "body": "Checklist nástupu podle pozice: BOZP, provozní řád, předání vybavení. Absolvované školení člověk potvrdí podpisem na displeji a záznam se uloží k jeho kartě. Jestli taková forma stačí pro vaše BOZP, ověřte u své odborně způsobilé osoby."
+      },
+      {
+        "title": "Adaptace",
+        "body": "Úkoly a připomínky pro vedoucího po týdnu, měsíci a třech měsících a krátký dotazník pro nováčka. Když navíc plánujete směny, napojí se na [plánování směn](/planovani-smen/) a nový člověk se v rozpisu objeví až s hotovou smlouvou."
+      },
+      {
+        "title": "Odchod a zrušení přístupů",
+        "body": "Offboarding podle stejného seznamu jako nástup, jen obráceně. Účty se pozastaví, vybavení se odškrtá a životopisy nepřijatých uchazečů se po lhůtě, kterou si určíte, samy smažou."
+      }
+    ]
+  },
+  "table": {
+    "title": "Kdo co dělá při nástupu",
+    "head": [
+      "Krok",
+      "Co připraví systém",
+      "Co zůstává na vás"
+    ],
+    "rows": [
+      [
+        "**Přihlášky**",
+        "Sběr do jedné fronty, potvrzení kandidátovi, u větších vln shrnutí podle vašich kritérií",
+        "Kdo půjde na pohovor a koho přijmete"
+      ],
+      [
+        "**Smlouva nebo DPP**",
+        "Vyplnění vašeho vzoru z dotazníku, kontrola povinných údajů, odeslání k podpisu",
+        "Vzor smlouvy, kontrola a podpis za firmu"
+      ],
+      [
+        "**Přihláška na ČSSZ a mzdy**",
+        "Úplné údaje pro účetní s předstihem a připomínka termínu",
+        "Účetní nebo mzdový program přihlášku podá"
+      ],
+      [
+        "**První den**",
+        "Účty, přístupy a checklist školení podle pozice",
+        "Proškolení BOZP a předání vybavení"
+      ],
+      [
+        "**Odchod**",
+        "Seznam kroků, pozastavení účtů po vašem potvrzení, upozornění účetní",
+        "Rozhovor, převzetí agendy a vybavení"
+      ]
+    ]
+  },
+  "ai": {
+    "title": "AI a Second Brain: shrnuje, odpovídá a hlídá, rozhodujete vy",
+    "body": "V náboru a nástupu dělá AI tři věci: shrne přihlášky, odpoví nováčkovi a ohlídá, co visí. [Second Brain](/second-brain/) je vrstva nad vašimi systémy, která zná postupy, směrnice i stav každého nástupu. O lidech nerozhoduje. Do systémů zapisuje jen to, co člověk schválí, a data zpracováváme v EU.",
+    "items": [
+      {
+        "title": "Shrnutí přihlášek s pravidly",
+        "body": "Při vlně stovek reakcí AI shrne životopisy podle kritérií pozice, třeba řidičák, směny nebo praxe, a navrhne pořadí s vysvětlením. Nikoho sama nevyřadí. Důvod je i právní: [AI Act](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/ces) řadí AI pro třídění žádostí a hodnocení uchazečů mezi vysoce rizikové systémy (příloha III) a [GDPR v čl. 22](https://eur-lex.europa.eu/eli/reg/2016/679/oj/ces) dává uchazeči až na výjimky právo, aby o něm nerozhodl jen automat bez účasti člověka. Pravidla nastavíme s vámi, právní výklad nedáváme."
+      },
+      {
+        "title": "Nováček se ptá asistenta",
+        "body": "Kde je provozní řád, jak se zapisuje přesčas, koho volat, když nejde tiskárna. [Interní AI asistent](/ai-asistenti/) odpovídá z vašich postupů a směrnic, takže otázky nekončí u nejvytíženějších kolegů. Jak připravit podklady, popisuje článek [firemní znalostní báze pro AI](/blog/firemni-znalostni-baze-pro-ai/)."
+      },
+      {
+        "title": "Hlídání nástupů a odchodů",
+        "body": "Second Brain ví, komu chybí podepsaná smlouva, kdo nemá účet a kdo odešel, ale pořád má přístup. Ráno dostane odpovědný člověk seznam toho, co visí."
+      },
+      {
+        "title": "Co AI navrhla a kdo rozhodl",
+        "body": "U každého návrhu je zapsané, z čeho vycházel a kdo ho potvrdil nebo zamítl. Když se uchazeč zeptá, proč neprošel, máte odpověď."
+      }
+    ]
+  },
+  "systems": {
+    "title": "Napojíme to na to, co už používáte",
+    "items": [
+      "pracovní portály a náborové systémy",
+      "formulář na vašem webu",
+      "e-mail a kalendář",
+      "[Google Workspace](/google-workspace/)",
+      "Microsoft 365",
+      "mzdový program nebo externí účetní",
+      "[PeakFlow Podpis](/elektronicky-podpis/)",
+      "sdílené úložiště dokumentů"
+    ]
+  },
+  "proof": {
+    "title": "Z praxe: školení s podpisem na displeji ve vlastní firmě",
+    "body": "Celý tok nástupu u klienta zatím nemáme a vymýšlet referenci nebudeme. Co běží: ve vlastní firmě PackLabs (balení a kompletace potravin) používáme od listopadu 2026 provozní aplikaci v telefonu. Lidé v ní stvrzují absolvovaná školení podpisem na displeji, takže záznam o proškolení nehledáme v šanonu. Ve stejné firmě odpovídá týmu interní AI asistent nad firemními dokumenty a postupy. Nové znalosti navrhuje sám, do paměti je pustí až člověk. Víc v [referencích](/reference/)."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Nabíráte pár lidí ročně. Stačí checklist nástupu, dobré vzory smluv a připomínka v kalendáři.",
+      "Váš personální systém nábor a onboarding umí. Pak stačí ho zapnout. Napojíme jen to, co v něm chybí, třeba podklady pro mzdy nebo firemní účty.",
+      "Potřebujete lidi najít. Nejsme personální agentura ani headhunter, kandidáty za vás nehledáme. Postaráme se, aby se neztratil nikdo, kdo se přihlásí.",
+      "Potřebujete napsat nebo zkontrolovat vzor smlouvy. To je práce advokáta nebo mzdové účetní. My vzor vyplňujeme, právní text nepíšeme."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá",
+    "steps": [
+      {
+        "title": "30 minut nad vašimi nástupy",
+        "body": "Kolik lidí nabíráte a kdy, na jaké smlouvy, kam chodí přihlášky a kdo vede mzdy. Řekneme, jestli vám pomůžeme, nebo stačí něco jednoduššího."
+      },
+      {
+        "title": "Mapa nástupu",
+        "body": "Projdeme cestu od inzerátu po první výplatu a odchod: kdo co zadává, kde se údaje přepisují a kde hrozí, že něco nestihnete. Rozsah a cenu dostanete předem a písemně."
+      },
+      {
+        "title": "Pilot na jedné pozici",
+        "body": "Jedna pozice nebo jedna vlna brigádníků. Vzory smluv dodáváte vy, ostrá data jdou do systému až po vašem odsouhlasení."
+      },
+      {
+        "title": "Rozjetí",
+        "body": "Zaškolíme vedoucí a mzdovou účetní a připravíme krátký návod pro kandidáty."
+      },
+      {
+        "title": "Provoz",
+        "body": "Hlídáme, že nástupy běží, a když se změní vzor smlouvy nebo pravidla, tok upravíme."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Jak automatizovat onboarding zaměstnanců?",
+      "a": "Začněte tím, co se opakuje u každého nástupu: sběr údajů, smlouva ze vzoru, podklady pro účetní, účty a školení. Tyhle kroky jde svázat do jednoho toku, ve kterém se údaje zadají jednou a dál se nepřepisují. Rozhodnutí o lidech a podpis zůstávají člověku."
+    },
+    {
+      "q": "Dá se DPP uzavřít elektronicky?",
+      "a": "Ano. [Zákoník práce v § 21](https://www.e-sbirka.cz/sb/2006/262) umožňuje uzavřít elektronicky pracovní smlouvu, DPP i DPČ, má ale svá pravidla, například pro doručení vyhotovení zaměstnanci a pro odstoupení. Co elektronický podpis smluv obnáší, popisuje článek [elektronický podpis smluv](/blog/elektronicky-podpis-smluv/). Jaký typ podpisu použít, doporučujeme probrat s vaším právníkem."
+    },
+    {
+      "q": "Jde pracovní smlouvy podepisovat elektronicky rovnou z nástupu?",
+      "a": "Na tok nástupu napojíme [elektronický podpis](/elektronicky-podpis/), aby smlouva vznikla z dotazníku a podepsaná se uložila k zaměstnanci. U každého typu dokumentu s vámi na začátku projdeme, jestli zvolený podpis stačí. Když už podpisovou službu máte, zapojíme do toku tu."
+    },
+    {
+      "q": "Podáváte za nás přihlášku zaměstnance na ČSSZ?",
+      "a": "Ne. Přihlášku podává mzdový program nebo účetní. My se staráme o to, aby měli úplné údaje včas, protože od 1. 7. 2026 se nový zaměstnanec přihlašuje [před nástupem do práce](https://jmhz.mpsv.cz/web/jmhz)."
+    },
+    {
+      "q": "Smí AI třídit životopisy uchazečů?",
+      "a": "Ano, s pravidly. AI Act ji řadí mezi vysoce rizikové systémy a GDPR dává uchazeči až na výjimky právo, aby o něm nerozhodl jen automat bez účasti člověka. U nás proto AI shrnuje a navrhuje, nikoho sama nevyřadí a zapisuje se, kdo rozhodl. Právní výklad pro konkrétní případ nedáváme."
+    },
+    {
+      "q": "Jak zajistit, aby bývalý zaměstnanec neměl přístup k firemním datům?",
+      "a": "Mít seznam, kam všude člověk při nástupu dostal přístup, a při odchodu ho projít. Když účty vznikají podle pozice ze stejného toku, seznam vzniká sám. Při odchodu se účty pozastaví po potvrzení vedoucího a nic se nezapomene."
+    },
+    {
+      "q": "Kolik stojí automatizace náboru a onboardingu?",
+      "a": "Ceník na webu nemáme, záleží na počtu nástupů, systémech a tom, kolik kroků chcete zautomatizovat. Cenu za konkrétní rozsah dostanete předem a písemně, po úvodních 30 minutách nad vašimi nástupy."
+    }
+  ],
+  "related": {
+    "landings": [
+      "planovani-smen",
+      "elektronicky-podpis",
+      "ai-asistenti",
+      "second-brain"
+    ],
+    "articles": [
+      "elektronicky-podpis-smluv",
+      "firemni-znalostni-baze-pro-ai",
+      "co-automatizovat-ve-firme"
+    ]
+  },
+  "cta": {
+    "title": "Ukažte nám, jak dnes vypadá váš nástup",
+    "body": "Zavolejte nebo napište. Za 30 minut projdeme, kudy u vás jde člověk od přihlášky po první směnu a kde se údaje přepisují. Řekneme, co má smysl zautomatizovat, a taky kdy vám stačí checklist.",
+    "button": "Probrat naše nástupy"
+  }
+}
