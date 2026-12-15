@@ -2,421 +2,321 @@
   "slug": "planovani-smen",
   "draft": false,
   "navTitle": "Plánování směn a docházka",
-  "title": "Systém pro plánování směn a docházku z telefonu",
-  "description": "Systém pro plánování směn: rozpis z dostupností a plánu zakázek, docházka z telefonu a hodiny jako hotový podklad pro mzdy. Na lhůty a limity upozorní předem.",
-  "kicker": "Plánování směn a evidence pracovní doby",
-  "h1": "Systém pro plánování směn a docházku: rozpis podle zakázek, hodiny rovnou do mezd",
-  "lead": "Pro výrobu, balírny, sklady, služby a prodejny, kde se rozpis skládá v neděli večer v Excelu a mzdová účetní na konci měsíce opisuje hodiny. Rozpis vznikne z toho, kdy lidé můžou, a z toho, kolik práce na vás čeká. Vedoucí ho upraví a schválí a lidé ho dostanou do telefonu. Stavíme ho na míru, často nad hotovou aplikací, kterou už používáte. A když vám hotová aplikace stačí, řekneme to v prvním hovoru.",
-  "hero": {
-    "points": [
-      "Dostupnosti lidé zadají v telefonu, nikdo je nesbírá po zprávách",
-      "Počet lidí na směnu vychází z plánu zakázek",
-      "Upozornění na lhůty a limity ještě před zveřejněním rozpisu",
-      "Docházka z telefonu a podklad pro mzdy bez opisování"
-    ]
+  "title": "Plánování směn a docházka v telefonu, hodiny pro mzdy",
+  "description": "Plánování směn a docházka v telefonu: volnou směnu si lidé zaberou, vedoucí ji potvrdí a hodiny jdou rovnou mzdové účetní. Ve vlastní firmě PackLabs to běží.",
+  "pageType": "system",
+  "accent": "green",
+  "kicker": "Směny a docházka · podklady pro mzdy",
+  "h1": "Plánování směn a docházka v telefonu: rozpis, který si lidé obsadí, a hodiny hotové pro mzdy",
+  "lead": "Pro směnné provozy ve výrobě a ve skladu, kde rozpis vzniká v neděli večer v Excelu a mzdová účetní opisuje hodiny z papíru. Ve vlastní firmě PackLabs lidé zapisují příchod, odchod i hotovou práci v telefonu, česky i ukrajinsky.",
+  "heroVisual": {
+    "kind": "screenshot",
+    "shots": [
+      {
+        "src": "/ukazky/packlabsapp-smeny.webp",
+        "alt": "PackLabsApp v telefonu: týdenní rozpis směn po dnech, u každého dne počet lidí a hodin (ukázková verze)",
+        "frame": "phone"
+      },
+      {
+        "src": "/ukazky/packlabsapp-dnes.webp",
+        "alt": "PackLabsApp v telefonu: dnešní směny vedle skutečné docházky a kdo je právě v práci (ukázková verze)",
+        "frame": "phone"
+      }
+    ],
+    "caption": "PackLabsApp, ukázková verze s vymyšlenými daty: týdenní rozpis a dnešní směny porovnané s docházkou."
   },
-  "demo": {
-    "label": "Second Brain · směny",
-    "ask": "Připrav návrh rozpisu balírny na další dva týdny podle zakázek a dostupností.",
-    "tools": [
-      "**Plán zakázek** · 14 zakázek balení",
-      "**Dostupnosti** · 31 ze 34 lidí vyplnilo",
-      "**Docházka** · letošní hodiny u DPP",
-      "**Pravidla rozpisu** · délka směn a odpočinek"
-    ],
-    "answer": [
-      "**Návrh je hotový: 88 z 92 potřebných směn obsazeno**",
-      "- Chybí 4 směny: 2 ve středu odpoledne, 2 v sobotu ráno.",
-      "- Jednomu brigádníkovi na DPP zbývá 14 hodin do ročního stropu, v návrhu má jen 1 směnu.",
-      "- U 2 lidí by chyběl odpočinek po noční, v návrhu jsou přesunutí na odpolední.",
-      "**Doporučuji:** nabídnout volné směny 5 lidem, kteří ty dny můžou."
-    ],
-    "sources": [
-      [
-        "Plán zakázek · dnes 7:00",
-        "14 zakázek balení na další dva týdny"
-      ],
-      [
-        "Dostupnosti · před 20 min",
-        "31 ze 34 lidí, 3 ještě nevyplnili"
-      ],
-      [
-        "Docházka · k včerejšku",
-        "Odpracované hodiny u DPP za letošní rok"
-      ],
-      [
-        "Pravidla rozpisu",
-        "Typy směn a limity potvrzené mzdovou účetní"
-      ]
-    ],
-    "approval": {
-      "title": "Uložit návrh a nabídnout 4 volné směny?",
-      "rows": [
-        [
-          "Rozpis",
-          "88 směn na další dva týdny, zatím nezveřejněno (koncept)"
-        ],
-        [
-          "Nabídka směn",
-          "Zpráva 5 lidem do telefonu: středa odpoledne, sobota ráno (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Odesláno po vašem schválení · verze rozpisu zapsaná v historii"
-    }
+  "proofBar": {
+    "items": [
+      "packlabs-app.jazyky",
+      "packlabs-app.oblasti"
+    ]
   },
   "pains": {
-    "title": "Poznáváte svůj rozpis?",
+    "kicker": "Co řešíme",
+    "title": "Rozpis visí ve skupinovém chatu a hodiny se sčítají ručně",
     "items": [
       {
-        "title": "Rozpis z Excelu, poslaný fotkou",
-        "body": "Vedoucí ho v neděli večer poskládá z tabulky a z toho, co si pamatuje. Pak ho vyfotí a pošle do skupiny. Kdo fotku přehlédl, v pondělí ráno neví, že má jít na ranní."
+        "title": "Rozpis poslaný fotkou",
+        "body": "Vedoucí ho složí z tabulky a z paměti, vyfotí a pošle do skupiny. Kdo fotku přehlédl, v pondělí nepřijde na ranní."
       },
       {
-        "title": "Výměny směn ve skupinovém chatu",
-        "body": "„Vezme mi někdo čtvrtek?“ O tři zprávy níž se někdo ozve. Jestli to vedoucí viděl a schválil, se zjistí až ve čtvrtek u píchačky. Do tabulky se to nepropíše nikdy."
+        "title": "„Vezme mi někdo čtvrtek?“",
+        "body": "Výměna se domluví o tři zprávy níž. Jestli o ní vedoucí ví, se ukáže až ve čtvrtek ráno u vchodu. Do tabulky se nepropíše vůbec."
       },
       {
-        "title": "Na špičku chybí lidi, v klidu jich je moc",
-        "body": "Rozpis se dělá podle minulého týdne. Velká objednávka přijde ve středu a vedoucí obvolává brigádníky. Jindy stojí půl směny u linky, která nemá co balit."
+        "title": "Kolik hodin má brigádník letos",
+        "body": "U dohod o provedení práce se hodiny za rok počítají ručně, a jen když si někdo vzpomene. Většinou až ve chvíli, kdy se zeptá mzdová účetní."
       },
       {
-        "title": "Brigádníci na DPP a hodiny za rok",
-        "body": "Kolik hodin má kdo letos odpracováno, se počítá ručně, a to jen když si někdo vzpomene. Nebo se nepočítá vůbec, dokud se nezeptá mzdová účetní."
-      },
-      {
-        "title": "Hodiny do mezd pozdě a s chybami",
-        "body": "Docházka je na papíře nebo v jiné tabulce než rozpis. Mzdová účetní dostane podklady pár dní před výplatou, opisuje je a doptává se, kdo vlastně byl ve čtvrtek na noční."
+        "title": "Docházka v jiném sešitu než rozpis",
+        "body": "Mzdová účetní dostane podklady pár dní před výplatou, opisuje je a doptává se, kdo vlastně byl v úterý na noční."
       }
     ]
   },
-  "story": {
-    "title": "Tři situace, které znáte z rozpisu směn",
-    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
-    "tabs": [
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Rozpis se obsadí bez obvolávání, hodiny dojdou do mezd bez papíru",
+    "items": [
       {
-        "label": "Rozpis fotkou ve skupině",
-        "before": "Vedoucí v neděli večer poskládá rozpis z tabulky a z paměti, vyfotí ho a pošle do skupiny. Kdo fotku přehlédl, v pondělí ráno neví, že má jít na ranní.",
-        "after": "Rozpis odejde lidem do telefonu nebo do kalendáře a oni ho potvrdí. Vedoucí vidí, **kdo ho ještě neviděl**, a u každé verze, kdy vznikla.",
-        "ai": [
-          "Před zveřejněním upozorní na směnu delší než 12 hodin nebo chybějící odpočinek",
-          "Večer před směnou ukáže vedoucímu, kdo rozpis dosud nepotvrdil"
-        ]
+        "title": "Volnou směnu si člověk zabere v telefonu a vedoucí ji potvrdí.",
+        "body": "Páteční obvolávání brigádníků, kdo by mohl přijít v sobotu, odpadá."
       },
       {
-        "label": "Velká zakázka ve středu",
-        "before": "Rozpis se dělá podle minulého týdne. Velká objednávka přijde ve středu a vedoucí obvolává brigádníky. Jindy stojí půl směny u linky, která nemá co balit.",
-        "after": "Kolik lidí je potřeba na kterou směnu, vychází z **plánu zakázek**. Když se plán změní, díra v rozpisu je vidět hned.",
-        "ai": [
-          "Odhadne podle podobných zakázek, kolik hodin práce opravdu zaberou",
-          "Navrhne, koho z volných lidí oslovit, aniž by překročil limit hodin. Oslovení schválí vedoucí"
-        ]
+        "title": "Příchod a odchod je jedno klepnutí. Kdo ráno chybí, vidí vedoucí hned po začátku směny."
       },
       {
-        "label": "Hodiny do mezd",
-        "before": "Docházka je na papíře nebo v jiné tabulce než rozpis. Mzdová účetní dostane podklady pár dní před výplatou, opisuje je a doptává se, kdo byl ve čtvrtek na noční.",
-        "after": "Příchody a odchody z telefonu se párují s rozpisem. Na konci měsíce má mzdová účetní hodiny po lidech: **odpracováno, přesčasy, noční, svátky, absence**.",
-        "ai": [
-          "Před uzávěrkou ukáže, kde docházka nesedí s rozpisem",
-          "U DPP hlídá roční strop hodin už při plánování, ne až při výplatě"
-        ]
+        "title": "Ukrajinští kolegové mají rozpis i docházku ve svém jazyce."
+      },
+      {
+        "title": "U zapsané práce vidíte výkon proti normě produktu.",
+        "body": "Vedle odpracovaných hodin je tak vidět i to, kolik toho směna odvedla."
+      },
+      {
+        "title": "Mzdová účetní dostane na konci měsíce hodiny po lidech a nic neopisuje."
       }
     ]
   },
-  "how": {
-    "title": "Jak to funguje: od dostupností po hodiny ve mzdách",
-    "intro": "Systém sbírá, počítá a připomíná. Rozpis schvaluje vedoucí a mzdy dělá mzdová účetní, tak jako dosud. Jen už nic neopisují.",
-    "steps": [
+  "references": {
+    "kicker": "Reference",
+    "title": "Směny a docházka v naší balírně",
+    "intro": "Balírna PackLabs patří nám a aplikaci jsme si postavili pro sebe. Směny u klienta zatím ukázat nemůžeme.",
+    "items": [
       {
-        "title": "Dostupnosti",
-        "body": "Lidé v telefonu zadají, kdy můžou a kdy ne. Kdo nevyplnil, dostane připomínku. Vedoucí doplní dovolené a překážky."
-      },
-      {
-        "title": "Návrh rozpisu",
-        "body": "Kolik lidí je potřeba na kterou směnu, se vezme z plánu zakázek. Návrh doplní jména podle dostupností a ukáže, kde něco nesedí. Vedoucí ho upraví a schválí."
-      },
-      {
-        "title": "Zveřejnění",
-        "body": "Rozpis odejde lidem do telefonu nebo do kalendáře a oni ho potvrdí. U každé verze je vidět, kdy vznikla a kdo ji kdy viděl."
-      },
-      {
-        "title": "Změny a výměny",
-        "body": "Výměna směny nebo absence jde ke schválení vedoucímu. U změny na poslední chvíli si systém řekne o potvrzení, že je s pracovníkem dohodnutá."
-      },
-      {
-        "title": "Docházka a hodiny do mezd",
-        "body": "Lidé zapíšou příchod a odchod v telefonu. Odpracované hodiny, přesčasy a noční jdou mzdové účetní jako podklad, který jen zkontroluje."
+        "key": "packlabs-app",
+        "angle": "V PackLabs si lidé volné směny zabírají v telefonu. Z docházky a ze zapsané práce tam vychází výkon proti normě i podklady pro mzdy.",
+        "numbers": [
+          "packlabs-app.jazyky"
+        ],
+        "image": "/aplikace/packlabsapp-v2-dnes.webp"
       }
     ]
   },
-  "feed": {
-    "title": "Co se v rozpisu děje, zatímco vedete provoz",
-    "intro": "Systém sbírá, počítá a upozorňuje. Rozpis schvaluje vedoucí a hodiny kontroluje mzdová účetní, **bez jejich schválení se nic nezapíše**.",
-    "agents": [
-      {
-        "name": "Návrh rozpisu",
-        "owner": "vedoucí výroby",
-        "level": "L1"
-      },
-      {
-        "name": "Hlídání limitů",
-        "owner": "mzdová účetní",
-        "level": "L1"
-      },
-      {
-        "name": "Výměny směn",
-        "owner": "vedoucí směny",
-        "level": "L2"
-      },
-      {
-        "name": "Podklad pro mzdy",
-        "owner": "mzdová účetní",
-        "level": "L2"
-      }
-    ],
-    "events": [
-      {
-        "who": "Docházka",
-        "text": "Ranní směna: 27 z 28 příchodů zapsáno, 1 omluvená absence",
-        "tone": "ok"
-      },
-      {
-        "who": "Návrh rozpisu",
-        "text": "Plán zakázek se změnil, ve středu odpoledne chybí 2 lidé",
-        "tone": "warn"
-      },
-      {
-        "who": "Hlídání limitů",
-        "text": "Brigádníkovi na DPP zbývá 14 hodin do ročního stropu",
-        "tone": "warn"
-      },
-      {
-        "who": "Výměny směn",
-        "text": "Výměna čtvrteční ranní schválena vedoucím, rozpis i docházka upraveny",
-        "tone": "ok"
-      },
-      {
-        "who": "Dostupnosti",
-        "text": "31 ze 34 lidí vyplnilo dostupnosti, 3 dostali připomínku",
-        "tone": "info"
-      },
-      {
-        "who": "Podklad pro mzdy",
-        "text": "Hodiny za listopad připraveny, 2 rozdíly proti rozpisu čekají na kontrolu",
-        "tone": "info"
-      },
-      {
-        "who": "Návrh rozpisu",
-        "text": "Návrh na další dva týdny čeká na schválení vedoucího",
-        "tone": "info"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "27/28",
-        "label": "příchodů na ranní"
-      },
-      {
-        "value": "2",
-        "label": "díry v rozpisu"
-      },
-      {
-        "value": "3",
-        "label": "čekají na schválení"
-      },
-      {
-        "value": "0",
-        "label": "rozporů ve zveřejněném rozpisu"
-      }
-    ]
+  "midCta": {
+    "text": "Další obrazovky PackLabsApp z ukázkové verze, od rozpisu po kontroly v balírně, jsou na úvodní stránce.",
+    "button": "Obrazovky PackLabsApp",
+    "href": "/#packlabsapp"
   },
   "features": {
-    "title": "Co pro plánování směn postavíme",
-    "intro": "Nemusíte brát všechno. Často stačí sběr dostupností, upozornění na lhůty a podklad pro mzdy. Zbytek přidáme, až se ukáže, že chybí.",
+    "kicker": "Co postavíme",
+    "title": "Směny, docházka a to, co z nich jde do mezd",
+    "intro": "Často se začíná docházkou a podkladem pro mzdy. Rozpis přijde na řadu, až mzdové účetní vyjdou první hodiny.",
     "items": [
       {
-        "title": "Sběr dostupností v telefonu",
-        "body": "Každý zadá, kdy může, do jednoho formuláře nebo aplikace. Kdo do čtvrtka nevyplnil, dostane připomínku. Vedoucí přestane obvolávat a skládat dostupnosti ze zpráv."
+        "title": "Volné směny k zabrání",
+        "body": "Vedoucí vypíše směny na týden a u každé určí, kolik lidí potřebuje. Kdo si vzal kterou a která zůstala prázdná, je vidět okamžitě."
       },
       {
-        "title": "Návrh rozpisu podle zakázek",
-        "body": "Potřeba lidí na směnu vychází z plánu zakázek a kapacit. Kde lidi chybí, je vidět ve chvíli, kdy se plán mění."
+        "title": "Výměny a absence ke schválení",
+        "body": "Žádost o výměnu nebo volno přijde vedoucímu do telefonu. Po potvrzení se změna propíše do rozpisu i do docházky."
       },
       {
-        "title": "Upozornění na lhůty a limity",
-        "body": "Směna delší než 12 hodin, chybějící odpočinek mezi směnami, rozpis zveřejněný pozdě. Na rozpor systém upozorní dřív, než rozpis odejde lidem. Pravidla nastavíme podle vašich typů smluv a podle toho, co potvrdí mzdová účetní. Systém upozorňuje a eviduje. Rozhodnutí, výklad zákona a odpovědnost za rozpis zůstávají na vás."
+        "title": "Docházka v telefonu nebo na tabletu u vchodu",
+        "body": "Příchod, odchod a přestávky zapíše každý sám, v telefonu nebo na tabletu u vchodu. Zápis se hned objeví u jeho směny v rozpisu."
       },
       {
-        "title": "Hodiny u dohod",
-        "body": "U každého člověka je zapsaný typ vztahu: pracovní poměr, DPP nebo DPČ. U DPP se průběžně sčítají hodiny za kalendářní rok u vaší firmy a vedoucí uvidí, komu se blíží strop, dřív než ho naplánuje na další víkend."
+        "title": "Hlídání lhůt a limitů",
+        "body": "Než vedoucí rozpis zveřejní, aplikace ho upozorní na směnu delší než 12 hodin, krátký odpočinek po noční nebo zveřejnění po lhůtě. U dohod o provedení práce k tomu hlídá roční limit hodin."
       },
       {
-        "title": "Potvrzení a výměny směn",
-        "body": "Lidé rozpis potvrdí v telefonu. Výměny, nabídky směn a absence jdou ke schválení vedoucímu a po schválení se rovnou propíšou do rozpisu i do docházky."
-      },
-      {
-        "title": "Docházka z telefonu",
-        "body": "Příchod, odchod a přestávky zapíše pracovník v telefonu nebo na sdíleném tabletu u vstupu. Lidé předem vědí, co se eviduje a kdo to vidí."
+        "title": "Zápis práce a norma",
+        "body": "Kde to dává smysl, zapíše člověk spolu s odchodem i to, co udělal. Průvodce ho vede po jednom kroku a výkon se porovná s normou produktu."
       },
       {
         "title": "Podklad pro mzdy",
-        "body": "Na konci měsíce dostane mzdová účetní nebo externí účetní hodiny po lidech: odpracováno, přesčasy, noční, svátky, absence. Ve tvaru, se kterým umí pracovat, a bez opisování z papíru."
+        "body": "Za každého člověka odpracované hodiny, přesčasy, noční, svátky a absence. Jak se do rozpisu dostane nový brigádník, popisuje stránka [Nábor a onboarding](/nabor-a-onboarding/)."
+      }
+    ]
+  },
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "Vedoucí se zeptá, kdo má kolik hodin, a rozpis dál schvaluje sám",
+    "body": "Jakmile jsou směny a docházka v aplikaci, dá se nad nimi pustit asistent. Nabízíme ho jako součást [Second Brain](/second-brain/), druhého mozku firmy.",
+    "can": [
+      {
+        "title": "Hodiny na dotaz",
+        "body": "„Kolik přesčasů měla v listopadu odpolední směna?“ Odpověď přijde s odkazem na záznamy docházky, ze kterých vychází."
       },
       {
-        "title": "Zápis hotové práce",
-        "body": "Kde to dává smysl, zapíšou lidé spolu s docházkou i to, co udělali. Vedoucí pak vidí výkon proti normě a vy víte, kolik práce směna opravdu odvedla."
+        "title": "Otázky z provozu",
+        "body": "Člověk na směně se zeptá, kdy jde příště nebo kolik má letos hodin. Odpověď dostane jen ke svým směnám a vedoucímu ubude stejných dotazů po telefonu."
+      }
+    ],
+    "needsApproval": [
+      "Rozpis zveřejňuje a výměny potvrzuje vedoucí. Asistent na dotazy jen odpovídá.",
+      "Do docházky ani do podkladu pro mzdy asistent nic nezapíše. Opravu hodin potvrdí vedoucí nebo mzdová účetní."
+    ],
+    "never": [
+      "Ukázat hodiny a docházku někomu, kdo k nim nemá oprávnění."
+    ],
+    "labels": {
+      "can": "S čím asistent pomůže",
+      "needsApproval": "Co potvrzuje člověk",
+      "never": "Co nikdy",
+      "log": "Historie změn",
+      "data": "Čí jsou data"
+    },
+    "log": "U každé změny rozpisu i docházky zůstává jméno a čas. U dotazu na asistenta je vidět, kdo se ptal a na co.",
+    "data": "Rozpis a docházka jsou v databázi, která patří vám. O umístění rozhodujete vy: váš server, nebo provoz v EU.",
+    "status": "nabizime"
+  },
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Aplikace na ploše telefonu a pravidla, kdo vidí čí hodiny",
+    "intro": "Mzdy a docházka jsou citlivé údaje, proto u nich záleží hlavně na tom, kdo co uvidí a co se stane při výpadku.",
+    "principles": [
+      "zalohy",
+      "prihlaseni",
+      "testy",
+      "role"
+    ],
+    "items": [
+      {
+        "name": "Cloudflare Workers a D1",
+        "logo": "/logos/cloudflare.svg",
+        "body": "Server a databáze PackLabsApp. Kvůli docházce v balírně nestojí žádný vlastní server.",
+        "provenBy": "packlabs-app"
       },
       {
-        "title": "Napojení na nábor a nástup",
-        "body": "Nový brigádník se v rozpisu objeví hned s podepsanou smlouvou a údaji pro mzdy. Navazuje na to stránka [Nábor a onboarding](/nabor-a-onboarding/)."
+        "name": "PWA",
+        "body": "Aplikace, kterou si člověk z prohlížeče připne na plochu telefonu. Nic se nestahuje z obchodu a nová verze dorazí všem najednou.",
+        "provenBy": "packlabs-app"
+      },
+      {
+        "name": "Export pro mzdový program",
+        "body": "Soubor ve tvaru, který určuje váš mzdový program. Jaký to je, zjišťujeme u mzdové účetní jako první věc, aby hodiny nemusela ťukat ručně."
+      },
+      {
+        "name": "Claude a MCP",
+        "logo": "/logos/claude.svg",
+        "body": "Konektor, přes který asistent čte rozpis a docházku s oprávněním konkrétního vedoucího. V DreamyApp běží, nad směny ho nabízíme. Model jde vyměnit, dnes nejčastěji Claude.",
+        "provenBy": "dreamy-app"
       }
     ]
   },
   "table": {
-    "title": "Hotová aplikace na směny, nebo řešení na míru?",
+    "kicker": "Srovnání",
+    "title": "Čím směny plánovat podle toho, jak vypadá váš provoz",
     "head": [
-      "Vaše situace",
-      "Co obvykle stačí"
+      "Jak plánujete dnes",
+      "Co doporučíme"
     ],
     "rows": [
       [
         "Pár lidí, jedna směna, rozpis se skoro nemění",
-        "Sdílená tabulka a jasná pravidla. Systém nepotřebujete."
+        "Sdílená tabulka a domluvené pravidlo, kdo ji kdy vyplní. Systém nekupujte."
       ],
       [
         "Jeden provoz, pár typů směn, mzdy ve standardním programu",
-        "Hotová aplikace na plánování směn. Rádi vám řekneme, podle čeho ji vybrat."
+        "Hotová aplikace na plánování směn. Pomůžeme vybrat podle toho, co umí předat mzdám."
       ],
       [
         "Máte Microsoft 365 a Teams",
-        "Vyzkoušejte nejdřív Shifts. Podle [dokumentace Microsoftu](https://learn.microsoft.com/en-us/microsoft-365/frontline/shifts-for-teams-landing-page) (anglicky) umí rozpis pro tým, výměny směn, žádosti o volno i píchání příchodů a odchodů (stav k 15. 12. 2026)."
+        "Nejdřív Shifts. Podle [dokumentace Microsoftu](https://learn.microsoft.com/en-us/microsoft-365/frontline/shifts-for-teams-landing-page) (anglicky) umí rozpis týmu, výměny, žádosti o volno a píchání příchodů (stav k 15. 12. 2026)."
       ],
       [
-        "Potřeba lidí se mění podle zakázek a máte víc provozů nebo středisek",
-        "Napojit rozpis na plán zakázek, aby se počet lidí na směnu nepočítal odhadem. Tady stavíme na míru, klidně nad hotovou aplikací."
+        "Kmenoví lidé, DPP, DPČ i agenturní v jednom rozpisu, mzdy u externí účetní",
+        "Docházka a podklad pro mzdy s pravidly pro každý typ vztahu, napojené na aplikaci, kterou už máte, nebo jako vlastní aplikace."
       ],
       [
-        "Kmenoví lidé, DPP, DPČ a agenturní pracovníci v jednom rozpisu, mzdy dělá externí účetní",
-        "Rozpis, docházka a podklad pro mzdy v jednom toku, s pravidly pro každý typ vztahu. Často jako součást [ERP na míru](/erp/)."
+        "Docházka má navazovat na zápis práce, šarže nebo kontroly v provozu",
+        "Směny jako jedna z agend provozní aplikace, tak jako v PackLabsApp. Víc na stránce [Aplikace na míru](/aplikace-na-miru/)."
       ]
     ]
   },
-  "ai": {
-    "title": "AI a Second Brain: kolik lidí bude potřeba příští týden",
-    "body": "[Second Brain](/second-brain/) je vrstva nad systémy firmy. Ze směn a docházky ví, kolik práce firma opravdu odvedla a kolik lidí na ni bylo potřeba. Běžný systém spočítá obsazení podle pravidel, která mu zadáte. AI k tomu přidá odhad ze zkušenosti: podobná zakázka minule zabrala o třetinu víc hodin, než říkala norma, takže na čtvrtek navrhne o dva lidi víc. Nikoho sama nenaplánuje a rozpis nezveřejní. Schvaluje vedoucí. Data zpracováváme v EU.",
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Provozy, kterým to pomůže, a provozy, kde je to zbytečné",
+    "forLabel": "Pomůže, když",
+    "notForLabel": "Zbytečné, když",
+    "for": [
+      "Lidé se střídají na směnách a část z nich pracuje na dohodu o provedení práce.",
+      "Lidé na směnách nemají firemní e-mail ani počítač a část z nich mluví ukrajinsky.",
+      "Mzdy dělá externí účetní a hodiny dnes dostává na papíře nebo v tabulce."
+    ],
+    "notFor": [
+      "Máte jeden provoz, pár typů směn a rozpis, který se týden od týdne nemění. Tabulka nebo hotová aplikace vyjde levněji než my.",
+      "Chcete z docházky rovnou počítat výplaty. Mzdový program nenahrazujeme, chystáme pro něj podklad.",
+      "Potřebujete právní výklad rozvrhu nebo konta pracovní doby. Ten dá advokát, my podle něj nastavíme upozornění."
+    ]
+  },
+  "guarantee": {
+    "kicker": "Garance",
+    "title": "Výplata nesmí vyjít jinak kvůli nové aplikaci",
     "items": [
       {
-        "title": "Návrh obsazení na příští týden",
-        "body": "Na pondělní poradu má vedoucí návrh, kolik lidí na kterou směnu, a u každého čísla vidí, ze kterých zakázek vychází."
+        "title": "Zkouška na jednom týmu",
+        "body": "Jedna linka nebo jedna směna na pár týdnů. Dosavadní rozpis a docházka mezitím platí dál."
       },
       {
-        "title": "Kde hrozí přesčasy a díry",
-        "body": "Upozorní, že ve středu chybí dva lidé na odpolední, že někdo má za sebou šest nocí v řadě nebo že se brigádník blíží ročnímu stropu hodin na DPP."
+        "title": "První mzdy počítáte z obou zdrojů",
+        "body": "Mzdová účetní porovná hodiny z aplikace s dosavadní evidencí. Podle aplikace se platí až od měsíce, kdy obojí vyjde stejně."
       },
       {
-        "title": "Odpověď běžnou řečí",
-        "body": "Zeptáte se „Kolik hodin přesčasů jsme měli v listopadu na balení a proč?“ a dostanete odpověď s odkazem na rozpis a docházku, ze kterých vychází."
+        "title": "Pravidla schvaluje vaše mzdová účetní",
+        "body": "Limity a lhůty nastavíme podle ní. Systém upozorňuje a eviduje, rozhodnutí o rozpisu a výklad zákona zůstávají u vás."
       },
       {
-        "title": "Každý zásah dohledatelný",
-        "body": "U každé změny rozpisu je vidět, co AI navrhla, kdo to schválil a kdy. Když se mzdová účetní nebo kontrola zeptá, odkud se hodiny vzaly, odpověď je dohledatelná."
+        "title": "Rozsah a cena před začátkem",
+        "body": "Než začneme, máte napsané, který tým zkouší, co zkouška stojí a kterou výplatou končí. O každém rozšíření rozhodujete zvlášť."
       }
-    ]
-  },
-  "systems": {
-    "title": "Na co to napojíme",
-    "items": [
-      "Mzdový program",
-      "Externí mzdová účetní",
-      "Google Workspace a Kalendář Google",
-      "Microsoft 365 a Teams Shifts",
-      "Hotové aplikace na směny",
-      "ERP a plán zakázek",
-      "Účetní program",
-      "Excel a sdílené tabulky",
-      "Telefony zaměstnanců",
-      "Sdílený tablet na pracovišti"
-    ]
-  },
-  "proof": {
-    "title": "Z praxe: docházka a směny ve vlastní firmě",
-    "body": "Ve vlastní firmě PackLabs (balení a kompletace potravin) běží aplikace, ve které lidé z telefonu zapisují příchod, odchod a hotovou práci. Průvodce je vede po jednom kroku, česky i ukrajinsky. Směny si v ní lidé sami zabírají a vedoucí vidí výkon každého proti normě. Ve stejné aplikaci jsou hygienické kontroly a školení s podpisem na displeji. Návrh rozpisu z plánu zakázek a podklad pro mzdy u klienta zatím v provozu nemáme, proto je stavíme přes zkoušku na jednom týmu. Co právě běží, najdete v [referencích](/reference/)."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete a co za vás neuděláme",
-    "items": [
-      "Máte jeden provoz, pár typů směn a mzdy ve standardním programu. Hotová aplikace na směny vás vyjde levněji.",
-      "Je vás pět a rozpis se týden od týdne nemění. Tabulka a jasná pravidla vyjdou levněji než my.",
-      "Používáte Microsoft 365 s Teams a aplikaci Shifts jste ještě nezkusili. Začněte tam, napojení na zakázky a mzdy má smysl řešit, až to přestane stačit.",
-      "Potřebujete právní výklad rozvrhu, konta pracovní doby nebo kratší lhůty u dohod. Ten vám dá advokát se zaměřením na pracovní právo nebo mzdová účetní. My podle jejich pravidel nastavíme upozornění."
-    ]
-  },
-  "process": {
-    "title": "Průběh spolupráce: jeden tým na zkoušku, potom celý provoz",
-    "steps": [
+    ],
+    "risksLabel": "Co se kolem docházky kazí nejčastěji",
+    "risks": [
       {
-        "title": "Úvodní hovor",
-        "body": "Kolik lidí plánujete, na jaké smlouvy, kde dnes rozpis žije a kdo dělá mzdy. Hned řekneme, jestli vám nestačí hotová aplikace."
+        "title": "Někdo zapomene píchnout odchod",
+        "body": "Vedoucí ráno vidí neuzavřené příchody a doplní je s poznámkou. Oprava zůstane v historii, původní záznam se nepřepíše."
       },
       {
-        "title": "Pravidla rozpisu",
-        "body": "Sepíšeme typy směn, lhůty a limity podle typů smluv, odkud se bere potřeba lidí a co chce mzdová účetní dostat. Návrh, cenu i termín dostanete písemně."
-      },
-      {
-        "title": "Zkušební rozpis",
-        "body": "Jeden tým nebo jedna linka na pár týdnů: dostupnosti, návrh, upozornění a zveřejnění vedle dosavadního rozpisu. Starý postup mezitím běží dál."
-      },
-      {
-        "title": "Ostrý provoz a mzdy",
-        "body": "Rozpis a docházka pro všechny, první měsíc podkladů pro mzdy kontrolujeme společně s mzdovou účetní. Předáváme, až automatická kontrola potvrdí, že hodiny sedí."
-      },
-      {
-        "title": "Provoz a další kroky",
-        "body": "Hlídáme, když něco selže, a podle potřeby přidáváme další části, třeba návrh obsazení podle zakázek nebo zápis hotové práce."
+        "title": "Letošní hodiny z doby před zavedením",
+        "body": "Bez nich by hlídání stropu u dohod počítalo od nuly. Na začátku je doplníme podle podkladů od mzdové účetní."
       }
     ]
   },
   "faq": [
     {
       "q": "Jak dlouho předem musí zaměstnanci znát rozpis směn?",
-      "a": "Podle § 84 zákoníku práce nejpozději 2 týdny před začátkem období, u konta pracovní doby 1 týden, pokud se se zaměstnancem nedohodnete jinak. U dohod o provedení práce a o pracovní činnosti jsou to podle § 74 odst. 2 nejpozději 3 dny. Znění zákona najdete v [e-Sbírce](https://www.e-sbirka.cz/sb/2006/262)."
+      "a": "Podle § 84 zákoníku práce nejpozději 2 týdny před začátkem období, u konta pracovní doby 1 týden, pokud se se zaměstnancem nedohodnete jinak. U dohod o provedení práce a o pracovní činnosti jsou to podle § 74 odst. 2 nejpozději 3 dny, i tady s možností dohodnout se jinak. Znění zákona najdete v [e-Sbírce](https://www.e-sbirka.cz/sb/2006/262)."
     },
     {
-      "q": "Potřebujeme systém pro plánování směn na míru, nebo stačí hotová aplikace?",
-      "a": "Pro jeden provoz s pár typy směn obvykle stačí hotová aplikace a řekneme vám to rovnou. Na míru má smysl stavět, když se počet lidí mění podle zakázek, plánujete víc provozů nebo potřebujete hodiny bez opisování dostat k externí mzdové účetní. Často napojujeme hotovou aplikaci, místo abychom ji nahrazovali."
-    },
-    {
-      "q": "Jak funguje docházka z telefonu?",
-      "a": "Pracovník zapíše příchod, odchod a přestávky v telefonu, kdo telefon nechce používat, zapíše se na sdíleném tabletu u vstupu. Docházka se rovnou páruje s rozpisem, takže vedoucí vidí, kdo chybí nebo zůstal déle. Co přesně se eviduje a kdo to uvidí, sepíšeme s vámi předem a lidé to dostanou písemně."
+      "q": "Stačí nám hotová aplikace na plánování směn?",
+      "a": "Často ano. Přestává stačit ve chvíli, kdy v jednom rozpisu plánujete kmenové lidi i dohody a hodiny má dostat mzdová účetní bez opisování. I pak ji většinou necháme běžet a doplníme jen to, co jí chybí."
     },
     {
       "q": "Splní docházka z telefonu povinnou evidenci pracovní doby?",
-      "a": "Podle § 96 [zákoníku práce](https://www.e-sbirka.cz/sb/2006/262) vede zaměstnavatel u každého zaměstnance evidenci se začátkem a koncem odpracované směny, práce přesčas, noční práce a pohotovosti. Zápis příchodu a odchodu v telefonu tyhle údaje obsahuje a mzdová účetní je dostane po lidech. Jestli evidence stačí pro vaše typy smluv a režimy, potvrdí ona nebo advokát."
+      "a": "Podle § 96 [zákoníku práce](https://www.e-sbirka.cz/sb/2006/262) vede zaměstnavatel u každého zaměstnance evidenci se začátkem a koncem směny, prací přesčas, noční prací a pohotovostí. Ze záznamu příchodu a odchodu v telefonu vychází začátek a konec směny, přesčas a noční hodiny se z něj počítají podle rozpisu. Jestli to stačí pro vaše typy smluv a režimy, potvrdí mzdová účetní."
     },
     {
       "q": "Upozorní systém na limit 300 hodin u DPP?",
-      "a": "Upozorní. Hodiny u DPP sčítá průběžně za kalendářní rok a vedoucí už při plánování vidí, komu se blíží strop. Limit 300 hodin v kalendářním roce u jednoho zaměstnavatele stanoví § 75 zákoníku práce. Systém počítá jen hodiny, které v něm jsou zapsané. Hodiny z doby před zavedením do něj na začátku doplníme podle podkladů od mzdové účetní."
+      "a": "Ano, když si hlídání limitů do zadání dáte. Hodiny u DPP pak aplikace sčítá průběžně za kalendářní rok a vedoucí vidí, komu se strop blíží, už když plánuje další víkend. Limit 300 hodin v kalendářním roce u jednoho zaměstnavatele stanoví § 75 zákoníku práce."
     },
     {
-      "q": "Ručíte za to, že rozpis splňuje zákoník práce?",
-      "a": "Ne. Systém upozorní na rozpory s pravidly, která spolu nastavíme, například délku směny nad 12 hodin (§ 83) nebo chybějící odpočinek mezi směnami (§ 90). Výklad pro vaši firmu dá mzdová účetní nebo advokát a obecné poradenství nabízí i [Státní úřad inspekce práce](https://suip.gov.cz/)."
+      "q": "Ručíte za to, že rozpis odpovídá zákoníku práce?",
+      "a": "Ne. Systém upozorní na rozpor s pravidly, která spolu nastavíme, třeba směnu nad 12 hodin (§ 83) nebo krátký odpočinek mezi směnami (§ 90). Výklad pro vaši firmu dá mzdová účetní nebo advokát, obecné poradenství nabízí i [Státní úřad inspekce práce](https://suip.gov.cz/)."
     },
     {
-      "q": "Napojíte to na náš mzdový program nebo externí účetní?",
-      "a": "Ano. Mzdová účetní dostane hodiny po lidech ve tvaru, se kterým umí pracovat, ať mzdy dělá sama v programu, nebo je zpracovává externí kancelář. Co přesně potřebuje, s ní probereme ještě před zkušebním rozpisem."
+      "q": "Co když lidé nechtějí docházku ve vlastním telefonu?",
+      "a": "Pak se píchají na sdíleném tabletu u vchodu. Co přesně se eviduje a kdo to vidí, sepíšeme s vámi a lidé to dostanou napsané dřív, než začnou."
     },
     {
       "q": "Kolik stojí systém pro plánování směn?",
-      "a": "Cena záleží na počtu provozů, typech smluv a na tom, co se napojuje. Často stačí doplnit sběr dostupností a podklad pro mzdy k aplikaci, kterou už máte. Konkrétní návrh s cenou a termínem dostanete písemně po úvodním hovoru."
+      "a": "Cenu určuje hlavně to, kolik typů smluv plánujete a kam mají hodiny dojít. Docházka s podkladem pro mzdy k aplikaci, kterou už máte, je menší zakázka než celý rozpis s výměnami a hlídáním limitů. Částku najdete v návrhu zkoušky."
     }
   ],
+  "cta": {
+    "title": "Jak dnes vzniká váš rozpis?",
+    "body": "Napište nám, kolik lidí plánujete a kdo vám dělá mzdy. Nebo zavolejte. Navrhneme zkoušku na jednom týmu, nebo vám doporučíme hotovou aplikaci, když bude lepší volbou.",
+    "button": "Popsat, jak plánujeme směny",
+    "heroLink": {
+      "text": "Směny v naší balírně",
+      "href": "#reference"
+    }
+  },
   "related": {
     "landings": [
       "nabor-a-onboarding",
+      "sklad",
       "pro-vyrobni-firmy",
-      "erp",
-      "automatizace"
+      "erp"
     ],
     "articles": [
       "rozpis-smen-zakonik-prace",
@@ -425,10 +325,5 @@
       "dpp-elektronicky",
       "nedostatek-lidi-a-ai-v-cesku"
     ]
-  },
-  "cta": {
-    "title": "Pošlete nám, jak dnes vzniká váš rozpis",
-    "body": "Stačí pár vět: kolik lidí plánujete, na jaké smlouvy a kdo dělá mzdy. Nebo zavolejte. V prvním hovoru řekneme, jestli vám stačí hotová aplikace, a když ne, navrhneme zkoušku na jednom týmu vedle vašeho dnešního rozpisu. **Bez obchodní prezentace a bez závazku.**",
-    "button": "Probrat náš rozpis směn"
   }
 }
