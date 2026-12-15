@@ -1,11 +1,11 @@
 ---
 title: "Kolik stojí web pro firmu: z čeho se cena skládá"
 description: "Kolik stojí web? Nabídky na firemní web se liší i řádově. Cena po položkách, roční provoz s ceníky a zadání na jednu stránku, podle kterého je porovnáte."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: Kolik to stojí
 service: tvorba-webu
-draft: true
+
 ---
 
 Kolik stojí web, rozhoduje hlavně pět věcí: kolik má stránek, kdo napíše texty, kolik má jazyků, kam jdou poptávky z formulářů a kolik péče web dostane po spuštění. Grafika je jen jedna položka z mnoha. Tři nabídky na „firemní web“ se proto klidně liší řádově, protože každý dodavatel nacenil jiný web. Níže najdete položky, ze kterých se cena skládá, roční provoz s ceníky k dnešku a zadání na jednu stránku, podle kterého nabídky porovnáte.

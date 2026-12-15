@@ -1,11 +1,11 @@
 ---
 title: "Automatizace skladu v menší firmě: co jde bez robotů"
 description: "Automatizace skladu bez robotů: objednávky z e-mailu rovnou do systému, stav zásob, který sedí, plán závozů a inventura z telefonu. A kdy nový systém nekupovat."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: Automatizace
 service: erp
-draft: true
+
 ---
 
 Automatizace skladu v menší firmě obvykle neznamená roboty ani dopravníky. Znamená to, že objednávky se samy dostanou z e-mailu a e-shopu do systému, stav zásob platí na jednom místě, štítky a plán závozů se připraví samy a příjem i inventuru zapíše skladník v telefonu. Kde je zmatek hlavně v evidenci, stačí ji nejdřív uklidit a žádný nový systém nekupovat.

@@ -1,11 +1,11 @@
 ---
 title: "Správa webových stránek: co obnáší a jak vybrat hosting"
 description: "Zdědili jste web po dodavateli? Co patří do správy webových stránek, komu má patřit doména a přístupy a jak vybrat hosting. S kontrolním seznamem."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: Weby a hosting
 service: sprava-webu-a-hostingu
-draft: true
+
 ---
 
 Správa webových stránek znamená hlídat, aby web běžel, byl bezpečný a aktuální: prodlužovat doménu a certifikát, zálohovat, aktualizovat, zkoušet formuláře a měnit obsah. K tomu patří přehled, kdo má k webu přístup a kde web leží. Hosting pak vybírejte podle toho, kdo reaguje na výpadek a kde jsou vaše data, ne podle parametrů serveru.

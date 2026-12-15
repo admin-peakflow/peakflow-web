@@ -1,11 +1,11 @@
 ---
 title: "Kolik stojí správa webu, hosting a doména za rok"
 description: "Roční náklady na web: doména .cz od 160 Kč, hosting za stovky korun bez DPH, k tomu správa. Ceníky k prosinci 2026 a jak poznat předraženou správu."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: Kolik to stojí
 service: sprava-webu-a-hostingu
-draft: true
+
 ---
 
 Provoz firemního webu má dvě části. Doména a hosting jsou levné a ceny najdete ve veřejných cenících: malý web vyjde za obojí zhruba na 940 až 1 280 Kč ročně bez DPH (k prosinci 2026). Většinu ročního rozpočtu tvoří správa, tedy práce člověka, který web hlídá, aktualizuje a mění obsah. O tom, kolik stojí správa webu, proto rozhoduje hlavně to, co přesně je v paušálu.

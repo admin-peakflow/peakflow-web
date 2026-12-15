@@ -1,11 +1,11 @@
 ---
 title: "Kolik stojí aplikace na míru: z čeho se cena skládá"
 description: "Kolik stojí aplikace na míru? Šest položek, ze kterých se cena skládá, co stojí provoz a vzorec, ze kterého vám vyjde, kolik smí stát ve vaší firmě."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: Kolik to stojí
 service: aplikace-na-miru
-draft: true
+
 ---
 
 Kolik stojí aplikace na míru, určuje šest věcí: počet obrazovek, počet rolí, napojení na systémy, které už máte, převod dat, práce bez signálu a podpis nebo tisk. K jednorázové ceně se přičítá měsíční provoz. Poctivou částku bez rozboru neřekne nikdo, ale strop si spočítáte sami: v příkladu níže vychází na 280 800 Kč před odečtením provozu a vzorec je připravený na vaše čísla.

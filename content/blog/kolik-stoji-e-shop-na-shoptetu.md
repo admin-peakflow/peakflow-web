@@ -1,11 +1,11 @@
 ---
 title: "Kolik stojí e-shop na Shoptetu: tarify, doplňky a úpravy"
 description: "Tarif od 440 Kč měsíčně je u e-shopu na Shoptetu menší část účtu. Vzorový e-shop s doplňky, šablonou a poplatky za karty vyšel v prvním roce na 91 000 Kč."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: Kolik to stojí
 service: shoptet
-draft: true
+
 ---
 
 E-shop na Shoptetu stojí podle ceníku od 440 Kč do 4 690 Kč měsíčně bez DPH, Premium od 12 000 Kč. Tarif je ale u běžného e-shopu menší část ročního účtu. Víc obvykle dělají poplatky za platby kartou, placené doplňky, šablona, úpravy vzhledu a propojení s účetnictvím, a k tomu čas lidí, kteří objednávky přepisují.

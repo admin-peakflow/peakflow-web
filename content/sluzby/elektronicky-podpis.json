@@ -1,6 +1,6 @@
 {
   "slug": "elektronicky-podpis",
-  "draft": true,
+  "draft": false,
   "navTitle": "Elektronický podpis",
   "title": "Elektronický podpis dokumentů přímo z CRM a ERP",
   "description": "Elektronický podpis dokumentů napojený na vaše CRM nebo ERP. Smlouva vznikne z dat, protistrana ji podepíše z mobilu a podepsaná se uloží k zakázce.",
@@ -32,15 +32,30 @@
       "**Doporučuji:** připomenout dodatek a poslat protokoly vedoucímu."
     ],
     "sources": [
-      ["Podpis · před 3 min", "7 odeslaných dokumentů a stav podepisujících"],
-      ["Raynet · dnes 7:00", "Obchodní případy ve fázi Smlouva"],
-      ["Schránka · včera", "Dotaz zákazníka Alfa k dodatku č. 2"]
+      [
+        "Podpis · před 3 min",
+        "7 odeslaných dokumentů a stav podepisujících"
+      ],
+      [
+        "Raynet · dnes 7:00",
+        "Obchodní případy ve fázi Smlouva"
+      ],
+      [
+        "Schránka · včera",
+        "Dotaz zákazníka Alfa k dodatku č. 2"
+      ]
     ],
     "approval": {
       "title": "Odeslat připomínky?",
       "rows": [
-        ["Připomínka", "Zákazník Alfa · dodatek č. 2 (koncept e-mailu)"],
-        ["K podpisu", "2 protokoly vedoucímu montáží (koncept)"]
+        [
+          "Připomínka",
+          "Zákazník Alfa · dodatek č. 2 (koncept e-mailu)"
+        ],
+        [
+          "K podpisu",
+          "2 protokoly vedoucímu montáží (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -133,23 +148,71 @@
     "title": "Co se s dokumenty děje, zatímco děláte jinou práci",
     "intro": "Agenti připraví a pohlídají, k podpisu odesílá **vždy člověk**.",
     "agents": [
-      { "name": "Příprava dokumentů", "owner": "obchodník", "level": "L1" },
-      { "name": "Hlídání podpisů", "owner": "vedoucí obchodu", "level": "L2" },
-      { "name": "Protokoly z terénu", "owner": "vedoucí montáží", "level": "L1" }
+      {
+        "name": "Příprava dokumentů",
+        "owner": "obchodník",
+        "level": "L1"
+      },
+      {
+        "name": "Hlídání podpisů",
+        "owner": "vedoucí obchodu",
+        "level": "L2"
+      },
+      {
+        "name": "Protokoly z terénu",
+        "owner": "vedoucí montáží",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "PeakFlow Podpis", "text": "Smlouvu pro zákazníka Alfa podepsaly obě strany, uložena k zakázce", "tone": "ok" },
-      { "who": "Příprava dokumentů", "text": "Návrh dodatku z obchodního případu připraven, čeká na kontrolu obchodníka", "tone": "info" },
-      { "who": "PeakFlow Podpis", "text": "Předávací protokol podepsán na tabletu technika, zakázka může k fakturaci", "tone": "ok" },
-      { "who": "Hlídání podpisů", "text": "Nabídka pro zákazníka Beta visí 8 dní, připomínka čeká na schválení", "tone": "warn" },
-      { "who": "Hlídání podpisů", "text": "U zákazníka Gama podepsal první jednatel, druhý zatím ne", "tone": "info" },
-      { "who": "Protokoly z terénu", "text": "Zakázka dokončená včera nemá podepsaný protokol, dotaz pro technika připraven", "tone": "warn" }
+      {
+        "who": "PeakFlow Podpis",
+        "text": "Smlouvu pro zákazníka Alfa podepsaly obě strany, uložena k zakázce",
+        "tone": "ok"
+      },
+      {
+        "who": "Příprava dokumentů",
+        "text": "Návrh dodatku z obchodního případu připraven, čeká na kontrolu obchodníka",
+        "tone": "info"
+      },
+      {
+        "who": "PeakFlow Podpis",
+        "text": "Předávací protokol podepsán na tabletu technika, zakázka může k fakturaci",
+        "tone": "ok"
+      },
+      {
+        "who": "Hlídání podpisů",
+        "text": "Nabídka pro zákazníka Beta visí 8 dní, připomínka čeká na schválení",
+        "tone": "warn"
+      },
+      {
+        "who": "Hlídání podpisů",
+        "text": "U zákazníka Gama podepsal první jednatel, druhý zatím ne",
+        "tone": "info"
+      },
+      {
+        "who": "Protokoly z terénu",
+        "text": "Zakázka dokončená včera nemá podepsaný protokol, dotaz pro technika připraven",
+        "tone": "warn"
+      }
     ],
     "kpis": [
-      { "value": "12", "label": "dokumentů dnes odesláno" },
-      { "value": "9", "label": "podepsáno" },
-      { "value": "5", "label": "čeká na podpis" },
-      { "value": "2", "label": "připomínky ke schválení" }
+      {
+        "value": "12",
+        "label": "dokumentů dnes odesláno"
+      },
+      {
+        "value": "9",
+        "label": "podepsáno"
+      },
+      {
+        "value": "5",
+        "label": "čeká na podpis"
+      },
+      {
+        "value": "2",
+        "label": "připomínky ke schválení"
+      }
     ]
   },
   "features": {

@@ -1,11 +1,11 @@
 ---
 title: "AI ve firmě: kde začít, aby nezůstala jen u chatu"
 description: "Jak zavést AI do firmy ve čtyřech krocích: od chatu přes asistenta nad dokumenty po AI napojenou na CRM a ERP. Co mít hotové dřív a kde nechat člověka."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: AI ve firmě
 service: second-brain
-draft: true
+
 ---
 
 AI ve firmě začíná u jednotlivců, kteří píšou do chatu, a končí u agentů, kteří hlídají provoz a do systémů zapisují jen po schválení. Mezi tím jsou dva stupně: asistent nad firemními znalostmi a AI napojená na CRM, ERP a účetnictví. Na každý další stupeň má smysl jít, až když je hotový základ pod ním: data, firemní účty a pravidla.

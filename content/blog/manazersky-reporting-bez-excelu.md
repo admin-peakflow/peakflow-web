@@ -1,11 +1,11 @@
 ---
 title: "Manažerský reporting bez Excelu: čísla každé ráno sama"
 description: "Manažerský reporting, kterému vedení věří: která čísla sledovat, proč se obrat z CRM a účetnictví liší a jak skončit s ručním skládáním před poradou."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: AI ve firmě
 service: reporting
-draft: true
+
 ---
 
 Manažerský reporting bez Excelu znamená, že čísla pro vedení se každou noc sama sejdou ze systémů, ve kterých firma pracuje, a ráno je máte v e-mailu nebo v mobilu. Nikdo je před poradou neopisuje. Začíná se ale u rozhodnutí, ne u grafů: nejdřív si ujasníte pár čísel, podle kterých firmu řídíte, a jednu definici pro každé z nich.

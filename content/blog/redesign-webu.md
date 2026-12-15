@@ -1,11 +1,11 @@
 ---
 title: "Redesign webu: kdy stačí úprava a kdy stavět znovu"
 description: "Redesign webu: pět signálů, že web dosloužil, tabulka úprava vs. nový web a co hlídat, aby po spuštění nespadly pozice v Googlu ani poptávky."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: Weby a hosting
 service: tvorba-webu
-draft: true
+
 ---
 
 Redesign webu má smysl, když web brzdí obchod: na mobilu se špatně používá, Google z něj zná pár stránek, nikdo ho neumí upravit nebo už neodpovídá tomu, co firma prodává. Když se vám jen okoukal, ale přivádí poptávky, stačí úprava. Ať zvolíte cokoli, při redesignu nesmí zmizet adresy stránek, obsah, který k vám vodí lidi, formuláře a měření. Právě tam se po spuštění nejčastěji ztrácejí poptávky.

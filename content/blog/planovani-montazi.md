@@ -1,11 +1,11 @@
 ---
 title: "Plánování montáží a servisních výjezdů bez Excelu a telefonátů"
 description: "Jak plánovat montáže a servisní výjezdy, aby změna termínu neznamenala obvolat půl firmy: zakázka, materiál, kapacity part a podklady pro technika."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: Provoz a výroba
 service: pro-montazni-firmy
-draft: true
+
 ---
 
 Plánování montáží bez Excelu a telefonátů znamená, že plán zná zakázku, materiál, volné party i zákazníka a že změnu termínu uvidí všichni sami, bez obvolávání. Dokud máte dva techniky, stačí na to sdílený kalendář. Jakmile se plán musí ptát skladu, obchodu a zákazníka, potřebuje být součástí systému, ve kterém zakázka žije.

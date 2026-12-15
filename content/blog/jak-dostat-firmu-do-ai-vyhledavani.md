@@ -1,11 +1,11 @@
 ---
 title: "Optimalizace pro AI vyhledávání: jak dostat firmu do ChatGPT"
 description: "Co doopravdy rozhoduje, jestli vaši firmu zmíní ChatGPT a AI přehledy Googlu, a co je jen stará SEO rada pod novým jménem. Kontrolní seznam o 7 bodech."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: Weby a hosting
 service: tvorba-webu
-draft: true
+
 ---
 
 Optimalizace pro AI vyhledávání není zvláštní trik. Do odpovědí ChatGPT, AI přehledů v Googlu (oficiálně Přehledy od AI) nebo AI sumarizací Seznamu se firma dostane stejnou cestou jako do běžných výsledků. Podle dokumentace samotných provozovatelů musí být web dostupný jejich vyhledávacím robotům, zaindexovaný a musí na něm být jasné, užitečné odpovědi, tedy totéž, co platí pro běžné SEO. Místo v odpovědi AI vám nikdo slíbit nemůže. Co máte pod kontrolou, se dá zkontrolovat za odpoledne. Napravit to už trvá déle.

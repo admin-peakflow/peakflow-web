@@ -1,11 +1,11 @@
 ---
 title: "Kolik stojí ERP na míru a kdy vyjde líp než krabicové"
 description: "Kolik stojí ERP na míru? Pět položek rozpočtu, vzorec pro srovnání s licencemi krabicového systému za pět let a náklady, na které se v nabídkách zapomíná."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: Kolik to stojí
 service: erp
-draft: true
+
 ---
 
 Kolik stojí ERP na míru, určuje počet modulů, počet napojených systémů a stav dat. U krabicového systému k tomu přibývají licence a roční poplatky, často za každého uživatele a každý rok znovu. Co vyjde levněji, ukáže až součet za pět let, proto tu najdete vzorec, ne ceník.

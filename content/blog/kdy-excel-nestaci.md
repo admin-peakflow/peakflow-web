@@ -1,11 +1,11 @@
 ---
 title: "Náhrada Excelu ve firmě: 7 signálů, že tabulka nestačí"
 description: "Verze souboru, jeden člověk, který tabulce rozumí, ruční přepisování. Sedm signálů, že firma přerostla Excel, výpočet, kolik to stojí, a tři cesty dál."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: erp
-draft: true
+
 ---
 
 Excel firmě přestává stačit ve chvíli, kdy na něm stojí provoz několika lidí najednou. Poznáte to tak, že přepisování, hledání správné verze a opravy chyb stojí víc času, než by stálo zavedení systému. Neznamená to ale, že tabulky musí z firmy zmizet. Náhrada Excelu ve firmě má smysl jen tam, kde tabulka dělá práci databáze. Kde slouží jako kalkulačka nebo pracovní sešit, klidně ji nechte.

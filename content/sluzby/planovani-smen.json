@@ -1,6 +1,6 @@
 {
   "slug": "planovani-smen",
-  "draft": true,
+  "draft": false,
   "navTitle": "Plánování směn a docházka",
   "title": "Systém pro plánování směn a docházku z telefonu",
   "description": "Systém pro plánování směn: rozpis z dostupností a plánu zakázek, docházka z telefonu a hodiny jako hotový podklad pro mzdy. Na lhůty a limity upozorní předem.",

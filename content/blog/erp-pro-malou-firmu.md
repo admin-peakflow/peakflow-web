@@ -5,7 +5,7 @@ date: 2026-12-15
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: erp
-draft: true
+
 ---
 
 ERP pro malé firmy nemusí znamenat velký podnikový systém. Když prodáváte a fakturujete standardně, často stačí účetní program s doplňky nebo krabicové ERP. Systém na míru dává smysl tam, kde je provoz jiný, než s jakým výrobci krabic počítají: montáže, výjezdy techniků, odečty nebo zakázková výroba.

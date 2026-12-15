@@ -1,6 +1,6 @@
 {
   "slug": "kontrola-kvality",
-  "draft": true,
+  "draft": false,
   "navTitle": "Kontrola kvality",
   "title": "Digitalizace kontroly kvality ve výrobě",
   "description": "Kontrolní listy v telefonu u linky, hodnota mimo limit se ozve hned, neshody mají vlastníka a termín, šarži dohledáte. Nad ERP, které už máte.",

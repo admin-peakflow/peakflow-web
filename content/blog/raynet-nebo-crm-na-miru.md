@@ -1,11 +1,11 @@
 ---
 title: "Raynet, nebo CRM na míru? Kdy krabice stačí a kdy ne"
 description: "Raynet, nebo CRM na míru? Rozhodovací tabulka, výpočet nákladů za pět let a šest signálů, že jste krabici přerostli. Píše tým, který dělá obojí."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: CRM a Raynet
 service: crm
-draft: true
+
 ---
 
 Pro většinu obchodních týmů s běžným prodejem (poptávka, nabídka, jednání, podpis) je lepší volba Raynet. Je hotový, rychle se zavede a u týmu, kde s CRM pracují hlavně obchodníci, bývají licence za pět let nižší než vývoj a provoz vlastního systému. CRM na míru se vyplatí až ve chvíli, kdy obchod přímo pokračuje montáží, servisem nebo výrobou a v Raynetu byste většinu práce dělali bokem, v tabulkách a e-mailech.

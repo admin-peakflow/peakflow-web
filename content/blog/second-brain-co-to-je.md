@@ -1,11 +1,11 @@
 ---
 title: "Co je second brain ve firmě a proč to není jen chat s AI"
 description: "Second brain je AI napojená na firemní systémy a znalosti. Čím se liší od chatu, asistenta a agenta, co neumí a kdy ho firma zatím vůbec nepotřebuje."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: AI ve firmě
 service: second-brain
-draft: true
+
 ---
 
 Firemní second brain, česky druhý mozek firmy, je AI napojená na systémy a znalosti firmy. Ví, co čísla znamenají, kdo co smí vidět, a sama hlídá termíny a výjimky. Od běžného chatu s AI se liší tím, že nezačíná u prázdného okna: čte z vašeho ERP, CRM, účetnictví a dokumentů, odpoví se zdrojem, připraví hotovou práci a do systémů zapíše jen to, co schválí člověk.

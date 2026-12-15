@@ -1,11 +1,11 @@
 ---
 title: "Firemní znalostní báze pro AI: jak dostat know-how z hlav"
 description: "Odejde zkušený kolega a firemní know-how s ním. Co je firemní znalostní báze pro AI, čím se liší od disku a wiki, kdo za ni ručí a co do ní nepatří."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: AI ve firmě
 service: second-brain
-draft: true
+
 ---
 
 Firemní znalostní báze pro AI je místo, kde je sepsané, jak vaše firma doopravdy funguje: postupy, výjimky z ceníku, domluvy s klienty a důvody dřívějších rozhodnutí. Každá znalost v ní má vlastníka, který ji schválil a drží aktuální, a AI z ní lidem odpovídá i s odkazem na zdroj. Know-how z hlav do ní jedním velkým sepisováním nedostanete. Sbírá se průběžně z běžné práce a o tom, co do báze patří, rozhoduje člověk.
