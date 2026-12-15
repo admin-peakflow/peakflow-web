@@ -15,6 +15,38 @@
       "Licence po lidech, kteří odešli, neplatíte déle, než musíte"
     ]
   },
+  "demo": {
+    "label": "Second Brain · Google Workspace",
+    "ask": "V pátek nám končí obchodník, co všechno musíme s jeho účtem udělat?",
+    "tools": [
+      "**Administrace Workspace** · účet, skupiny, zařízení",
+      "**Disk** · soubory, které vlastní",
+      "**Formuláře a Tabulky** · co běží pod jeho účtem",
+      "**Licence** · počet a termín obnovení"
+    ],
+    "answer": [
+      "**Odchod k pátku 18. 12.: co je potřeba vyřešit**",
+      "- Na Mém disku vlastní 412 souborů, 37 z nich je nasdílených odkazem pro kohokoli.",
+      "- Pod jeho účtem běží poptávkový formulář a tabulka objednávek.",
+      "- Je jediný člen skupiny obchod@, pošta by šla do prázdna.",
+      "**Doporučuji:** soubory a formulář převést na disk Obchod, poštu přesměrovat na vedoucí obchodu a účet v pátek zablokovat."
+    ],
+    "sources": [
+      ["Administrace · dnes 8:10", "Účet, 2 skupiny, přihlášení ze 3 zařízení"],
+      ["Disk · dnes 8:10", "412 vlastněných souborů, 37 sdílených odkazem"],
+      ["Formuláře · dnes 8:11", "Poptávkový formulář a tabulka objednávek"]
+    ],
+    "approval": {
+      "title": "Připravit odchod k pátku 18. 12.?",
+      "rows": [
+        ["Soubory a formulář", "Převod na sdílený disk Obchod, 412 souborů (koncept)"],
+        ["Účet a pošta", "Blokace v pátek 17:00, přesměrování na vedoucí obchodu (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Naplánováno po vašem schválení · zapsáno v auditním záznamu"
+    }
+  },
   "pains": {
     "title": "Poznáváte se?",
     "items": [
@@ -40,6 +72,39 @@
       }
     ]
   },
+  "story": {
+    "title": "Tři situace, které ve Workspace bez správce znáte",
+    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak se správou a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Odchod obchodníka",
+        "before": "Ceník a šablona nabídky zůstanou na Mém disku člověka, který skončil. Jeho účet běží dál, protože se ho nikdo neodváží smazat.",
+        "after": "V den odchodu účet zablokujeme, poštu přesměrujeme na kolegu a soubory převedeme na sdílený disk. **Soubory zůstanou firmě.**",
+        "ai": [
+          "Před odchodem sepíše, co člověk vlastní: soubory, formuláře, skupiny a adresy",
+          "Navrhne, kdo co převezme, rozhodnete vy"
+        ]
+      },
+      {
+        "label": "Licence navíc",
+        "before": "Ve faktuře od Googlu je dvacet licencí a ve firmě patnáct lidí. Kdo z pěti účtů ještě něco potřebuje, nikdo neví.",
+        "after": "Počet licencí odpovídá lidem ve firmě a termín obnovení ročního závazku hlídáme. **Před obnovením víte, kolik jich potřebujete.**",
+        "ai": [
+          "Upozorní na účty, do kterých se dva měsíce nikdo nepřihlásil",
+          "Před obnovením připraví přehled licencí ke schválení"
+        ]
+      },
+      {
+        "label": "Mzdy na odkaz",
+        "before": "Mzdová tabulka je nasdílená odkazem, který otevře kdokoli. Kolik takových souborů máte, by se zjišťovalo celý den.",
+        "after": "Sdílení ven má pravidla pro celou firmu. Soubory, které už ven nasdílené jsou, s vámi projdeme a **necháme jen to, co má zůstat**.",
+        "ai": [
+          "Každý týden najde soubory nově nasdílené mimo firmu a citlivé označí",
+          "Navrhne omezit přístup, změní ho až po schválení"
+        ]
+      }
+    ]
+  },
   "how": {
     "title": "Jak správa funguje pro firmu",
     "intro": "Nejdřív zjistíme, jak to u vás vypadá, pak uklidíme a potom se o Workspace staráme průběžně. Nic nemažeme ani nevypínáme bez vašeho souhlasu.",
@@ -60,6 +125,30 @@
         "title": "Průběžná péče",
         "body": "Nástup a odchod člověka, nový sdílený disk, změna práv, licence a dotazy týmu. Napíšete nebo zavoláte, lhůtu na vyřízení máte ve smlouvě. Pravidelně dostanete přehled, co se změnilo a co doporučujeme."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se ve vašem Workspace děje, zatímco řešíte zakázky",
+    "intro": "Agenti hlídají účty, sdílení a licence a připraví návrh. Práva, účty a licence se mění **jen po schválení** a každý krok je dohledatelný.",
+    "agents": [
+      { "name": "Nástupy a odchody", "owner": "vedoucí kanceláře", "level": "L2" },
+      { "name": "Sdílení mimo firmu", "owner": "jednatel", "level": "L1" },
+      { "name": "Licence", "owner": "ekonomka", "level": "L1" },
+      { "name": "Pošta a doména", "owner": "správce Workspace", "level": "L1" }
+    ],
+    "events": [
+      { "who": "Nástupy a odchody", "text": "Odchod obchodníka: 412 souborů převedeno na disk Obchod po schválení", "tone": "ok" },
+      { "who": "Sdílení mimo firmu", "text": "3 soubory nově sdílené odkazem pro kohokoli, 1 je mzdová tabulka", "tone": "warn" },
+      { "who": "Nástupy a odchody", "text": "Účet pro nového skladníka připraven, čeká na potvrzení nástupu 4. 1.", "tone": "info" },
+      { "who": "Licence", "text": "2 účty bez přihlášení přes 60 dní, návrh na uvolnění čeká na schválení", "tone": "warn" },
+      { "who": "Pošta a doména", "text": "Ověření domény bez chyb, za týden žádná vrácená pošta", "tone": "ok" },
+      { "who": "Nástupy a odchody", "text": "Přihlášení účetní z nového telefonu potvrzeno dvoufázovým ověřením", "tone": "info" },
+      { "who": "Licence", "text": "Roční obnovení za 41 dní, přehled licencí odeslán ekonomce", "tone": "info" }
+    ],
+    "kpis": [
+      { "value": "18/18", "label": "účtů s dvoufázovým ověřením" },
+      { "value": "2", "label": "účty s právy správce" },
+      { "value": "3", "label": "návrhy čekají na schválení" }
     ]
   },
   "features": {

@@ -15,6 +15,38 @@
       "Na konci kontrola proti zdroji u každého uživatele"
     ]
   },
+  "demo": {
+    "label": "Second Brain · Google Workspace",
+    "ask": "Kolega z obchodu k 31. 12. končí, co musíme udělat s jeho účtem a daty?",
+    "tools": [
+      "**Google Workspace** · účet obchod3@ a 2 aliasy",
+      "**Gmail** · 4 812 zpráv, 37 konverzací s klienty",
+      "**Disk** · 126 souborů v jeho Mém disku",
+      "**Kalendář** · 9 schůzek v lednu"
+    ],
+    "answer": [
+      "**Účet obchod3@ k 31. 12.**",
+      "- 126 souborů leží v jeho Mém disku, 41 z nich sdílí s klienty.",
+      "- 37 rozjednaných konverzací s klienty a 9 schůzek v lednu.",
+      "- Je vlastníkem formuláře poptávek z webu.",
+      "**Doporučuji:** soubory a formulář přesunout na sdílený disk Obchod, poštu přesměrovat na obchod@ a schůzky předat vedoucí obchodu."
+    ],
+    "sources": [
+      ["Administrace · dnes 8:10", "Účet obchod3@firma.cz, aliasy nabidky@ a servis@"],
+      ["Disk · dnes 8:10", "Vlastník 126 souborů, 41 sdíleno mimo firmu"],
+      ["Formuláře · dnes 8:11", "Poptávka z webu, vlastník obchod3@firma.cz"]
+    ],
+    "approval": {
+      "title": "Připravit předání účtu k 31. 12.?",
+      "rows": [
+        ["Soubory", "126 souborů a formulář na sdílený disk Obchod (koncept)"],
+        ["Pošta a schůzky", "Přesměrování na obchod@, 9 schůzek vedoucí obchodu (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Naplánováno po vašem schválení · zapsáno v auditním záznamu"
+    }
+  },
   "pains": {
     "title": "Poznáváte se?",
     "items": [
@@ -37,6 +69,30 @@
       {
         "title": "Strach ze stěhování",
         "body": "Po minulém přechodu chyběla půlka složek a sdílený kalendář se nepřenesl vůbec. Teď se nikomu nechce riskovat znovu, a tak se přechod odkládá další rok."
+      }
+    ]
+  },
+  "story": {
+    "title": "Tři situace, které po přechodu přestanete řešit",
+    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po přechodu na firemní účty a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Odchod obchodníka",
+        "before": "Obchodník skončí a jeho pošta zůstane na soukromém účtu. Nabídky a dohody s klienty se pak dohledávají u zákazníka.",
+        "after": "Schránka i soubory patří firmě. Poštu přesměrujete na obchod@ a soubory **zůstanou na sdíleném disku** obchodu.",
+        "ai": ["Před odchodem sepíše, co člověk vlastní a s kým to sdílí", "Navrhne, komu předat rozjednané klienty a schůzky"]
+      },
+      {
+        "label": "Formulář na soukromém účtu",
+        "before": "Poptávkový formulář z webu běží pod osobním Gmailem kolegy. Ten si změní heslo a poptávky přestanou chodit. Nikdo neví proč.",
+        "after": "Formuláře, tabulky a automatizace běží **na firemním účtu**. Nezávisí na jednom člověku ani na jeho hesle.",
+        "ai": ["Najde formuláře a tabulky, které vlastní jednotlivci místo firmy", "Upozorní, když poptávky z webu přestanou přicházet"]
+      },
+      {
+        "label": "Která verze ceníku",
+        "before": "Ceník je v příloze e-mailu, starší verze na serveru a další na OneDrivu jednoho člověka. Platnou zná jen autor a ten je na dovolené.",
+        "after": "Ceník leží na sdíleném disku obchodu v **jedné platné verzi**. Kdo má právo, najde ho, i když autor zrovna není v práci.",
+        "ai": ["Odpoví na dotaz z platné verze a ukáže, odkud čerpá", "Každému ukáže jen to, k čemu má oprávnění"]
       }
     ]
   },
@@ -64,6 +120,30 @@
         "title": "Kontrola proti zdroji",
         "body": "U každého uživatele porovnáme počty zpráv a složek se zdrojem. Rozdíly vysvětlíme v předávacím protokolu a tým krátce provedeme, kde co najde."
       }
+    ]
+  },
+  "feed": {
+    "title": "Firemní účty pod dohledem, i když na ně zrovna nikdo nemyslí",
+    "intro": "Po přechodu můžou účty, sdílení a poštu hlídat agenti. Připraví a nahlásí, zapisují **jen po schválení** a každý krok je dohledatelný.",
+    "agents": [
+      { "name": "Účty a práva", "owner": "vedení firmy", "level": "L2" },
+      { "name": "Hlídání sdílení", "owner": "správce IT", "level": "L1" },
+      { "name": "Pošta a doména", "owner": "správce IT", "level": "L1" }
+    ],
+    "events": [
+      { "who": "Účty a práva", "text": "Nový kolega ve výrobě: účet a přístup k disku Výroba připraveny ke schválení", "tone": "info" },
+      { "who": "Pošta a doména", "text": "Doručování v pořádku, žádná odchozí zpráva neskončila jako nedoručená", "tone": "ok" },
+      { "who": "Hlídání sdílení", "text": "3 soubory z disku Obchod sdíleny mimo firmu, vlastník upozorněn", "tone": "warn" },
+      { "who": "Pošta a doména", "text": "14 nových poptávek na info@, žádná nečeká déle než 2 hodiny", "tone": "ok" },
+      { "who": "Účty a práva", "text": "Účet obchod3@ končí 31. 12., předání 126 souborů čeká na schválení", "tone": "warn" },
+      { "who": "Účty a práva", "text": "Přístup nového kolegy zřízen po schválení vedoucím výroby", "tone": "ok" },
+      { "who": "Účty a práva", "text": "2 licence bez přihlášení přes 60 dní, návrh na zrušení předán vedení", "tone": "info" }
+    ],
+    "kpis": [
+      { "value": "38/38", "label": "účtů na firemní doméně" },
+      { "value": "0", "label": "firemních souborů na soukromých účtech" },
+      { "value": "14", "label": "poptávek na info@ dnes" },
+      { "value": "2", "label": "čekají na schválení" }
     ]
   },
   "features": {

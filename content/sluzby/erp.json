@@ -15,6 +15,37 @@
       "Účetnictví zůstává v systému POHODA, ABRA nebo Money, ERP se na něj napojí"
     ]
   },
+  "demo": {
+    "label": "Second Brain · ERP",
+    "ask": "Zákazník Beta posunul montáž ze středy na pátek, co to rozhodí a koho musím informovat?",
+    "tools": [
+      "**Plán montáží** · četa 2, tento týden",
+      "**Sklad** · materiál rezervovaný k zakázce",
+      "**Zakázky** · čekající zakázky a kontakty"
+    ],
+    "answer": [
+      "**Přesun jde, četa 2 má v pátek volno od 8:00**",
+      "- Materiál pro Betu (14 položek) zůstane rezervovaný, jen se posune.",
+      "- Ve středu se uvolní 6 hodin. Zakázka Gama čeká na termín a materiál má na skladě.",
+      "- Změnu musí vědět technik a sklad.",
+      "**Doporučuji:** přesunout Betu na pátek a nabídnout zákazníkovi Gama středu."
+    ],
+    "sources": [
+      ["Plán montáží · dnes 7:40", "Četa 2, týden 51"],
+      ["Sklad · dnes 6:00", "Rezervace k zakázce Beta, 14 položek"],
+      ["Zakázka Gama", "Čeká na termín od 2. 12."]
+    ],
+    "approval": {
+      "title": "Přeplánovat montáž a poslat zprávy?",
+      "rows": [
+        ["Plán", "Beta na pátek 8:00, četa 2 (koncept)"],
+        ["Zprávy", "Změna technikovi a skladu, zákazníkovi Gama nabídka středy (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Hotovo po vašem schválení · zapsáno v auditním záznamu"
+    }
+  },
   "pains": {
     "title": "Poznáváte se?",
     "items": [
@@ -44,6 +75,42 @@
       }
     ]
   },
+  "calculator": {
+    "title": "Kolik vás dnes stojí přepisování a dohledávání zakázek?",
+    "intro": "Sečtěte čas, který lidé v kanceláři a dispečinku stráví přepisováním protokolů, úpravami plánu a telefonáty kvůli změnám. Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
+    "inputs": [
+      { "id": "people", "label": "Kolik lidí zakázky přepisuje, plánuje a dohledává", "unit": "os.", "min": 1, "max": 20, "step": 1, "value": 3 },
+      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
+      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 450 }
+    ],
+    "formula": "hoursMonth",
+    "resultLabel": "Ruční práce vás stojí",
+    "note": "Orientační výpočet z vašich čísel: mzda včetně odvodů a režie. Nezahrnuje pozdě vystavené faktury, ztracené protokoly ani čas techniků na telefonu."
+  },
+  "story": {
+    "title": "Tři situace, které znáte z provozu",
+    "intro": "Vyberte si situaci. Ukážeme, jak probíhá dnes, jak v ERP na míru a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Změna termínu",
+        "before": "Zákazník posune montáž a začne kolečko telefonů: technikovi, skladu, obchodníkovi a zpátky zákazníkovi. Plán v Excelu umí upravit jen dispečerka.",
+        "after": "Dispečer přesune zakázku v kalendáři a změna se **sama propíše** technikovi, skladu i zákazníkovi. Volné kapacity vidí každý, kdo plánuje.",
+        "ai": ["Najde nejbližší volný termín s materiálem na skladě", "Navrhne, kterou čekající zakázkou uvolněné okno zaplnit"]
+      },
+      {
+        "label": "Protokol z montáže",
+        "before": "Technik vyplní protokol rukou, večer ho vyfotí a v kanceláři ho někdo přepíše. Faktura odchází až za dva týdny.",
+        "after": "Technik zapíše práci a materiál v telefonu a zákazník podepíše na displeji. Protokol je **u zakázky ještě na místě** a podklad k faktuře je připravený.",
+        "ai": ["Upozorní na protokol bez podpisu nebo bez materiálu", "Připraví podklad k faktuře ke kontrole účetní"]
+      },
+      {
+        "label": "Kde je zakázka",
+        "before": "Zakázka je v e-mailu, ve Wordu, v tabulce a na papíře. Co platí, ví jen ten, kdo ji vede, a stav ve výrobě zjistíte obchůzkou dílny.",
+        "after": "Zakázka je na **jednom místě** od poptávky po fakturu. Hotovou práci a kusy zapisuje dílna z telefonu a vedoucí vidí stav bez obcházení.",
+        "ai": ["Odpoví na otázku, které zakázky jsou hotové a nevyfakturované", "Každé ráno pošle přehled zakázek po termínu"]
+      }
+    ]
+  },
   "how": {
     "title": "Jak ERP na míru funguje: zakázka od poptávky po fakturu v jednom toku",
     "intro": "Každý údaj se zapíše jednou a dál ho vidí všichni, kdo ho potřebují. Obchodník nepřepisuje poptávku pro dispečink a účetní nečeká na papír od technika.",
@@ -68,6 +135,31 @@
         "title": "Vyúčtování a faktura",
         "body": "Ze zakázky, výkazu a materiálu se připraví podklad k fakturaci. Faktura vznikne v účetním systému, který používáte, a úhrada se vrátí k zakázce."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se v provozu děje, zatímco technici montují",
+    "intro": "Agenti hlídají plán, materiál, protokoly a fakturaci. Připraví a nahlásí, zapisují **jen po schválení** a každý krok je dohledatelný.",
+    "agents": [
+      { "name": "Plánování", "owner": "dispečink", "level": "L1" },
+      { "name": "Materiál", "owner": "vedoucí skladu", "level": "L1" },
+      { "name": "Protokoly", "owner": "vedoucí montáží", "level": "L2" },
+      { "name": "Fakturace", "owner": "účetní", "level": "L2" }
+    ],
+    "events": [
+      { "who": "Plánování", "text": "Zítřejší plán pro 4 čety rozeslán technikům", "tone": "ok" },
+      { "who": "Materiál", "text": "Zakázce Delta chybí 2 ventily, návrh objednávky čeká na schválení", "tone": "warn" },
+      { "who": "Protokoly", "text": "Protokol z montáže Beta podepsán zákazníkem a uložen k zakázce", "tone": "ok" },
+      { "who": "Plánování", "text": "Zákazník posunul termín, návrh přeplánování poslán dispečinku", "tone": "info" },
+      { "who": "Protokoly", "text": "Montáž Epsilon hotová bez podpisu protokolu, technik upozorněn", "tone": "warn" },
+      { "who": "Fakturace", "text": "3 hotové zakázky mají podklad k faktuře, čeká na kontrolu účetní", "tone": "info" },
+      { "who": "Fakturace", "text": "3 faktury vystaveny v systému POHODA po schválení", "tone": "ok" }
+    ],
+    "kpis": [
+      { "value": "11", "label": "montáží dnes v terénu" },
+      { "value": "9/11", "label": "protokolů podepsáno" },
+      { "value": "2", "label": "návrhy čekají na schválení" },
+      { "value": "0", "label": "protokolů k přepisu" }
     ]
   },
   "features": {

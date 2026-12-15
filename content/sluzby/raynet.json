@@ -15,6 +15,38 @@
       "AI připraví podklady a návrh, zapisuje **až po potvrzení**"
     ]
   },
+  "demo": {
+    "label": "Second Brain · Raynet",
+    "ask": "Které nabídky mi visí bez odpovědi a komu bych se měl dnes ozvat?",
+    "tools": [
+      "**Raynet CRM** · 23 otevřených obchodních případů",
+      "**Obchodní schránka** · e-maily za 30 dní",
+      "**POHODA** · faktury a úhrady",
+      "**Kalendář** · schůzky na tento týden"
+    ],
+    "answer": [
+      "**Máte 7 nabídek ve fázi „Nabídka odeslána“**",
+      "- 3 jsou bez odpovědi déle než 10 dní, dohromady 412 000 Kč.",
+      "- Firma Alfa minulý týden psala, že čeká na schválení rozpočtu.",
+      "- Firma Beta má fakturu 9 dní po splatnosti, s novou nabídkou počkejte.",
+      "**Doporučuji:** u 3 nabídek založit follow-up na dnešek a připravit krátký e-mail."
+    ],
+    "sources": [
+      ["Raynet · dnes 7:30", "Obchodní případy ve fázi Nabídka odeslána"],
+      ["Obchodní schránka · včera", "Vlákno s firmou Alfa, 4 zprávy"],
+      ["POHODA · dnes 6:00", "Neuhrazené faktury, firma Beta"]
+    ],
+    "approval": {
+      "title": "Založit 3 follow-upy a připravit e-maily?",
+      "rows": [
+        ["Raynet", "3 úkoly s termínem dnes k obchodním případům (koncept)"],
+        ["E-maily", "3 koncepty odpovědí klientům, odešlete sami"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Zapsáno do Raynetu po vašem schválení · dohledatelné v historii"
+    }
+  },
   "pains": {
     "title": "Poznáváte se?",
     "items": [
@@ -44,6 +76,51 @@
       }
     ]
   },
+  "calculator": {
+    "title": "Kolik času obchodníkům bere přepisování do Raynetu?",
+    "intro": "Zápisy ze schůzek, kopírování e-mailů, dohledávání firem a skládání reportu. Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
+    "inputs": [
+      { "id": "people", "label": "Kolik obchodníků pracuje v Raynetu", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 5 },
+      { "id": "minutesPerDay", "label": "Kolik minut denně každý stráví přepisováním a dohledáváním", "unit": "min", "min": 10, "max": 240, "step": 5, "value": 40 },
+      { "id": "hourlyCost", "label": "Hodinové náklady na obchodníka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 550 }
+    ],
+    "formula": "hoursMonth",
+    "resultLabel": "Ruční práce v CRM vás stojí",
+    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie. Nezahrnuje obchody ztracené kvůli zapomenutému follow-upu ani čas vedení nad reportem."
+  },
+  "story": {
+    "title": "Tři situace, které znáte z obchodu",
+    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po nastavení Raynetu a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Nabídka bez odpovědi",
+        "before": "Nabídka odešla a follow-up hlídá paměť obchodníka. Po třech týdnech se ukáže, že klient mezitím podepsal s konkurencí.",
+        "after": "S odeslanou nabídkou se v Raynetu sám založí úkol a připomínka v rytmu, který si obchodník nastaví. **Běží, dokud obchod neuzavřete.**",
+        "ai": [
+          "Ráno shrne, které nabídky visí a co klient naposledy napsal",
+          "Připraví návrh krátkého e-mailu, odešle ho obchodník"
+        ]
+      },
+      {
+        "label": "Zápis po schůzce",
+        "before": "Obchodník přijede ze schůzky, napíše „probráno, ozvou se“ a jede dál. Za půl roku nikdo neví, co se slíbilo a komu.",
+        "after": "Po schůzce nadiktuje pár vět do telefonu. Zápis, úkoly a termíny se uloží k obchodnímu případu **po jeho potvrzení**.",
+        "ai": [
+          "Z nadiktovaných vět udělá přehledný zápis",
+          "Navrhne úkoly s termíny a kdo za ně odpovídá"
+        ]
+      },
+      {
+        "label": "Kolega na dovolené",
+        "before": "Historie s klientem je v Outlooku jednoho člověka. Klient volá, kolega neví, co se domluvilo, a začíná od nuly.",
+        "after": "E-maily z obchodní schránky se každý den samy zapíšou k firmě a obchodnímu případu. **Historii vidí celý tým.**",
+        "ai": [
+          "Před hovorem shrne historii komunikace a otevřené nabídky",
+          "Upozorní, když má klient neuhrazenou fakturu"
+        ]
+      }
+    ]
+  },
   "how": {
     "title": "Zavedení Raynetu: od obchodního procesu po zaškolený tým",
     "intro": "Raynet umí hodně, ale bez nastavení podle vaší firmy je to prázdná krabice. Proto začínáme tím, jak u vás obchod běží, a funkce vybíráme až potom. Jak zavedení CRM probíhá obecně, popisujeme v článku [Jak zavést CRM do firmy](/blog/jak-zavest-crm-do-firmy/).",
@@ -68,6 +145,31 @@
         "title": "První týdny provozu",
         "body": "Sledujeme, co se v Raynetu reálně vyplňuje a co ne. Co nikdo nepoužívá, zjednodušíme."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se v Raynetu děje, zatímco obchodníci prodávají",
+    "intro": "Zápis e-mailů běží podle pravidel, která jste předem schválili. Co navrhne AI, jde do Raynetu **až po schválení člověkem**. Každý krok je dohledatelný.",
+    "agents": [
+      { "name": "Zápis e-mailů", "owner": "obchodní ředitel", "level": "L3" },
+      { "name": "Follow-upy", "owner": "obchodník", "level": "L2" },
+      { "name": "Poptávky z webu", "owner": "vedoucí obchodu", "level": "L2" },
+      { "name": "Týdenní report", "owner": "obchodní ředitel", "level": "L1" }
+    ],
+    "events": [
+      { "who": "Zápis e-mailů", "text": "46 e-mailů z obchodní schránky zapsáno k 19 obchodním případům", "tone": "ok" },
+      { "who": "Poptávky z webu", "text": "Nová poptávka z formuláře: firma už v Raynetu je, návrh přiřadit k ní", "tone": "info" },
+      { "who": "Follow-upy", "text": "3 nabídky bez odpovědi déle než 10 dní, úkoly čekají na schválení", "tone": "warn" },
+      { "who": "Raynet", "text": "Nalezena duplicitní firma se stejným IČO, sloučení čeká na kontrolu", "tone": "warn" },
+      { "who": "Follow-upy", "text": "Obchodník schválil 3 úkoly, založeny k obchodním případům", "tone": "ok" },
+      { "who": "Zápis e-mailů", "text": "Výpadek schránky 20 minut, zameškané e-maily dohnány", "tone": "info" },
+      { "who": "Týdenní report", "text": "Přehled pro pondělní poradu předvyplněn, komentář čeká na vedení", "tone": "info" }
+    ],
+    "kpis": [
+      { "value": "46", "label": "e-mailů dnes zapsáno" },
+      { "value": "3", "label": "follow-upy čekají na schválení" },
+      { "value": "1", "label": "duplicita ke kontrole" },
+      { "value": "19", "label": "obchodních případů s novou komunikací" }
     ]
   },
   "features": {

@@ -15,6 +15,39 @@
       "POHODA, Money nebo ABRA zůstávají, napojíme se na ně"
     ]
   },
+  "demo": {
+    "label": "Second Brain · šarže a kvalita",
+    "ask": "Odběratel reklamuje šarži 2611-04, ze kterých surovin vznikla a komu ještě odešla?",
+    "tools": [
+      "**POHODA** · příjemky a výdejky se šaržemi",
+      "**Výroba** · výdej surovin na šarži 2611-04",
+      "**Kontroly u linky** · teploty a etikety 26. 11.",
+      "**Expedice** · dodací listy od 26. 11."
+    ],
+    "answer": [
+      "**Šarže 2611-04, ovesné sušenky, vyrobeno 26. 11.**",
+      "- Mouka ze šarže M-1187 od dodavatele Alfa, vločky ze šarže V-0932 od dodavatele Gama.",
+      "- Odešlo 640 kartonů třem odběratelům, ve skladu zbývá 180.",
+      "- Teplota pece i kontrola etikety byly v limitu, neshoda zapsaná není.",
+      "**Doporučuji:** zbylých 180 kartonů dát do karantény, dokud reklamaci neposoudíte."
+    ],
+    "sources": [
+      ["POHODA · dnes 7:40", "Příjemky 11/2026, šarže M-1187 a V-0932"],
+      ["Výroba · 26. 11.", "Výdej surovin do šarže 2611-04"],
+      ["Kontroly · 26. 11.", "Linka 2, teploty pece a 4 kontroly etikety"],
+      ["Expedice · 26.–28. 11.", "3 dodací listy, 640 kartonů"]
+    ],
+    "approval": {
+      "title": "Dát zbylých 180 kartonů do karantény?",
+      "rows": [
+        ["Karanténa", "Šarže 2611-04, 180 kartonů ve skladu hotových výrobků (koncept)"],
+        ["Seznam dodávek", "3 odběratelé, 640 kartonů, pro vedoucí kvality (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Hotovo po vašem schválení · zapsáno v auditním záznamu"
+    }
+  },
   "pains": {
     "title": "Poznáváte to z vlastní výroby?",
     "items": [
@@ -37,6 +70,51 @@
       {
         "title": "Auditor chce záznamy za půl roku",
         "body": "Řetězec ohlásí audit a týden se hledá v šanonech, v e-mailech a ve třech verzích tabulky. Odpověď na otázku, komu odešla konkrétní šarže, trvá hodiny a nikdo si není jistý, že je úplná."
+      }
+    ]
+  },
+  "calculator": {
+    "title": "Kolik vás dnes stojí šarže a kontroly na papíře?",
+    "intro": "Počítejte opisování šarží z dodacích listů, dopisování kontrolních listů, přepis do tabulek a hledání podkladů pro audit. Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
+    "inputs": [
+      { "id": "people", "label": "Kolik lidí šarže a kontroly zapisuje nebo přepisuje", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 4 },
+      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 5, "max": 240, "step": 5, "value": 30 },
+      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1000, "step": 25, "value": 350 }
+    ],
+    "formula": "hoursMonth",
+    "resultLabel": "Ruční zápis a přepis vás stojí",
+    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie. Nezahrnuje propadlou surovinu, chyby na etiketách ani týden před auditem."
+  },
+  "story": {
+    "title": "Tři situace, které znáte z provozu",
+    "intro": "Vyberte si situaci. Ukážeme, jak probíhá dnes, jak po zavedení a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Dodavatel stahuje surovinu",
+        "before": "Dodavatel volá, že stahuje šarži mouky. Šarže je v sešitě u příjmu, pokud ji tam skladník stihl opsat. Do kterých výrobků se dostala, se dohledává v papírech celé odpoledne.",
+        "after": "Šarže se zapsala už na příjmu a při výdeji do výroby se navázala na šarže výrobků. Seznam dotčených výrobků a odběratelů vznikne **z dat během pár minut**.",
+        "ai": [
+          "Z fotky dodacího listu přečte šarži a trvanlivost, člověk je jen potvrdí",
+          "Na dotaz běžnou řečí vypíše dotčené šarže a odběratele i se zdrojovými doklady"
+        ]
+      },
+      {
+        "label": "Teplota mimo limit",
+        "before": "Záznam z chladicího boxu vznikne na konci směny jednou propiskou za celý den. Na papíře je všechno v limitu, i když v deset dopoledne nebylo.",
+        "after": "Teplota se zapíše v telefonu u boxu s časem a jménem. Hodnota mimo limit se **hned ozve vedoucímu směny** a opravený záznam se nemaže, vznikne nová verze.",
+        "ai": [
+          "Upozorní, když kontrola v daný čas chybí",
+          "Ukáže, jestli se odchylka opakuje u stejného boxu nebo směny"
+        ]
+      },
+      {
+        "label": "Audit odběratele",
+        "before": "Řetězec ohlásí audit a týden se hledá v šanonech, v e-mailech a ve třech verzích tabulky. Odpověď, komu odešla konkrétní šarže, trvá hodiny.",
+        "after": "Šarže, kontroly a neshody vznikají průběžně u linky a na příjmu. Výstup za zvolené období je **jen výběr z dat**.",
+        "ai": [
+          "Odpoví na otázku auditora i s odkazy na příjemky, kontroly a dodací listy",
+          "Odpověď před odesláním vždy zkontroluje člověk"
+        ]
       }
     ]
   },
@@ -64,6 +142,31 @@
         "title": "Expedice a dohledání",
         "body": "Dnes: kdo co dostal, je jen ve fakturách. Nově: ke každé dodávce se zapíše, která šarže odešla komu. Seznam pro případné stažení pak vznikne z dat."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se v provozu děje, zatímco vyrábíte",
+    "intro": "Agenti připraví, zkontrolují a nahlásí. O uvolnění suroviny, karanténě i stažení rozhoduje **člověk** a zapisuje se jen to, co schválí.",
+    "agents": [
+      { "name": "Příjem a šarže", "owner": "vedoucí skladu", "level": "L2" },
+      { "name": "Kontroly u linky", "owner": "vedoucí směny", "level": "L1" },
+      { "name": "Expirace", "owner": "nákup", "level": "L1" },
+      { "name": "Dohledání šarží", "owner": "vedoucí kvality", "level": "L2" }
+    ],
+    "events": [
+      { "who": "Příjem a šarže", "text": "Dodací list Alfa přečten: 4 suroviny, šarže a trvanlivost ke kontrole", "tone": "info" },
+      { "who": "Příjem a šarže", "text": "Dodávka koření bez šarže zůstává v karanténě, čeká na skladníka", "tone": "warn" },
+      { "who": "Kontroly u linky", "text": "Linka 2: teploty a sanitace zapsané včas, 14 ze 14", "tone": "ok" },
+      { "who": "Kontroly u linky", "text": "Chladicí box 3 ukázal 7,8 °C, vedoucí směny upozorněn", "tone": "warn" },
+      { "who": "Expirace", "text": "Do 14 dnů propadne 120 kg tvarohu, návrh přednostního výdeje pro výrobu", "tone": "info" },
+      { "who": "Dohledání šarží", "text": "Šarže 2611-04: seznam 3 odběratelů připraven ke schválení", "tone": "info" },
+      { "who": "Příjem a šarže", "text": "Příjemka do POHODY zapsána po potvrzení skladníkem", "tone": "ok" }
+    ],
+    "kpis": [
+      { "value": "38", "label": "kontrol dnes zapsáno" },
+      { "value": "1", "label": "odchylka u vedoucího" },
+      { "value": "2", "label": "dodávky v karanténě" },
+      { "value": "120 kg", "label": "suroviny do 14 dnů" }
     ]
   },
   "features": {

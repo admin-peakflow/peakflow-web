@@ -15,6 +15,39 @@
       "Vaše systémy zůstávají, jak jsou, nic neměníte"
     ]
   },
+  "demo": {
+    "label": "Second Brain · reporting",
+    "ask": "Připrav mi čísla na pondělní poradu a řekni, co se odchyluje od plánu.",
+    "tools": [
+      "**ERP** · zakázky a náklady, týden 50",
+      "**POHODA** · vydané faktury a úhrady",
+      "**Raynet** · nabídky a rozjednané obchody",
+      "**Slovník čísel** · definice obratu a marže"
+    ],
+    "answer": [
+      "**Týden 50: tržby 2,84 mil. Kč, plán 3,10 mil. Kč (92 %)**",
+      "- Marže zakázek 23,4 %, o 2,1 bodu pod plánem. Dolů ji táhnou 3 montážní zakázky.",
+      "- Po splatnosti je 412 000 Kč, z toho 260 000 Kč u odběratele Beta.",
+      "- Do pátku vyprší 6 nabídek za 1,2 mil. Kč.",
+      "**Doporučuji:** předvyplnit report na poradu, komentář doplníte vy."
+    ],
+    "sources": [
+      ["ERP · dnes 5:30", "Zakázky a výrobní náklady za týden 50"],
+      ["POHODA · dnes 5:30", "Vydané faktury, úhrady a splatnosti"],
+      ["Raynet · dnes 6:00", "Obchodní případy ve fázi nabídka"],
+      ["Slovník čísel", "Definice obratu a marže, verze 3"]
+    ],
+    "approval": {
+      "title": "Předvyplnit report a připravit rozeslání?",
+      "rows": [
+        ["Report na poradu", "Týden 50, 5 čísel a 3 odchylky (koncept)"],
+        ["Rozeslání", "E‑mail vedení, 4 příjemci, odejde po vašem komentáři (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Report připraven po vašem schválení · zapsáno v auditním záznamu"
+    }
+  },
   "pains": {
     "title": "Poznáváte se?",
     "items": [
@@ -37,6 +70,42 @@
       {
         "title": "Marži po zakázkách nikdo nezná",
         "body": "Tržby jsou v jednom systému, náklady v druhém a práce lidí v třetím. Kterou zakázku děláte se ztrátou, zjistíte náhodou, pokud vůbec."
+      }
+    ]
+  },
+  "calculator": {
+    "title": "Kolik vás dnes stojí ruční skládání reportů?",
+    "intro": "Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
+    "inputs": [
+      { "id": "people", "label": "Kolik lidí exportuje, opisuje a skládá čísla do přehledů", "unit": "os.", "min": 1, "max": 10, "step": 1, "value": 2 },
+      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý v průměru stráví", "unit": "min", "min": 10, "max": 240, "step": 10, "value": 50 },
+      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 550 }
+    ],
+    "formula": "hoursMonth",
+    "resultLabel": "Ruční skládání reportů vás stojí",
+    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie, 21 pracovních dní v měsíci. Nezahrnuje rozhodnutí udělaná pozdě nebo nad špatným číslem."
+  },
+  "story": {
+    "title": "Tři situace, které znáte z porad",
+    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Report na poradu",
+        "before": "Den před poradou někdo exportuje z ERP a e‑shopu, vkládá do tabulky a opravuje vzorec, který se zase rozbil. Když je nemocný, report nevyjde.",
+        "after": "Čísla v reportu jsou **vyplněná dřív, než ho otevřete**, rovnou ze systémů. Postup nezávisí na jednom člověku.",
+        "ai": ["Připraví shrnutí týdne a k odchylkám navrhne, na co se podívat", "Komentář napíšete vy, bez vašeho souhlasu se nic neodešle"]
+      },
+      {
+        "label": "Tři verze obratu",
+        "before": "Obrat z účetnictví, z CRM a z tabulky obchodního ředitele se liší. Porada se točí kolem toho, které číslo platí.",
+        "after": "Obrat má **jednu písemnou definici** a člověka, který za ni ručí. Obchod i účetní se dívají na stejné číslo.",
+        "ai": ["U každého čísla ukáže zdroj a den, ke kterému platí", "Na rozdíl mezi systémy upozorní dřív, než se dostane do přehledu"]
+      },
+      {
+        "label": "Ztrátová zakázka",
+        "before": "Tržby jsou v ERP, náklady v účetnictví a hodiny lidí v tabulce. Že zakázka skončila ve ztrátě, se zjistí náhodou, pokud vůbec.",
+        "after": "Marže je vidět **po zakázkách, zákaznících a produktových řadách**. Když klesne pod hranici, kterou určíte, dozví se to vedoucí provozu.",
+        "ai": ["Na otázku „proč klesla marže“ odpoví s konkrétními zakázkami", "Najde, jestli se stejný problém opakuje i u dalších zakázek"]
       }
     ]
   },
@@ -64,6 +133,31 @@
         "title": "Ranní souhrn",
         "body": "Každé ráno přijde do e-mailu nebo do mobilu krátký přehled: co přibylo, co je po termínu a co se odchyluje od plánu."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se s čísly děje, než přijdete do práce",
+    "intro": "Agenti stáhnou data, zkontrolují je a nahlásí odchylky. Ranní přehled chodí sám, do systémů ale zapisují **jen po schválení** a každý krok je dohledatelný.",
+    "agents": [
+      { "name": "Kontrola dat", "owner": "správce dat", "level": "L1" },
+      { "name": "Ranní přehled", "owner": "finanční ředitel", "level": "L3" },
+      { "name": "Hlídání odchylek", "owner": "obchodní ředitel", "level": "L1" },
+      { "name": "Report na poradu", "owner": "vedení firmy", "level": "L2" }
+    ],
+    "events": [
+      { "who": "Kontrola dat", "text": "Data z 5 systémů načtena, tržby sedí s účetnictvím", "tone": "ok" },
+      { "who": "Kontrola dat", "text": "3 zákazníci jsou v CRM i e‑shopu dvakrát, sloučení čeká na potvrzení", "tone": "warn" },
+      { "who": "Ranní přehled", "text": "Ranní přehled odeslán vedení, 4 příjemci", "tone": "ok" },
+      { "who": "Hlídání odchylek", "text": "Marže zakázky Z‑2417 klesla na 11 % (hranice 18 %), hlášeno vedoucímu provozu", "tone": "warn" },
+      { "who": "Hlídání odchylek", "text": "Tržby e‑shopu za týden 8 % pod obvyklou úrovní", "tone": "info" },
+      { "who": "Hlídání odchylek", "text": "Odběratel Beta 21 dní po splatnosti, 260 000 Kč", "tone": "info" },
+      { "who": "Report na poradu", "text": "Report na pondělí předvyplněn, čeká na komentář a schválení", "tone": "info" }
+    ],
+    "kpis": [
+      { "value": "5/5", "label": "systémů načteno v noci" },
+      { "value": "6:30", "label": "ranní přehled odeslán" },
+      { "value": "3", "label": "odchylky k řešení" },
+      { "value": "2", "label": "čekají na schválení" }
     ]
   },
   "features": {

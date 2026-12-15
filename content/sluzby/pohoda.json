@@ -15,6 +15,38 @@
       "Účetní řeší **jen výjimky**, zaúčtování zůstává v rukou člověka"
     ]
   },
+  "demo": {
+    "label": "Second Brain · POHODA",
+    "ask": "Které včerejší objednávky ze Shoptetu ještě nemají fakturu v POHODĚ?",
+    "tools": [
+      "**Shoptet** · 46 objednávek za včerejšek",
+      "**POHODA** · vydané faktury a adresář",
+      "**ARES** · ověření 3 nových odběratelů",
+      "**Banka** · dnešní výpis a úhrady"
+    ],
+    "answer": [
+      "**Ze 46 objednávek chybí faktura u 9**",
+      "- 7 sedí se zákazníkem, IČO i číselnou řadou, jsou připravené k vystavení.",
+      "- 1 má u položky jinou sazbu DPH, nechávám ji účetní.",
+      "- 1 je duplicita objednávky 2026-4418, nevystavovat.",
+      "**Doporučuji:** vystavit 7 faktur, 2 výjimky předat účetní."
+    ],
+    "sources": [
+      ["Shoptet · dnes 7:00", "Objednávky za včerejšek, 46 kusů"],
+      ["POHODA · dnes 7:05", "Vydané faktury, řada FV2026"],
+      ["ARES · před 2 min", "Ověření 3 nových odběratelů"]
+    ],
+    "approval": {
+      "title": "Vystavit 7 faktur v POHODĚ?",
+      "rows": [
+        ["Faktury", "7 dokladů, 58 340 Kč vč. DPH (koncept)"],
+        ["Výjimky", "2 objednávky k rozhodnutí účetní (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Zapsáno do POHODY po vašem schválení · záznam v historii dokladů"
+    }
+  },
   "pains": {
     "title": "Poznáváte se?",
     "items": [
@@ -44,6 +76,51 @@
       }
     ]
   },
+  "calculator": {
+    "title": "Kolik vás dnes stojí přepisování do POHODY?",
+    "intro": "Posuňte jezdce podle toho, jak to máte vy. Počítejte objednávky, faktury dodavatelů, dorovnávání skladu i exporty přes Excel.",
+    "inputs": [
+      { "id": "people", "label": "Kolik lidí doklady do POHODY přepisuje", "unit": "os.", "min": 1, "max": 15, "step": 1, "value": 2 },
+      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
+      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 450 }
+    ],
+    "formula": "hoursMonth",
+    "resultLabel": "Ruční přepisování vás stojí",
+    "note": "Orientační výpočet jen z čísel, která zadáte: lidé × minuty denně × 21 pracovních dní × hodinové náklady včetně odvodů. Nezahrnuje opravy překlepů ani čas strávený dohledáváním dokladů."
+  },
+  "story": {
+    "title": "Tři situace, které kolem POHODY znáte",
+    "intro": "Vyberte si situaci a podívejte se, co se změní.",
+    "tabs": [
+      {
+        "label": "Faktura z objednávky",
+        "before": "Objednávka je v e-shopu, faktura se v POHODĚ píše znovu: jméno, IČO, položky, doprava. Jeden překlep ve variabilním symbolu a platba se nespáruje.",
+        "after": "Objednávka ze Shoptetu se do POHODY zapíše se zákazníkem, položkami i platbou a faktura vznikne **bez opisování**. Stejná objednávka nevznikne dvakrát.",
+        "ai": [
+          "Před zápisem zkontroluje IČO, číselnou řadu a středisko",
+          "Jinou sazbu DPH nebo neznámého odběratele pošle účetní"
+        ]
+      },
+      {
+        "label": "Úhrady pro obchodníka",
+        "before": "Úhrady vidí jen účtárna. Obchodník posílá nabídku klientovi se dvěma fakturami po splatnosti a dozví se to až od účetní.",
+        "after": "„Zaplaceno“ se z POHODY propíše k firmě v Raynetu. Obchodník **vidí, co je po splatnosti**, a nemusí volat do účtárny.",
+        "ai": [
+          "Ráno pošle přehled faktur, které právě propadly, s odpovědným obchodníkem",
+          "Připraví návrh upomínky, odeslání potvrdí člověk"
+        ]
+      },
+      {
+        "label": "Faktury dodavatelů",
+        "before": "PDF chodí do tří schránek. Na konci měsíce je účetní dohledává, opisuje a obvolává kolegy, kdo co objednal.",
+        "after": "Faktury ze schránky se vytěží, ověří proti ARES a objednávce a čekají v POHODĚ **připravené k zaúčtování**. Účetní je projde a zaúčtuje.",
+        "ai": [
+          "U faktury bez objednávky navrhne, kam patří, a ukáže proč",
+          "Před uzávěrkou vypíše doklady, které chybí nebo nesedí"
+        ]
+      }
+    ]
+  },
   "how": {
     "title": "Jak napojení na POHODU funguje: co do ní teče a co se z ní vrací",
     "intro": "POHODA zůstává zdrojem pravdy o penězích. Do ní tečou podklady z míst, kde vznikají, a ven se vrací to, co potřebuje obchod, sklad a vedení. Které doklady se zapisují samy a které schvaluje člověk, určíte vy spolu s účetní. Co v POHODĚ jde automatizovat obecně, rozebírá článek [Automatizace v POHODĚ](/blog/pohoda-automatizace/).",
@@ -68,6 +145,31 @@
         "title": "Zpátky ven: úhrady a sklad",
         "body": "„Zaplaceno“ se propíše k obchodnímu případu v CRM i k objednávce v e-shopu, stav zásob z POHODY do e-shopu. Obchodník i zákazník vidí stav bez telefonu."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se kolem POHODY děje, zatímco účetní dělá jinou práci",
+    "intro": "Agenti doklady připraví a nahlásí výjimky. Do POHODY se zapisuje **jen po schválení člověkem**.",
+    "agents": [
+      { "name": "Objednávky z e-shopu", "owner": "obchodní podpora", "level": "L2" },
+      { "name": "Přijaté faktury", "owner": "účetní", "level": "L1" },
+      { "name": "Úhrady a splatnosti", "owner": "vedoucí obchodu", "level": "L1" },
+      { "name": "Sklad", "owner": "vedoucí skladu", "level": "L1" }
+    ],
+    "events": [
+      { "who": "Objednávky z e-shopu", "text": "38 objednávek ze Shoptetu připraveno jako faktury, čeká na schválení", "tone": "info" },
+      { "who": "Objednávky z e-shopu", "text": "Objednávka 2026-4418 přišla dvakrát, druhá se nezapíše", "tone": "warn" },
+      { "who": "Přijaté faktury", "text": "12 faktur ze schránky vytěženo, 11 sedí s ARES i objednávkou", "tone": "ok" },
+      { "who": "Přijaté faktury", "text": "Dodavatel Beta Trade uvádí jiné číslo účtu než minule, k posouzení účetní", "tone": "warn" },
+      { "who": "Úhrady a splatnosti", "text": "14 faktur zaplaceno, stav je vidět u firem v Raynetu", "tone": "ok" },
+      { "who": "Úhrady a splatnosti", "text": "3 klienti po splatnosti mají otevřenou nabídku, obchodníci dostali přehled", "tone": "info" },
+      { "who": "Sklad", "text": "U 2 položek se stav v POHODĚ a v e-shopu liší, k prověření", "tone": "warn" }
+    ],
+    "kpis": [
+      { "value": "38", "label": "objednávek připraveno k fakturaci" },
+      { "value": "12", "label": "faktur dodavatelů vytěženo" },
+      { "value": "3", "label": "výjimky čekají na člověka" },
+      { "value": "0", "label": "dokladů zapsaných bez schválení" }
     ]
   },
   "features": {

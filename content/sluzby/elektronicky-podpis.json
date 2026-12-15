@@ -15,6 +15,38 @@
       "Na začátku projdeme, pro které dokumenty tenhle podpis stačí"
     ]
   },
+  "demo": {
+    "label": "Second Brain · podpisy",
+    "ask": "Které smlouvy a protokoly nám ještě visí nepodepsané?",
+    "tools": [
+      "**Raynet CRM** · obchodní případy ve fázi Smlouva",
+      "**PeakFlow Podpis** · stav odeslaných dokumentů",
+      "**Sdílená schránka** · odpovědi zákazníků",
+      "**Google Disk** · podepsané verze u zakázek"
+    ],
+    "answer": [
+      "**Na podpis čeká 7 dokumentů**",
+      "- 4 odešly tento týden, jsou v obvyklé lhůtě.",
+      "- Dodatek pro zákazníka Alfa visí 9 dní, otevřený je, podepsaný ne.",
+      "- 2 předávací protokoly podepsal zákazník, chybí podpis vedoucího montáží. Čekají na ně faktury za 186 400 Kč.",
+      "**Doporučuji:** připomenout dodatek a poslat protokoly vedoucímu."
+    ],
+    "sources": [
+      ["Podpis · před 3 min", "7 odeslaných dokumentů a stav podepisujících"],
+      ["Raynet · dnes 7:00", "Obchodní případy ve fázi Smlouva"],
+      ["Schránka · včera", "Dotaz zákazníka Alfa k dodatku č. 2"]
+    ],
+    "approval": {
+      "title": "Odeslat připomínky?",
+      "rows": [
+        ["Připomínka", "Zákazník Alfa · dodatek č. 2 (koncept e-mailu)"],
+        ["K podpisu", "2 protokoly vedoucímu montáží (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Odesláno po vašem schválení · zapsáno v historii dokumentu"
+    }
+  },
   "pains": {
     "title": "Posíláte smlouvy a protokoly k podpisu poštou nebo skenem? Poznáváte se?",
     "items": [
@@ -40,6 +72,41 @@
       }
     ]
   },
+  "story": {
+    "title": "Tři situace, kdy se ve firmě čeká na podpis",
+    "intro": "Vyberte si tu, kterou znáte.",
+    "tabs": [
+      {
+        "label": "Smlouva poštou",
+        "before": "Smlouva se vytiskne, podepíše a pošle obálkou. Zákazník ji vrátí za týden, někdy jako vyfocený sken, a zakázka do té doby stojí.",
+        "after": "Smlouva vznikne ze šablony a z dat v CRM, obchodník ji zkontroluje a pošle odkazem. Zákazník **podepíše z mobilu** a podepsaná verze je hned u zakázky.",
+        "ai": [
+          "Vybere šablonu a doplní údaje z obchodního případu",
+          "Text smlouvy od vašeho právníka nechá beze změny",
+          "Odeslání k podpisu schvaluje obchodník"
+        ]
+      },
+      {
+        "label": "Protokol na kapotě",
+        "before": "Technik dokončí montáž a zákazník podepíše papírový protokol. Do kanceláře se dostane za týden, někdy vůbec, a faktura čeká na něj.",
+        "after": "Zákazník podepíše **prstem na tabletu technika**. Protokol je u zakázky hned po podpisu a fakturace nečeká na papír.",
+        "ai": [
+          "Upozorní, když dokončená zakázka nemá podepsaný protokol",
+          "Připraví koncept faktury, vystaví ji až člověk"
+        ]
+      },
+      {
+        "label": "Co visí na podpis",
+        "before": "Kolik nabídek a dodatků čeká na podpis, ví každý obchodník jen za sebe. V e-mailu leží smlouva_final, smlouva_final2 a nikdo neví, která je podepsaná.",
+        "after": "Na jednom **přehledu** vidíte, co odešlo, kdo už podepsal a kde se čeká. U zakázky je jedna podepsaná verze a obchodník nemusí hlídat urgence v kalendáři.",
+        "ai": [
+          "Ráno řekne, koho dnes urgovat",
+          "Na otázku „Má zákazník podepsaný dodatek?“ odpoví i s odkazem na dokument",
+          "Navrhne text urgence, odejde až po schválení"
+        ]
+      }
+    ]
+  },
   "how": {
     "title": "Jak elektronický podpis dokumentů funguje ve firmě",
     "intro": "Podepisování dokumentů na dálku má smysl teprve tehdy, když podpis není samostatný krok mimo systém. Dokument vzniká tam, kde máte data o zákazníkovi a zakázce, a podepsaný se tam i vrátí.",
@@ -60,6 +127,29 @@
         "title": "Uložení k zakázce",
         "body": "Jakmile podepíšou všichni, podepsanou verzi uložíme k zákazníkovi a zakázce ve vašem systému, případně i do sdíleného úložiště. Platí jedna verze a všichni vědí kde."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se s dokumenty děje, zatímco děláte jinou práci",
+    "intro": "Agenti připraví a pohlídají, k podpisu odesílá **vždy člověk**.",
+    "agents": [
+      { "name": "Příprava dokumentů", "owner": "obchodník", "level": "L1" },
+      { "name": "Hlídání podpisů", "owner": "vedoucí obchodu", "level": "L2" },
+      { "name": "Protokoly z terénu", "owner": "vedoucí montáží", "level": "L1" }
+    ],
+    "events": [
+      { "who": "PeakFlow Podpis", "text": "Smlouvu pro zákazníka Alfa podepsaly obě strany, uložena k zakázce", "tone": "ok" },
+      { "who": "Příprava dokumentů", "text": "Návrh dodatku z obchodního případu připraven, čeká na kontrolu obchodníka", "tone": "info" },
+      { "who": "PeakFlow Podpis", "text": "Předávací protokol podepsán na tabletu technika, zakázka může k fakturaci", "tone": "ok" },
+      { "who": "Hlídání podpisů", "text": "Nabídka pro zákazníka Beta visí 8 dní, připomínka čeká na schválení", "tone": "warn" },
+      { "who": "Hlídání podpisů", "text": "U zákazníka Gama podepsal první jednatel, druhý zatím ne", "tone": "info" },
+      { "who": "Protokoly z terénu", "text": "Zakázka dokončená včera nemá podepsaný protokol, dotaz pro technika připraven", "tone": "warn" }
+    ],
+    "kpis": [
+      { "value": "12", "label": "dokumentů dnes odesláno" },
+      { "value": "9", "label": "podepsáno" },
+      { "value": "5", "label": "čeká na podpis" },
+      { "value": "2", "label": "připomínky ke schválení" }
     ]
   },
   "features": {

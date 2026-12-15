@@ -15,6 +15,39 @@
       "Data zpracováváme v EU, každý vidí jen to, co smí"
     ]
   },
+  "demo": {
+    "label": "Second Brain · podklady pro vedení",
+    "ask": "Proč nám v listopadu klesla marže u klienta Beta a co s tím na pondělní poradu?",
+    "tools": [
+      "**ERP** · zakázky a marže za říjen a listopad",
+      "**Raynet** · nabídky a komunikace s klientem Beta",
+      "**POHODA** · přijaté faktury za dopravu",
+      "**Sdílený disk** · ceník 2026 a definice marže"
+    ],
+    "answer": [
+      "**Marže u klienta Beta: listopad 18,4 %, říjen 24,1 %**",
+      "- 2 zakázky šly podle červnové nabídky, nová cena z ceníku 2026 se na ně nepromítla.",
+      "- Doprava byla o 31 200 Kč nad plánem kvůli 3 expresním dodávkám.",
+      "- Ostatní náklady jsou v normálu.",
+      "**Doporučuji:** podklad na poradu a úkol obchodníkovi přecenit nabídku."
+    ],
+    "sources": [
+      ["ERP · dnes 6:00", "Zakázky a marže, říjen a listopad 2026"],
+      ["Raynet · včera 16:40", "Nabídka pro klienta Beta z června 2026"],
+      ["POHODA · dnes 6:00", "Přijaté faktury za dopravu, listopad"],
+      ["Ceník 2026", "Sdílený disk, verze platná od 1. 9."]
+    ],
+    "approval": {
+      "title": "Uložit podklad a založit úkol v Raynetu?",
+      "rows": [
+        ["Podklad na poradu", "1 strana, marže klienta Beta za říjen a listopad (koncept)"],
+        ["Úkol v Raynetu", "Přecenit nabídku pro Betu do pátku (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Hotovo po vašem schválení · zapsáno v auditním záznamu"
+    }
+  },
   "pains": {
     "title": "Kde firma ztrácí čas a know-how",
     "items": [
@@ -37,6 +70,42 @@
       {
         "title": "Jedna otázka, tři čísla",
         "body": "Obrat za kvartál z účetnictví, z CRM a z Excelu obchodního ředitele. Na poradě se pak řeší, které číslo platí. Na to, co s ním, už nezbude čas."
+      }
+    ]
+  },
+  "calculator": {
+    "title": "Kolik vás dnes stojí hledání informací a skládání podkladů?",
+    "intro": "Posuňte jezdce podle toho, jak to máte vy: kolik lidí denně dohledává čísla v systémech, ptá se kolegů nebo skládá exporty do tabulek. Počítáme 21 pracovních dní v měsíci.",
+    "inputs": [
+      { "id": "people", "label": "Kolik lidí denně hledá informace a chystá podklady", "unit": "os.", "min": 1, "max": 50, "step": 1, "value": 8 },
+      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 240, "step": 5, "value": 40 },
+      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 2000, "step": 50, "value": 550 }
+    ],
+    "formula": "hoursMonth",
+    "resultLabel": "Hledání a skládání podkladů vás stojí",
+    "note": "Orientační výpočet z čísel, která zadáte: mzda včetně odvodů a režie. Nezahrnuje čas kolegů, které hledající vyrušuje, ani rozhodnutí udělaná bez podkladů nebo pozdě."
+  },
+  "story": {
+    "title": "Tři situace, které znáte z vedení firmy",
+    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak to vypadá se Second Brainem a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Podklad na poradu",
+        "before": "V neděli večer někdo stahuje exporty z ERP a CRM a skládá je do tabulky. Na poradě se pak řeší, které číslo platí, protože účetnictví ukazuje jiný obrat než Excel obchodu.",
+        "after": "Pondělní přehled je hotový ráno, z čísel počítaných **podle stejných definic**. U každého čísla je zdroj a datum.",
+        "ai": ["Vysvětlí, proč se číslo proti minulému měsíci změnilo", "Doplní body k rozhodnutí, ne jen tabulku", "Odpoví na doplňující otázku přímo na poradě"]
+      },
+      {
+        "label": "Nový kolega se ptá",
+        "before": "Proč má klient zvláštní cenu a jak se počítá marže, ví dva lidé. Nový kolega se to učí tak, že je vyrušuje. Když jeden z nich odejde, odejde to s ním.",
+        "after": "Kolega se zeptá běžnou řečí a dostane odpověď **ze sepsaných postupů a rozhodnutí**, i s odkazem, odkud je.",
+        "ai": ["Když odpověď v podkladech není, řekne, že neví", "Nezodpovězené otázky sbírá do seznamu, co doplnit", "Nové znalosti navrhne, do paměti je pustí jejich vlastník"]
+      },
+      {
+        "label": "Nabídka před vypršením",
+        "before": "Nabídka klientovi vyprší, dodávka se zpozdí, rozpočet přeteče. Data o tom ve firmě byla, jen je nikdo nehlídal. Přijde se na to na poradě, když už je pozdě.",
+        "after": "Agenti hlídají termíny a výjimky a vlastníkovi dají vědět **několik dní předem**, i s tím, co se stalo a proč.",
+        "ai": ["Připraví návrh e-mailu klientovi nebo dodavateli", "Založí úkol do CRM, až když ho člověk schválí"]
       }
     ]
   },
@@ -64,6 +133,30 @@
         "title": "Zapíše až po schválení",
         "body": "Ukáže přesně co a kam chce zapsat. Člověk potvrdí, opraví, nebo zamítne. Každý zápis zůstane v auditním záznamu."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co Second Brain dělá, zatímco se věnujete práci",
+    "intro": "Agenti čtou, hlídají a připravují. Do ERP, CRM ani účetnictví zapisují **jen po schválení** a každý krok je dohledatelný.",
+    "agents": [
+      { "name": "Podklady pro vedení", "owner": "ředitel", "level": "L1" },
+      { "name": "Obchod a CRM", "owner": "obchodní ředitel", "level": "L2" },
+      { "name": "Dodávky", "owner": "vedoucí logistiky", "level": "L1" },
+      { "name": "Firemní znalosti", "owner": "vedoucí provozu", "level": "L2" }
+    ],
+    "events": [
+      { "who": "Podklady pro vedení", "text": "Pondělní přehled hotový: obrat, marže a otevřené zakázky k dnešnímu ránu", "tone": "ok" },
+      { "who": "Obchod a CRM", "text": "Nabídka pro klienta Gama vyprší za 3 dny, návrh e-mailu čeká na obchodníka", "tone": "warn" },
+      { "who": "Dodávky", "text": "Zásilka pro klienta Delta nestihne termín o 2 dny, připraveny 2 možnosti řešení", "tone": "warn" },
+      { "who": "Firemní znalosti", "text": "Nový kolega se ptal na výpočet marže, odpověď ze směrnice s odkazem", "tone": "info" },
+      { "who": "Firemní znalosti", "text": "3 otázky bez odpovědi v podkladech přidány do seznamu k doplnění", "tone": "info" },
+      { "who": "Obchod a CRM", "text": "Úkol přecenit nabídku pro Betu založen v Raynetu po schválení", "tone": "ok" }
+    ],
+    "kpis": [
+      { "value": "46", "label": "otázek dnes zodpovězeno" },
+      { "value": "3", "label": "čekají na schválení" },
+      { "value": "2", "label": "výjimky nahlášeny předem" },
+      { "value": "3", "label": "otázky k doplnění znalostí" }
     ]
   },
   "features": {

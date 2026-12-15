@@ -15,6 +15,39 @@
       "Nová smlouva ze schváleného vzoru a rovnou k podpisu"
     ]
   },
+  "demo": {
+    "label": "Second Brain · smlouvy",
+    "ask": "U kterých smluv musíme do konce února něco rozhodnout?",
+    "tools": [
+      "**Evidence smluv** · 148 smluv a 63 dodatků",
+      "**Sdílený disk** · podepsané originály",
+      "**POHODA** · přijaté faktury za rok 2026",
+      "**Raynet CRM** · odběratelé a ceníky"
+    ],
+    "answer": [
+      "**Do 28. 2. čeká rozhodnutí u 3 smluv**",
+      "- Servis tiskáren Beta: výpověď musí dorazit do 31. 1. Letos za něj 86 400 Kč.",
+      "- Pronájem vozíku Delta: prodlouží se 1. 5., výpověď nejpozději 28. 2.",
+      "- Odběratel Gama: navýšení ceny o 2,8 % jde uplatnit písemně do 15. 2.",
+      "**Doporučuji:** připravit výpověď servisu Beta a oznámení o navýšení pro Gamu."
+    ],
+    "sources": [
+      ["Evidence smluv · dnes 6:00", "148 smluv, termíny přepočítané po posledních dodatcích"],
+      ["Smlouva Beta, čl. 9", "Výpovědní lhůta 3 měsíce před koncem období"],
+      ["Rámcová smlouva Gama, dodatek 2", "Inflační doložka, uplatnit písemně do 15. 2."],
+      ["POHODA · přijaté faktury", "Servis tiskáren Beta, leden až listopad 2026"]
+    ],
+    "approval": {
+      "title": "Připravit výpověď a oznámení o navýšení k podpisu?",
+      "rows": [
+        ["Výpověď", "Servis tiskáren Beta, k podpisu jednateli (koncept)"],
+        ["Navýšení ceny", "Oznámení odběrateli Gama, +2,8 % od 1. 3. (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Odesláno k podpisu po vašem schválení · zapsáno ke smlouvám"
+    }
+  },
   "pains": {
     "title": "Poznáváte to?",
     "items": [
@@ -37,6 +70,51 @@
       {
         "title": "Audit nebo prověrka a hledání v šanonech",
         "body": "Banka, auditor nebo kupec firmy chce seznam smluv s dodavateli nad určitou částku. Týden se listuje šanony a prohledávají e-maily, a stejně si nejste jistí, že je to celé."
+      }
+    ]
+  },
+  "calculator": {
+    "title": "Kolik času dnes stojí hlídání a dohledávání smluv?",
+    "intro": "Započítejte hledání smluv a dodatků, hlídání termínů v tabulce a opisování údajů do nových smluv. Počítáme 21 pracovních dní v měsíci.",
+    "inputs": [
+      { "id": "people", "label": "Kolik lidí se smlouvami pracuje", "unit": "os.", "min": 1, "max": 10, "step": 1, "value": 2 },
+      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 240, "step": 10, "value": 30 },
+      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 500 }
+    ],
+    "formula": "hoursMonth",
+    "resultLabel": "Ruční správa smluv vás stojí",
+    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie. Nezahrnuje platby za smlouvy, které se prodloužily, ani navýšení ceny, které jste nestihli uplatnit."
+  },
+  "story": {
+    "title": "Tři situace, které znáte ze šanonů se smlouvami",
+    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak s evidencí smluv a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Smlouva se prodloužila",
+        "before": "Servis tiskáren jste chtěli vypovědět. Výpověď ale musela dorazit tři měsíce před koncem a nikdo si nevzpomněl. Další rok platíte za službu, kterou nepoužíváte.",
+        "after": "Poslední den pro výpověď je u smlouvy dopočítaný. Odpovědný člověk dostane upozornění **60 dní předem** a když nezareaguje, dozví se to jeho zástupce.",
+        "ai": [
+          "K upozornění přidá, kolik jste za službu letos zaplatili",
+          "Připraví koncept výpovědi, k podpisu jde až po schválení"
+        ]
+      },
+      {
+        "label": "Navýšení ceny odběrateli",
+        "before": "Rámcová smlouva dovoluje jednou ročně zvýšit cenu o inflaci, ale jen písemně a do určitého data. Na doložku jste si vzpomněli v létě a letošní navýšení je pryč.",
+        "after": "Termín pro uplatnění doložky je v evidenci stejně jako výpovědní lhůta. Obchodník o něm ví **s předstihem** a má po ruce smlouvu i dodatky.",
+        "ai": [
+          "Připraví oznámení o navýšení ze schváleného vzoru ke kontrole",
+          "Upozorní, když faktury neodpovídají ceně ve smlouvě"
+        ]
+      },
+      {
+        "label": "Prověrka od banky",
+        "before": "Banka chce seznam smluv s dodavateli nad určitou částku. Týden se listuje šanony a prohledávají e-maily, a stejně si nejste jistí, že je to celé.",
+        "after": "Filtr podle dodavatele, částky nebo data podpisu. Výpis i se smlouvami a dodatky máte **týž den**.",
+        "ai": [
+          "Odpoví na otázku běžnou řečí s odkazem na smlouvu a dodatek",
+          "Upozorní na smlouvy, u kterých chybí podepsaný originál"
+        ]
       }
     ]
   },
@@ -64,6 +142,31 @@
         "title": "Aktualizace",
         "body": "Rozhodnutí se zapíše ke smlouvě. Nový dodatek, výpověď nebo nová smlouva se přiloží a termíny se přepočítají. Za rok nikdo nemusí pátrat, co se dohodlo."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se ve smlouvách děje, zatímco řešíte provoz",
+    "intro": "Agenti hlídají termíny, navrhují údaje a připravují dokumenty. Zapisují a odesílají **jen po schválení** a u každého kroku je vidět kdo.",
+    "agents": [
+      { "name": "Hlídání termínů", "owner": "office manažerka", "level": "L1" },
+      { "name": "Převod smluv", "owner": "asistentka vedení", "level": "L2" },
+      { "name": "Smlouvy ze vzoru", "owner": "vedoucí obchodu", "level": "L2" },
+      { "name": "Kontrola faktur", "owner": "účetní", "level": "L1" }
+    ],
+    "events": [
+      { "who": "Hlídání termínů", "text": "Servis tiskáren Beta: 45 dní do posledního dne pro výpověď, upozornění odesláno", "tone": "info" },
+      { "who": "Převod smluv", "text": "Z 24 naskenovaných smluv navrženy údaje, čekají na potvrzení", "tone": "warn" },
+      { "who": "Kontrola faktur", "text": "Faktura za úklid o 1 200 Kč vyšší než cena ve smlouvě", "tone": "warn" },
+      { "who": "Smlouvy ze vzoru", "text": "Smlouva pro nového odběratele připravena ze vzoru, čeká na kontrolu", "tone": "info" },
+      { "who": "Převod smluv", "text": "18 smluv potvrzeno a zařazeno do evidence, termíny spočítány", "tone": "ok" },
+      { "who": "Hlídání termínů", "text": "Upozornění 7 dní bez reakce, předáno zástupci", "tone": "warn" },
+      { "who": "Smlouvy ze vzoru", "text": "Podepsaná smlouva založena do evidence i s termíny", "tone": "ok" }
+    ],
+    "kpis": [
+      { "value": "148", "label": "smluv v evidenci" },
+      { "value": "3", "label": "rozhodnutí do konce února" },
+      { "value": "6", "label": "návrhů čeká na potvrzení" },
+      { "value": "0", "label": "zmeškaných výpovědí" }
     ]
   },
   "features": {

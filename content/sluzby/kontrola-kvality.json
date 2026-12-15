@@ -15,6 +15,38 @@
       "Nad POHODOU, ABROU, Money nebo vaším ERP, nic nevyhazujete"
     ]
   },
+  "demo": {
+    "label": "Second Brain · kontrola kvality",
+    "ask": "Co se dnes na lince 2 dostalo mimo limit a co z toho musím řešit?",
+    "tools": [
+      "**Kontrolní listy** · linka 2, 46 záznamů od 6:00",
+      "**Neshody a opatření** · 7 otevřených",
+      "**POHODA** · výrobní dávky a sklad hotových výrobků",
+      "**Výstupní kontrola** · 38 fotek etiket"
+    ],
+    "answer": [
+      "**Linka 2 dnes: 46 kontrol, 3 mimo limit**",
+      "- Hmotnost balení v 10:20 a 10:40 pod tolerancí o 6 g, dávka 2612-14, 1 840 ks.",
+      "- Dávka zatím neodešla, leží na skladu hotových výrobků.",
+      "- 1 etiketa s datem z předchozí zakázky, zachycená u výstupní kontroly.",
+      "**Doporučuji:** dávku zablokovat a založit neshodu pro mistra linky 2."
+    ],
+    "sources": [
+      ["Kontrolní list L2 · dnes 10:40", "Hmotnost balení, 2 hodnoty pod tolerancí"],
+      ["POHODA · dnes 11:05", "Dávka 2612-14, sklad hotových výrobků"],
+      ["Výstupní kontrola · dnes 9:15", "Fotka etikety, datum nesouhlasí se zakázkou"]
+    ],
+    "approval": {
+      "title": "Zablokovat dávku 2612-14 a založit neshodu?",
+      "rows": [
+        ["Blokace", "Dávka 2612-14, 1 840 ks, do rozhodnutí kvalitáře (koncept)"],
+        ["Neshoda", "Hmotnost pod limitem, vlastník mistr linky 2, termín pátek (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Zablokováno a založeno po vašem schválení · zapsáno v historii záznamu"
+    }
+  },
   "pains": {
     "title": "Poznáváte to?",
     "items": [
@@ -44,6 +76,42 @@
       }
     ]
   },
+  "calculator": {
+    "title": "Kolik vás dnes stojí papírové kontrolní listy?",
+    "intro": "Započítejte dopisování listů, jejich přepis do tabulky a dohledávání záznamů pro reklamace a audity. Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
+    "inputs": [
+      { "id": "people", "label": "Kolik lidí kontroly zapisuje, přepisuje a dohledává", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 4 },
+      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 5, "max": 240, "step": 5, "value": 30 },
+      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1200, "step": 50, "value": 380 }
+    ],
+    "formula": "hoursMonth",
+    "resultLabel": "Ruční práce s kontrolami vás stojí",
+    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie. Nezahrnuje šrot, přepracování, reklamace ani týden hledání podkladů před auditem."
+  },
+  "story": {
+    "title": "Tři situace, které znáte z výroby",
+    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Hodnota mimo limit",
+        "before": "Hmotnost nebo teplota ujela v deset dopoledne. Kvalitář to uvidí druhý den, když přepisuje listy do tabulky. Mezitím se vyrábělo dál.",
+        "after": "Hodnota se zapíše u stroje v telefonu a hned se porovná s tolerancí. Mistr se to dozví **v průběhu směny**, ne druhý den.",
+        "ai": ["Upozorní, když kontrola v daném čase chybí", "Ukáže, jestli stejný stroj ujížděl i v minulých týdnech"]
+      },
+      {
+        "label": "Neshoda bez vlastníka",
+        "before": "V zápisu z porady stojí, co se má změnit. Kdo to udělá a do kdy, tam není. Za dva měsíce se stejná vada vrátí.",
+        "after": "Neshoda má fotku, šarži, množství, vlastníka a termín. Po dohodnuté době se ověří, **jestli opatření zabralo**.",
+        "ai": ["Najde podobné neshody z minulosti a co se tehdy udělalo", "Hlídá, jestli se některá vada nezačíná opakovat"]
+      },
+      {
+        "label": "Odběratel chce šarži",
+        "before": "Odběratel se ptá, ze kterých surovin byla dodaná šarže. Hledá se v šanonech, e-mailech a třech verzích tabulky a odpověď trvá hodiny.",
+        "after": "Zadáte šarži výrobku a vidíte suroviny, dodavatele i odběratele **v jednom stromu**. Problémovou dávku zablokujete a přehled vypíše, kam odešla.",
+        "ai": ["Odpoví na dotaz běžnou řečí a ukáže, ze kterých záznamů vychází", "Připraví podklad pro stažení, rozhoduje o něm člověk"]
+      }
+    ]
+  },
   "how": {
     "title": "Jak to funguje: od příjmu po reklamaci, a kde rozhoduje člověk",
     "intro": "Systém hlídá zápis, limity, termíny a vazby mezi šaržemi. Rozhodnutí o materiálu, výrobku, dodavateli a zákazníkovi zůstávají lidem. Co patří na dobrý [kontrolní list ve výrobě](/blog/kontrolni-list-ve-vyrobe/), sepíšeme s vámi podle toho, co dnes měříte.",
@@ -68,6 +136,31 @@
         "title": "Reklamace a přehled",
         "body": "Reklamace se napojí na šarži, odběratele i původní neshodu. Přehled ukáže, které vady se opakují a která opatření jsou po termínu."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se na kvalitě děje během jedné směny",
+    "intro": "Agenti hlídají záznamy, limity a termíny. Upozorní a připraví podklady, zapisují **jen po schválení** člověka.",
+    "agents": [
+      { "name": "Kontrolní listy", "owner": "mistr linky", "level": "L1" },
+      { "name": "Etikety", "owner": "výstupní kontrola", "level": "L1" },
+      { "name": "Neshody a opatření", "owner": "vedoucí kvality", "level": "L2" },
+      { "name": "Šarže", "owner": "vedoucí kvality", "level": "L2" }
+    ],
+    "events": [
+      { "who": "Kontrolní listy", "text": "Linka 1 a 3: 52 kontrol zapsáno u strojů, vše v toleranci", "tone": "ok" },
+      { "who": "Kontrolní listy", "text": "Linka 2: hmotnost balení pod limitem, mistr upozorněn", "tone": "warn" },
+      { "who": "Etikety", "text": "Datum na etiketě nesedí se zakázkou, pracovník upozorněn před expedicí", "tone": "warn" },
+      { "who": "Neshody a opatření", "text": "Návrh blokace dávky 2612-14 čeká na schválení kvalitáře", "tone": "info" },
+      { "who": "Kontrolní listy", "text": "Sanitace linky 3 ve 14:00 nezapsána, připomínka odeslána mistrovi", "tone": "info" },
+      { "who": "Neshody a opatření", "text": "Opatření k vadě svaru ověřeno: 30 dní bez opakování", "tone": "ok" },
+      { "who": "Šarže", "text": "Dávka 2612-14 zablokována po schválení kvalitářem", "tone": "ok" }
+    ],
+    "kpis": [
+      { "value": "148/151", "label": "kontrol zapsáno včas" },
+      { "value": "3", "label": "hodnoty mimo limit" },
+      { "value": "2", "label": "čekají na schválení" },
+      { "value": "1", "label": "opatření po termínu" }
     ]
   },
   "features": {

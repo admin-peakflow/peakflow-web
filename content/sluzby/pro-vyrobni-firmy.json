@@ -15,6 +15,39 @@
       "POHODA, Money, ABRA i Raynet zůstávají, napojíme se na ně"
     ]
   },
+  "demo": {
+    "label": "Second Brain · výroba",
+    "ask": "Které zakázky tento týden nestihneme a proč?",
+    "tools": [
+      "**Zakázky** · 34 rozpracovaných, 9 s termínem do pátku",
+      "**Sklad** · rezervace a potvrzené dodávky",
+      "**Zápis z dílny** · hotové kusy za včerejšek",
+      "**POHODA** · objednávky u dodavatelů"
+    ],
+    "answer": [
+      "**Z 9 zakázek s termínem do pátku jsou 2 v ohrožení**",
+      "- Z-2611: chybí 40 m profilu, dodavatel Beta posunul dodávku na pondělí.",
+      "- Z-2618: svařování má 120 z 300 kusů, při dnešním tempu skončí ve čtvrtek večer.",
+      "- Zbylých 7 jde podle plánu.",
+      "**Doporučuji:** objednat profil u dodavatele Gama s dodáním ve středu, zákazníkovi Z-2618 potvrdit expedici v pátek odpoledne."
+    ],
+    "sources": [
+      ["Zakázky · dnes 6:00", "Termíny a stav operací, týden 51"],
+      ["Sklad · před 10 min", "Profil 40×40: 12 m skladem, 52 m rezervováno"],
+      ["Zápis z dílny · včera 22:00", "Svařování Z-2618, 2 směny"],
+      ["POHODA · objednávky", "Beta, potvrzené datum dodání 21. 12."]
+    ],
+    "approval": {
+      "title": "Objednat profil a poslat zprávu zákazníkovi?",
+      "rows": [
+        ["Objednávka", "Gama, 40 m profilu 40×40, 18 360 Kč (koncept)"],
+        ["E‑mail", "Zákazník Z-2618, expedice v pátek odpoledne (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Odesláno po vašem schválení · zapsáno u zakázek i v auditním záznamu"
+    }
+  },
   "pains": {
     "title": "Poznáváte to z vlastní výroby?",
     "items": [
@@ -41,6 +74,42 @@
       {
         "title": "Docházka a výkony do mezd na poslední chvíli",
         "body": "Hodiny z píchaček, přesčasy z papírů a úkolová mzda z lístků. Mzdová účetní je skládá pár dní před výplatou a doptává se po dílně."
+      }
+    ]
+  },
+  "calculator": {
+    "title": "Kolik vás dnes stojí sčítání lístků a opisování zakázek?",
+    "intro": "Spočítejte čas lidí, kteří přepisují hotovou práci, výrobní listy, výdejky a podklady k fakturám a mzdám. Mistr, vedoucí výroby, skladník, mzdová účetní. Počítáme 21 pracovních dní v měsíci.",
+    "inputs": [
+      { "id": "people", "label": "Kolik lidí ve výrobě a kanceláři opisuje nebo dohledává údaje", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 4 },
+      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
+      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 450 }
+    ],
+    "formula": "hoursMonth",
+    "resultLabel": "Ruční opisování vás stojí",
+    "note": "Orientační výpočet z čísel, která zadáte: mzda včetně odvodů a režie. Nezahrnuje zakázky zdržené chybějícím materiálem, chyby v mzdách ani přesčasy před výplatou."
+  },
+  "story": {
+    "title": "Tři situace, které znáte z dílny i z kanceláře",
+    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Došel materiál",
+        "before": "Mistr nenajde plech v regálu a jde za nákupem. Zakázka stojí a termín, který obchod slíbil, se posouvá o dodací lhůtu dodavatele.",
+        "after": "Potvrzená zakázka si materiál **rezervuje ve skladu**. Co chybí, nákup vidí jako návrh objednávky dřív, než se na zakázce začne pracovat.",
+        "ai": ["Upozorní nákup i vedoucího výroby, když dodavatel posune dodávku", "Připraví objednávku u náhradního dodavatele ke schválení"]
+      },
+      {
+        "label": "Lístky s hotovou prací",
+        "before": "Kusy a časy se píšou na lístky. Večer je někdo sčítá do tabulky a druhý den se doptává, co znamená škrtnutá sedmička.",
+        "after": "Pracovník načte QR kód zakázky a v telefonu zapíše kusy. Vedoucí vidí **stav zakázek hned** a mzdová účetní má hodiny jako hotový podklad.",
+        "ai": ["Každé ráno pošle přehled, co se včera vyrobilo a co je po termínu", "Označí zápisy, které nesedí s plánem nebo s docházkou"]
+      },
+      {
+        "label": "Zakázka na pěti místech",
+        "before": "Poptávka v e-mailu, nabídka ve Wordu, výrobní list na papíře, výdejka ve skladu a faktura v účetnictví. Nikdo neví, která verze platí.",
+        "after": "Zakázka vznikne jednou a **dál putuje sama**: z nabídky na výrobní list, ze skladu do výdejky a ze zakázky do faktury v POHODĚ, Money nebo ABŘE.",
+        "ai": ["Odpoví, kde zakázka právě je, i s odkazem na záznamy", "Připraví podklad k faktuře, odešle ho až účetní"]
       }
     ]
   },
@@ -72,6 +141,31 @@
         "title": "Faktura",
         "body": "Dnes: účetní čeká na papír z výroby a opisuje položky. Nově: podklad k faktuře se poskládá ze zakázky, faktura vznikne v účetním programu, který používáte, a úhrada se vrátí k zakázce."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se ve výrobě děje, zatímco se věnujete zakázkám",
+    "intro": "Agenti hlídají materiál, termíny a zápisy z dílny. Připraví a nahlásí, zapisují **jen po schválení** a každý krok je dohledatelný.",
+    "agents": [
+      { "name": "Materiál", "owner": "nákup", "level": "L1" },
+      { "name": "Termíny zakázek", "owner": "vedoucí výroby", "level": "L1" },
+      { "name": "Zápis z dílny", "owner": "mistr", "level": "L2" },
+      { "name": "Podklady k fakturám", "owner": "účetní", "level": "L2" }
+    ],
+    "events": [
+      { "who": "Zápis z dílny", "text": "Ranní směna zapsala 412 hotových kusů na 6 zakázkách", "tone": "ok" },
+      { "who": "Materiál", "text": "Pro Z-2611 chybí 40 m profilu, návrh objednávky čeká na nákup", "tone": "warn" },
+      { "who": "Termíny zakázek", "text": "Z-2618 má 120 z 300 kusů, hotovo nejdřív ve čtvrtek večer, vedoucí upozorněn", "tone": "warn" },
+      { "who": "Kontrola kvality", "text": "Šarže 2604-02 prošla kontrolou, uvolněna k expedici", "tone": "ok" },
+      { "who": "Podklady k fakturám", "text": "3 dokončené zakázky připravené k fakturaci, čekají na účetní", "tone": "info" },
+      { "who": "Materiál", "text": "Objednávka u dodavatele Gama odeslána po schválení nákupem", "tone": "ok" },
+      { "who": "Zápis z dílny", "text": "Hodiny za týden předány mzdové účetní jako podklad", "tone": "info" }
+    ],
+    "kpis": [
+      { "value": "27/34", "label": "zakázek v termínu" },
+      { "value": "412", "label": "kusů zapsáno z dílny" },
+      { "value": "2", "label": "zakázky čekají na materiál" },
+      { "value": "3", "label": "návrhy čekají na schválení" }
     ]
   },
   "features": {

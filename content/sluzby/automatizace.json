@@ -15,6 +15,39 @@
       "Kód, data i přístupy zůstávají u vás"
     ]
   },
+  "demo": {
+    "label": "Second Brain · poptávky",
+    "ask": "Jaké poptávky přišly od pátku a co s nimi máme udělat?",
+    "tools": [
+      "**Obchodní schránka** · 9 e-mailů od pátku",
+      "**Formulář na webu** · 3 nové poptávky",
+      "**Raynet** · firmy a obchodní případy",
+      "**ARES** · IČO a sídla"
+    ],
+    "answer": [
+      "**Od pátku přišlo 12 poptávek**",
+      "- 8 je od nových firem, IČO a sídlo jsou doplněné z ARES.",
+      "- 3 firmy už v Raynetu máte u stávajících obchodních případů.",
+      "- 1 e-mail není poptávka, ale dotaz k reklamaci.",
+      "**Doporučuji:** založit 8 obchodních případů, 3 poptávky připsat ke stávajícím a reklamaci předat servisu."
+    ],
+    "sources": [
+      ["Obchodní schránka · před 10 min", "obchod@firma.cz, 9 e-mailů od pátku 14:00"],
+      ["Web · dnes 7:30", "3 vyplněné poptávkové formuláře"],
+      ["Raynet · dnes 7:00", "Firmy a otevřené obchodní případy"],
+      ["ARES · dnes 7:31", "Údaje k 8 novým IČO"]
+    ],
+    "approval": {
+      "title": "Založit poptávky v Raynetu?",
+      "rows": [
+        ["Nové případy", "8 firem a obchodních případů, úkol pro obchodníka (koncept)"],
+        ["Stávající firmy", "3 poptávky připsat k otevřeným případům (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Hotovo po vašem schválení · zapsáno v auditním záznamu"
+    }
+  },
   "pains": {
     "title": "Kde ve firmě utíká čas",
     "items": [
@@ -37,6 +70,42 @@
       {
         "title": "Historie klienta v cizí schránce",
         "body": "Komunikace s klientem je jen v osobní poště obchodníka. Když odejde nebo je na dovolené, kolega začíná od nuly."
+      }
+    ]
+  },
+  "calculator": {
+    "title": "Kolik vás dnes stojí přepisování a dohledávání?",
+    "intro": "Posuňte jezdce podle toho, jak to máte vy: poptávky do CRM, faktury z PDF, report na poradu. Počítáme 21 pracovních dní v měsíci.",
+    "inputs": [
+      { "id": "people", "label": "Kolik lidí ve firmě něco přepisuje nebo dohledává", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 3 },
+      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
+      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 500 }
+    ],
+    "formula": "hoursMonth",
+    "resultLabel": "Ruční práce vás stojí",
+    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů, 21 pracovních dní v měsíci. Ne všechno z toho času jde zautomatizovat, podíl odhadneme společně na rozboru. Nezahrnuje pomalejší reakci na poptávky ani chyby z přepisování."
+  },
+  "story": {
+    "title": "Tři situace, které znáte z obchodu i kanceláře",
+    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení automatizace a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Poptávka v e-mailu",
+        "before": "Poptávka přijde ve čtvrtek odpoledne a v pondělí ji někdo přepíše do CRM. Pak se ukáže, že firmu už má kolega, a zákazník mezitím poptal jinde.",
+        "after": "Poptávka z webu nebo e-mailu se **týž den** založí v CRM. Systém pozná, jestli firmu už někdo z vás nemá, a obchodník dostane zprávu hned.",
+        "ai": ["Z volně napsaného e-mailu vytáhne firmu, kontakt a co poptává", "Doplní IČO a sídlo z ARES", "Pozná, že nejde o poptávku, ale třeba o reklamaci"]
+      },
+      {
+        "label": "Nabídka bez odpovědi",
+        "before": "Nabídka odešla, obchodník se chtěl ozvat za týden a pak přišly tři další zakázky. Za měsíc už nikdo neví, jak to s ní je.",
+        "after": "S odeslanou nabídkou se sám založí úkol a připomínka v rytmu, který si obchodník nastaví. **Běží, dokud obchod neuzavřete.**",
+        "ai": ["Navrhne text připomínky podle historie komunikace s klientem", "Upozorní, když klient odpověděl jinému kolegovi"]
+      },
+      {
+        "label": "Report na poradu",
+        "before": "Před poradou někdo půl dne opisuje čísla z CRM a účetnictví do Excelu. Na poradě se pak řeší hlavně to, které číslo je správně.",
+        "after": "Čísla z CRM a účetnictví se před poradou poskládají **do jednoho přehledu**. Na poradě se řeší obchod.",
+        "ai": ["Ke každému číslu ukáže, odkud pochází", "Upozorní, když se CRM a účetnictví rozcházejí"]
       }
     ]
   },
@@ -64,6 +133,31 @@
         "title": "Kontrola a dohled",
         "body": "Každá automatizace má automatickou kontrolu. Když napojení vypadne, stavíme ho tak, aby se zameškané po obnovení dohnalo."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se v obchodu a back-office děje, zatímco děláte jinou práci",
+    "intro": "Automatizace připraví, zkontrolují a nahlásí. Do systémů zapisují **jen po schválení** a u každého kroku je vidět, kdo ho potvrdil.",
+    "agents": [
+      { "name": "Příjem poptávek", "owner": "obchodní ředitel", "level": "L2" },
+      { "name": "Follow-up nabídek", "owner": "obchodníci", "level": "L1" },
+      { "name": "Přijaté faktury", "owner": "vedoucí účtárny", "level": "L2" },
+      { "name": "Report na poradu", "owner": "jednatel", "level": "L1" }
+    ],
+    "events": [
+      { "who": "Příjem poptávek", "text": "5 nových poptávek z webu a e-mailu, IČO a sídla doplněná z ARES", "tone": "ok" },
+      { "who": "Příjem poptávek", "text": "Firmu Beta už má v Raynetu kolega, poptávka čeká na přiřazení", "tone": "warn" },
+      { "who": "Follow-up nabídek", "text": "4 nabídky bez odpovědi déle než 7 dní, připomínky navržené obchodníkům", "tone": "info" },
+      { "who": "Přijaté faktury", "text": "14 faktur vytěženo, 13 sedí s objednávkou", "tone": "ok" },
+      { "who": "Přijaté faktury", "text": "Faktura od dodavatele Alfa je o 2 400 Kč vyšší než objednávka, čeká na účetní", "tone": "warn" },
+      { "who": "Report na poradu", "text": "Podklad na pondělní poradu připraven, čísla z Raynetu a POHODY sedí", "tone": "info" },
+      { "who": "Příjem poptávek", "text": "4 obchodní případy založeny v Raynetu po schválení", "tone": "ok" }
+    ],
+    "kpis": [
+      { "value": "5", "label": "nových poptávek dnes" },
+      { "value": "14", "label": "faktur vytěženo" },
+      { "value": "2", "label": "čekají na schválení" },
+      { "value": "0", "label": "poptávek čeká do pondělí" }
     ]
   },
   "features": {

@@ -15,6 +15,38 @@
       "Po výpadku se zameškané dožene samo"
     ]
   },
+  "demo": {
+    "label": "Second Brain · propojení systémů",
+    "ask": "Co dnes z e-shopu čeká na zápis do POHODY a sedí u toho sklad?",
+    "tools": [
+      "**Shoptet** · 46 dnešních objednávek",
+      "**POHODA** · adresář, zásoby a faktury",
+      "**Raynet** · zákazníci a obchodní případy",
+      "**ARES** · ověření IČO"
+    ],
+    "answer": [
+      "**Dnes 46 objednávek z e-shopu**",
+      "- 41 sedí se zákazníkem i položkami, jsou připravené k zápisu.",
+      "- 3 mají zákazníka, který je v POHODĚ dvakrát s jinou adresou.",
+      "- 2 položky jsou v e-shopu skladem, v POHODĚ chybí 6 ks.",
+      "**Doporučuji:** 41 zapsat, 3 zákazníky sloučit podle IČO a sklad dát přepočítat."
+    ],
+    "sources": [
+      ["Shoptet · před 10 min", "Objednávky od 0:00, 46 dokladů"],
+      ["POHODA · dnes 7:00", "Adresář a stav zásob"],
+      ["ARES · dnes 7:05", "IČO u 3 zákazníků ověřeno"]
+    ],
+    "approval": {
+      "title": "Zapsat 41 objednávek a sloučit 3 zákazníky?",
+      "rows": [
+        ["Objednávky", "41 dokladů, 187 340 Kč (koncept v POHODĚ)"],
+        ["Adresář", "Sloučení 3 duplicitních zákazníků podle IČO (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Zapsáno po vašem schválení · každý zápis je v záznamu předávání"
+    }
+  },
   "pains": {
     "title": "Poznáváte se?",
     "items": [
@@ -44,6 +76,51 @@
       }
     ]
   },
+  "calculator": {
+    "title": "Kolik vás dnes stojí přepisování mezi systémy?",
+    "intro": "Posuňte jezdce podle toho, jak to máte vy: objednávky do účetnictví, zákazníci do CRM, úhrady do přehledů. Počítáme 21 pracovních dní v měsíci.",
+    "inputs": [
+      { "id": "people", "label": "Kolik lidí přepisuje data mezi systémy", "unit": "os.", "min": 1, "max": 15, "step": 1, "value": 2 },
+      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
+      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 400 }
+    ],
+    "formula": "hoursMonth",
+    "resultLabel": "Ruční přepisování vás stojí",
+    "note": "Orientační výpočet jen z čísel, která zadáte, s náklady na člověka včetně odvodů. Nezahrnuje opravy chyb, vrácené faktury ani dohledávání rozdílů ve skladu."
+  },
+  "story": {
+    "title": "Tři situace, kde se systémy dnes rozcházejí",
+    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po propojení a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Ranní přepisování objednávek",
+        "before": "Objednávky z e-shopu někdo každé ráno opisuje do účetnictví: zákazníka, položky, dopravu. Ve dnech, kdy jich přibude, na to padne celé dopoledne.",
+        "after": "Objednávka se do účetnictví zapíše sama i se zákazníkem, položkami a dopravou. Faktura vznikne **bez přepisování** a stav se vrátí do e-shopu.",
+        "ai": [
+          "Před zápisem pozná, že zákazník už v účetnictví je, jen s jinou adresou",
+          "Objednávky, které nesedí, shrne do jednoho přehledu k rozhodnutí"
+        ]
+      },
+      {
+        "label": "Sklad, který nesedí",
+        "before": "E-shop ukazuje, že zboží je skladem, účetnictví tvrdí, že ne. Skladník jde počítat regál a zákazník mezitím objedná, co nemáte.",
+        "after": "Stav zásob platí v jednom systému a ostatní ho přebírají. Čísla v e-shopu, skladu a účetnictví **se nerozjíždějí**.",
+        "ai": [
+          "Každé ráno porovná sklad v e-shopu a v účetnictví a ukáže rozdíly",
+          "Upozorní na položky, u kterých se rozdíl opakuje"
+        ]
+      },
+      {
+        "label": "Kdo nezaplatil",
+        "before": "Úhrady vidí jen účtárna. Obchodník volá klientovi kvůli nové zakázce a netuší, že má dvě faktury po splatnosti.",
+        "after": "Platba z banky se spáruje s fakturou a „zaplaceno“ se propíše do účetnictví i CRM. Obchodník **vidí neuhrazené faktury** dřív, než zvedne telefon.",
+        "ai": [
+          "Na dotaz obchodníka odpoví, co klient dluží, i s odkazem na faktury",
+          "Připraví upomínku, odejde až po schválení člověkem"
+        ]
+      }
+    ]
+  },
   "how": {
     "title": "Jak propojení systémů funguje: jeden zdroj pravdy a hlídané předávání",
     "intro": "U každého údaje musí být jasné, ve kterém systému platí, kam se předává a co rozhoduje člověk. Pak se nikdo nehádá, které číslo je správně.",
@@ -68,6 +145,30 @@
         "title": "Hlídání a dohnání výpadku",
         "body": "Každé předání se zaznamená. Propojení stavíme tak, aby po výpadku dohnalo, co zameškalo, a aby stejná faktura nevznikla dvakrát."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co si systémy předaly, zatímco jste dělali jinou práci",
+    "intro": "Propojení předává data podle pravidel, která jste odsouhlasili. Agenti hlídají rozdíly, a co nesedí, zapíšou **jen po schválení**.",
+    "agents": [
+      { "name": "Předávání objednávek", "owner": "vedoucí e-shopu", "level": "L2" },
+      { "name": "Párování úhrad", "owner": "hlavní účetní", "level": "L2" },
+      { "name": "Hlídání rozdílů", "owner": "provozní ředitel", "level": "L1" }
+    ],
+    "events": [
+      { "who": "Předávání objednávek", "text": "46 objednávek ze Shoptetu převzato, 41 zapsáno do POHODY po schválení", "tone": "ok" },
+      { "who": "Hlídání rozdílů", "text": "3 zákazníci jsou v POHODĚ dvakrát, návrh sloučení čeká na schválení", "tone": "warn" },
+      { "who": "Párování úhrad", "text": "27 plateb spárováno s fakturou, po schválení propsáno do POHODY a Raynetu", "tone": "ok" },
+      { "who": "Párování úhrad", "text": "2 platby bez variabilního symbolu předány účetní k dořešení", "tone": "warn" },
+      { "who": "Hlídání rozdílů", "text": "U 2 položek chybí v POHODĚ 6 ks proti e-shopu, úkol poslán skladníkovi", "tone": "info" },
+      { "who": "Propojení", "text": "Shoptet 20 minut nedostupný, zameškané objednávky dohnány bez duplicit", "tone": "ok" },
+      { "who": "Předávání objednávek", "text": "Vyhraný obchod v Raynetu připraven jako podklad faktury (koncept)", "tone": "info" }
+    ],
+    "kpis": [
+      { "value": "46", "label": "objednávek předáno" },
+      { "value": "27", "label": "úhrad spárováno" },
+      { "value": "3", "label": "čekají na rozhodnutí" },
+      { "value": "0", "label": "dokladů přepsaných ručně" }
     ]
   },
   "features": {

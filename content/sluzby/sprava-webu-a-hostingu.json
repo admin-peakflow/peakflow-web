@@ -15,6 +15,39 @@
       "Poptávky z formulářů dorazí, a když chcete, rovnou do CRM"
     ]
   },
+  "demo": {
+    "label": "Second Brain · správa webu",
+    "ask": "Je s webem něco, co musím tento týden rozhodnout?",
+    "tools": [
+      "**Hlídání dostupnosti** · kontroly za 7 dní",
+      "**Doména a certifikát** · data konce platnosti",
+      "**Formuláře** · zkušební odeslání",
+      "**Google Search Console** · chyby na webu"
+    ],
+    "answer": [
+      "**Za týden jeden výpadek, 6 minut v noci na středu, vyřešil se sám.**",
+      "- Doména vyprší za 34 dní, faktura za prodloužení přijde na vaši firmu.",
+      "- Zkušební poptávka z formuláře dorazila do schránky i do Raynetu.",
+      "- Google hlásí 12 starých adres ceníku, které vedou na chybovou stránku.",
+      "**Doporučuji:** přesměrovat je na nový ceník."
+    ],
+    "sources": [
+      ["Dostupnost · 8.–14. 12.", "2 016 kontrol, 1 výpadek 6 minut"],
+      ["Doména · dnes 6:00", "Konec platnosti 18. 1. 2027"],
+      ["Formulář Poptávka · pátek", "Zkušební zpráva doručena"],
+      ["Search Console · včera", "12 adres hlásí chybu"]
+    ],
+    "approval": {
+      "title": "Přesměrovat 12 starých adres na nový ceník?",
+      "rows": [
+        ["Přesměrování", "12 adres /cenik-2025/… na /cenik/ (koncept)"],
+        ["Kontrola", "Po zveřejnění ověřit všech 12 adres (koncept)"]
+      ],
+      "no": "Upravit",
+      "yes": "Schválit",
+      "ok": "✓ Zveřejněno po vašem schválení · zapsáno v přehledu změn"
+    }
+  },
   "pains": {
     "title": "Poznáváte se?",
     "items": [
@@ -44,6 +77,30 @@
       }
     ]
   },
+  "story": {
+    "title": "Tři situace, které u firemních webů vídáme nejčastěji",
+    "intro": "Vyberte si situaci. Ukážeme, jak to obvykle probíhá dnes, jak se správou a co k tomu přidá AI.",
+    "tabs": [
+      {
+        "label": "Výpadek o víkendu",
+        "before": "Web přestal v sobotu odpovídat. V pondělí ráno volá zákazník, že mu nejde odeslat poptávka. Jak dlouho byl web mimo, už nikdo nezjistí.",
+        "after": "Výpadek zachytí automatická kontrola a hlášení přijde **nám, ne zákazník vám**. Vy se dozvíte, co se stalo a že web zase běží.",
+        "ai": ["Odliší krátký výpadek, který se vyřešil sám, od problému, který potřebuje rozhodnutí", "Shrne, kolik poptávek mohl výpadek stát"]
+      },
+      {
+        "label": "Formulář, který mlčí",
+        "before": "Po aktualizaci přestaly chodit zprávy z kontaktního formuláře. Web vypadá v pořádku, jen poptávky nepřicházejí. Přijdete na to po měsíci.",
+        "after": "Před aktualizací záloha, po ní kontrola formulářů. Zkušební zpráva se posílá pravidelně a ověřuje se, že **opravdu dorazila**.",
+        "ai": ["Upozorní, když poptávek nečekaně ubude", "Připraví poptávku do CRM i se stránkou, ze které přišla, obchodník ji potvrdí"]
+      },
+      {
+        "label": "Nová otevírací doba",
+        "before": "Napíšete dodavateli, ten pošle cenovou nabídku a pak má dovolenou. Na webu tři týdny visí stará otevírací doba.",
+        "after": "Napíšete, co a kam, a změna je na webu. Běžné úpravy jsou **součástí správy**, bez nabídky na každou drobnost.",
+        "ai": ["Z vaší zprávy připraví návrh změny ke schválení", "Najde další stránky, kde je stará otevírací doba uvedená"]
+      }
+    ]
+  },
   "how": {
     "title": "Jak správa webu vypadá z vaší strany",
     "intro": "Nic nevypínáme a nestěhujeme bez vašeho souhlasu. Od vás potřebujeme na začátku pár informací, pak už jen to, co chcete na webu změnit.",
@@ -60,6 +117,31 @@
         "title": "Pak o webu slyšíte, jen když je co rozhodnout",
         "body": "Hlídání, zálohy a aktualizace běží bez vás. Úpravy pošlete e-mailem nebo zavoláte a jednou za čas dostanete krátký přehled, co se dělo a co doporučujeme."
       }
+    ]
+  },
+  "feed": {
+    "title": "Co se kolem webu za den stane, aniž byste to museli hlídat",
+    "intro": "Kontroly běží samy a hlásí jen to, co potřebuje člověka. Na webu se mění **jen to, co schválíte**.",
+    "agents": [
+      { "name": "Dostupnost", "owner": "správce webu", "level": "L1" },
+      { "name": "Doména a certifikát", "owner": "jednatel", "level": "L1" },
+      { "name": "Formuláře", "owner": "obchod", "level": "L2" },
+      { "name": "Obsah", "owner": "marketing", "level": "L2" }
+    ],
+    "events": [
+      { "who": "Zálohy", "text": "Noční záloha webu i obsahu hotová, uložená mimo hosting", "tone": "ok" },
+      { "who": "Dostupnost", "text": "Web, formuláře a 8 hlavních stránek odpovídají", "tone": "ok" },
+      { "who": "Doména a certifikát", "text": "Doména vyprší za 34 dní, upozornění odesláno jednateli", "tone": "info" },
+      { "who": "Formuláře", "text": "Zkušební poptávka dorazila do schránky i do Raynetu", "tone": "ok" },
+      { "who": "Obsah", "text": "Návrh nového ceníku od ledna připraven, čeká na schválení", "tone": "warn" },
+      { "who": "Dostupnost", "text": "Výpadek 4 minuty, web znovu odpovídá, zapsáno do přehledu", "tone": "info" },
+      { "who": "Obsah", "text": "Ceník zveřejněn po schválení, předchozí verze uložena", "tone": "ok" }
+    ],
+    "kpis": [
+      { "value": "0", "label": "nevyřešených výpadků" },
+      { "value": "5", "label": "poptávek z formulářů" },
+      { "value": "34 dní", "label": "do konce platnosti domény" },
+      { "value": "1", "label": "úprava po schválení" }
     ]
   },
   "features": {
