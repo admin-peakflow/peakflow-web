@@ -2,416 +2,313 @@
   "slug": "pohoda",
   "draft": true,
   "navTitle": "Napojení na POHODU",
-  "title": "Napojení na POHODU: e-shop, CRM a banka bez přepisování",
-  "description": "Napojení na POHODU: faktury vznikají z e-shopu a CRM samy, obchodník vidí úhrady, účetní řeší jen výjimky. Shoptet i Raynet. Úvodních 30 minut nezávazně.",
-  "kicker": "POHODA · napojení a automatizace",
-  "h1": "Napojení na POHODU: objednávky, faktury a úhrady bez ručního přepisování",
-  "lead": "Napojíme POHODU na e-shop, CRM, banku a schránku, kam chodí faktury. Doklady v ní vznikají samy z objednávek a obchodních případů a obchod vidí, co je zaplacené. Co nesedí, dostane k rozhodnutí účetní. Účtuje dál člověk.",
-  "hero": {
-    "points": [
-      "Objednávky z e-shopu a vyhrané obchody z CRM se v POHODĚ mění v doklady samy",
-      "Obchodník vidí, kdo nezaplatil, bez volání do účtárny",
-      "Faktury dodavatelů z e-mailu připravené k zaúčtování",
-      "Účetní řeší **jen výjimky**, zaúčtování zůstává v rukou člověka"
-    ]
-  },
-  "demo": {
-    "label": "Second Brain · POHODA",
-    "ask": "Které včerejší objednávky ze Shoptetu ještě nemají fakturu v POHODĚ?",
-    "tools": [
-      "**Shoptet** · 46 objednávek za včerejšek",
-      "**POHODA** · vydané faktury a adresář",
-      "**ARES** · ověření 3 nových odběratelů",
-      "**Banka** · dnešní výpis a úhrady"
-    ],
-    "answer": [
-      "**Ze 46 objednávek chybí faktura u 9**",
-      "- 7 sedí se zákazníkem, IČO i číselnou řadou, jsou připravené k vystavení.",
-      "- 1 má u položky jinou sazbu DPH, nechávám ji účetní.",
-      "- 1 je duplicita objednávky 2026-4418, nevystavovat.",
-      "**Doporučuji:** vystavit 7 faktur, 2 výjimky předat účetní."
-    ],
-    "sources": [
-      [
-        "Shoptet · dnes 7:00",
-        "Objednávky za včerejšek, 46 kusů"
-      ],
-      [
-        "POHODA · dnes 7:05",
-        "Vydané faktury, řada FV2026"
-      ],
-      [
-        "ARES · před 2 min",
-        "Ověření 3 nových odběratelů"
+  "title": "Napojení na POHODU: e-shop, CRM a úhrady bez opisování",
+  "description": "Napojení na POHODU pro firmy s e-shopem nebo CRM. Doklad vznikne z objednávky, sporné dostane účetní, obchod vidí úhrady. Nejdřív souběh na vašich datech.",
+  "pageType": "integrace",
+  "accent": "blue",
+  "kicker": "POHODA · e-shop, CRM a banka",
+  "h1": "Napojení na POHODU: doklady z objednávek bez opisování, nejdřív nanečisto",
+  "lead": "Pro firmy, které účtují v POHODĚ a objednávky berou z e-shopu nebo CRM. Faktura vznikne z objednávky podle vašich číselných řad a obchod vidí, kdo zaplatil. Sporné doklady dostane účetní a ostrý zápis zapneme až po souběhu na vašich datech.",
+  "heroVisual": {
+    "kind": "compare",
+    "before": {
+      "label": "Dnes",
+      "items": [
+        "Objednávka z e-shopu se do POHODY opisuje položku po položce",
+        "Kdo zaplatil, ví jen účtárna a obchodník se to dozví od ní",
+        "Platby s překlepem ve variabilním symbolu páruje účetní ručně"
       ]
-    ],
-    "approval": {
-      "title": "Vystavit 7 faktur v POHODĚ?",
-      "rows": [
-        [
-          "Faktury",
-          "7 dokladů, 58 340 Kč vč. DPH (koncept)"
-        ],
-        [
-          "Výjimky",
-          "2 objednávky k rozhodnutí účetní (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Zapsáno do POHODY po vašem schválení · záznam v historii dokladů"
+    },
+    "after": {
+      "label": "Po napojení",
+      "items": [
+        "Doklad vznikne z objednávky podle vašich číselných řad a středisek",
+        "Jiná sazba DPH nebo neznámé IČO jde k účetní, naslepo se nezapíše nic",
+        "Stav úhrady se propíše k zákazníkovi v CRM i v e-shopu",
+        "Ruční postup běží dál, dokud nový nesedí účetní"
+      ]
     }
   },
+  "proofBar": {
+    "note": "Než do vaší POHODY zapíšeme první ostrý doklad, připravíme koncepty z vašich vlastních objednávek a projde je vaše účetní."
+  },
   "pains": {
-    "title": "Poznáváte se?",
+    "kicker": "Co řešíme",
+    "title": "Objednávka v e-shopu, faktura v POHODĚ a mezi nimi někdo, kdo opisuje",
     "items": [
       {
-        "title": "Faktura opsaná z objednávky",
-        "body": "Objednávka je v e-shopu, faktura se v POHODĚ píše znovu. Jméno, IČO, položky, doprava. Stačí jeden překlep ve variabilním symbolu a platba se pak nespáruje."
+        "title": "Přehozená číslice ve variabilním symbolu",
+        "body": "Jméno, IČO, položky, doprava. Faktura se píše podruhé podle objednávky a stačí jeden překlep. Platba se pak nespáruje a účetní ji dohledává podle částky."
       },
       {
-        "title": "Obchodník neví o neuhrazené faktuře",
-        "body": "Úhrady vidí jen účtárna. Obchodník posílá novou nabídku klientovi, který má dvě faktury po splatnosti, a dozví se to, až když se ozve účetní."
+        "title": "Nabídka klientovi, který dluží",
+        "body": "Úhrady vidí jen účtárna. Obchodník pošle novou nabídku firmě se dvěma fakturami po splatnosti a o dluhu se dozví, až když se ozve účetní."
       },
       {
-        "title": "Sklad v POHODĚ a v e-shopu se rozchází",
-        "body": "E-shop ukazuje skladem, POHODA ne. Někdo stavy ručně dorovnává a mezitím zákazník objedná zboží, které už nemáte."
+        "title": "Export, Excel, import",
+        "body": "Cestu z e-shopu do POHODY přes tabulku zná jeden kolega. Když má dovolenou, objednávky čekají a na konci měsíce se dohánějí najednou."
       },
       {
-        "title": "Faktury dodavatelů po schránkách",
-        "body": "PDF chodí do tří různých schránek. Na konci měsíce je účetní dohledává, opisuje a obvolává kolegy, kdo co objednal."
-      },
-      {
-        "title": "Excel jako mezistanice",
-        "body": "Export z jednoho systému, úprava v Excelu, import do POHODY. Postup zná jeden člověk. Když je na dovolené, doklady čekají."
-      },
-      {
-        "title": "Doplněk, který umí půlku",
-        "body": "Hotový konektor přenese objednávku, ale neumí váš druhý sklad, střediska nebo číselné řady. Zbytek se dodělává ručně a nikdo už neví, co přišlo samo a co ne."
-      }
-    ]
-  },
-  "story": {
-    "title": "Tři situace, které kolem POHODY znáte",
-    "intro": "Vyberte si situaci a podívejte se, co se změní.",
-    "tabs": [
-      {
-        "label": "Faktura z objednávky",
-        "before": "Objednávka je v e-shopu, faktura se v POHODĚ píše znovu: jméno, IČO, položky, doprava. Jeden překlep ve variabilním symbolu a platba se nespáruje.",
-        "after": "Objednávka ze Shoptetu se do POHODY zapíše se zákazníkem, položkami i platbou a faktura vznikne **bez opisování**. Stejná objednávka nevznikne dvakrát.",
-        "ai": [
-          "Před zápisem zkontroluje IČO, číselnou řadu a středisko",
-          "Jinou sazbu DPH nebo neznámého odběratele pošle účetní"
-        ]
-      },
-      {
-        "label": "Úhrady pro obchodníka",
-        "before": "Úhrady vidí jen účtárna. Obchodník posílá nabídku klientovi se dvěma fakturami po splatnosti a dozví se to až od účetní.",
-        "after": "„Zaplaceno“ se z POHODY propíše k firmě v Raynetu. Obchodník **vidí, co je po splatnosti**, a nemusí volat do účtárny.",
-        "ai": [
-          "Ráno pošle přehled faktur, které právě propadly, s odpovědným obchodníkem",
-          "Připraví návrh upomínky, odeslání potvrdí člověk"
-        ]
-      },
-      {
-        "label": "Faktury dodavatelů",
-        "before": "PDF chodí do tří schránek. Na konci měsíce je účetní dohledává, opisuje a obvolává kolegy, kdo co objednal.",
-        "after": "Faktury ze schránky se vytěží, ověří proti ARES a objednávce a čekají v POHODĚ **připravené k zaúčtování**. Účetní je projde a zaúčtuje.",
-        "ai": [
-          "U faktury bez objednávky navrhne, kam patří, a ukáže proč",
-          "Před uzávěrkou vypíše doklady, které chybí nebo nesedí"
-        ]
+        "title": "Konektor, který zvládne půlku",
+        "body": "Hotový doplněk přenese objednávku, ale neporadí si s druhým skladem, středisky ani vlastní číselnou řadou. Zbytek se dopisuje ručně a nikdo neví, co přišlo automaticky."
       }
     ]
   },
   "how": {
-    "title": "Jak napojení na POHODU funguje: co do ní teče a co se z ní vrací",
-    "intro": "POHODA zůstává zdrojem pravdy o penězích. Do ní tečou podklady z míst, kde vznikají, a ven se vrací to, co potřebuje obchod, sklad a vedení. Které doklady se zapisují samy a které schvaluje člověk, určíte vy spolu s účetní. Co v POHODĚ jde automatizovat obecně, rozebírá článek [Automatizace v POHODĚ](/blog/pohoda-automatizace/).",
+    "kicker": "Jak to funguje",
+    "title": "Co do POHODY teče a co se z ní vrací obchodu",
+    "intro": "Zdrojem pravdy o dokladech, úhradách a zásobách zůstává POHODA. E-shop a CRM do ní posílají objednávky a zpátky si berou stav platby a skladu. Co se dá zautomatizovat uvnitř programu, rozebírá článek [Automatizace v POHODĚ](/blog/pohoda-automatizace/).",
     "steps": [
       {
-        "title": "Podklad vznikne tam, kde se pracuje",
-        "body": "Objednávka v e-shopu, vyhraný obchodní případ v CRM, faktura od dodavatele v e-mailu. Nikdo nic nepřepisuje ani neexportuje."
+        "title": "Objednávka vznikne, kde se prodává",
+        "body": "V Shoptetu jako objednávka zákazníka, v CRM jako vyhraný obchodní případ. Kvůli účetnictví ji nikdo nikam neexportuje."
       },
       {
-        "title": "Kontrola před zápisem",
-        "body": "Než doklad vznikne, ověří se zákazník, IČO, číselná řada a středisko. Stejná objednávka nevznikne dvakrát."
+        "title": "Kontrola dřív, než se cokoli zapíše",
+        "body": "Napojení ověří odběratele v ARES, číselnou řadu, středisko a sazbu DPH. Objednávka, která dorazila dvakrát, vznikne v POHODĚ jen jednou."
       },
       {
-        "title": "Doklad v POHODĚ",
-        "body": "Faktura, přijatá objednávka, příjemka nebo výdejka se zapíše do správné agendy."
+        "title": "Sporné doklady na stůl účetní",
+        "body": "Doklad do uzavřeného období nebo odběratel, kterého ARES nezná, se do POHODY nezapíše. Účetní u něj vidí důvod a rozhodne, co dál.",
+        "human": true
       },
       {
-        "title": "Výjimky jdou člověku",
-        "body": "Neznámý odběratel, jiná sazba DPH, doklad do uzavřeného období. Nic z toho se naslepo nezapíše. Účetní dostane přehled, co se zaseklo a proč."
-      },
-      {
-        "title": "Zpátky ven: úhrady a sklad",
-        "body": "„Zaplaceno“ se propíše k obchodnímu případu v CRM i k objednávce v e-shopu, stav zásob z POHODY do e-shopu. Obchodník i zákazník vidí stav bez telefonu."
+        "title": "Zápis do agendy a stav zpátky ven",
+        "body": "Faktura nebo přijatá objednávka se uloží do správné agendy. Spárovanou úhradu a stav zásob si potom přebírá CRM i e-shop."
       }
     ]
   },
-  "feed": {
-    "title": "Co se kolem POHODY děje, zatímco účetní dělá jinou práci",
-    "intro": "Agenti doklady připraví a nahlásí výjimky. Do POHODY se zapisuje **jen po schválení člověkem**.",
-    "agents": [
-      {
-        "name": "Objednávky z e-shopu",
-        "owner": "obchodní podpora",
-        "level": "L2"
-      },
-      {
-        "name": "Přijaté faktury",
-        "owner": "účetní",
-        "level": "L1"
-      },
-      {
-        "name": "Úhrady a splatnosti",
-        "owner": "vedoucí obchodu",
-        "level": "L1"
-      },
-      {
-        "name": "Sklad",
-        "owner": "vedoucí skladu",
-        "level": "L1"
-      }
-    ],
-    "events": [
-      {
-        "who": "Objednávky z e-shopu",
-        "text": "38 objednávek ze Shoptetu připraveno jako faktury, čeká na schválení",
-        "tone": "info"
-      },
-      {
-        "who": "Objednávky z e-shopu",
-        "text": "Objednávka 2026-4418 přišla dvakrát, druhá se nezapíše",
-        "tone": "warn"
-      },
-      {
-        "who": "Přijaté faktury",
-        "text": "12 faktur ze schránky vytěženo, 11 sedí s ARES i objednávkou",
-        "tone": "ok"
-      },
-      {
-        "who": "Přijaté faktury",
-        "text": "Dodavatel Beta Trade uvádí jiné číslo účtu než minule, k posouzení účetní",
-        "tone": "warn"
-      },
-      {
-        "who": "Úhrady a splatnosti",
-        "text": "14 faktur zaplaceno, stav je vidět u firem v Raynetu",
-        "tone": "ok"
-      },
-      {
-        "who": "Úhrady a splatnosti",
-        "text": "3 klienti po splatnosti mají otevřenou nabídku, obchodníci dostali přehled",
-        "tone": "info"
-      },
-      {
-        "who": "Sklad",
-        "text": "U 2 položek se stav v POHODĚ a v e-shopu liší, k prověření",
-        "tone": "warn"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "38",
-        "label": "objednávek připraveno k fakturaci"
-      },
-      {
-        "value": "12",
-        "label": "faktur dodavatelů vytěženo"
-      },
-      {
-        "value": "3",
-        "label": "výjimky čekají na člověka"
-      },
-      {
-        "value": "0",
-        "label": "dokladů zapsaných bez schválení"
-      }
-    ]
-  },
-  "features": {
-    "title": "Co na POHODU napojujeme",
-    "intro": "Nemusíte brát všechno. Začneme tam, kde se dnes přepisuje nejvíc. Další kombinace systémů popisuje stránka [Propojení systémů](/propojeni-systemu/).",
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Co se po napojení změní v účtárně i v obchodě",
     "items": [
       {
-        "title": "Propojení POHODY s e-shopem (Shoptet)",
-        "body": "Objednávky ze Shoptetu se zapíšou do POHODY se zákazníkem, položkami, dopravou i platbou a faktura vznikne bez opisování. Stav úhrady a zásoby se vrací do e-shopu. Stejně napojujeme i další věci kolem [Shoptetu](/shoptet/)."
+        "title": "Faktura odpovídá objednávce do posledního řádku.",
+        "body": "Odběratel, položky, doprava i způsob platby se převezmou tak, jak je zákazník zadal. Variabilní symbol už nikdo neopisuje."
       },
       {
-        "title": "Propojení Raynetu a POHODY",
-        "body": "Vyhraný obchodní případ v Raynetu založí fakturu nebo zálohu v POHODĚ. U firmy v Raynetu pak obchodník vidí vystavené faktury, úhrady a co je po splatnosti. Raynet zavádíme a rozšiřujeme, podrobnosti na stránce [Raynet CRM](/raynet/)."
+        "title": "Sporný doklad počká na účetní.",
+        "body": "V seznamu výjimek je u každého dokladu napsáno, co nesouhlasí, a odkaz na původní objednávku. Účetní ho opraví, nebo vrátí obchodu."
       },
       {
-        "title": "Přijaté faktury z e-mailu",
-        "body": "Faktury dodavatelů ze schránky se vytěží, zkontrolují proti ARES a objednávce a připraví k zaúčtování v POHODĚ. Účetní je projde a zaúčtuje. Samotné [vytěžování faktur](/vytezovani-faktur/) děláme i bez napojení na další systémy."
+        "title": "Obchodník u zákazníka vidí, co je zaplacené.",
+        "body": "Úhrada spárovaná v POHODĚ se propíše do CRM. Před další nabídkou ví, jestli klient něco dluží, a nemusí volat do účtárny."
       },
       {
-        "title": "Banka a úhrady",
-        "body": "Párování plateb s fakturami POHODA umí sama. Navážeme na ně: informace o úhradě odejde do CRM a e-shopu a platby, které se nespárovaly, má účetní pohromadě v jednom přehledu."
-      },
-      {
-        "title": "Sklad",
-        "body": "Zásoby platí v POHODĚ a e-shop je přebírá, nikdo je ručně nepřepisuje. Rozdíl mezi systémy se ukáže dřív, než na něj narazí zákazník."
-      },
-      {
-        "title": "Objednávky odběratelů z e-mailu",
-        "body": "B2B objednávky v PDF nebo v Excelu se načtou do POHODY jako přijaté objednávky. Odběratel dostane potvrzení a obchodní podpora je nemusí opisovat."
-      },
-      {
-        "title": "Přehledy pro vedení",
-        "body": "Tržby, saldo a splatnosti z POHODY spojené s daty z e-shopu a CRM. Měsíční přehled se poskládá sám, komentář k němu dál píše člověk. Víc na stránce [Reporting](/reporting/)."
-      },
-      {
-        "title": "Hlídané napojení",
-        "body": "O každém dokladu víte, jestli se do POHODY zapsal. Když POHODA zrovna neběží, nic se neztratí a doklady se doplní, jakmile je zpátky. O výpadku víte dřív než zákazník."
+        "title": "Ruční postup vypneme, až ten nový sedí.",
+        "body": "Po dobu souběhu běží obojí vedle sebe. Účetní porovná koncepty se svými doklady a o přepnutí rozhoduje ona."
       }
     ]
   },
+  "references": {
+    "kicker": "Reference",
+    "title": "Dreamy: ranní kontrola účetnictví, jen nad jiným programem než POHODA",
+    "intro": "Nejbližší projekt máme u Dreamy, kde je napojený účetní systém ABRA. Napojení tam z účetnictví čte a porovnává ho s e-shopem, do ABRY nezapisuje. Stejným čtením a porovnáváním začínáme i nad POHODOU. Klientskou referenci přímo na POHODU zatím nemáme, proto níž ukazujeme výstup na vymyšlených datech.",
+    "items": [
+      {
+        "key": "dreamy-data",
+        "angle": "Hlídač projde účetnictví a e-shop a vedení dostane seznam „Dnes řešit“. Do ABRY nic nezapisuje, opravy dělá účetní. Nad POHODOU by hlídání fungovalo stejně.",
+        "numbers": [
+          "dreamy-data.rano"
+        ],
+        "image": "/ukazky/dreamyapp-eshop-sklad.webp"
+      }
+    ],
+    "gapNote": "Jak si to ověříte předem: z vašich objednávek za poslední měsíc připravíme koncepty dokladů a účetní je porovná s tím, co ve vaší POHODĚ skutečně je. Ostrý zápis se zapne, až po porovnání nezůstane žádný rozdíl bez vysvětlení."
+  },
+  "sample": {
+    "kicker": "Ukázka",
+    "title": "Ranní seznam pro účetní nad POHODOU",
+    "intro": "Takhle by ranní seznam vypadal nad POHODOU. Data jsou vymyšlená, u každého řádku by byl odkaz na konkrétní doklad.",
+    "documents": [
+      {
+        "title": "Dnes v POHODĚ · středa 7:10",
+        "meta": "z POHODY, Shoptetu a bankovního výpisu",
+        "rows": [
+          [
+            "Objednávka 2026-4418",
+            "přišla dvakrát, druhá se nezapíše"
+          ],
+          [
+            "Faktura FV2026-0312",
+            "u položky 12 % místo 21 %, rozhodne účetní"
+          ],
+          [
+            "Platba 18 400 Kč",
+            "bez variabilního symbolu, nejspíš k FV2026-0297"
+          ],
+          [
+            "Dodavatel Beta Trade",
+            "jiné číslo účtu než u minulé faktury"
+          ]
+        ],
+        "highlight": "Do POHODY se zapíše jen to, co účetní odklikne.",
+        "note": "Zbylé objednávky z úterka prošly kontrolou a čekají jako koncepty."
+      }
+    ]
+  },
+  "sampleLabel": "ukázka s vymyšlenými daty",
+  "midCta": {
+    "text": "Pošlete nám export objednávek za jeden měsíc. Ukážeme, které by do POHODY prošly bez zásahu a které by se zastavily u účetní.",
+    "button": "Domluvit zkoušku na vzorku",
+    "href": "/kontakt/"
+  },
   "table": {
-    "title": "Co POHODA zvládne sama a kde potřebuje pomoc (podle dokumentace výrobců, stav k 14. 12. 2026)",
+    "kicker": "Co už POHODA umí",
+    "title": "Kdy stačí to, co POHODA a hotové doplňky umějí, a kdy je potřeba víc",
+    "intro": "Pro běžné e-shopy nabízí [katalog doplňků Shoptetu](https://doplnky.shoptet.cz/category/ucetnictvi) hotová propojení s účetními programy. Na jeden sklad a jednoduchý ceník obvykle stačí a v tom případě ho doporučíme.",
     "head": [
       "Úloha",
-      "Co umí POHODA sama",
-      "Co doplníme my"
+      "Funkce POHODY nebo hotový doplněk",
+      "Napojení od nás"
     ],
     "rows": [
       [
-        "Výměna dat s jinými systémy",
-        "POHODA má oficiální XML rozhraní pro import a export. Importovat jde mimo jiné faktury, objednávky, banku, příjemky, výdejky, adresy a zásoby ([podporované doklady pro import](https://www.stormware.cz/pohoda/xml/dokladyimport/), stav k 14. 12. 2026).",
-        "Rozhraní je jen cesta. Doplníme, co po ní má téct, kdy, s jakou kontrolou a kdo řeší chyby."
+        "Objednávky z e-shopu",
+        "Doplněk přenese objednávku a vystaví fakturu podle jednoho nastavení",
+        "Víc skladů, střediska, vlastní číselné řady a kontrola sporných dokladů před zápisem"
       ],
       [
-        "Výpisy a párování úhrad",
-        "Homebanking importuje a zaúčtuje výpisy, a to ve všech variantách kromě Mini ([srovnání variant](https://www.stormware.cz/pohoda/varianty/), stav k 14. 12. 2026). Automatická likvidace páruje platby s doklady podle pravidel párování ([novinky verze Říjen 2024](https://www.stormware.cz/pohoda/verze13800/)).",
-        "Úhrada se z POHODY vrátí do CRM a e-shopu. Nespárované platby dostane účetní pohromadě, s návrhem, kam nejspíš patří."
+        "Výpisy a párování plateb",
+        "Homebanking načte výpis ve všech variantách kromě Mini ([varianty POHODY](https://www.stormware.cz/pohoda/varianty/), stav k 14. 12. 2026), automatická likvidace páruje platby podle pravidel",
+        "Stav úhrady putuje do CRM a e-shopu, nespárované platby dostane účetní s návrhem, kam nejspíš patří"
       ],
       [
-        "Pravidelné stahování objednávek",
-        "Automatické spouštění XML komunikace přímo z programu uvádí Stormware jen u řady POHODA E1, a to ve variantách Jazz, Standard, Premium a Komplet. Varianta E1 Profi ho nemá ([srovnání variant](https://www.stormware.cz/pohoda/varianty/), stav k 14. 12. 2026).",
-        "Máte-li E1 v jedné z těchto variant, nejdřív zapneme to, co už platíte. Jinak zařídíme pravidelné předávání sami."
+        "Pravidelná výměna dat",
+        "Automatické spouštění XML komunikace uvádí Stormware u řady E1 ve variantách Jazz, Standard, Premium a Komplet",
+        "Máte-li ho v licenci, použijeme ho. Když ne, pravidelné předávání dat zajistí napojení"
       ],
       [
-        "Online fakturace mPOHODA",
-        "Propojení přes API a napojení na AI asistenty uvádí mPOHODA jen v nejvyšší verzi Pro ([ceník mPOHODY](https://www.mpohoda.cz/cenik/), stav k 14. 12. 2026).",
-        "Posoudíme, jestli vám verze Pro stačí, a napojíme ji na e-shop nebo CRM."
+        "CRM a POHODA",
+        "Mimo rozsah doplňků pro e-shop",
+        "Vyhraný obchod založí fakturu nebo zálohu a úhrada se vrátí k firmě v CRM"
       ],
       [
-        "E-shop a POHODA",
-        "Pro běžné e-shopy existují hotové doplňky, například v [katalogu doplňků Shoptetu](https://doplnky.shoptet.cz/category/ucetnictvi) v kategorii Účetnictví.",
-        "Když stačí, doporučíme ho. Když neumí druhý sklad, střediska nebo napojení CRM, doplníme, co chybí."
+        "Online mPOHODA",
+        "Propojení přes API uvádí jen nejvyšší verze Pro ([ceník mPOHODY](https://www.mpohoda.cz/cenik/), stav k 14. 12. 2026)",
+        "Posoudíme, jestli vám Pro stačí, a napojíme ji na e-shop nebo CRM"
       ]
     ]
   },
-  "ai": {
-    "title": "AI a Second Brain nad účetními daty",
-    "body": "Pro [Second Brain](/second-brain/) je POHODA zdroj pravdy o penězích: kdo kolik dluží, co je zaplacené, co se fakturovalo. AI nad těmito daty hlídá splatnosti, páruje doklady a připravuje podklady. Účtuje dál člověk. Do POHODY se nezapíše nic, co člověk neschválí, a data zpracováváme v EU.",
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Licence, data i účetní zůstávají, kde jsou",
+    "principles": [
+      "soubeh",
+      "log",
+      "testy",
+      "vlastnictvi"
+    ],
     "items": [
       {
-        "title": "Hlídání splatností",
-        "body": "Ráno přijde přehled faktur, které právě propadly, i s tím, který obchodník má klienta na starosti. Návrh upomínky je připravený, odeslání potvrdí člověk."
+        "name": "XML rozhraní POHODY",
+        "body": "Oficiální cesta, kudy jiný program do POHODY zapisuje faktury, objednávky, adresy nebo zásoby a kudy je čte zpátky ([dokumentace Stormware](https://www.stormware.cz/pohoda/xml/))."
       },
       {
-        "title": "Párování, které nejde podle symbolu",
-        "body": "Platba bez variabilního symbolu nebo faktura dodavatele bez objednávky. AI navrhne, kam patří, a ukáže proč. Účetní potvrdí, nebo opraví."
+        "name": "Shoptet",
+        "body": "Odsud do POHODY chodí objednávky. Na Shoptet je napojená i aplikace u Dreamy.",
+        "provenBy": "dreamy-app"
       },
       {
-        "title": "Otázky přes celou firmu",
-        "body": "„Kteří klienti s otevřenou nabídkou v Raynetu mají fakturu po splatnosti?“ Odpověď se poskládá z CRM i z POHODY a u každého čísla vidíte, odkud je."
+        "name": "Raynet CRM",
+        "body": "Český CRM systém a náš obchodní partner. Poptávky do něj už posíláme z webů FS Composites a Foller, s POHODOU ho propojujeme přes jeho rozhraní.",
+        "provenBy": "fs-composites-web"
       },
       {
-        "title": "Podklady před uzávěrkou",
-        "body": "Seznam dokladů, které chybí nebo nesedí, dřív, než je účetní začne shánět."
+        "name": "ARES",
+        "body": "Veřejný registr ekonomických subjektů. Podle něj se před zápisem ověří IČO a adresa nového odběratele."
+      },
+      {
+        "name": "Konektor pro Clauda (MCP)",
+        "body": "Přes něj se AI asistent ptá na data z napojených systémů. Kdyby měl něco změnit, čeká na klik člověka.",
+        "provenBy": "dreamy-app"
       }
     ]
   },
-  "systems": {
-    "title": "Systémy, se kterými POHODU propojujeme",
-    "items": [
-      "mPOHODA",
-      "[Shoptet](/shoptet/)",
-      "[Raynet CRM](/raynet/)",
-      "Banka a výpisy",
-      "E-mailová schránka na faktury",
-      "ARES",
-      "Excel a sdílené tabulky"
-    ]
-  },
-  "proof": {
-    "title": "Co už běží",
-    "body": "Klientskou referenci na napojení POHODY zatím nemáme a nebudeme tvrdit opak. U POHODY proto vždy začínáme souběhem na vašich datech a ruční postup vypínáme, až když čísla sedí vaší účetní. Víc v [referencích](/reference/)."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
-    "items": [
-      "Prodáváte přes běžný e-shop, máte jeden sklad a jednoduchý ceník. Hotový doplněk mezi e-shopem a POHODOU vám nejspíš stačí. Pomůžeme ho vybrat a nic na míru stavět nebudeme.",
-      "Dokladů vzniká pár měsíčně. Ručně je zapíšete za chvíli a napojení by se vám nevyplatilo. Řekneme vám to na rovinu.",
-      "To, co potřebujete, POHODA umí, jen to nemáte zapnuté. Typicky automatické párování plateb. Nastavte ho nejdřív s účetní, stavět nic nemusíme.",
-      "Hledáte nový účetní program. Pak začněte výběrem, ne propojením. Pomůže srovnání [POHODA, Money, nebo ABRA](/blog/pohoda-money-abra-srovnani/)."
-    ]
-  },
-  "process": {
-    "title": "Jak spolupráce probíhá",
-    "steps": [
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "Co asistentovi nad POHODOU svěřit a co nechat účetní",
+    "body": "Nabízíme ho nad daty z POHODY a napojených systémů. Model je dnes nejčastěji Claude a dá se vyměnit.",
+    "can": [
       {
-        "title": "30 minut nad vaší POHODOU",
-        "body": "Ukážete nám, co do POHODY přepisujete a odkud. Řekneme, co jde napojit, jestli nestačí hotový doplněk nebo funkce, kterou už máte, a čím začít."
+        "title": "Co dnes v účetnictví řešit",
+        "body": "Seznam z ukázky výš by asistent sestavil přes noc a seřadil podle toho, co spěchá. Účetní začne u prvního řádku a nemusí procházet agendy."
       },
       {
-        "title": "Návrh spolu s vaší účetní",
-        "body": "S účetní, interní i externí, dohodneme, které doklady se zapisují samy, s jakými předkontacemi a číselnými řadami a co chce schvalovat. Rozsah, cenu a termín dostanete předem a písemně. Kdyby napojení vyžadovalo licenci nebo doplněk POHODY, řekneme to dopředu."
+        "title": "Proč se platba nespárovala",
+        "body": "Částka sedí na dvě faktury, nebo plátce poslal peníze z jiného účtu. Asistent by k platbě napsal, co nesouhlasí, a navrhl doklad, ke kterému patří."
       },
       {
-        "title": "Nejdřív nanečisto",
-        "body": "Napojení nejdřív běží mimo ostré účetnictví. Účetní zkontroluje vzniklé doklady a teprve po jejím souhlasu se začne zapisovat naostro."
-      },
-      {
-        "title": "Kontrola a předání",
-        "body": "Co má fungovat, sepíšeme na začátku. Hotovo je, až to projde kontrolou na vašich datech. Bez toho nepředáváme. Přístupy i data zůstávají vám."
-      },
-      {
-        "title": "Provoz a další kroky",
-        "body": "Hlídáme, že zápisy do POHODY běží i po jejích aktualizacích. Pak můžeme přidat další systém nebo AI nad celkem."
+        "title": "Dotaz přes POHODU i CRM",
+        "body": "„Které vyhrané obchody z minulého měsíce ještě nemají fakturu?“ U každého řádku odpovědi je vidět, jestli údaj pochází z POHODY, nebo z CRM."
       }
+    ],
+    "needsApproval": [
+      "Zápis dokladu, zaúčtování, spárování platby i odeslání upomínky. Asistent je připraví, kliknout musí účetní."
+    ],
+    "labels": {
+      "can": "Co asistent nachystá",
+      "needsApproval": "Na co musí kliknout člověk",
+      "log": "Záznam",
+      "data": "Kde jsou data"
+    },
+    "log": "U každého návrhu i kliknutí zůstane záznam: kdo ho schválil, kdy a ke kterému dokladu.",
+    "data": "Účetnictví zůstává ve vaší POHODĚ. Kde poběží asistent, si určíte: na vašem serveru, nebo v EU.",
+    "status": "nabizime"
+  },
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Komu se napojení POHODY vyplatí a komu ne",
+    "forLabel": "Vyplatí se, když",
+    "notForLabel": "Nevyplatí se, když",
+    "for": [
+      "Do POHODY vám denně přibývají doklady z e-shopu nebo CRM a někdo je opisuje.",
+      "Máte víc skladů, středisek nebo číselných řad a doplněk z katalogu na ně nestačí.",
+      "Obchod potřebuje vidět úhrady, ale přístup do POHODY mít nemá."
+    ],
+    "notFor": [
+      "Prodáváte přes běžný e-shop s jedním skladem a jedním ceníkem. Vystačíte s doplňkem z katalogu Shoptetu a s výběrem poradíme.",
+      "Dokladů je pár měsíčně. Ručně je zapíšete dřív, než bychom napojení postavili.",
+      "Chybí vám jen automatické párování plateb. To zapne vaše účetní přímo v POHODĚ.",
+      "Vybíráte nový účetní program. Napojení řešte až po výběru, k němu pomůže srovnání [POHODA, Money, nebo ABRA](/blog/pohoda-money-abra-srovnani/)."
     ]
   },
   "faq": [
     {
       "q": "Jak propojit POHODU s e-shopem?",
-      "a": "Pro běžné e-shopy včetně Shoptetu existují hotové doplňky, které přenášejí objednávky a faktury do POHODY. Když potřebujete víc skladů, středisek nebo do toho chcete zapojit i CRM, doplníme propojení na míru. Který případ je váš, poznáme za 30 minut nad vaší POHODOU. Rozbor pro Shoptet najdete v článku [jak propojit Shoptet s účetnictvím](/blog/shoptet-propojeni-s-ucetnictvim/)."
+      "a": "U běžného e-shopu včetně Shoptetu nejdřív zkuste hotový doplněk, který přenáší objednávky a faktury. Když máte víc skladů, středisek nebo do toho chcete zapojit CRM, doplníme, co doplněk nezvládne. Který případ je váš, poznáme z jednoho hovoru. Rozbor pro Shoptet je v článku [jak propojit Shoptet s účetnictvím](/blog/shoptet-propojeni-s-ucetnictvim/)."
     },
     {
       "q": "Má POHODA API?",
-      "a": "Desktopová POHODA má oficiální XML rozhraní pro import a export dokladů a seznamů ([Stormware](https://www.stormware.cz/pohoda/xml/)). Cloudová mPOHODA uvádí propojení přes API ve verzi Pro ([ceník mPOHODY](https://www.mpohoda.cz/cenik/)). Pro vás z toho plyne hlavně jedno: doklady do POHODY zapisovat jde a program kvůli tomu měnit nemusíte."
+      "a": "Desktopová POHODA má oficiální XML rozhraní pro import a export dokladů i seznamů ([Stormware](https://www.stormware.cz/pohoda/xml/)). Online mPOHODA uvádí propojení přes API ve verzi Pro ([ceník mPOHODY](https://www.mpohoda.cz/cenik/)). Zapisovat doklady do POHODY jde, účetní program kvůli napojení měnit nemusíte."
     },
     {
       "q": "Jde propojit Raynet a POHODU?",
-      "a": "Ano. Vyhraný obchod v Raynetu může založit fakturu v POHODĚ a úhrada se vrátí k firmě v Raynetu. Napojení na další systémy a API Raynet uvádí od tarifu Professional ([srovnání tarifů Raynetu](https://raynetcrm.com/pricing/), stav k 14. 12. 2026)."
+      "a": "Jde. Z vyhraného obchodního případu vznikne v POHODĚ faktura nebo zálohová faktura a obchodník u firmy v Raynetu uvidí, jestli je uhrazená. Napojení na další systémy a API uvádí Raynet od tarifu Professional ([tarify Raynetu](https://raynetcrm.com/pricing/), stav k 14. 12. 2026)."
     },
     {
-      "q": "Jak importovat přijaté faktury do POHODY?",
-      "a": "Faktury ze schránky se vytěží, zkontrolují proti ARES a objednávkám a připraví k zaúčtování. Faktury patří mezi doklady, které POHODA importovat umí. Účetní je jen projde a zaúčtuje, místo aby je opisovala."
+      "q": "Může napojení zapsat do POHODY špatný doklad?",
+      "a": "Každý doklad projde před zápisem kontrolou a sporný čeká na účetní. Na začátku navíc vznikají jen koncepty a naostro se začne zapisovat, teprve když je účetní odsouhlasí. Odpovědnost za účetnictví zůstává u ní, napojení jí bere jen opisování."
     },
     {
-      "q": "Potřebujeme kvůli napojení jinou řadu nebo licenci POHODY?",
-      "a": "Záleží na vaší řadě a variantě a na tom, kde POHODA běží: v kanceláři, na serveru, nebo u poskytovatele hostingu. Ověříme to na úvodním hovoru. Kdyby napojení vyžadovalo další licenci nebo doplněk, dozvíte se to před nabídkou, ne po ní."
+      "q": "Potřebujeme kvůli napojení jinou variantu nebo licenci POHODY?",
+      "a": "Záleží na řadě a variantě, kterou máte, a na tom, kde POHODA běží: v kanceláři, na serveru, nebo u poskytovatele. Ověříme to hned na začátku. Kdyby bylo potřeba dokoupit licenci nebo doplněk, dozvíte se to dřív, než dostanete nabídku."
     },
     {
-      "q": "Nezapíše nám napojení do účetnictví chyby?",
-      "a": "Každý doklad projde před zápisem kontrolou a co nesedí, se nezapíše, ale jde k účetní. Napojení nejdřív běží nanečisto a ostré účetnictví se mění až po souhlasu účetní. Za účetnictví dál odpovídá vaše účetní, napojení jen ubírá opisování."
+      "q": "Co když POHODA zrovna neběží?",
+      "a": "Doklady zůstanou ve frontě a do POHODY se zapíšou po jejím spuštění, ve stejném pořadí a každý jen jednou. Kdyby fronta stála déle, přijde vám zpráva."
     },
     {
       "q": "Kolik stojí napojení na POHODU?",
-      "a": "Záleží na počtu napojených systémů, objemu dokladů a počtu výjimek. Ceník na webu nemáme, cenu za konkrétní rozsah dostanete po úvodním hovoru, předem a písemně. Licence POHODY a případné doplňky platíte přímo jejich prodejcům."
+      "a": "Cena se odvíjí od toho, kolik systémů napojujeme, kolik dokladů jimi projde a kolik výjimek je potřeba ošetřit. Po prvním hovoru dostanete nabídku na první část s cenou a termínem a teprve pak se rozhodujete. Licence POHODY a doplňky platíte přímo jejich prodejcům."
     }
   ],
   "related": {
     "landings": [
-      "propojeni-systemu",
+      "abra",
       "shoptet",
       "vytezovani-faktur",
-      "raynet"
+      "propojeni-systemu"
     ],
     "articles": [
       "pohoda-automatizace",
@@ -421,8 +318,25 @@
     ]
   },
   "cta": {
-    "title": "Kolik dokladů do POHODY dnes přepisujete?",
-    "body": "Pošlete poptávku nebo zavolejte. Za 30 minut projdeme, odkud doklady do POHODY přicházejí, co se z ní má vracet obchodu a jestli vám nestačí hotový doplněk. Klidně přizvěte i účetní. **Bez prezentace a bez závazku.**",
-    "button": "Probrat napojení na naši POHODU"
-  }
+    "title": "Kolik objednávek týdně dnes do POHODY opisujete?",
+    "body": "[Napište nám](/kontakt/) nebo zavolejte. Zeptáme se, ze kterých systémů se dnes do POHODY opisuje a co z ní chybí obchodu. Přizvěte i účetní, na polovinu otázek zná odpověď jen ona.",
+    "button": "Domluvit hovor o napojení POHODY",
+    "heroLink": {
+      "text": "Ukázka ranního seznamu",
+      "href": "#ukazka"
+    }
+  },
+  "sectionOrder": [
+    "proofBar",
+    "pains",
+    "how",
+    "outcomes",
+    "references",
+    "sample",
+    "midCta",
+    "table",
+    "stack",
+    "aiReady",
+    "fit"
+  ]
 }
