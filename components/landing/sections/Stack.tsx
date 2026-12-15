@@ -21,7 +21,7 @@ function principleText(key: StackPrinciple, variant: number): { title: string; b
     ],
     zalohy: [
       ["Zálohy s ověřenou obnovou", "Každou noc záloha a k tomu zkouška, že se z ní dá data opravdu obnovit."],
-      ["Noční zálohy, které se zkouší", "Nestačí, že záloha proběhla. Ověřuje se i obnova, jako u ECOTERMu."],
+      ["Noční zálohy, které se zkouší", "Nestačí, že záloha proběhla. Pravidelně se zkouší i obnova dat."],
     ],
     prihlaseni: [
       ["Dvoufázové přihlášení", "Heslo nestačí, každý uživatel potvrzuje přihlášení i v telefonu."],

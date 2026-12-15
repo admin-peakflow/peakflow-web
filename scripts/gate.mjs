@@ -12,6 +12,8 @@
 // 9. servisní landingy (content/sluzby/*.json): validaci dělá lib/landings.ts při buildu (rozbitý
 //    soubor build shodí); tady jen JSON parse a pak každá publikovaná stránka out/<slug>/index.html
 //    má právě jeden <h1> a JSON-LD Service + FAQPage
+// 10. texty stránek v novém modelu (s pageType): scripts/check-landings-redesign.mjs
+//    (zakázané řetězce, opakované fráze, podobnost vět, ECOTERM vs. Raynet)
 //
 // Lint zatím není: `next lint` v projektu nemá ESLint konfiguraci.
 import { execSync } from "node:child_process";
@@ -48,6 +50,7 @@ step("service landing JSON parses", () => {
   }
   if (bad.length) throw new Error(bad.join("; "));
 });
+step("redesigned service landings: texts (check-landings-redesign)", () => run("node scripts/check-landings-redesign.mjs"));
 step("typecheck", () => run("npx tsc --noEmit"));
 // Build zároveň validuje content/sluzby/*.json (lib/landings.ts hodí chybu u chybějícího pole).
 step("build", () => run("npx next build"));
