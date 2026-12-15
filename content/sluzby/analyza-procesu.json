@@ -3,428 +3,294 @@
   "draft": true,
   "navTitle": "Analýza procesů",
   "title": "Analýza firemních procesů a katalog automatizací",
-  "description": "Analýza firemních procesů: s vašimi lidmi projdeme, jak teče práce. Dostanete katalog automatizací s odhadem přínosu. Je váš. Začíná hovorem zdarma.",
-  "kicker": "Analýza procesů · procesní audit",
-  "h1": "Analýza firemních procesů: seznam toho, co jde zautomatizovat, seřazený podle přínosu",
-  "lead": "S lidmi, kteří u vás práci dělají, projdeme, jak dnes běží: odkud přijde poptávka, kdo co přepisuje a kde se čeká. Dostanete katalog konkrétních automatizací. U každé je popis, odhad přínosu s viditelnými předpoklady a doporučené pořadí. **Katalog je váš**, ať ho pak postavíme my, jiný dodavatel, nebo vaši lidé.",
-  "hero": {
-    "points": [
-      "Mluvíme s lidmi, kteří práci dělají, i s vedením",
-      "Výstup na pár stránek, ne stostránkový dokument",
-      "Odhad přínosu s předpoklady, které si přepočítáte",
-      "Začíná půlhodinovým hovorem zdarma"
-    ]
-  },
-  "demo": {
-    "label": "Second Brain · analýza procesů",
-    "ask": "Kde ve firmě nejvíc přepisujeme ručně a čím bychom měli začít?",
-    "tools": [
-      "**Zápisy z rozhovorů** · 9 rozhovorů s obchodem, účtárnou a provozem",
-      "**Raynet** · poptávky za 90 dní a odkud přišly",
-      "**POHODA** · vydané faktury a zakázky",
-      "**Sdílený disk** · pondělní reporty v Excelu"
+  "description": "Analýza firemních procesů: po rozhovorech s vašimi lidmi dostanete katalog automatizací seřazený podle přínosu a s předpoklady u každého odhadu. Patří vám.",
+  "pageType": "sluzba",
+  "accent": "amber",
+  "kicker": "Analýza procesů · katalog automatizací",
+  "h1": "Analýza firemních procesů: seřazený seznam toho, co u vás zautomatizovat. A je váš",
+  "lead": "Pro firmy, kde se poptávky, objednávky a čísla do reportu opisují na několika místech a nikdo neví, čím začít. Po rozhovorech s vašimi lidmi dostanete katalog automatizací seřazený podle přínosu. Stavět podle něj může kdokoli, i bez nás.",
+  "heroVisual": {
+    "kind": "document",
+    "title": "Katalog automatizací · položka 1 ze 14",
+    "meta": "obchod a back-office, seřazeno podle přínosu",
+    "rows": [
+      ["Proces", "Poptávka z webu a ze schránky info@ do CRM"],
+      ["Jak to běží dnes", "Čtyři obchodníci poptávky ručně opisují, část v CRM nikdy neskončí"],
+      ["Návrh", "Poptávka se v CRM založí jako lead se zdrojem a obchodníkovi přijde upozornění"],
+      ["Zůstává člověku", "První telefonát a rozhodnutí, jestli zakázku vzít"],
+      ["Předpoklady odhadu", "312 poptávek za 90 dní podle exportu z CRM, ručně se opisují 2 z 5"],
+      ["Náročnost", "Malá: propojí se dva systémy, které už máte"]
     ],
-    "answer": [
-      "**Tři procesy s nejvíc ručním přepisováním**",
-      "- Poptávky z e-mailu do Raynetu: 4 obchodníci, odhad 6 h týdně.",
-      "- Faktury ze zakázek do POHODY: účtárna, odhad 5 h týdně.",
-      "- Pondělní report z Excelu: vedoucí provozu, odhad 3 h týdně.",
-      "**Doporučuji:** začít poptávkami. Předpoklady každého odhadu jsou v katalogu."
-    ],
-    "sources": [
-      [
-        "Zápisy z rozhovorů · včera",
-        "9 rozhovorů, obchod, účtárna, provoz"
-      ],
-      [
-        "Raynet · dnes 7:00",
-        "312 poptávek za posledních 90 dní"
-      ],
-      [
-        "POHODA · dnes 7:00",
-        "Vydané faktury za říjen a listopad"
-      ],
-      [
-        "Sdílený disk · minulý týden",
-        "Report porada.xlsx, 8 listů"
-      ]
-    ],
-    "approval": {
-      "title": "Přidat 3 procesy do katalogu a pozvat vedení na projití?",
-      "rows": [
-        [
-          "Katalog",
-          "3 nové položky s odhadem a předpoklady (koncept)"
-        ],
-        [
-          "Pozvánka",
-          "Společné projití s vedením, čtvrtek 10:00 (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Uloženo po vašem schválení · zapsáno v auditním záznamu"
-    }
+    "highlight": "Doporučení: začít touto položkou. Navazuje na ni položka 4, připomínky k odeslaným nabídkám.",
+    "sampleLabel": "ukázka s vymyšlenými daty"
   },
-  "pains": {
-    "title": "Poznáváte se?",
-    "items": [
-      {
-        "title": "Každý má jiný názor, co hoří",
-        "body": "Obchod chce řešit CRM, účetní faktury, provoz plán výjezdů. Na poradě se o tom mluví půl hodiny a nakonec se nezačne nic, protože nikdo neví, co by přineslo nejvíc."
-      },
-      {
-        "title": "Dodavatel nabízí systém dřív, než se zeptá",
-        "body": "Na první schůzce přijde demo a ceník licencí. Jak u vás vypadá zakázka od poptávky po fakturu, nikoho moc nezajímá. Pak se firma přizpůsobuje systému místo naopak."
-      },
-      {
-        "title": "Loni se koupil nástroj, který nikdo nepoužívá",
-        "body": "Licence se platí dál, lidé jedou po staru v Excelu a v e-mailu. Nikdo předem nesepsal, jaký problém měl nástroj vyřešit a kdo s ním bude každý den pracovat."
-      },
-      {
-        "title": "Víte, že se hodně přepisuje. Nevíte kolik",
-        "body": "Poptávky z e-mailu do CRM, čísla z účetnictví do reportu, objednávky z PDF do systému. Každý to dělá jen „chvilku“. Dohromady za týden nikdo nespočítal."
-      },
-      {
-        "title": "Před CRM nebo ERP nechcete kupovat naslepo",
-        "body": "Výběr systému je rozhodnutí na roky. Bez popisu, co má systém pro vaše lidi dělat, se srovnávají funkce z prospektů, ne to, co opravdu potřebujete."
-      }
-    ]
-  },
-  "story": {
-    "title": "Tři situace, se kterými za námi firmy přicházejí",
-    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá bez analýzy, s katalogem a co k tomu přidá AI.",
-    "tabs": [
-      {
-        "label": "Každý chce něco jiného",
-        "before": "Obchod chce řešit CRM, účetní faktury, provoz plán výjezdů. Porada skončí bez rozhodnutí, protože nikdo neví, co by přineslo nejvíc.",
-        "after": "Všechny procesy jsou v jednom katalogu s odhadem pracnosti a **doporučeným pořadím**. Rozhoduje se nad čísly, ne podle toho, kdo je na poradě nejhlasitější.",
-        "ai": [
-          "Ze zápisů z rozhovorů sestaví seznam procesů, který pak projdeme s vámi",
-          "Upozorní, když dva týmy popisují stejný přepis z opačné strany"
-        ]
-      },
-      {
-        "label": "Nástroj, který nikdo nepoužívá",
-        "before": "Licence se platí dál, lidé jedou po staru v Excelu a v e-mailu. Nikdo předem nesepsal, jaký problém měl nástroj vyřešit.",
-        "after": "Analýza ukáže, co systém, který už platíte, umí a ve firmě se nepoužívá. Co **stačí zapnout**, dostanete zvlášť, bez vývoje.",
-        "ai": [
-          "Porovná, co lidé dělají ručně, s tím, co už máte zaplacené",
-          "Připraví seznam funkcí k zapnutí, o kterých rozhodne člověk"
-        ]
-      },
-      {
-        "label": "Přepisuje se, ale kolik?",
-        "before": "Poptávky z e-mailu do CRM, čísla z účetnictví do reportu, objednávky z PDF do systému. Každý to dělá jen chvilku a dohromady to nikdo nespočítal.",
-        "after": "U každého procesu je napsané, kdo co přepisuje, odkud kam a jak často. Odhad přínosu má **viditelné předpoklady**, takže si ho přepočítáte sami.",
-        "ai": [
-          "Spočítá z vašich systémů, kolik poptávek nebo faktur se ručně přepisuje",
-          "Rozliší, kde stačí pevné pravidlo a kde má AI smysl"
-        ]
-      }
-    ]
-  },
-  "how": {
-    "title": "Jak analýza firemních procesů probíhá",
-    "intro": "Nezačínáme dotazníkem pro vedení. Sedneme si s lidmi, kteří poptávky, faktury a zakázky každý den drží v rukou, a podíváme se, kde data leží. Z toho vznikne katalog, nad kterým se dá rozhodnout.",
-    "steps": [
-      {
-        "title": "Rozhovory s lidmi z provozu",
-        "body": "Obchodník, účetní, dispečer, vedoucí skladu. Každý popíše svůj běžný týden: co dělá ručně, na co čeká a co ho zdržuje. Tady se ukáže víc než na poradě."
-      },
-      {
-        "title": "Pohled do systémů",
-        "body": "S vámi projdeme CRM, účetní program, e-shop, tabulky a schránky. Zjistíme, kde jaká data leží, kdo je vlastní a kde mezi systémy chybí spojení."
-      },
-      {
-        "title": "Co už máte a nevyužíváte",
-        "body": "Často se ukáže, že systém, který už platíte, umí víc, než se ve firmě používá. Co stačí zapnout, napíšeme zvlášť. To je úspora bez jediné koruny za vývoj."
-      },
-      {
-        "title": "Sepsaný katalog",
-        "body": "Každý proces na jednom místě: co se dnes děje ručně, co jde zautomatizovat, co má zůstat člověku a co to přinese. Seřazené podle přínosu."
-      },
-      {
-        "title": "Společné projití",
-        "body": "Katalog s vámi projdeme, upravíme podle vašich priorit a rozhodnete, čím začít. Nebo jestli vůbec."
-      }
-    ]
-  },
-  "feed": {
-    "title": "Jak během analýzy roste katalog",
-    "intro": "Zápisy, čísla ze systémů a návrhy položek se skládají na jedno místo. Do katalogu jde **jen to, co schválí člověk**.",
-    "agents": [
-      {
-        "name": "Zápisy z rozhovorů",
-        "owner": "provozní ředitel",
-        "level": "L1"
-      },
-      {
-        "name": "Mapa systémů",
-        "owner": "správce IT",
-        "level": "L1"
-      },
-      {
-        "name": "Katalog",
-        "owner": "jednatel",
-        "level": "L1"
-      }
-    ],
-    "events": [
-      {
-        "who": "Zápisy z rozhovorů",
-        "text": "Rozhovor s účtárnou zapsán, 4 kroky se dělají ručně",
-        "tone": "ok"
-      },
-      {
-        "who": "Mapa systémů",
-        "text": "Raynet: 312 poptávek za 90 dní, 41 % přepsaných ručně z e-mailu",
-        "tone": "info"
-      },
-      {
-        "who": "Mapa systémů",
-        "text": "Ceník je ve dvou verzích, v Excelu a v Shoptetu, čeká na vlastníka",
-        "tone": "warn"
-      },
-      {
-        "who": "Mapa systémů",
-        "text": "Hromadná fakturace v POHODĚ je zaplacená, ale nepoužívá se",
-        "tone": "info"
-      },
-      {
-        "who": "Katalog",
-        "text": "Návrh položky: párování plateb s fakturami, odhad 3 h týdně",
-        "tone": "info"
-      },
-      {
-        "who": "Katalog",
-        "text": "Pořadí upraveno podle připomínky vedení, čeká na schválení",
-        "tone": "warn"
-      },
-      {
-        "who": "Katalog",
-        "text": "12 položek schváleno, 2 čekají na rozhodnutí vedení",
-        "tone": "ok"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "9/12",
-        "label": "rozhovorů hotovo"
-      },
-      {
-        "value": "14",
-        "label": "procesů v katalogu"
-      },
-      {
-        "value": "≈ 23 h",
-        "label": "přepisování týdně (odhad)"
-      },
-      {
-        "value": "2",
-        "label": "čekají na schválení"
-      }
-    ]
+  "sampleLabel": "ukázka s vymyšlenými daty",
+  "sectionOrder": ["proofBar", "features", "process", "pains", "outcomes", "references", "guarantee", "midCta", "stack", "aiReady", "fit"],
+  "proofBar": {
+    "note": "Než začneme, znáte cenu, den odevzdání katalogu i jména lidí, se kterými si sedneme."
   },
   "features": {
-    "title": "Co v katalogu automatizací dostanete",
-    "intro": "Výstup má podobnou formu jako náš veřejný [katalog 15 automatizací](/katalog/), jen je napsaný pro vaši firmu, vaše lidi a vaše systémy.",
+    "kicker": "Co dostanete do ruky",
+    "title": "Šest dokumentů: katalog a podklady, ze kterých vznikl",
+    "intro": "Jak taková položka vypadá obecně, ukazuje náš [katalog 15 automatizací](/katalog/). Ve vašem katalogu jsou v ní vaši lidé a vaše programy.",
     "items": [
       {
-        "title": "Seznam procesů",
-        "body": "Od poptávky po fakturu, od objednávky po expedici, od nástupu nového člověka po jeho odchod. Jen to, co se u vás opravdu děje."
+        "title": "Katalog automatizací",
+        "body": "U každé položky kdo co dnes opisuje a odkud kam, co poběží automaticky, co zůstane v rukou člověka a jestli je náročnost malá, střední, nebo větší."
       },
       {
-        "title": "Co se dnes dělá ručně",
-        "body": "Kdo co přepisuje, odkud kam, jak často a co se při tom ztrácí. Popsané slovy lidí, kteří to dělají."
+        "title": "Tabulka předpokladů",
+        "body": "Kolikrát se úkon opakuje, kolik lidí na něm pracuje a jaká část případů jde podle pevného pravidla. U každého čísla je zdroj: export, rozhovor, nebo odhad."
       },
       {
-        "title": "Co jde zautomatizovat",
-        "body": "U každého procesu konkrétně: co se bude dít samo, co uvidí uživatel a kde AI připraví návrh ke schválení."
+        "title": "Mapa systémů a dat",
+        "body": "Kde leží historie klienta, ceník, smlouvy a stav zakázky. Kdo za která data odpovídá a mezi kterými programy je dnes přenáší jen člověk."
       },
       {
-        "title": "Co má zůstat člověku",
-        "body": "Jednání s klientem, výjimky, rozhodnutí, za která někdo ručí. Napíšeme i to, co se automatizovat nevyplatí, protože se to dělá párkrát do měsíce."
+        "title": "Seznam funkcí k zapnutí",
+        "body": "Co umí program, za který už platíte, a ve firmě se nepoužívá. Třeba hromadná fakturace v účetním programu nebo automatické úkoly v CRM. Bez vývoje."
       },
       {
-        "title": "Odhad přínosu s předpoklady",
-        "body": "Hodiny týdně, podíl, který jde podle pravidel, a náklad na hodinu. Všechny předpoklady jsou vidět, takže čísla přepočítáte po svém. Odhad je označený jako odhad."
+        "title": "Shrnutí rozhovorů po týmech",
+        "body": "Za každý tým zvlášť. Bez jmen u jednotlivých výroků, aby lidé mluvili otevřeně."
       },
       {
-        "title": "Náročnost a co k tomu potřebujete",
-        "body": "Jestli stačí propojit dva systémy, které už máte, nebo je potřeba nový systém. A jaká data musí být v pořádku dřív, než se začne stavět."
-      },
-      {
-        "title": "Doporučené pořadí",
-        "body": "Čím začít, co na sebe navazuje a co počká. Obvykle vyjde jedna věc, která vrátí nejvíc času."
-      },
-      {
-        "title": "Podklad pro výběr CRM nebo ERP",
-        "body": "Když stojíte před výběrem systému, katalog slouží jako zadání. Dodavatelům dáte popis svých procesů místo otázky „co umíte“. Víc v článku [jak vybrat dodavatele softwaru](/blog/jak-vybrat-dodavatele-softwaru/)."
+        "title": "Zadání pro výběr CRM nebo ERP",
+        "body": "Když stojíte před výběrem systému, dodavatelům pošlete popis svých procesů místo otázky, co umí. Jak nabídky pak srovnat, píšeme v článku [jak vybrat dodavatele softwaru](/blog/jak-vybrat-dodavatele-softwaru/)."
       }
-    ]
-  },
-  "table": {
-    "title": "Kdy stačí půlhodinový hovor a kdy se vyplatí analýza",
-    "head": [
-      "Hledisko",
-      "Půlhodinový hovor zdarma",
-      "Analýza procesů"
-    ],
-    "rows": [
-      [
-        "Kdy se hodí",
-        "Víte, který jeden proces vás trápí, nebo jste do deseti lidí",
-        "Tušíte, že se přepisuje na víc místech, ale nevíte, kde začít"
-      ],
-      [
-        "S kým mluvíme",
-        "S vámi",
-        "S lidmi z obchodu, back-office a provozu"
-      ],
-      [
-        "Do čeho se díváme",
-        "Do procesu, který nám ukážete",
-        "Do systémů, tabulek a schránek, kde leží data"
-      ],
-      [
-        "Co odnesete",
-        "Názor, jestli a jak proces zautomatizovat a čím začít",
-        "Sepsaný katalog s odhadem přínosu a pořadím"
-      ],
-      [
-        "Před výběrem CRM nebo ERP",
-        "Orientaci, na co se dodavatelů ptát",
-        "Zadání, se kterým můžete srovnávat nabídky"
-      ],
-      [
-        "Cena",
-        "Zdarma",
-        "Dostanete ji předem a písemně podle velikosti firmy a počtu procesů"
-      ]
-    ]
-  },
-  "ai": {
-    "title": "Analýza jako mapa pro AI a Second Brain",
-    "body": "AI ve firmě je tak dobrá, jak dobrá jsou data, ze kterých čte. Analýza ukáže, kde data leží, kdo je vlastní a kde je mezi systémy mezera. To je první podklad pro [Second Brain](/second-brain/), vrstvu nad CRM, účetnictvím, e-maily a dokumenty, které se zeptáte běžnou řečí. Bez mapy zdrojů a pravidel, co kdo smí vidět, se nad firemními daty AI stavět nedá.",
-    "items": [
-      {
-        "title": "Mapa zdrojů dat",
-        "body": "Kde je historie klienta, kde ceník, kde smlouvy a kde stav zakázky. A co je jen v něčí hlavě nebo v osobní schránce."
-      },
-      {
-        "title": "Kde má AI smysl a kde ne",
-        "body": "AI se hodí tam, kde vstup přichází volně: e-mail, PDF, zápis po schůzce. Kde stačí pevné pravidlo, nepotřebujete ji. V katalogu je to u každé položky rozlišené."
-      },
-      {
-        "title": "Kdo co smí vidět",
-        "body": "Mzdy, smlouvy, osobní údaje. Pravidla přístupu sepíšeme už při analýze, protože se podle nich pak řídí každý AI asistent i Second Brain. AI do systémů zapisuje jen to, co schválí člověk."
-      },
-      {
-        "title": "Data v EU",
-        "body": "Data zpracováváme v EU. Vaše systémy zůstávají, jak jsou, analýza je jen popíše a ukáže, co mezi nimi chybí."
-      }
-    ]
-  },
-  "systems": {
-    "title": "Systémy, které při analýze procházíme",
-    "items": [
-      "Raynet a další CRM",
-      "POHODA",
-      "ABRA",
-      "Money",
-      "Shoptet",
-      "Google Workspace",
-      "Microsoft 365",
-      "Excel a tabulky",
-      "e-mailové schránky",
-      "sdílené disky a dokumenty"
-    ]
-  },
-  "proof": {
-    "title": "Z praxe: jak vypadá katalog automatizací",
-    "body": "Jak výstup analýzy vypadá, ukazuje náš veřejný [katalog 15 automatizací](/katalog/): co která automatizace dělá, kdy se vyplatí a co k ní potřebujete. Katalogy, které sepisujeme pro konkrétní firmy, zůstávají interní."
-  },
-  "notFor": {
-    "title": "Kdy analýzu nepotřebujete",
-    "items": [
-      "Přesně víte, který jeden proces chcete řešit. Analýzu přeskočte a proberte ho s námi rovnou, třeba na stránce [automatizace procesů](/automatizace/).",
-      "Jste do deseti lidí. Stačí půlhodinový hovor a pár poznámek, procesů je málo a vidíte je sami.",
-      "Systém už máte vybraný a smlouvu podepsanou. Pak má smysl řešit zavedení a napojení.",
-      "Hledáte dokument pro dotaci nebo do šuplíku. Katalog píšeme proto, aby se podle něj stavělo."
     ]
   },
   "process": {
-    "title": "Jak spolupráce probíhá",
+    "kicker": "Jak začneme",
+    "title": "Nejdřív zjistíme, jestli analýzu vůbec potřebujete. Rozhovory přijdou až potom",
+    "intro": "Provoz se kvůli analýze nezastaví. Doplňující otázky posíláme e-mailem.",
     "steps": [
       {
         "title": "Půlhodinový hovor zdarma",
-        "body": "Řeknete nám, co vás trápí. Společně posoudíme, jestli potřebujete analýzu, nebo stačí vyřešit jeden proces."
+        "body": "Popíšete, co vás zdržuje a v jakých programech pracujete. Společně posoudíme, jestli dává smysl analýza, nebo rovnou jedna automatizace.",
+        "output": "Doporučení, čím začít"
       },
       {
-        "title": "Rozsah a cena předem",
-        "body": "Domluvíme, které týmy a procesy projdeme a s kým budeme mluvit. Rozsah a cenu dostanete písemně, než se cokoli začne."
+        "title": "Rozsah a nabídka",
+        "body": "Vybereme týmy a procesy, které projdeme, a lidi, se kterými si sedneme. Dohodneme, ke kterým systémům dostaneme přístup jen pro čtení.",
+        "output": "Nabídka s cenou, dnem odevzdání a seznamem rozhovorů"
       },
       {
-        "title": "Rozhovory, systémy a katalog",
-        "body": "Sejdeme se s vašimi lidmi, projdeme systémy a sepíšeme katalog. Termín, kdy ho budete mít na stole, dostanete spolu s cenou. Provoz kvůli tomu nestojí, jde o krátká setkání."
+        "title": "Rozhovory a pohled do dat",
+        "body": "Obchodník, účetní, dispečer, skladník. Každý ukáže svůj běžný týden. Co popíšou, ověříme v exportech z CRM, účetnictví nebo e-shopu.",
+        "output": "Mapa systémů a shrnutí rozhovorů k připomínkám"
       },
       {
-        "title": "Rozhodnutí je na vás",
-        "body": "S katalogem můžete stavět s námi, s jiným dodavatelem, nebo sami. Když s námi, začneme jednou automatizací a každá před předáním projde kontrolou."
+        "title": "Společné čtení katalogu",
+        "body": "Projdeme ho s vedením položku po položce a pořadí upravíme podle vašich priorit.",
+        "output": "Hotový katalog s pořadím a tabulkou předpokladů"
       }
+    ]
+  },
+  "pains": {
+    "kicker": "Co řešíme",
+    "title": "Každý ví, co zdržuje jeho. Co stojí firmu nejvíc práce, na poradě nezazní",
+    "items": [
+      {
+        "title": "Porada bez rozhodnutí",
+        "body": "Obchod chce lepší CRM, účetní méně ručních faktur, provoz plán výjezdů. Půl hodiny se debatuje a nezačne se nic, protože chybí srovnání."
+      },
+      {
+        "title": "Demo dřív než otázky",
+        "body": "Dodavatel na první schůzce ukáže systém a ceník licencí. Jak u vás vypadá zakázka od poptávky po fakturu, se nezeptal."
+      },
+      {
+        "title": "Licence, kterou nikdo neotevře",
+        "body": "Loni se koupil nástroj, lidé dál jedou v Excelu a v e-mailu. Nikdo předem nenapsal, co měl nástroj vyřešit a pro koho."
+      },
+      {
+        "title": "Opisuje se „jen chvilku“",
+        "body": "Objednávky z PDF do systému, čísla z účetnictví do pondělního reportu. Každý to dělá krátce. Dohromady to za týden nikdo nesečetl."
+      }
+    ]
+  },
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Místo dojmů seznam, nad kterým se dá rozhodnout",
+    "items": [
+      {
+        "title": "Víte, čím začít, a proč zrovna tím",
+        "body": "První položka katalogu je ta, kde se velký přínos potká s malou pracností. U dalších je vidět, co na co navazuje a co může počkat."
+      },
+      {
+        "title": "Odhad si přepočítáte vlastními čísly",
+        "body": "Nesouhlasíte s předpokladem? Přepište ho a výsledek se změní. Žádné číslo v katalogu nestojí jen na našem slově."
+      },
+      {
+        "title": "Nezaplatíte za automatizaci, která se nevrátí",
+        "body": "Co se dělá párkrát do měsíce nebo pokaždé jinak, je v katalogu označené jako věc pro člověka. I to je výsledek analýzy."
+      },
+      {
+        "title": "S katalogem můžete jít za kýmkoli",
+        "body": "U každé položky je dnešní postup, návrh a to, co zůstane člověku. Jiný dodavatel podle toho nacení práci a nemusí se ptát nás."
+      }
+    ]
+  },
+  "references": {
+    "kicker": "Ověření",
+    "title": "Jak katalog vypadá, uvidíte dřív, než si analýzu objednáte",
+    "intro": "Hotové projekty toho druhu, jaký v katalogu najdete jako položku, třeba přehledy pro vedení nebo kontrolu zásob e-shopu proti skladu, jsou ve [všech referencích](/reference/).",
+    "items": [],
+    "gapNote": "Vzorem je [katalog 15 automatizací](/katalog/), který posíláme e-mailem, a ukázková položka nahoře na stránce. Pojmenovanou klientskou referenci přímo na analýzu procesů zatím ukázat nemůžeme. O tom, jestli analýzu chcete, proto rozhodnete až po úvodním hovoru a s nabídkou v ruce."
+  },
+  "guarantee": {
+    "kicker": "Garance a rizika",
+    "title": "Do vašich programů nic nezapíšeme a odhad nevydáváme za výsledek",
+    "items": [
+      {
+        "title": "Kolik to stojí a kdy to bude, víte před prvním rozhovorem",
+        "body": "Obojí stojí v nabídce, kterou dostanete po úvodním hovoru."
+      },
+      {
+        "title": "Do systémů jen nahlížíme",
+        "body": "Přístup jen pro čtení, nebo export, který nám pošlete. Za celou analýzu v CRM ani v účetnictví nezměníme jediný záznam."
+      },
+      {
+        "title": "Když analýzu nepotřebujete, nenabídneme ji",
+        "body": "Ukáže-li úvodní hovor, že vás pálí jediný proces, probereme rovnou ten. Série rozhovorů by vám nic navíc nepřinesla."
+      },
+      {
+        "title": "Katalog předáme celý",
+        "body": "Včetně tabulky předpokladů a mapy systémů. Můžete ho poslat komukoli a nic za to nedlužíte."
+      }
+    ],
+    "risksLabel": "Kde se analýza může splést",
+    "risks": [
+      {
+        "title": "Lidé popíšou, jak to má být, ne jak to je",
+        "body": "Proto mluvíme s každým zvlášť a popis porovnáme s daty. Když vedoucí říká, že faktury jdou automaticky, a export ukáže ruční zápis, píšeme to, co ukazují data."
+      },
+      {
+        "title": "Odhad zůstává odhadem",
+        "body": "Je tak označený a stojí na předpokladech, které vidíte. Úspory jsme u vás neměřili, a tak je jako výsledek neprodáváme."
+      }
+    ]
+  },
+  "midCta": {
+    "text": "Nejste si jistí, jestli analýzu potřebujete? Nechte si nejdřív poslat katalog 15 automatizací. U každé najdete, kdy se vyplatí a co k ní musí být připravené.",
+    "button": "Poslat si katalog e-mailem",
+    "href": "/katalog/"
+  },
+  "stack": {
+    "kicker": "Jak s daty pracujeme",
+    "title": "Žádný nový software, jen rozhovory a čísla z vašich programů",
+    "intro": "Na analýzu nic neinstalujeme. Vystačíme s tím, co vaši lidé řeknou a co je vidět v exportech.",
+    "principles": ["jenCteni", "vlastnictvi", "role"],
+    "items": [
+      {
+        "name": "Rozhovory u stolu",
+        "body": "Mluvíme s lidmi, kteří práci dělají, ne jen s vedením. Nejvíc se dozvíme, když nám někdo ukáže svou obrazovku a schránku.",
+        "badge": "základ"
+      },
+      {
+        "name": "CRM, účetnictví a e-shop",
+        "body": "Raynet, POHODA, ABRA, Money, Shoptet a další. Z exportu spočítáme, kolik poptávek, objednávek a dokladů jimi za čtvrtletí proteče.",
+        "badge": "čteme"
+      },
+      {
+        "name": "Tabulky, schránky a sdílené disky",
+        "logo": "Excel",
+        "body": "Excel, Google Workspace i Microsoft 365. Tady bývá ceník ve dvou verzích a tabulka, o které ví jen ten, kdo ji vede.",
+        "badge": "procházíme"
+      },
+      {
+        "name": "Python a SQL",
+        "logo": "/logos/python.svg",
+        "body": "Výpočty nad exporty. Každé číslo v tabulce předpokladů se dá spočítat znovu a dojít ke stejnému výsledku.",
+        "badge": "používáme"
+      }
+    ]
+  },
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "U každé položky katalogu stojí, jestli do ní patří AI",
+    "body": "Z analýzy vyjde, u kterých položek má AI smysl a co musí být hotové dřív, než se do ní pustíte. Stavět pak můžete [Second Brain](/second-brain/) nebo [AI asistenty](/ai-asistenti/).",
+    "can": [
+      {
+        "title": "AI, nebo pevné pravidlo",
+        "body": "Kde vstup přichází volně, jako e-mail, PDF objednávky nebo zápis ze schůzky, navrhneme AI. Kde má pevný tvar, stačí pravidlo a AI je zbytečný náklad."
+      },
+      {
+        "title": "Co uklidit, než AI začne číst",
+        "body": "Jeden zákazník na dvou kartách, historie klienta v osobní schránce obchodníka. Katalog u každé položky s AI říká, co z toho opravit jako první."
+      }
+    ],
+    "needsApproval": [
+      "U každé položky s AI je napsané, co musí potvrdit člověk: odeslání zákazníkovi, zápis do účetnictví, objednávka u dodavatele."
+    ],
+    "labels": {
+      "can": "Co v katalogu najdete",
+      "needsApproval": "Kde rozhoduje člověk",
+      "log": "Zdroj",
+      "data": "Data"
+    },
+    "log": "U každého tvrzení v katalogu je poznamenané, z jakého exportu nebo rozhovoru pochází.",
+    "data": "Exporty z vašich programů držíme jen po dobu analýzy a pak je mažeme. Katalog a podklady k němu jsou vaše.",
+    "status": "nabizime"
+  },
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Analýza je pro firmy, kde zakázka projde několika týmy",
+    "forLabel": "Analýza se vyplatí, když",
+    "notForLabel": "Obejdete se bez ní, když",
+    "for": [
+      "Máte víc než deset lidí a zakázka prochází obchodem, back-office i provozem.",
+      "Tušíte, že se opisuje na víc místech, ale nevíte, kde je to nejdražší.",
+      "Chystáte výběr CRM nebo ERP a chcete dodavatelům dát zadání, ne jen seznam přání."
+    ],
+    "notFor": [
+      "Přesně víte, který proces chcete řešit. Proberte ho s námi rovnou, třeba přes stránku [automatizace procesů](/automatizace/).",
+      "Jste do deseti lidí. Procesy vidíte sami a na první krok stačí jeden telefonát.",
+      "Systém už máte vybraný a smlouvu podepsanou. Teď je na řadě zavedení a napojení.",
+      "Potřebujete dokument kvůli dotaci nebo do šuplíku. Katalog píšeme, aby se podle něj stavělo."
     ]
   },
   "faq": [
     {
       "q": "Co je analýza firemních procesů?",
-      "a": "Popis toho, jak ve firmě teče práce: kdo co dělá, v jakém systému, co se přepisuje a kde se čeká. U nás z ní vzniká katalog konkrétních automatizací s odhadem přínosu a doporučeným pořadím. Čím začít, popisuje článek [co automatizovat ve firmě](/blog/co-automatizovat-ve-firme/)."
+      "a": "Popis toho, jak ve firmě teče práce: kdo co dělá, ve kterém programu, co se opisuje a kde se na něco čeká. U nás z ní vzniká katalog konkrétních automatizací s odhadem přínosu a doporučeným pořadím. Kde typicky začít, rozebírá článek [co automatizovat ve firmě](/blog/co-automatizovat-ve-firme/)."
     },
     {
       "q": "Jaký je rozdíl mezi procesním auditem a analýzou procesů?",
-      "a": "Procesní audit často končí hodnocením, co je ve firmě špatně. Naše analýza končí seznamem toho, co se dá udělat, kolik to přinese a v jakém pořadí. Neznámkujeme lidi, hledáme práci, kterou za ně můžou dělat systémy."
+      "a": "Procesní audit často končí hodnocením, co ve firmě nefunguje. Naše analýza končí seznamem toho, co se dá udělat, co to přinese a v jakém pořadí. Lidi neznámkujeme. Hledáme práci, kterou za ně může dělat software."
     },
     {
       "q": "Kolik stojí analýza procesů ve firmě?",
-      "a": "Záleží na velikosti firmy a na tom, kolik týmů a procesů projdeme. Ceník na webu nemáme, cenu dostanete po úvodním hovoru předem a písemně. Z čeho se skládá cena samotné automatizace, rozebírá článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/). Když na úvodním hovoru vyjde, že vám stačí vyřešit jeden proces, analýzu vám nebudeme nabízet."
+      "a": "Podle počtu týmů a procesů, které projdeme. Cena je v nabídce, a dokud ji neodsouhlasíte, žádný rozhovor neproběhne. Z čeho se pak skládá cena samotné automatizace, popisuje článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/)."
     },
     {
-      "q": "Jak dlouho trvá analýza procesů?",
-      "a": "Podle počtu týmů a procesů, které projdeme. Termín odevzdání katalogu dostanete písemně spolu s cenou, ještě než začneme. Každému z vašich lidí zabere jedno kratší setkání."
+      "q": "Jak dlouho analýza trvá a kolik času zabere našim lidem?",
+      "a": "Délka záleží na rozsahu a den odevzdání katalogu je v nabídce. Každý, s kým mluvíme, nám věnuje jedno kratší setkání. Dotazníky ani týdenní zápisy, co kdo dělal, po lidech nechceme."
     },
     {
-      "q": "Musíme pak automatizace stavět s vámi?",
-      "a": "Ne. Katalog je váš a je napsaný tak, aby podle něj mohl stavět kdokoli, včetně vašich lidí. Když se rozhodnete pro nás, začneme jednou automatizací, která vrátí nejvíc času."
+      "q": "Musíme automatizace z katalogu stavět s vámi?",
+      "a": "Nemusíte. Katalog je napsaný tak, aby podle něj mohl stavět kdokoli, včetně vašeho správce IT. Pokud se rozhodnete pro nás, začneme první položkou a každou automatizaci před předáním prověří automatické kontroly."
     },
     {
       "q": "Vyplatí se analýza před výběrem CRM nebo ERP?",
-      "a": "Ano, pokud ještě nevíte, co přesně má systém dělat. Katalog pak slouží jako zadání a dodavatele srovnáváte podle svých procesů. S výběrem a zavedením pomůžeme, víc na stránkách [CRM](/crm/) a [ERP](/erp/)."
+      "a": "Ano, pokud zatím nevíte, co přesně má systém dělat. Katalog pak slouží jako zadání a nabídky srovnáváte podle svých procesů, ne podle prospektů. S výběrem i zavedením pomůžeme, víc na stránkách [CRM](/crm/) a [ERP](/erp/)."
     },
     {
-      "q": "Kolik času analýza zabere našim lidem?",
-      "a": "Každý, s kým mluvíme, nám věnuje jedno kratší setkání a případně doplňující dotaz. Nepotřebujeme, aby lidé vyplňovali dotazníky nebo týdny zapisovali, co dělají. Provoz kvůli analýze nestojí."
-    },
-    {
-      "q": "Co když analýza ukáže, že automatizovat nemáme co?",
-      "a": "Pak to napíšeme. Někdy stačí zapnout funkci, kterou váš systém už má, nebo upravit postup bez jakéhokoli vývoje. I to je výsledek: nekoupíte nástroj, který byste nepotřebovali."
+      "q": "Co když vyjde, že automatizovat nemáme co?",
+      "a": "Napíšeme to. Někdy stačí zapnout funkci, kterou váš program už má, nebo změnit postup bez jakéhokoli vývoje. Taky dobrá zpráva: nekoupíte nástroj, který byste nepotřebovali."
     }
   ],
   "related": {
-    "landings": [
-      "automatizace",
-      "second-brain",
-      "crm",
-      "erp"
-    ],
-    "articles": [
-      "co-automatizovat-ve-firme",
-      "kolik-stoji-automatizace",
-      "jak-vybrat-dodavatele-softwaru"
-    ]
+    "landings": ["automatizace", "second-brain", "crm", "erp"],
+    "articles": ["co-automatizovat-ve-firme", "kolik-stoji-automatizace", "jak-vybrat-dodavatele-softwaru"]
   },
   "cta": {
-    "title": "Nevíte, kde začít? Na to je půlhodinový hovor",
-    "body": "Zavolejte nebo napište, co vás ve firmě zdržuje. Za 30 minut řekneme, jestli vám pomůže analýza, nebo stačí vyřešit jeden proces. Raději si nejdřív v klidu počtete? Stáhněte si [katalog 15 automatizací](/katalog/).",
-    "button": "Chci vědět, kde u nás začít"
+    "title": "Napište, v čem dnes pracujete a kde se nejvíc opisuje",
+    "body": "Stačí seznam programů a tabulek a pár vět o tom, co vás zdržuje. Odpovíme, které týmy by analýza u vás prošla a jestli ji vůbec potřebujete.",
+    "button": "Napsat, kde se u nás opisuje",
+    "heroLink": {
+      "text": "Jak analýza probíhá",
+      "href": "#jak-zacneme"
+    }
   }
 }
