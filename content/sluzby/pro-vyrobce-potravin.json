@@ -2,410 +2,274 @@
   "slug": "pro-vyrobce-potravin",
   "draft": true,
   "navTitle": "Pro výrobce potravin",
-  "title": "Software pro výrobce potravin: šarže a audit",
-  "description": "Software pro výrobce potravin a balírny: šarži dohledáte od příjmu po odběratele, kontroly zapíšete v telefonu u linky. Nad POHODOU, Money i ABROU.",
+  "title": "Software pro výrobce potravin z vlastní balírny",
+  "description": "Software pro výrobce potravin, který sami používáme v balírně PackLabs: hygienické kontroly a příjem materiálu v telefonu. Šarže dál vede váš účetní program.",
+  "pageType": "obor",
+  "accent": "green",
   "kicker": "Pro výrobce a balírny potravin",
-  "h1": "Software pro výrobce potravin: šarže, expirace a kontroly od suroviny po odběratele",
-  "lead": "Šarže v sešitě u příjmu, teploty dopsané na konci směny a před auditem odběratele týden v šanonech. Tohle ve výrobě a balení potravin řešíme: šarži zapíšete na příjmu a dohledáte ji až k odběrateli, kontroly vznikají v telefonu u linky a záznamy pro audit máte pohromadě. Stavíme nad účetním programem, který už máte. O uvolnění suroviny, neshodě i stažení dál rozhodují vaši lidé.",
-  "hero": {
-    "points": [
-      "Šarže a datum použitelnosti nebo minimální trvanlivosti zapsané už na příjmu suroviny",
-      "Teploty, sanitace a kontroly zapsané v telefonu přímo u linky",
-      "Dohledání šarže zpět k dodavateli i vpřed k odběratelům",
-      "POHODA, Money nebo ABRA zůstávají, napojíme se na ně"
-    ]
+  "h1": "Software pro výrobce potravin, který používáme ve vlastní balírně",
+  "lead": "Pro provozy, kde šarže žije v sešitě u příjmu a teploty se dopisují po směně. Hygienické kontroly i příjem materiálu zapisujeme v telefonu sami, v balírně PackLabs, která je naše.",
+  "heroVisual": {
+    "kind": "document",
+    "title": "Kontroly HACCP · úterý 8. 12.",
+    "meta": "zapsáno v telefonu u linky a ve skladu",
+    "rows": [
+      ["Sanitace linky 2 po ranní směně", "13:52 · potvrdila vedoucí směny"],
+      ["Chladicí box 1", "3,4 °C v 9:00 · v limitu"],
+      ["Chladicí box 3", "7,8 °C v 11:00 · nad limitem"],
+      ["Příjem mouky, dodací list", "fotka uložena · šarže M-1187"],
+      ["Lapače škůdců", "týdenní kontrola, lhůta zítra"]
+    ],
+    "highlight": "Box 3 má limit 5 °C. Záznam čeká na nápravné opatření a podpis vedoucí směny.",
+    "sampleLabel": "ukázka s vymyšlenými daty"
   },
-  "demo": {
-    "label": "Second Brain · šarže a kvalita",
-    "ask": "Odběratel reklamuje šarži 2611-04, ze kterých surovin vznikla a komu ještě odešla?",
-    "tools": [
-      "**POHODA** · příjemky a výdejky se šaržemi",
-      "**Výroba** · výdej surovin na šarži 2611-04",
-      "**Kontroly u linky** · teploty a etikety 26. 11.",
-      "**Expedice** · dodací listy od 26. 11."
-    ],
-    "answer": [
-      "**Šarže 2611-04, ovesné sušenky, vyrobeno 26. 11.**",
-      "- Mouka ze šarže M-1187 od dodavatele Alfa, vločky ze šarže V-0932 od dodavatele Gama.",
-      "- Odešlo 640 kartonů třem odběratelům, ve skladu zbývá 180.",
-      "- Teplota pece i kontrola etikety byly v limitu, neshoda zapsaná není.",
-      "**Doporučuji:** zbylých 180 kartonů dát do karantény, dokud reklamaci neposoudíte."
-    ],
-    "sources": [
-      [
-        "POHODA · dnes 7:40",
-        "Příjemky 11/2026, šarže M-1187 a V-0932"
-      ],
-      [
-        "Výroba · 26. 11.",
-        "Výdej surovin do šarže 2611-04"
-      ],
-      [
-        "Kontroly · 26. 11.",
-        "Linka 2, teploty pece a 4 kontroly etikety"
-      ],
-      [
-        "Expedice · 26.–28. 11.",
-        "3 dodací listy, 640 kartonů"
-      ]
-    ],
-    "approval": {
-      "title": "Dát zbylých 180 kartonů do karantény?",
-      "rows": [
-        [
-          "Karanténa",
-          "Šarže 2611-04, 180 kartonů ve skladu hotových výrobků (koncept)"
-        ],
-        [
-          "Seznam dodávek",
-          "3 odběratelé, 640 kartonů, pro vedoucí kvality (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Hotovo po vašem schválení · zapsáno v auditním záznamu"
-    }
-  },
-  "pains": {
-    "title": "Poznáváte to z vlastní výroby?",
+  "sampleLabel": "ukázka s vymyšlenými daty",
+  "references": {
+    "kicker": "Z vlastního provozu",
+    "title": "PackLabs: balírna potravin, pro kterou jsme aplikaci napsali",
+    "intro": "PackLabs je naše firma, ne klient. Balíme a kompletujeme v ní potraviny a provozní aplikaci jsme si napsali pro vlastní směny.",
     "items": [
       {
-        "title": "Šarže v sešitě u příjmu",
-        "body": "Šarži a trvanlivost suroviny opíše skladník z dodacího listu do sešitu, když na to má čas. Kdyby dodavatel zítra stahoval mouku nebo koření, hledáte v papírech, do kterých výrobků se dostala."
-      },
-      {
-        "title": "Teploty dopsané na konci směny",
-        "body": "Záznam z chladicího boxu vznikne v půl třetí jednou propiskou za celý den. Na papíře je všechno v limitu. Jestli to tak bylo i v deset dopoledne, už nikdo neřekne."
-      },
-      {
-        "title": "Etiketu hlídá jeden člověk",
-        "body": "Jestli sedí datum trvanlivosti, šarže a EAN, kontroluje jedna zkušená paní. Když je na dovolené, nekontroluje nikdo. Po přestavení linky zůstane na tiskárně datum z minulé zakázky a přijde se na to až u odběratele."
-      },
-      {
-        "title": "Surovina propadla v regálu",
-        "body": "Dodávku s krátkou trvanlivostí naskladníte, jenže do výroby jde ta, která stojí vepředu. Že starší šarže propadla, se ukáže při inventuře."
-      },
-      {
-        "title": "Auditor chce záznamy za půl roku",
-        "body": "Řetězec ohlásí audit a týden se hledá v šanonech, v e-mailech a ve třech verzích tabulky. Odpověď na otázku, komu odešla konkrétní šarže, trvá hodiny a nikdo si není jistý, že je úplná."
+        "key": "packlabs-app",
+        "angle": "Stejnou aplikací si lidé v balírně zapisují docházku a příjem materiálu. Na obrázku je obrazovka Kontroly se třemi úkoly: úklid po směně, týdenní obchůzka lapačů a denní teplota ve skladu.",
+        "numbers": ["packlabs-app.oblasti"],
+        "image": "/aplikace/packlabsapp-v2-kontroly.webp"
       }
-    ]
+    ],
+    "gapNote": "Klientský projekt z potravinářství zatím nemáme. Dohledání šarže od suroviny k odběrateli proto níž ukazujeme jen na smyšlených datech."
+  },
+  "midCta": {
+    "text": "Kontroly jsou jen část PackLabsApp. Směny a zápis práce z ukázkové verze najdete na úvodní stránce.",
+    "button": "Zbytek PackLabsApp",
+    "href": "/#packlabsapp"
   },
   "story": {
-    "title": "Tři situace, které znáte z provozu",
-    "intro": "Vyberte si situaci. Ukážeme, jak probíhá dnes, jak po zavedení a co k tomu přidá AI.",
+    "kicker": "Týden v potravinářském provozu",
+    "title": "Ve čtvrtek volá mlýn, v pondělí propadá tvaroh",
+    "intro": "Firmy i šarže jsou smyšlené. Kontroly a příjem v telefonu známe z vlastní balírny, vazbu šarže na odběratele a AI zatím jen nabízíme.",
+    "labels": {
+      "before": "Sešit a šanon",
+      "after": "Záznam z telefonu",
+      "ai": "AI jako další krok"
+    },
     "tabs": [
       {
-        "label": "Dodavatel stahuje surovinu",
-        "before": "Dodavatel volá, že stahuje šarži mouky. Šarže je v sešitě u příjmu, pokud ji tam skladník stihl opsat. Do kterých výrobků se dostala, se dohledává v papírech celé odpoledne.",
-        "after": "Šarže se zapsala už na příjmu a při výdeji do výroby se navázala na šarže výrobků. Seznam dotčených výrobků a odběratelů vznikne **z dat během pár minut**.",
+        "label": "Dodavatel stahuje mouku",
+        "before": "Mlýn volá ve čtvrtek odpoledne, že stahuje šarži M-1187. Skladník si pamatuje, že mouka přišla začátkem měsíce, ale do sešitu ji nezapsal. Kterých sušenek se to týká, zjišťujete do večera.",
+        "after": "Šarži zapsal skladník při příjmu a k záznamu vyfotil dodací list. Při výdeji do výroby se navázala na šarže výrobků. Po zadání M-1187 vyjede výpis dotčených kartonů a odběratelů.",
         "ai": [
-          "Z fotky dodacího listu přečte šarži a trvanlivost, člověk je jen potvrdí",
-          "Na dotaz běžnou řečí vypíše dotčené šarže a odběratele i se zdrojovými doklady"
+          "Sepíše odběratelům oznámení o stažení se seznamem jejich dodávek, odesílá ho vedoucí kvality"
         ]
       },
       {
-        "label": "Teplota mimo limit",
-        "before": "Záznam z chladicího boxu vznikne na konci směny jednou propiskou za celý den. Na papíře je všechno v limitu, i když v deset dopoledne nebylo.",
-        "after": "Teplota se zapíše v telefonu u boxu s časem a jménem. Hodnota mimo limit se **hned ozve vedoucímu směny** a opravený záznam se nemaže, vznikne nová verze.",
+        "label": "Box 3 hřeje",
+        "before": "Teplota v boxu 3 se zapisuje ve 14:30 za celý den. Na papíře svítí 4 °C. Že v jedenáct bylo skoro 8, ví jen ten, kdo šel kolem.",
+        "after": "Hodnotu zapíše člověk u boxu v telefonu a aplikace k ní přidá čas a jeho jméno. Číslo nad limitem chce rovnou nápravné opatření.",
         "ai": [
-          "Upozorní, když kontrola v daný čas chybí",
-          "Ukáže, jestli se odchylka opakuje u stejného boxu nebo směny"
+          "Ukáže, jestli box 3 vybočuje opakovaně, třeba vždy po závozu"
         ]
       },
       {
-        "label": "Audit odběratele",
-        "before": "Řetězec ohlásí audit a týden se hledá v šanonech, v e-mailech a ve třech verzích tabulky. Odpověď, komu odešla konkrétní šarže, trvá hodiny.",
-        "after": "Šarže, kontroly a neshody vznikají průběžně u linky a na příjmu. Výstup za zvolené období je **jen výběr z dat**.",
+        "label": "Řetězec ohlásil audit",
+        "before": "Auditor chce teploty a sanitaci za posledních šest měsíců. Dva lidé týden skládají šanony a tři verze tabulky.",
+        "after": "Kontroly vznikají každý den v aplikaci. Pro auditora vyberete období a typ kontroly a máte výpis i s podpisy.",
         "ai": [
-          "Odpoví na otázku auditora i s odkazy na příjemky, kontroly a dodací listy",
-          "Odpověď před odesláním vždy zkontroluje člověk"
+          "Připraví odpověď na otázku auditora s odkazy na konkrétní záznamy, odesílá ji vedoucí kvality"
+        ]
+      },
+      {
+        "label": "Tvaroh propadá",
+        "before": "Dvě palety tvarohu s kratší trvanlivostí stojí vzadu. Výroba bere ty vepředu a starší šarže se najde až při inventuře, když už je po datu.",
+        "after": "Datum trvanlivosti se zapíše při příjmu a do výroby jde nejdřív šarže s nejbližším datem.",
+        "ai": [
+          "Připraví nákupu přehled surovin, kterých se objednává víc, než se stihne zpracovat"
         ]
       }
     ]
   },
-  "how": {
-    "title": "Od suroviny po odběratele: kde se dnes údaj ztrácí",
-    "intro": "Sledovatelnost se rozbíjí na předávkách. Šarže se nezapíše na příjmu, ve výrobě se neví, ze které dodávky se bralo, a na expedici chybí, komu co odjelo. Začít se dá tam, kde údaj chybí nejčastěji.",
-    "steps": [
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Kontrola má lhůtu a jméno, doklad zůstává u příjmu",
+    "items": [
       {
-        "title": "Příjem suroviny",
-        "body": "Dnes: šarže a trvanlivost v sešitě, někdy vůbec. Nově: zapíšou se skenem nebo z dodacího listu a dodávka bez nich zůstane v karanténě. **Člověk** ji uvolní do výroby."
+        "title": "Školení hygieny a BOZP potvrzují lidé v PackLabs podpisem prstem v telefonu."
       },
       {
-        "title": "Výroba a balení",
-        "body": "Dnes: bere se, co je po ruce. Nově: do výroby jde jen uvolněná surovina, nejdřív ta s nejbližší expirací, a vazba šarže výrobku na šarže surovin se zapíše při výdeji do výroby."
+        "ref": "packlabs-app.jazyky",
+        "title": "Brigádnice z Ukrajiny si kontrolní list přečte ve svém jazyce."
       },
       {
-        "title": "Kontroly u linky",
-        "body": "Dnes: list vyplněný na konci směny. Nově: teplota, hmotnost nebo sanitace se zapíšou v telefonu s časem a jménem. Hodnota mimo limit se ozve vedoucímu hned."
+        "title": "Vedoucí směny vidí, které kontrole dnes končí lhůta.",
+        "body": "Týdenní obchůzka lapačů nezapadne jen proto, že má někdo dovolenou."
       },
       {
-        "title": "Etiketa",
-        "body": "Dnes: kontrola okem jednoho člověka. Nově: datum trvanlivosti, šarže a kód na etiketě se porovnají se záznamem výroby. Každou odchylku posoudí člověk."
-      },
-      {
-        "title": "Expedice a dohledání",
-        "body": "Dnes: kdo co dostal, je jen ve fakturách. Nově: ke každé dodávce se zapíše, která šarže odešla komu. Seznam pro případné stažení pak vznikne z dat."
-      }
-    ]
-  },
-  "feed": {
-    "title": "Co se v provozu děje, zatímco vyrábíte",
-    "intro": "Agenti připraví, zkontrolují a nahlásí. O uvolnění suroviny, karanténě i stažení rozhoduje **člověk** a zapisuje se jen to, co schválí.",
-    "agents": [
-      {
-        "name": "Příjem a šarže",
-        "owner": "vedoucí skladu",
-        "level": "L2"
-      },
-      {
-        "name": "Kontroly u linky",
-        "owner": "vedoucí směny",
-        "level": "L1"
-      },
-      {
-        "name": "Expirace",
-        "owner": "nákup",
-        "level": "L1"
-      },
-      {
-        "name": "Dohledání šarží",
-        "owner": "vedoucí kvality",
-        "level": "L2"
-      }
-    ],
-    "events": [
-      {
-        "who": "Příjem a šarže",
-        "text": "Dodací list Alfa přečten: 4 suroviny, šarže a trvanlivost ke kontrole",
-        "tone": "info"
-      },
-      {
-        "who": "Příjem a šarže",
-        "text": "Dodávka koření bez šarže zůstává v karanténě, čeká na skladníka",
-        "tone": "warn"
-      },
-      {
-        "who": "Kontroly u linky",
-        "text": "Linka 2: teploty a sanitace zapsané včas, 14 ze 14",
-        "tone": "ok"
-      },
-      {
-        "who": "Kontroly u linky",
-        "text": "Chladicí box 3 ukázal 7,8 °C, vedoucí směny upozorněn",
-        "tone": "warn"
-      },
-      {
-        "who": "Expirace",
-        "text": "Do 14 dnů propadne 120 kg tvarohu, návrh přednostního výdeje pro výrobu",
-        "tone": "info"
-      },
-      {
-        "who": "Dohledání šarží",
-        "text": "Šarže 2611-04: seznam 3 odběratelů připraven ke schválení",
-        "tone": "info"
-      },
-      {
-        "who": "Příjem a šarže",
-        "text": "Příjemka do POHODY zapsána po potvrzení skladníkem",
-        "tone": "ok"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "38",
-        "label": "kontrol dnes zapsáno"
-      },
-      {
-        "value": "1",
-        "label": "odchylka u vedoucího"
-      },
-      {
-        "value": "2",
-        "label": "dodávky v karanténě"
-      },
-      {
-        "value": "120 kg",
-        "label": "suroviny do 14 dnů"
+        "title": "Dodací list zůstává vyfocený u záznamu o příjmu."
       }
     ]
   },
   "features": {
-    "title": "Co pro výrobce potravin děláme",
-    "intro": "Nemusíte brát všechno. Každá služba funguje samostatně a začít se dá šaržemi na příjmu nebo kontrolami u linky. Další části přidáváme, až se první ujme v provozu. Hodí se to výrobcům a balírnám, kde šarže a kontroly žijí na papíře nebo v Excelu a záznamy pro audit odběratele se skládají ručně. Širší pohled na zakázky, sklad a dílnu je na stránce [pro výrobní firmy](/pro-vyrobni-firmy/).",
+    "kicker": "Kde začít",
+    "title": "Od kontrol u linky po smlouvy s řetězci",
+    "intro": "Rozcestník na pět stránek. Kontroly máme z balírny vyzkoušené, proto jimi navrhujeme začít.",
     "items": [
       {
-        "title": "Sklad se šaržemi a expirací",
-        "body": "Šarže a datum trvanlivosti zapsané při příjmu, výdej nejbližší expirace a každý týden přehled toho, co brzy propadne. Příjem, výdej i inventura skenem z telefonu nad účetním programem. Víc na stránce [sklad](/sklad/)."
+        "title": "Kontrola kvality a HACCP",
+        "body": "Teploty, sanitace a neshody zapsané u linky, s upozorněním na hodnotu mimo limit.",
+        "href": "/kontrola-kvality/"
       },
       {
-        "title": "Kontrola kvality a neshody",
-        "body": "Kontrolní listy s limity v telefonu u linky, neshoda s fotkou, karanténa a nápravné opatření s vlastníkem a termínem. K tomu dohledání šarže o krok zpět i vpřed a podklad pro cvičné stažení. Podrobnosti najdete u [kontroly kvality](/kontrola-kvality/)."
+        "title": "Sklad se šaržemi",
+        "body": "Šarže a trvanlivost od příjmu, výdej podle nejbližšího data, inventura skenem.",
+        "href": "/sklad/"
       },
       {
-        "title": "Záznamy HACCP v aplikaci",
-        "body": "Teploty, sanitace a další kontroly s autorem a časem. Opravený záznam se nemaže, vznikne nová verze, takže je vidět celá historie. Pro kontrolu nebo auditora výstup za zvolené období. Co má dobrý formulář u linky obsahovat, popisuje článek [Kontrolní list ve výrobě](/blog/kontrolni-list-ve-vyrobe/)."
+        "title": "Směny a docházka",
+        "body": "Volné směny si lidé berou v telefonu a odpracované hodiny dostane mzdová účetní.",
+        "href": "/planovani-smen/"
       },
       {
-        "title": "Kontrola etiket a kódů",
-        "body": "Datum trvanlivosti, šarže a kód na etiketě proti záznamu výroby, ať chybná dávka neodjede k odběrateli. Jak spolehlivě to půjde u vás, ukážeme dřív, než se rozhodnete."
+        "title": "Účetní program",
+        "body": "Šarže z příjmu a výdeje předané programu, ve kterém účtujete.",
+        "href": "/propojeni-systemu/"
       },
       {
-        "title": "Směny a školení",
-        "body": "Rozpis směn podle plánu výroby, upozornění na pracovní limity a školení hygieny potvrzené podpisem na displeji. Víc u [plánování směn](/planovani-smen/)."
-      },
-      {
-        "title": "Smlouvy s odběrateli a dodavateli",
-        "body": "Rámcové smlouvy s řetězci, dodavatelské smlouvy a kvalitativní dohody v jednom registru, který hlídá výpovědní lhůty a termíny. Víc na stránce [evidence smluv](/evidence-smluv/)."
-      },
-      {
-        "title": "Napojení na účetnictví",
-        "body": "Příjemky, výdejky, výroba a faktury se do POHODY, Money nebo ABRY dostanou bez opisování a šarže v nich sedí se skladem. Jak propojujeme programy, které už máte, popisuje stránka [propojení systémů](/propojeni-systemu/)."
+        "title": "Smlouvy s řetězci",
+        "body": "Rámcové a kvalitativní dohody s hlídáním výpovědních lhůt.",
+        "href": "/evidence-smluv/"
       }
     ]
   },
-  "table": {
-    "title": "Co už umí váš účetní program a co stačí zapnout",
-    "head": [
-      "Program",
-      "Šarže a expirace podle dokumentace výrobce",
-      "Co obvykle stačí"
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "AI nabízíme na čtení štítků a hlídání lhůt, surovinu uvolňuje člověk",
+    "body": "Kontroly a šarže fungují i bez AI. Tyhle čtyři věci nabízíme jako nadstavbu nad záznamy, které už v aplikaci máte.",
+    "can": [
+      {
+        "title": "Šarže z fotky štítku",
+        "body": "Z fotky štítku nebo dodacího listu vyčte šarži a datum trvanlivosti a předvyplní příjem."
+      },
+      {
+        "title": "Kontrola po lhůtě",
+        "body": "Ozve se vedoucí směny, když měření v danou hodinu chybí nebo vyjde nad limit."
+      },
+      {
+        "title": "Kam šarže odešla",
+        "body": "Odpoví běžnou řečí, kterým odběratelům šla konkrétní šarže, a ukáže doklady, ze kterých to ví."
+      },
+      {
+        "title": "Pondělní seznam expirací",
+        "body": "Co do čtrnácti dnů propadne, kolik toho je a ve kterém regálu to leží."
+      }
     ],
-    "rows": [
-      [
-        "POHODA",
-        "Šarže jako evidenční čísla, po zapnutí evidence expirací i datum expirace zadané už na příjemce. Od verze Leden 2025 sestava s počtem dní do expirace. Zdroj: [příručka POHODA](https://www.stormware.cz/prirucka-pohoda-online/Sklady/Evidencni_cisla/), [novinky Leden 2025](https://www.stormware.cz/pohoda/verze13900/).",
-        "Zapnout evidenci šarží a expirací a zapisovat je důsledně na příjmu i výdeji, od zvoleného data dál. Víc na stránce [POHODA](/pohoda/)."
-      ],
-      [
-        "Money S3",
-        "Šarže zapsaná při příjmu, výdej zboží s nejbližším datem expirace a minimální zásoba s upozorněním. Zdroj: [Money S3, skladové hospodářství](https://money.cz/vlastnosti/skladove-hospodarstvi-a-objednavky-s3/).",
-        "Nastavit výdej podle expirace a doplnit zápis šarže skenem, aby se nemusela přepisovat."
-      ],
-      [
-        "ABRA Flexi",
-        "Výrobní čísla, šarže a expirace. Zdroj: [ABRA Flexi, skladové zásoby](https://www.abra.eu/flexi/skladove-zasoby-a-kompletace/).",
-        "Využít šarže na příjmu a výdeji a doplnit kontroly a dohledání k odběrateli."
-      ],
-      [
-        "ABRA Gen",
-        "Sledování šarží a sériových čísel, přílohy s certifikáty a mobilní skladník od výrobce. Zdroj: [ABRA Gen, sklad](https://www.abra.eu/erp-system-abra-gen/sklad/).",
-        "Šarže zapnout ve skladu i ve výrobě, doplnit kontroly u linky a záznamy pro audit. Víc na stránce [ABRA](/abra/)."
-      ],
-      [
-        "Excel nebo papír",
-        "Šarže a expirace vedené ručně, bez vazby na sklad a fakturu.",
-        "I to je výchozí bod. Nejdřív řekneme, jestli nestačí zapnout funkci v účetním programu, který už platíte."
-      ]
-    ]
+    "needsApproval": [
+      "O uvolnění suroviny z karantény a o stažení výrobku rozhoduje vedoucí kvality. Odpověď auditorovi odesílá také on.",
+      "Předvyplněný příjem se uloží až po kontrole skladníkem."
+    ],
+    "labels": {
+      "can": "AI nad záznamy",
+      "needsApproval": "Bez podpisu neprojde",
+      "log": "Stopa v záznamech",
+      "data": "Záznamy z provozu"
+    },
+    "log": "Kdo kontrolu zapsal a kdo potvrdil návrh od AI, je u záznamu vidět i s časem. Auditorovi tak ukážete celou historii.",
+    "data": "Záznamy z provozu jsou vaše. Aplikace poběží buď na vašem serveru, nebo v datacentru v EU, podle toho, co si zvolíte.",
+    "status": "nabizime"
   },
-  "ai": {
-    "title": "AI a Second Brain v potravinářském provozu",
-    "body": "Šarže, kontroly a dohledání fungují i bez AI. AI přidáváme tam, kde dnes někdo opisuje nebo kontroluje okem: přečte dodací list nebo fotku etikety a odchylku ukáže člověku. [Second Brain](/second-brain/) je vrstva nad systémy firmy. Nad daty o šaržích, skladu a kontrolách odpoví běžnou řečí, kam která šarže odešla a co brzy expiruje, a ukáže, ze kterých záznamů vychází. Do systémů zapisuje jen to, co schválí člověk, a data zpracováváme v EU. O uvolnění suroviny a o stažení rozhoduje vždy člověk.",
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Na čem PackLabsApp běží a kam se napojí",
+    "principles": ["log", "role", "zalohy"],
     "items": [
       {
-        "title": "Kontrola etikety z fotky",
-        "body": "Fotka hotového balení a AI porovná datum trvanlivosti, šarži a kód se záznamem výroby. Nesouhlas ukáže pracovníkovi dřív, než karton odjede. Spolehlivost záleží na světle, na tom, jak balení leží, a na tisku, proto začínáme zkouškou na vašich fotkách."
+        "name": "Cloudflare (Workers a D1)",
+        "body": "Tady běží PackLabsApp i její databáze. Telefony u linky si odtud načtou kontroly na směnu a zapíšou je zpět.",
+        "provenBy": "packlabs-app"
       },
       {
-        "title": "Dodací list bez opisování",
-        "body": "Skladník vyfotí dodací list a AI z něj přečte suroviny, množství, šarže a data trvanlivosti. Člověk údaje zkontroluje a potvrdí příjem. Když šarže chybí, dodávka zůstane v karanténě."
+        "name": "Aplikace na ploše telefonu",
+        "body": "Nainstaluje se z prohlížeče jako ikona, lidé na směně nic nehledají v obchodě s aplikacemi.",
+        "provenBy": "packlabs-app"
       },
       {
-        "title": "Přehled šarží před expirací",
-        "body": "Jednou týdně, nebo kdykoli se zeptáte: co do čtrnácti dnů propadne, kolik toho je a kde to leží. Nákup a výroba se rozhodnou, dokud se dá surovina ještě zpracovat. Víc v článku [Šarže a expirace ve skladu](/blog/sarze-a-expirace-ve-skladu/)."
-      },
-      {
-        "title": "Odpovědi pro auditora se zdrojem",
-        "body": "„Komu odešla šarže z 12. března a ze kterých dodávek suroviny vznikla?“ Odpověď přijde i s odkazy na příjemky, kontroly a dodací listy, ze kterých vychází. Než ji pošlete dál, zkontroluje ji člověk."
+        "name": "POHODA, Money a ABRA",
+        "logo": "Pohoda",
+        "body": "Sklad a faktury zůstávají v nich. Příjemky a výdejky se šaržemi k nim napojujeme, referenci z potravinářství na to nemáme."
       }
     ]
   },
-  "systems": {
-    "title": "Napojíme se na to, co v provozu používáte",
-    "items": [
-      "POHODA",
-      "Money S3",
-      "ABRA Flexi",
-      "ABRA Gen",
-      "telefony a tablety u linky",
-      "tiskárny etiket",
-      "čtečky čárových kódů",
-      "QR štítky na paletách a kartonech",
-      "Excel a sdílené tabulky"
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Podle čeho poznáte, že je to pro váš provoz",
+    "forLabel": "Patříte sem, když",
+    "notForLabel": "Jinde pochodíte líp, když",
+    "for": [
+      "Vyrábíte nebo balíte potraviny, máte sklad surovin a expedujete odběratelům.",
+      "Teploty, sanitace a šarže dnes končí v sešitě nebo v tabulce.",
+      "Dodáváte řetězcům a před každým auditem se záznamy shánějí několik dní."
+    ],
+    "notFor": [
+      "Chcete jen zapisovat teploty. Hotová HACCP aplikace s měsíčním tarifem vyjde levněji a klidně vám ji doporučíme.",
+      "Šarže a expirace už váš účetní program vede a chybí jen důslednost při zápisu. To vyřeší nastavení a zaškolení.",
+      "Vyrábíte ve velkém a šarže vede výrobní systém napojený na váhy a linky. Ten nenahrazujeme, nanejvýš k němu doplníme zápis kontrol."
     ]
   },
-  "proof": {
-    "title": "Z praxe: provozní aplikace ve vlastní firmě, která potraviny balí",
-    "body": "Ve vlastní firmě PackLabs, která balí a kompletuje potraviny, běží provozní aplikace. Lidé v ní z telefonu zapisují docházku a hotovou práci, najdou v ní směny a hygienické kontroly (HACCP) a školení potvrzují podpisem na displeji. Kontrolu etikety proti záznamu výroby přímo u linky tam zatím v provozu nemáme, je to nabídka. Jde o naši firmu, ne o klientský projekt. Co právě běží, najdete v [referencích](/reference/)."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
+  "guarantee": {
+    "kicker": "Souběh a rizika",
+    "title": "Sešit u příjmu zahodíte, až ho přestanete potřebovat",
     "items": [
-      "Jde vám jen o záznamy teplot. Na to stačí hotová HACCP aplikace s měsíčním tarifem. Když vám vystačí, řekneme to a nic stavět nebudeme.",
-      "Šarže a expirace umí váš účetní program a stačí je začít důsledně zapisovat. Pak to zvládne nastavení a zaškolení lidí, projekt nepotřebujete.",
-      "Potřebujete certifikaci nebo právní výklad. Certifikaci dělá certifikační orgán a výklad předpisů pro váš provoz právník. Nejsme ani jedno. Postavíme evidenci, ze které záznamy doložíte."
-    ]
-  },
-  "process": {
-    "title": "Průběh spolupráce",
-    "steps": [
       {
-        "title": "Úvodní hovor",
-        "body": "Popíšete nám, jak u vás šarže putuje od příjmu po expedici a kde se ztrácí. Řekneme vám rovnou, jestli stačí zapnout funkci v účetním programu, nebo dává smysl něco doplnit."
+        "title": "Sešit zatím leží vedle telefonu",
+        "body": "Dokud se zápis v aplikaci nekryje se sešitem, platí sešit. Kdy ho odložit, řekne vedoucí kvality, ne my."
       },
       {
-        "title": "Prohlídka provozu",
-        "body": "Projdeme příjem, linku, sklad a expedici, na místě nebo přes video. Zajímají nás sešity, kontrolní listy a místa, kde se údaj opisuje. Návrh první etapy s cenou a termínem dostanete písemně dřív, než začneme."
+        "title": "Začíná se jedním sešitem",
+        "body": "Třeba teplotami v chladicích boxech nebo příjmem surovin. K tomu dostanete cenu a termín a nic dalšího si tím neobjednáváte."
       },
       {
-        "title": "Zkouška na jednom místě",
-        "body": "Jeden příjem, jedna linka nebo jeden typ kontroly. Formuláře ladíme s lidmi v provozu, dokud nejsou rychlejší než papír. Papír mezitím běží souběžně."
+        "title": "Záznamy kontrol nejsou zamčené u nás",
+        "body": "Kontroly a šarže si kdykoli vyvezete, třeba pro audit za několik let. Kód a přístupy dostanete při předání."
+      }
+    ],
+    "risksLabel": "Co se v potravinách pokazit může",
+    "risks": [
+      {
+        "title": "Rukavice a mokré ruce",
+        "body": "U linky se do telefonu špatně píše. Kontrola se proto potvrzuje velkým tlačítkem a číslo se vybírá, nepíše. Kde ani to nestačí, visí u linky tablet."
       },
       {
-        "title": "Předání s důkazem",
-        "body": "Co má fungovat, sepíšeme s vámi předem. Řešení má automatickou kontrolu a dokud neprojde, nepředáváme. Kód, data i přístupy zůstávají vám."
-      },
-      {
-        "title": "Další etapy",
-        "body": "Až se první část ujme, přidáváme další: expirace ve skladu, neshody, směny nebo smlouvy. Pořadí určuje to, co vám vrátí nejvíc času."
+        "title": "Odškrtnuto, ale nezměřeno",
+        "body": "Telefon nepozná, jestli člověk k boxu opravdu došel. U teploty se proto zapisuje číslo, ne fajfka, a stejná čísla den za dnem jsou v přehledu vidět."
       }
     ]
   },
   "faq": [
     {
-      "q": "Potřebujeme kvůli šaržím nový software pro výrobu potravin?",
-      "a": "Většinou ne. [POHODA](/pohoda/), Money S3 i [ABRA](/abra/) Flexi a Gen šarže podle dokumentace výrobců evidovat umí. Jen je málokdo zapisuje důsledně na příjmu i na výdeji. Napojíme to, co máte, a doplníme zápis v telefonu, kontroly a dohledání. Jiný systém doporučíme, až když ten současný opravdu nestačí."
+      "q": "Umí šarže náš účetní program, nebo potřebujeme speciální software pro výrobu potravin?",
+      "a": "Často to umí. [Money S3](https://money.cz/vlastnosti/skladove-hospodarstvi-a-objednavky-s3/) i [ABRA Flexi](https://www.abra.eu/flexi/skladove-zasoby-a-kompletace/) šarže podle svých výrobců evidují (stav k 15. 12. 2026), u [POHODY](/pohoda/) to ověříme podle vaší varianty. Šarže se ale málokde zapisují poctivě na příjmu i výdeji. K účetnímu programu proto doplníme zápis v telefonu, kontroly a dohledání. Výměnu systému navrhneme, až když opravdu nestačí."
     },
     {
       "q": "Co po výrobci potravin vyžaduje zákon ke sledovatelnosti šarží?",
-      "a": "[Čl. 18 nařízení (ES) č. 178/2002](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32002R0178) ukládá vědět, od koho jste surovinu dostali a kterým firmám jste výrobek dodali, a tyto údaje na požádání předat úřadům. Co přesně musíte evidovat vy a co navíc chce váš odběratel, posoudí odborník na potravinové právo nebo auditor. My podle toho postavíme zápis a dohledání. Víc v článku o [sledovatelnosti potravin](/blog/sledovatelnost-potravin-sarze/)."
-    },
-    {
-      "q": "Jak připravit záznamy pro audit odběratele?",
-      "a": "Tak, aby vznikaly průběžně u linky a na příjmu, ne týden před auditem. Když se šarže, kontroly a neshody zapisují s časem a jménem, výstup za zvolené období je jen výběr z dat. Jaké záznamy a v jaké podobě auditor chce, si ověřte u něj, formát výstupu podle toho upravíme."
-    },
-    {
-      "q": "Dá se kontrola etiket a EAN dělat automaticky?",
-      "a": "Porovnat datum trvanlivosti, šarži a kód na etiketě se záznamem výroby z fotky jde. Spolehlivost závisí na světle, na tom, jak balení leží, a na tiskárně, proto ji předem neslibujeme a začínáme zkouškou na vašich fotkách. Odchylku vždy posoudí člověk."
+      "a": "[Čl. 18 nařízení (ES) č. 178/2002](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32002R0178) chce, abyste věděli, od koho surovina přišla a kterým firmám jste výrobek dodali, a na požádání to doložili úřadům. Co z toho plyne pro vaše výrobky a co navíc žádá odběratel, vám řekne auditor nebo právník. Zápis pak nastavíme podle nich. Víc v článku o [sledovatelnosti potravin](/blog/sledovatelnost-potravin-sarze/)."
     },
     {
       "q": "Platí elektronické záznamy HACCP stejně jako papírové?",
-      "a": "[Nařízení (ES) č. 852/2004](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32004R0852) v čl. 5 požaduje stálé postupy založené na zásadách HACCP, aktuální dokumentaci těchto postupů a uchovávání záznamů po přiměřenou dobu. Formu záznamu nepředepisuje, doklady ale předkládáte tak, jak to vyžaduje kontrolní orgán. Jestli mu nebo vašemu auditorovi elektronická podoba stačí, si ověřte u nich, to za vás posoudit nemůžeme."
+      "a": "[Nařízení (ES) č. 852/2004](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32004R0852) formu záznamů neurčuje, ukládá je vést a uchovávat. Podrobněji to rozebíráme na stránce [Kontrola kvality](/kontrola-kvality/). Než sešit odložíte, zeptejte se svého dozorového orgánu a auditora odběratele, jestli jim elektronická podoba stačí."
     },
     {
-      "q": "Kolik stojí software pro výrobce potravin na míru?",
-      "a": "Ceník na webu nemáme, protože se liší účetní programy, počet linek i to, co dnes vedete na papíře. Po úvodním hovoru a prohlídce provozu dostanete písemně návrh první etapy s cenou a termínem. Stavíme po etapách, takže platíte nejdřív za část, kterou hned používáte."
+      "q": "Jak připravit záznamy pro audit odběratele?",
+      "a": "Vyžádejte si od odběratele seznam toho, co bude auditor chtít vidět, a porovnejte ho s tím, co dnes zapisujete. Chybějící záznam se doplňuje líp měsíc předem než v týdnu auditu. Výstup z aplikace upravíme podle jeho požadavků. Jak má vypadat dobrý formulář, popisuje článek [Kontrolní list ve výrobě](/blog/kontrolni-list-ve-vyrobe/)."
+    },
+    {
+      "q": "Zvládne aplikaci směna, kde polovina lidí neumí česky?",
+      "a": "Ano. V PackLabs si část lidí přepíná aplikaci do ukrajinštiny a vyplňuje stejné kontroly jako kolegové v češtině. Vedoucí směny vidí záznamy pohromadě bez ohledu na jazyk. Jiné jazyky přidáváme překladem textů."
+    },
+    {
+      "q": "Kolik stojí software pro výrobce potravin?",
+      "a": "Samotné kontroly v telefonu stojí výrazně méně než šarže provázané od příjmu po expedici a napojené na účetní program. Cenu proto dostanete po částech: nejdřív za tu, kterou si na hovoru vyberete, i s termínem. Další část objednáte, až když ta první slouží."
     }
   ],
   "related": {
-    "landings": [
-      "pro-vyrobni-firmy",
-      "sklad",
-      "kontrola-kvality",
-      "planovani-smen"
-    ],
+    "landings": ["kontrola-kvality", "sklad", "planovani-smen", "pro-vyrobni-firmy"],
     "articles": [
       "sledovatelnost-potravin-sarze",
       "sarze-a-expirace-ve-skladu",
@@ -416,8 +280,23 @@
     ]
   },
   "cta": {
-    "title": "Ukažte nám, kde se u vás šarže ztrácí",
-    "body": "Zavolejte nebo pošlete poptávku. Stačí vyfotit sešit z příjmu nebo jeden kontrolní list tak, jak je dnes vedete. Řekneme vám, kterým místem v provozu začít, nebo že stačí zapnout to, co už máte v účetním programu. **Bez obchodní prezentace a bez závazku.**",
-    "button": "Probrat, kde v našem provozu začít"
-  }
+    "title": "Projděte si s námi jednu směnu v PackLabsApp",
+    "body": "Na hovoru otevřeme ukázkovou verzi a projdeme kontroly a příjem tak, jak je zapisují lidé v naší balírně. Vy řeknete, co z toho dnes vedete v sešitě, a domluvíme, kterou částí provozu začít.",
+    "button": "Zavolat si o ukázku kontrol",
+    "heroLink": {
+      "text": "Co zapisujeme v PackLabs",
+      "href": "#reference"
+    }
+  },
+  "sectionOrder": [
+    "references",
+    "midCta",
+    "story",
+    "outcomes",
+    "features",
+    "aiReady",
+    "stack",
+    "fit",
+    "guarantee"
+  ]
 }
