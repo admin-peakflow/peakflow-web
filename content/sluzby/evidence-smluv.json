@@ -1,0 +1,274 @@
+{
+  "slug": "evidence-smluv",
+  "draft": true,
+  "navTitle": "Evidence smluv",
+  "title": "Evidence smluv, která hlídá výpovědní lhůty",
+  "description": "Evidence smluv v nástrojích, které už máte. Hlídá výpovědní lhůty a zvýšení cen, upozorní odpovědného člověka a novou smlouvu připraví ze vzoru.",
+  "kicker": "Evidence smluv · hlídání termínů · smlouvy ze vzoru",
+  "h1": "Evidence smluv, která sama hlídá výpovědní lhůty a zvýšení cen",
+  "lead": "Nájem, servis, leasing, rámcová smlouva s odběratelem. Každá má jinou výpovědní lhůtu a termíny dnes drží v hlavě jednatel nebo jedna kolegyně. Postavíme vám evidenci smluv v nástrojích, které už máte: u každé smlouvy uvidíte protistranu, platnost a odpovědného člověka a o posledním dni pro výpověď se **dozvíte s předstihem**. Nové smlouvy pak vznikají ze schváleného vzoru, bez opisování údajů.",
+  "hero": {
+    "points": [
+      "Všechny smlouvy na jednom místě, s protistranou, platností a odpovědnou osobou",
+      "Upozornění na poslední den pro výpověď a na zvýšení ceny včas",
+      "Staré smlouvy převedeme ze skenů, údaje vždy potvrdí člověk",
+      "Nová smlouva ze schváleného vzoru a rovnou k podpisu"
+    ]
+  },
+  "pains": {
+    "title": "Poznáváte to?",
+    "items": [
+      {
+        "title": "Smlouva se sama prodloužila",
+        "body": "Servis tiskáren nebo pronájem vozíku jste chtěli vypovědět. Výpověď se ale musela doručit tři měsíce před koncem a na to si nikdo nevzpomněl. Další rok platíte za něco, co už nepoužíváte."
+      },
+      {
+        "title": "Zvýšení ceny uplatněné pozdě",
+        "body": "Rámcová smlouva s odběratelem dovoluje jednou ročně navýšit cenu o inflaci. Jenže jen do určitého data a písemně. Na doložku jste si vzpomněli v létě a letošní navýšení je pryč."
+      },
+      {
+        "title": "Kolegyně odešla a s ní i přehled",
+        "body": "Kde je podepsaný originál nájemní smlouvy? Který dodatek platí? Ve sdílené složce jsou tři verze a jedna tabulka, kterou naposledy upravovala ona."
+      },
+      {
+        "title": "Termíny v kalendáři jednoho člověka",
+        "body": "Připomínky si jednatel nastavuje do svého kalendáře. Když je na dovolené nebo nemocný, nikdo jiný neví, že se ten týden něco musí poslat."
+      },
+      {
+        "title": "Audit nebo prověrka a hledání v šanonech",
+        "body": "Banka, auditor nebo kupec firmy chce seznam smluv s dodavateli nad určitou částku. Týden se listuje šanony a prohledávají e-maily, a stejně si nejste jistí, že je to celé."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak evidence smluv funguje ve firmě",
+    "intro": "Každá smlouva má zapsané podmínky, termíny se z nich spočítají samy a upozornění dostane konkrétní člověk. Na ničí paměti to nestojí.",
+    "steps": [
+      {
+        "title": "Zápis smlouvy",
+        "body": "U nové smlouvy se zapíše protistrana, předmět, platnost, výpovědní lhůta, cenové doložky a odpovědný člověk."
+      },
+      {
+        "title": "Výpočet termínů",
+        "body": "Z podmínek se spočítá poslední den pro výpověď, datum automatického prodloužení a termín pro uplatnění zvýšení ceny. Nikdo nic nepočítá v hlavě."
+      },
+      {
+        "title": "Upozornění s předstihem",
+        "body": "Odpovědný člověk dostane upozornění tak dlouho dopředu, jak si nastavíte. Třeba 60 dní před posledním dnem pro výpověď a znovu za měsíc, když se nic nestalo."
+      },
+      {
+        "title": "Rozhodnutí",
+        "body": "Prodloužit, vypovědět, nebo vyjednat lepší cenu. Rozhoduje člověk a má u toho smlouvu i všechny dodatky po ruce. Kde je evidence napojená na účetnictví, vidí i to, kolik za službu dosud zaplatil."
+      },
+      {
+        "title": "Aktualizace",
+        "body": "Rozhodnutí se zapíše ke smlouvě. Nový dodatek, výpověď nebo nová smlouva se přiloží a termíny se přepočítají. Za rok nikdo nemusí pátrat, co se dohodlo."
+      }
+    ]
+  },
+  "features": {
+    "title": "Co evidence smluv umí",
+    "intro": "Správu smluv a dokumentů skládáme podle toho, kolik smluv máte a co s nimi děláte. U nájmů a servisu jde hlavně o termíny, u rámcových smluv s odběrateli spíš o ceny a dodatky.",
+    "items": [
+      {
+        "title": "Přehled všech smluv",
+        "body": "Jedna tabulka nebo pohled se všemi smlouvami: protistrana, typ, platnost, hodnota, stav a odpovědná osoba. Filtrujete podle dodavatele, střediska nebo toho, co končí v příštím čtvrtletí."
+      },
+      {
+        "title": "Poslední den pro výpověď",
+        "body": "U každé smlouvy na dobu určitou s automatickým prodloužením vidíte datum, do kdy musí výpověď dorazit k protistraně. Právě tohle datum ve smlouvě napsané není, musí se dopočítat."
+      },
+      {
+        "title": "Upozornění konkrétnímu člověku",
+        "body": "Ne do společné schránky, kterou nikdo nečte. Upozornění dostane ten, kdo smlouvu má na starosti, a když nezareaguje, dozví se to jeho zástupce nebo vedoucí."
+      },
+      {
+        "title": "Indexace a zvýšení cen",
+        "body": "Smlouvy s inflační nebo cenovou doložkou mají v evidenci termín, kdy jde cenu upravit. Dodavatelské i odběratelské, takže hlídáte jak to, co platíte, tak to, co si můžete účtovat."
+      },
+      {
+        "title": "Dodatky u smlouvy",
+        "body": "Původní smlouva, všechny dodatky a výpověď na jednom místě a v pořadí. Je vidět, které znění platí dnes."
+      },
+      {
+        "title": "Vyhledávání pro audit a prověrku",
+        "body": "Seznam smluv s dodavatelem, smlouvy nad určitou částku nebo vše, co podepsal bývalý jednatel. Výpis máte hotový týž den."
+      },
+      {
+        "title": "Kdo smí co vidět",
+        "body": "Nájemní smlouvy vidí vedení a účetní, pracovní smlouvy jen personalistika. Oprávnění nastavíme podle toho, jak to máte dnes."
+      },
+      {
+        "title": "Nová smlouva ze schváleného vzoru",
+        "body": "Údaje o protistraně, ceně a termínech se doplní z CRM nebo z formuláře do vzoru, který schválil váš právník. Nikdo nekopíruje loňskou smlouvu a nepřepisuje IČO. Hotový dokument jde rovnou k podpisu a po podpisu se sám založí do evidence i s termíny."
+      },
+      {
+        "title": "Převod starých smluv",
+        "body": "Šanony a složky se skeny převedeme do evidence. AI z dokumentu navrhne protistranu, data a lhůty, člověk je zkontroluje a potvrdí. Do evidence se nedostane nic, co nikdo neviděl."
+      }
+    ]
+  },
+  "table": {
+    "title": "Tabulka s připomínkami, nebo evidence smluv?",
+    "head": [
+      "Hledisko",
+      "Tabulka a kalendář",
+      "Evidence smluv od PeakFlow"
+    ],
+    "rows": [
+      [
+        "**Výpočet posledního dne pro výpověď**",
+        "Ručně, kdo smlouvu zapisuje",
+        "Spočítá se z podmínek a přepočítá po každém dodatku"
+      ],
+      [
+        "**Upozornění**",
+        "V kalendáři jednoho člověka",
+        "Odpovědné osobě, s předáním zástupci, když nereaguje"
+      ],
+      [
+        "**Dokument u záznamu**",
+        "Odkaz na složku, pokud ho někdo vloží",
+        "Smlouva a všechny dodatky přímo u záznamu"
+      ],
+      [
+        "**Nová smlouva**",
+        "Kopie loňského dokumentu a přepisování údajů",
+        "Ze schváleného vzoru a z dat, rovnou k podpisu"
+      ],
+      [
+        "**Kdy stačí**",
+        "Do dvou desítek smluv a jeden člověk, který je hlídá",
+        "Desítky až stovky smluv, víc lidí a víc typů smluv"
+      ]
+    ]
+  },
+  "ai": {
+    "title": "AI a Second Brain: smlouvy přestanou být znalostí schovanou v PDF",
+    "body": "Co máte s dodavatelem dohodnuto, je napsané ve smlouvě. Jenže ta leží jako PDF ve složce a číst ji celou nikdo nechce. AI z ní vytáhne termíny a podmínky do evidence a [Second Brain](/second-brain/) pak odpoví na otázku běžnou řečí, s odkazem na konkrétní dokument. Second Brain je vrstva nad vašimi systémy. Do nich zapisuje **jen po schválení člověkem**, data zpracováváme v EU a smlouvy vidí jen ti, kdo k nim mají přístup i dnes. Právní posouzení dál dělá člověk.",
+    "items": [
+      {
+        "title": "Přehled před poradou",
+        "body": "Zeptáte se, co končí do konce čtvrtletí a kde se dá letos upravit cena. Dostanete seznam s termíny a odkazy na smlouvy, připravený k rozhodnutí."
+      },
+      {
+        "title": "Zeptáte se běžnou řečí",
+        "body": "„Jakou máme výpovědní lhůtu u úklidové firmy?“ nebo „Můžeme letos zvednout cenu odběrateli X?“ Odpověď přijde i s odkazem na smlouvu a dodatek, ze kterého vychází."
+      },
+      {
+        "title": "Hlídání toho, co v tabulce není",
+        "body": "Když je Second Brain napojený i na účetnictví a CRM, upozorní na souvislosti: dodavateli končí smlouva a zároveň u něj řešíte reklamaci, nebo faktury za službu neodpovídají ceně ve smlouvě. Jak připravit dokumenty, aby z nich AI odpovídala správně, popisuje článek [firemní znalostní báze pro AI](/blog/firemni-znalostni-baze-pro-ai/)."
+      },
+      {
+        "title": "Člověk rozhoduje a podepisuje",
+        "body": "AI navrhuje údaje a hlídá termíny. Co se zapíše, vypoví nebo pošle k podpisu, schvaluje vždy člověk a u každého kroku je vidět kdo."
+      }
+    ]
+  },
+  "systems": {
+    "title": "Kde evidence poběží: v nástrojích, které už máte",
+    "items": [
+      "[Google Workspace](/google-workspace/)",
+      "Microsoft 365",
+      "[Raynet CRM](/raynet/)",
+      "[CRM na míru](/crm/)",
+      "[ERP na míru](/erp/)",
+      "[POHODA](/pohoda/)",
+      "[ABRA](/abra/)",
+      "[PeakFlow Podpis](/elektronicky-podpis/)",
+      "e-mail a kalendář",
+      "sdílené disky se skeny smluv"
+    ]
+  },
+  "proof": {
+    "title": "Na čem stavíme",
+    "body": "Na evidenci smluv zatím nemáme hotový klientský projekt, a proto ho tu neukazujeme. Stavíme ji ze stejných dílů, které už provozujeme: [PeakFlow Podpis](/elektronicky-podpis/) běží jako naše vlastní služba od prosince 2026 a první firma přes něj podepisuje své dokumenty. A platí u nás pravidlo „hotovo = důkaz“: každé řešení má automatickou kontrolu, která ověří, že dělá, co má, a bez ní ho nepředáme."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Máte do dvou desítek smluv. Stačí tabulka a připomínky v kalendáři, ideálně sdíleném, aby termíny neležely na jednom člověku.",
+      "Potřebujete posoudit obsah smlouvy, jestli je výhodná nebo jestli z ní jde vycouvat. To je práce pro právníka. Evidence vám jen řekne, dokdy se musíte rozhodnout.",
+      "Už máte systém pro správu dokumentů, který termíny hlídá a lidé ho používají. Pak ho nevyměňujte. Když mu chybí jen napojení na CRM nebo podpis, řekneme vám, jestli to jde doplnit."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá",
+    "steps": [
+      {
+        "title": "30 minut nad vašimi smlouvami",
+        "body": "Řeknete nám, kolik smluv zhruba máte, jakých typů, kde leží a kdo dnes hlídá termíny. Řekneme, jestli potřebujete evidenci, nebo vám stačí lépe nastavená tabulka."
+      },
+      {
+        "title": "Rozsah a cena předem",
+        "body": "Domluvíme, které údaje u smluv sledovat, komu chodí upozornění a kde evidence poběží. Rozsah a cenu dostanete předem a písemně."
+      },
+      {
+        "title": "Evidence a převod starých smluv",
+        "body": "Nastavíme evidenci ve vašich nástrojích a převedeme stávající smlouvy. AI navrhne údaje ze skenů, vy je po dávkách potvrdíte. Začínáme smlouvami, které končí nejdřív."
+      },
+      {
+        "title": "Vzory a podpis",
+        "body": "Když chcete nové smlouvy generovat ze šablon, připravíme je z vašich schválených vzorů a napojíme na data z CRM nebo formuláře a na elektronický podpis."
+      },
+      {
+        "title": "Předání a provoz",
+        "body": "Předáváme až po automatické kontrole, že termíny se počítají správně a upozornění chodí, komu mají. Pak hlídáme provoz, nebo ho předáme vašemu IT. Data i přístupy zůstávají vám."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Jak vést evidenci smluv ve firmě?",
+      "a": "U každé smlouvy evidujte protistranu, předmět, platnost, výpovědní lhůtu, cenové doložky, odpovědného člověka a odkaz na podepsaný dokument. Termíny nechte spočítat z podmínek smlouvy a upozornění posílejte tomu, kdo má smlouvu na starosti. Do dvou desítek smluv na to stačí tabulka, nad ní se vyplatí evidence, která termíny hlídá sama."
+    },
+    {
+      "q": "Jak nezmeškat výpovědní lhůtu u smlouvy s automatickým prodloužením?",
+      "a": "Rozhodující je poslední den, kdy musí výpověď dorazit k protistraně, ne konec smlouvy. Výpověď totiž působí až od chvíle, kdy protistraně dojde ([§ 570 občanského zákoníku](https://www.zakonyprolidi.cz/cs/2012-89#p570)). Ten den si spočítejte ze smlouvy a upozornění si nastavte s rezervou, aby zbyl čas rozhodnout a výpověď doručit. Podrobněji to rozebírá článek [automatické prodloužení smlouvy](/blog/automaticke-prodlouzeni-smlouvy-lhuty/)."
+    },
+    {
+      "q": "Jaký software na evidenci smluv zvolit?",
+      "a": "Záleží na tom, v čem firma pracuje. Když máte Google Workspace nebo Microsoft 365, evidenci postavíme tam a lidé se nic nového neučí. Když smlouvy úzce souvisejí se zákazníky a zakázkami, dává smysl mít je v [CRM](/crm/) nebo ERP. Samostatnou aplikaci doporučíme, jen když se do toho, co máte, nevejde."
+    },
+    {
+      "q": "Jak převést staré papírové smlouvy do evidence?",
+      "a": "Smlouvy se naskenují a AI z každé navrhne hlavní údaje: protistranu, data, lhůty a cenové doložky. Člověk návrh zkontroluje a potvrdí, teprve pak se smlouva počítá do termínů. Začíná se smlouvami, které končí nejdřív."
+    },
+    {
+      "q": "Jde generovat smlouvy automaticky ze šablony?",
+      "a": "Jde. Údaje o protistraně, ceně a termínech se doplní z CRM nebo z vyplněného formuláře do vašeho schváleného vzoru a text od právníka zůstává beze změny. Hotovou smlouvu člověk zkontroluje a pošle k podpisu přes [PeakFlow Podpis](/elektronicky-podpis/). Stejný princip nabízíme u dokumentů při [náboru a onboardingu](/nabor-a-onboarding/). U pracovněprávních dokumentů formu podpisu projděte s právníkem."
+    },
+    {
+      "q": "Posoudí AI, jestli je smlouva výhodná?",
+      "a": "Neposoudí. AI vytáhne údaje a odpoví, co ve smlouvě stojí, vždy s odkazem na dokument. Posouzení, jestli je smlouva v pořádku a jak z ní vycouvat, patří právníkovi."
+    },
+    {
+      "q": "Je evidence smluv totéž co registr smluv?",
+      "a": "Není. Registr smluv je veřejný systém podle [zákona o registru smluv](https://www.zakonyprolidi.cz/cs/2015-340), do kterého povinně zveřejňují smlouvy stát, kraje, obce, jejich organizace a firmy, ve kterých má stát nebo samospráva většinový podíl. Firemní registr smluv je interní přehled: kde která smlouva leží, do kdy platí a kdo ji má na starosti. Tahle stránka je o tom druhém."
+    },
+    {
+      "q": "Kolik stojí evidence smluv?",
+      "a": "Ceník na webu nemáme, cena záleží na počtu smluv, převodu starých dokumentů a na tom, jestli chcete i generování ze vzorů a podpis. Rozsah a cenu dostanete předem a písemně. Z čeho se cena takových řešení skládá, popisuje článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/)."
+    }
+  ],
+  "related": {
+    "landings": [
+      "elektronicky-podpis",
+      "crm",
+      "second-brain",
+      "nabor-a-onboarding"
+    ],
+    "articles": [
+      "automaticke-prodlouzeni-smlouvy-lhuty",
+      "elektronicky-podpis-smluv",
+      "firemni-znalostni-baze-pro-ai",
+      "dpp-elektronicky",
+      "predavaci-protokol-elektronicky"
+    ]
+  },
+  "cta": {
+    "title": "Kdo u vás hlídá, kdy se dá vypovědět nájem?",
+    "body": "Zavolejte nebo pošlete poptávku. Za 30 minut projdeme, kolik smluv máte, kde leží a kdo dnes hlídá termíny, a řekneme, jestli vám stačí tabulka, nebo se vyplatí evidence. Stačí vědět zhruba počet smluv a v čem firma pracuje.",
+    "button": "Probrat pořádek v našich smlouvách"
+  }
+}
