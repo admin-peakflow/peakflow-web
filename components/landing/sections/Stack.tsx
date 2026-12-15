@@ -113,7 +113,6 @@ export function Stack({ l, tone }: { l: Landing; tone: Tone }) {
                 <div>
                   <strong className={s.stackName}>
                     {it.name}
-                    <span className={`${s.stackProof} ${it.provenBy ? "" : s.stackOpen}`}>{it.badge ?? provenText(it.provenBy)}</span>
                   </strong>
                   <p className={s.body}>
                     <Md text={it.body} />
