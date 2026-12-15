@@ -1,11 +1,11 @@
 ---
 title: "Raynet ceník: který tarif vám stačí a kdy připlácet"
 description: "Raynet ceník k 14. 12. 2026 bez DPH: Start, Professional a Ultimate v jedné tabulce, roční náklad pro váš tým a kdy jde funkce doplnit bez dražšího tarifu."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: CRM a Raynet
 service: raynet
-draft: true
+
 ---
 
 Obchodnímu týmu nad tři lidi obvykle stačí Raynet Professional, který při roční platbě stojí 799 Kč za uživatele a měsíc bez DPH (stav k 14. 12. 2026). Na Ultimate má smysl přejít kvůli konkrétní věci, kterou Professional nemá: víc záznamů, testovací prostředí v ceně, přihlášení přes firemní účet Microsoft nebo osobní konzultant. Když chybí jen jedna funkce, často se dá doplnit levněji než přechodem celého týmu.

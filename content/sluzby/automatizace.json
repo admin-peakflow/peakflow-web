@@ -1,6 +1,6 @@
 {
   "slug": "automatizace",
-  "draft": true,
+  "draft": false,
   "navTitle": "Automatizace procesů",
   "title": "Automatizace firemních procesů bez přepisování",
   "description": "Automatizace firemních procesů nad vaším CRM, účetnictvím a e-mailem. Poptávky, faktury a reporty bez přepisování. Za 30 minut řekneme, čím začít.",
@@ -151,15 +151,47 @@
   },
   "table": {
     "title": "Jak si spočítat, jestli se to vyplatí",
-    "head": ["Položka", "Co dosadit", "Příklad (ilustrační čísla, dosaďte vlastní)"],
+    "head": [
+      "Položka",
+      "Co dosadit",
+      "Příklad (ilustrační čísla, dosaďte vlastní)"
+    ],
     "rows": [
-      ["Hodin týdně", "Čas všech lidí, kteří to dnes dělají, dohromady. Malá věc, kterou dělá pět lidí každý den, je velká věc.", "Tři obchodníci přepisují e-maily a zápisy do CRM, dohromady 10 hodin týdně"],
-      ["Podíl, který jde podle pravidel", "Kolik z té práce se dá popsat jako „když přijde X, udělej Y“. Zbytek dál dělá člověk.", "60 %"],
-      ["Týdnů v měsíci", "52 ÷ 12", "4,33"],
-      ["Náklad na hodinu", "Hrubá mzda × 1,338 (pojistné, které platí zaměstnavatel: [24,8 % sociální](https://www.cssz.gov.cz/web/cz/placeni-pojistneho-snadne-a-prehledne) a [9 % zdravotní](https://www.vzp.cz/platci/informace/zamestnavatel/povinnosti-zamestnavatele/odvod-pojistneho-za-zamestnance)) ÷ odpracované hodiny za měsíc", "500 Kč"],
-      ["**Úspora za měsíc**", "hodin týdně × podíl × 4,33 × náklad na hodinu", "10 × 0,6 × 4,33 ≈ 26 hodin. 26 × 500 Kč je zhruba **13 000 Kč měsíčně**, ročně kolem 156 000 Kč"],
-      ["Co ve vzorci není", "Rychlost (poptávka vyřízená do hodiny, ne za tři dny), méně chyb z přepisování a firma, která nestojí na jednom člověku.", "Poptávka z příkladu je v CRM týž den, ne až v pondělí"],
-      ["S čím úsporu porovnat", "Cena řešení a jeho provozu. Dostanete ji od nás předem a písemně.", "Z čeho se cena skládá, rozebírá článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/)"]
+      [
+        "Hodin týdně",
+        "Čas všech lidí, kteří to dnes dělají, dohromady. Malá věc, kterou dělá pět lidí každý den, je velká věc.",
+        "Tři obchodníci přepisují e-maily a zápisy do CRM, dohromady 10 hodin týdně"
+      ],
+      [
+        "Podíl, který jde podle pravidel",
+        "Kolik z té práce se dá popsat jako „když přijde X, udělej Y“. Zbytek dál dělá člověk.",
+        "60 %"
+      ],
+      [
+        "Týdnů v měsíci",
+        "52 ÷ 12",
+        "4,33"
+      ],
+      [
+        "Náklad na hodinu",
+        "Hrubá mzda × 1,338 (pojistné, které platí zaměstnavatel: [24,8 % sociální](https://www.cssz.gov.cz/web/cz/placeni-pojistneho-snadne-a-prehledne) a [9 % zdravotní](https://www.vzp.cz/platci/informace/zamestnavatel/povinnosti-zamestnavatele/odvod-pojistneho-za-zamestnance)) ÷ odpracované hodiny za měsíc",
+        "500 Kč"
+      ],
+      [
+        "**Úspora za měsíc**",
+        "hodin týdně × podíl × 4,33 × náklad na hodinu",
+        "10 × 0,6 × 4,33 ≈ 26 hodin. 26 × 500 Kč je zhruba **13 000 Kč měsíčně**, ročně kolem 156 000 Kč"
+      ],
+      [
+        "Co ve vzorci není",
+        "Rychlost (poptávka vyřízená do hodiny, ne za tři dny), méně chyb z přepisování a firma, která nestojí na jednom člověku.",
+        "Poptávka z příkladu je v CRM týž den, ne až v pondělí"
+      ],
+      [
+        "S čím úsporu porovnat",
+        "Cena řešení a jeho provozu. Dostanete ji od nás předem a písemně.",
+        "Z čeho se cena skládá, rozebírá článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/)"
+      ]
     ]
   },
   "proof": {
@@ -234,7 +266,12 @@
     }
   ],
   "related": {
-    "landings": ["raynet", "vytezovani-faktur", "propojeni-systemu", "second-brain"],
+    "landings": [
+      "raynet",
+      "vytezovani-faktur",
+      "propojeni-systemu",
+      "second-brain"
+    ],
     "articles": [
       "raynet-crm-automatizace",
       "co-automatizovat-ve-firme",

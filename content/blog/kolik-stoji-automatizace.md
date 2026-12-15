@@ -1,11 +1,11 @@
 ---
 title: "Kolik stojí automatizace firemních procesů: z čeho se cena skládá"
 description: "Kolik stojí automatizace procesů? Pět položek rozpočtu, co platíte jednou a co měsíčně, a vzorec, kterým si spočítáte strop, který se vám ještě vrátí."
-date: 2026-12-14
+date: 2026-12-15
 author: Tomáš Andrlík
 category: Kolik to stojí
 service: automatizace
-draft: true
+
 ---
 
 Kolik stojí automatizace, určuje hlavně počet propojovaných systémů, počet výjimek v procesu a kvalita dat. Cena se skládá z jednorázové části (rozbor, stavba, napojení, testy) a z měsíčního provozu. Jestli se vyplatí, spočítáte ze dvou čísel: kolik vás ruční práce stojí měsíčně a za kolik měsíců se má investice vrátit. V příkladu níže dělají čtyři lidé ručně práci za zhruba 25 000 Kč měsíčně a strop investice vychází na 270 000 Kč.
