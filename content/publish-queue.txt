@@ -87,3 +87,14 @@ sluzby/pro-vyrobni-firmy
 blog/jak-dostat-firmu-do-ai-vyhledavani
 blog/evidence-neshod-8d-report
 sluzby/nabor-a-onboarding
+sluzby/aplikace-na-miru
+sluzby/pro-e-shopy
+sluzby/pro-vyrobce-potravin
+blog/plan-automatizaci-2027
+blog/priprava-ucetni-uzaverky
+blog/inventarizace-majetku
+blog/raynet-alternativy
+blog/raynet-import-dat
+blog/crm-pro-male-firmy
+blog/kolik-stoji-aplikace-na-miru
+blog/kolik-stoji-sprava-webu

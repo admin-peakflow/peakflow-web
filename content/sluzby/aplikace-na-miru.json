@@ -1,0 +1,275 @@
+{
+  "slug": "aplikace-na-miru",
+  "draft": true,
+  "navTitle": "Aplikace na míru",
+  "title": "Firemní aplikace na míru: jeden úkol místo tabulky",
+  "description": "Firemní aplikace na míru pro jeden úkol: výkazy z terénu, kontroly, majetek, rozvoz. V telefonu i na počítači, napojená na vaše systémy. Kód i data jsou vaše.",
+  "kicker": "Aplikace na míru",
+  "h1": "Firemní aplikace na míru: jedna věc, kterou tabulka nezvládá, vyřešená pořádně",
+  "lead": "Pro firmy, které nepotřebují celý informační systém, ale jednu aplikaci, která funguje. Výkazy z terénu, evidence majetku, kontroly, rozvoz nebo docházka. Lidé ji otevřou v telefonu i na počítači, napojí se na systémy, které už máte, a kód i data patří vám. Když se osvědčí, dá se rozšířit.",
+  "hero": {
+    "points": [
+      "Jeden jasný úkol místo sdílené tabulky a papírových výkazů",
+      "V telefonu v terénu i na počítači v kanceláři",
+      "Napojená na účetnictví, CRM nebo e-shop, které používáte",
+      "Kód i data jsou vaše, aplikace může růst po etapách"
+    ]
+  },
+  "pains": {
+    "title": "Poznáváte se?",
+    "items": [
+      {
+        "title": "Tabulka, kterou si lidé přepisují pod rukama",
+        "body": "Pět lidí v jednom sdíleném souboru. Někdo smaže řádek, jiný přepíše vzorec a nikdo neví, která verze platí. Než se to zjistí, je chyba v objednávce nebo ve výplatě."
+      },
+      {
+        "title": "Papírový výkaz, který se v pátek opisuje",
+        "body": "Technici a brigádníci píšou hodiny a práci na papír. V pátek odpoledne je někdo v kanceláři přepisuje do Excelu, luští rukopis a dohledává, co znamená „dodělat u Nováků“."
+      },
+      {
+        "title": "Hotová aplikace, která umí 80 %",
+        "body": "Koupili jste krabicovou aplikaci. Základ umí, ale zrovna to, čím se váš provoz liší, ne. Lidé ji obcházejí poznámkami a zbytek se zase řeší v tabulce."
+      },
+      {
+        "title": "Majetek, o kterém ví jen jeden člověk",
+        "body": "Kde je vrtačka, komu patří notebook a kdy má auto technickou. Odpověď zná kolega, který to má v hlavě. Když odejde, začíná se od nuly a inventura se táhne."
+      },
+      {
+        "title": "Kontroly odškrtané zpětně",
+        "body": "Kontrolní list visí na zdi a vyplní se na konci směny, někdy i na konci týdne. Při auditu se pak hledá, kdo co skutečně zkontroloval a kdy."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak to funguje pro firmu: jeden úkol, pár obrazovek, první verze v rukou lidí",
+    "intro": "Nestavíme velký systém na rok dopředu. Vezmeme jednu práci, která dnes vázne, a uděláme pro ni aplikaci, kterou lidé začnou používat co nejdřív. Kdy [tabulka přestává stačit](/blog/kdy-excel-nestaci/), poznáte většinou podle toho, kolik času stojí její hlídání.",
+    "steps": [
+      {
+        "title": "Vybereme jeden úkol",
+        "body": "Třeba „technik zapíše hotovou práci a materiál“ nebo „skladník převezme a vydá nářadí“. Úkol, u kterého je jasné, kdo ho dělá a co z něj má vypadnout."
+      },
+      {
+        "title": "Navrhneme pár obrazovek",
+        "body": "Jen to, co člověk v terénu nebo u stroje opravdu potřebuje. Velká tlačítka, málo políček, fotka místo popisu. Návrh projdete s lidmi, kteří budou aplikaci používat."
+      },
+      {
+        "title": "První verze v rukou uživatelů",
+        "body": "Aplikaci dostanou do telefonu lidé, kteří ji budou používat každý den. Pracují s ní na skutečných datech a říkají, co zdržuje. Podle toho ji upravíme."
+      },
+      {
+        "title": "Napojení na to, co máte",
+        "body": "Zapsaná práce se dostane do podkladů k fakturaci, kontakt do CRM, objednávka z e-shopu do plánu rozvozu. Bez přepisování mezi systémy. Co všechno jde propojit, je na stránce [automatizace](/automatizace/)."
+      },
+      {
+        "title": "Aplikace, nebo už ERP?",
+        "body": "Aplikace řeší jeden úkol. Když se osvědčí, přibude další: k výkazům z terénu zakázky, pak sklad a podklady k fakturaci. Jakmile má systém držet celou zakázku od poptávky po fakturu, jde už o [ERP na míru](/erp/). To, co běží, se nezahazuje, staví se na tom."
+      }
+    ]
+  },
+  "features": {
+    "title": "Jaké aplikace stavíme",
+    "intro": "Interní aplikace pro firmu: pro techniky, sklad, řidiče i vedoucí směny. Používají je zaměstnanci, ne veřejnost. Na webu i v telefonu, bez instalace z obchodu s aplikacemi.",
+    "items": [
+      {
+        "title": "Výkazy a evidence z terénu",
+        "body": "Technik nebo montér zapíše na místě, co udělal, jaký materiál spotřeboval, a přidá fotky. Kancelář vidí výkaz hned a podklad k faktuře nečeká na pátek. Jak to vypadá u montáží, je na stránce [pro montážní firmy](/pro-montazni-firmy/)."
+      },
+      {
+        "title": "Docházka a zápis hotové práce",
+        "body": "Příchod, odchod a hotová práce z telefonu, průvodce po jednom kroku. Vedoucí vidí, kdo je na směně a co se udělalo. Lidé předem vědí, co se eviduje a kdo to vidí."
+      },
+      {
+        "title": "Kontroly a protokoly",
+        "body": "Kontrolní listy, hygienické kontroly a předávací protokoly, víc na stránce [kontrola kvality](/kontrola-kvality/). Hodnota mimo limit upozorní vedoucího, protokol podepíše zákazník nebo zaměstnanec na displeji. Když má podepsaný dokument odejít protistraně a uložit se k zakázce, napojíme [PeakFlow Podpis](/elektronicky-podpis/)."
+      },
+      {
+        "title": "Rozvoz a logistika",
+        "body": "Požadavky na přepravu se skládají do týdenního plánu místo do Excelu. Řidič má v telefonu trasu, adresy a navigaci, kancelář ví, co se kdy veze."
+      },
+      {
+        "title": "Evidence majetku",
+        "body": "Nářadí, stroje, auta a technika s vlastním štítkem. Kdo co má, kde to je, kdy je revize nebo technická. Inventura znamená projít sklad s telefonem, ne s papírem."
+      },
+      {
+        "title": "Výdej materiálu a nářadí technikům",
+        "body": "Výdej a vrácení materiálu, převod do auta, příjem zboží s fotkou dodacího listu. Sklad ví, co zmizelo a kam, a nemusí to zjišťovat obvoláváním. Když jde o celý sklad, ne jen o výdejku, podívejte se na [skladový systém](/sklad/)."
+      },
+      {
+        "title": "Žádosti a schvalování",
+        "body": "Objednávka materiálu, dovolená, záloha na cestu. Žádost má jednoho schvalovatele a jasný stav, takže se nic neztratí v e-mailu."
+      }
+    ]
+  },
+  "table": {
+    "title": "Hotová aplikace, nástroj bez programování, nebo na míru: kdy co stačí",
+    "head": [
+      "Situace",
+      "Hotová aplikace",
+      "Nástroj bez programování",
+      "Aplikace na míru"
+    ],
+    "rows": [
+      [
+        "Váš úkol dělá každá firma stejně (běžná docházka, kniha jízd)",
+        "Obvykle nejlepší volba. Zavedete ji rychle a bez vývoje",
+        "Zbytečná práce navíc",
+        "Většinou se nevyplatí"
+      ],
+      [
+        "Jednoduchý formulář pro pár lidí v kanceláři",
+        "Pokud nějaká sedí, vezměte ji",
+        "Často stačí",
+        "Až když formulář přeroste"
+      ],
+      [
+        "Práce v terénu, na skladě nebo u stroje, kde se lidé nesmí zdržovat",
+        "Umí základ, zbytek se obchází",
+        "Obrazovky bývají kompromis a v telefonu se ovládají hůř",
+        "Obrazovky podle toho, jak lidé skutečně pracují"
+      ],
+      [
+        "Data musí jít do účetnictví, CRM nebo e-shopu",
+        "Podle toho, jaká napojení výrobce nabízí",
+        "Jde, ale každé další napojení se hůř udržuje",
+        "Napojí se na systémy, které máte"
+      ],
+      [
+        "Postup, kterým se lišíte od ostatních",
+        "Postup přizpůsobíte aplikaci",
+        "Záleží na tom, co nástroj dovolí",
+        "Aplikace kopíruje váš postup"
+      ],
+      [
+        "Kód a data",
+        "Platíte licenci, data jsou vaše, export záleží na výrobci",
+        "Data obvykle vyexportujete, aplikace ale běží jen na platformě dodavatele",
+        "Kód i data patří vám"
+      ]
+    ]
+  },
+  "ai": {
+    "title": "AI a Second Brain: zápis hlasem a fotkou, odpovědi pro vedení",
+    "body": "Aplikace dává strukturu datům, která dřív žila na papíře a v hlavách lidí. AI v ní pomáhá se zápisem, aby to v terénu šlo rychleji. [Second Brain](/second-brain/) pak nad těmi daty odpovídá vedení. Co AI připraví ze zápisu v terénu, člověk před uložením zkontroluje a potvrdí. Data zpracováváme v EU.",
+    "items": [
+      {
+        "title": "Fotka místo přepisování",
+        "body": "Vyfotíte dodací list, účtenku nebo štítek na stroji. AI z fotky vytáhne údaje do políček, člověk je zkontroluje a uloží."
+      },
+      {
+        "title": "Zápis hlasem",
+        "body": "Kde lidé nemají volné ruce, dá se zápis nadiktovat. Technik řekne, co udělal a jaký materiál použil, AI z toho připraví výkaz a technik ho zkontroluje a potvrdí."
+      },
+      {
+        "title": "Odpovědi pro vedení",
+        "body": "Vedení se pak může zeptat třeba „Které výkazy z minulého týdne ještě nejsou vyfakturované?“ nebo „Kdo má teď u sebe měřicí přístroj?“ a dostane odpověď s odkazem na záznamy, ze kterých vychází."
+      },
+      {
+        "title": "Každý zápis dohledatelný",
+        "body": "U každého záznamu je vidět, co navrhla AI, kdo to potvrdil a kdy."
+      }
+    ]
+  },
+  "systems": {
+    "title": "Napojení na účetnictví, CRM a e-shop",
+    "items": [
+      "POHODA",
+      "ABRA",
+      "Money",
+      "Raynet CRM",
+      "Shoptet",
+      "Google Workspace",
+      "PeakFlow Podpis",
+      "Telefony a tablety zaměstnanců",
+      "Excel a sdílené tabulky",
+      "Starší firemní systémy"
+    ]
+  },
+  "proof": {
+    "title": "Z praxe",
+    "body": "Ve vlastní firmě PackLabs (balení a kompletace potravin) lidé od listopadu 2026 zapisují v telefonu docházku, hotovou práci, směny a hygienické kontroly a školení potvrzují podpisem na displeji. Je to naše firma, ne klientský projekt. AI tam každý večer přečte fotky štítků z výroby a zapíše produkt, počet kusů a šarži, takže je nikdo neopisuje. Pro e-shop s matracemi a postelemi běží v ostrém provozu logistická aplikace: požadavky na přepravu a týdenní plán závozů místo Excelu, trasy a listy s navigací pro řidiče. Čísla o úsporách neuvádíme, dokud je nezměříme. Co dalšího běží, najdete v [referencích](/reference/)."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Na váš úkol existuje hotová aplikace, která sedí. Vezměte ji, je levnější a máte ji hned. Rádi vám řekneme, jestli opravdu sedí.",
+      "Potřebujete aplikaci pro veřejnost do obchodů s aplikacemi nebo hru. To neděláme.",
+      "Aplikace má nahradit účetnictví nebo mzdy. Ty necháváme zavedeným účetním a mzdovým programům a aplikaci na ně jen napojíme.",
+      "Potřebujete pokrýt celou zakázku od poptávky po fakturu. Pak už nejde o jednu aplikaci, ale o [ERP na míru](/erp/), které se dá stavět po etapách."
+    ]
+  },
+  "process": {
+    "title": "Průběh spolupráce a co znamená „hotovo = důkaz“",
+    "steps": [
+      {
+        "title": "Úvodní hovor",
+        "body": "Popíšete nám úkol, který dnes vázne, a ukážete tabulku nebo papír, na kterém běží. Řekneme vám rovnou, jestli nestačí hotová aplikace."
+      },
+      {
+        "title": "Písemný návrh první verze",
+        "body": "Co aplikace umí, kdo ji používá, na co se napojí a podle čeho poznáme, že funguje. Cenu i termín znáte dřív, než začneme."
+      },
+      {
+        "title": "První verze v provozu",
+        "body": "První verze běží na skutečných datech vedle staré tabulky, takže se provoz nezastaví. Po zkušebním provozu spolu projdeme, co lidé používají a co obcházejí, a tabulku vypnete, až si budete jistí."
+      },
+      {
+        "title": "Předání s důkazem",
+        "body": "Co má fungovat, sepíšeme s vámi předem. Aplikace má automatickou kontrolu a dokud neprojde, nepředáváme."
+      },
+      {
+        "title": "Rozšiřování podle potřeby",
+        "body": "Další funkce nebo další aplikaci přidáváme, až když se první osvědčí. Kód, data i přístupy zůstávají u vás."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Kolik stojí firemní aplikace na míru?",
+      "a": "Záleží na počtu obrazovek, na tom, kolik systémů se napojuje, a na stavu dat, která se převádějí. Protože začínáme jedním úkolem, platíte nejdřív za malou první verzi, kterou lidé hned používají. Konkrétní návrh s cenou dostanete po úvodním hovoru."
+    },
+    {
+      "q": "Musí si zaměstnanci aplikaci instalovat z obchodu s aplikacemi?",
+      "a": "Ne. Interní aplikace otevřou v prohlížeči v telefonu, tabletu i na počítači a ikonu si můžou připnout na plochu. Přístup má jen ten, komu ho dáte, a když člověk odejde, přístup mu jedním krokem zrušíte."
+    },
+    {
+      "q": "Komu patří zdrojový kód aplikace?",
+      "a": "Vám. Kód, data i přístupy zůstávají u vás, takže aplikaci může dál rozvíjet i někdo jiný než my. Proto to máme i ve smlouvě."
+    },
+    {
+      "q": "Jaký je rozdíl mezi aplikací na míru a ERP?",
+      "a": "Aplikace řeší jeden úkol, třeba výkazy z terénu nebo evidenci majetku. ERP drží celou zakázku od poptávky po fakturu. Většinou dává smysl začít aplikací a rozšiřovat ji po etapách. Kdy už jde o [ERP na míru](/erp/), poznáte podle toho, že se do systému má dívat obchod, výroba i fakturace najednou."
+    },
+    {
+      "q": "Napojí se aplikace na POHODU, Raynet nebo Shoptet?",
+      "a": "Ano, u Raynetu od tarifu Professional, u Shoptetu záleží na tarifu e-shopu. Údaje z aplikace se pak dostanou do účetního programu, CRM nebo e-shopu, aby se nic nepřepisovalo ručně. Raynet zavádíme a rozšiřujeme, a když ho ještě nemáte, s výběrem tarifu, licencí a zavedením pomůžeme, víc na stránce [Raynet CRM](/raynet/)."
+    },
+    {
+      "q": "Funguje aplikace i bez signálu?",
+      "a": "Záleží na úkolu a domluvíme to v návrhu. Kde lidé pracují ve sklepech, halách nebo mimo signál, dá se aplikace postavit tak, aby záznam uložila a odeslala, až se telefon připojí."
+    },
+    {
+      "q": "Jak dlouho trvá vývoj aplikace na míru?",
+      "a": "Termín první verze dostanete písemně v návrhu. Záleží hlavně na tom, kolik systémů se napojuje a v jakém stavu jsou data. Protože začínáme jedním úkolem, je první verze v rukou lidí dřív než celý systém."
+    }
+  ],
+  "related": {
+    "landings": [
+      "erp",
+      "automatizace",
+      "pro-montazni-firmy",
+      "sklad"
+    ],
+    "articles": [
+      "kdy-excel-nestaci",
+      "dochazkovy-system-jak-vybrat",
+      "kontrolni-list-ve-vyrobe",
+      "jak-vybrat-dodavatele-softwaru",
+      "nfc-tagy-ai-firma"
+    ]
+  },
+  "cta": {
+    "title": "Pošlete nám tabulku, která už nestačí",
+    "body": "Zavolejte nebo pošlete poptávku s popisem úkolu, který dnes vázne, klidně i s tou tabulkou. Za 30 minut vám řekneme, jestli stačí hotová aplikace, nebo jak by vypadala první verze na míru právě u vás. **Bez obchodní prezentace a bez závazku.**",
+    "button": "Probrat aplikaci, kterou potřebujeme"
+  }
+}
