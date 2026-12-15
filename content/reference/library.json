@@ -1,0 +1,972 @@
+{
+  "_meta": {
+    "ucel": "Jediný zdroj referencí pro servisní stránky. Stránka odkazuje na klíč reference a id čísla (\"<klíč>.<id>\"), text čísla se bere odsud. Co tu není, na stránce být nesmí.",
+    "zdroj": "Převedeno 2026-12-15 z redesign-reference-library.json (Fable). Cesty obrázků opravené na soubory v public/, rozměry doplněné.",
+    "status": "Pole status je interní (pro autora textu), na webu se nikde nezobrazuje (pokyn majitele 15. 12. 2026).",
+    "approved": "Čísla se zdrojem sada/repo projdou validací jen s approved: true (rozhodnutí majitele), jinak jen s REDESIGN_ALLOW_UNCONFIRMED=1 (náhled).",
+    "globalForbidden": [
+      "Úspora hodin, minut nebo člověkodnů v jakékoli podobě (nikde neměřeno).",
+      "Ceny, tržby, marže, pohledávky a jiná provozní čísla klientů.",
+      "Data spuštění a věty typu „běží od října 2026“, „od listopadu 2026“, „od prosince 2026“. Dnešní stránky je obsahují, při přepisu pryč.",
+      "„Postavíme vám to samé jako Dreamy“ a jakýkoli slib kopie cizího systému.",
+      "„Nahradili jsme Raynet“ a jmenování softwaru, který klient opustil (interně: Raynet, Mergado, Pobo). Píše se „krabicové CRM placené za uživatele“, „placený nástroj na feedy“, „placený editor obsahu“.",
+      "Obrazovky z ostrého provozu. Jen ukázková verze s vymyšlenými daty a s popiskem, že jde o ukázku (pravidlo z lib/apps.ts).",
+      "Čísla z ukázek (např. 96 % správných odpovědí, 4,82 mil. tržeb, 412 800 Kč) podávat jako výsledek. Jsou vymyšlená a musí být označená.",
+      "Slib konkrétního AI modelu a paušální „data v EU“. Platí podle dohody u zakázky (tahák, sešit 3)."
+    ],
+    "missingEverywhere": [
+      "Klientská reference na napojení POHODY, Money a banky.",
+      "Klientská reference na vytěžování přijatých faktur.",
+      "Klientská reference na evidenci smluv, nábor a onboarding u klienta, sledovatelnost šarží u klienta, výrobní zakázky a kusovníky.",
+      "Klientská reference na přechod a správu Google Workspace (dnešní web uvádí jen vlastní přechod PackLabs, zdroj: text stránky, v zadání není).",
+      "Web pro školu, školku nebo ordinaci.",
+      "Jakékoli měření dostupnosti webů, úspory času a dopadu na tržby.",
+      "Citace klienta (jméno, funkce, věta). Žádná v podkladech není. Stálo by za to získat aspoň od Dreamy a ECOTERMu.",
+      "Rozměry obrázků v public/aplikace/ (pro next/image doplní Hermes)."
+    ]
+  },
+  "references": [
+    {
+      "key": "dreamy-app",
+      "client": "Dreamy",
+      "field": "matrace a postele, 4 prodejny a e-shop",
+      "nameAllowed": true,
+      "kind": "klient",
+      "category": "aplikace",
+      "showOnReferencePage": true,
+      "title": "DreamyApp: celá firma v jedné aplikaci",
+      "status": "v ostrém provozu",
+      "description": "Jedna aplikace na počítači i v mobilu místo desítek tabulek: logistika a plán závozů, sklad a převodky, prodej na prodejně, obchod a nabídky, reklamace s hlídáním lhůt, docházka a provize, kurzy pro prodejce. Napojená na účetní systém (ABRA) a Shoptet.",
+      "images": [
+        {
+          "src": "/aplikace/dreamyapp-prehled.webp",
+          "alt": "DreamyApp: přehled",
+          "width": 1200,
+          "height": 750,
+          "sample": true
+        },
+        {
+          "src": "/aplikace/dreamyapp-crm.webp",
+          "alt": "DreamyApp: klienti a obchod",
+          "width": 1200,
+          "height": 750,
+          "sample": true
+        },
+        {
+          "src": "/aplikace/dreamyapp-plan.webp",
+          "alt": "DreamyApp: týdenní plán závozů",
+          "width": 1200,
+          "height": 750,
+          "sample": true
+        },
+        {
+          "src": "/aplikace/dreamyapp-pozadavky.webp",
+          "alt": "DreamyApp: požadavky na přepravu",
+          "width": 1200,
+          "height": 750,
+          "sample": true
+        },
+        {
+          "src": "/ukazky/dreamyapp-mobil-plan.webp",
+          "alt": "DreamyApp v mobilu: plán závozů",
+          "width": 780,
+          "height": 1688,
+          "sample": true
+        }
+      ],
+      "numbers": [
+        {
+          "id": "obrazovky",
+          "value": "50+",
+          "label": "obrazovek v 6 pracovních prostorech",
+          "source": "zadani"
+        },
+        {
+          "id": "kontroly",
+          "value": "830",
+          "label": "automatických kontrol před každou změnou",
+          "source": "zadani"
+        },
+        {
+          "id": "tabulky",
+          "value": "1",
+          "label": "aplikace místo desítek tabulek",
+          "source": "sada",
+          "approved": false,
+          "note": "Nepotvrzeno (sada PDF, v rozhodnutí neuvedeno). Text „místo desítek tabulek“ je povolený bez čísla."
+        }
+      ],
+      "caseStudy": "/#dreamyapp",
+      "allowed": [
+        "místo desítek tabulek",
+        "napojená na účetní systém (ABRA) a Shoptet",
+        "obchodník může zadat práci Claudovi přes konektor, zápis proběhne až po jeho potvrzení (lib/apps.ts)"
+      ],
+      "forbidden": [
+        "postavíme vám to samé jako Dreamy",
+        "jaký systém nebo licenci Dreamy nahradilo",
+        "prodejny aplikaci denně používají",
+        "běží ostrý zápis do ABRY / doklady se samy účtují (lib/apps.ts to zakazuje, sada PDF píše „doklady jdou rovnou do účetnictví“: rozpor, do rozhodnutí psát jen „napojená na“)",
+        "je nasazený AI asistent s mozkem (ve vývoji)",
+        "jakékoli tržby, marže, počty objednávek"
+      ]
+    },
+    {
+      "key": "dreamy-data",
+      "client": "Dreamy",
+      "field": "matrace a postele, 4 prodejny a e-shop",
+      "nameAllowed": true,
+      "kind": "klient",
+      "category": "data",
+      "showOnReferencePage": true,
+      "title": "Hlídač účetnictví, přehledy pro vedení a kontrola zásob",
+      "status": "běží",
+      "description": "Každé ráno projde účetní systém a e-shop a pošle seznam „Dnes řešit“. Vedení má přehledy marží, pohledávek a nadzásoby z dat účetního systému. Zásoby e-shopu se kontrolují proti skladu.",
+      "images": [
+        {
+          "src": "/ukazky/dreamyapp-eshop-sklad.webp",
+          "alt": "Kontrola zásob e-shopu proti skladu v DreamyApp",
+          "width": 1440,
+          "height": 900,
+          "sample": true
+        }
+      ],
+      "numbers": [
+        {
+          "id": "varianty",
+          "value": "7 029",
+          "label": "variant zboží zkontrolováno proti skladu bez jediného rozdílu",
+          "source": "zadani"
+        },
+        {
+          "id": "rano",
+          "value": "každé ráno",
+          "label": "seznam „Dnes řešit“ z účetnictví a e-shopu",
+          "source": "zadani"
+        },
+        {
+          "id": "max5",
+          "value": "max. 5",
+          "label": "věcí na dnešek, zbytek v příloze",
+          "source": "sada",
+          "approved": true,
+          "note": "Schváleno rozhodnutím majitele 15. 12. 2026 (bod 5)."
+        },
+        {
+          "id": "prehledy",
+          "value": "9",
+          "label": "přehledů pro vedení, obnova každou noc",
+          "source": "sada",
+          "approved": true,
+          "note": "Schváleno rozhodnutím majitele 15. 12. 2026 (bod 5)."
+        },
+        {
+          "id": "obrat",
+          "value": "−0,8 %",
+          "label": "rozdíl mezi tabulkami prodejen a účetním systémem, dohledaný den po dni",
+          "source": "sada",
+          "approved": false,
+          "note": "Zakázáno (rozhodnutí bod 5): majitel stránku s rozborem obratu vyřadil."
+        }
+      ],
+      "allowed": [
+        "hlídač nic nezapisuje, jen upozorní",
+        "přehledy marží, pohledávek a nadzásoby",
+        "u rozboru obratu jen procento, žádné částky"
+      ],
+      "forbidden": [
+        "skutečné tržby, marže, pohledávky nebo stav zásob Dreamy",
+        "audit účetnictví nebo webu u Dreamy",
+        "ukázková čísla z maket podávaná jako skutečná"
+      ]
+    },
+    {
+      "key": "dreamy-feed",
+      "client": "Dreamy",
+      "field": "e-shop na Shoptetu",
+      "nameAllowed": true,
+      "kind": "klient",
+      "category": "data",
+      "showOnReferencePage": true,
+      "title": "Vlastní feed do srovnávačů a reklam",
+      "status": "připraveno k přepnutí (běží souběžně s placeným nástrojem)",
+      "description": "Feed z dat e-shopu a skladu. Před přepnutím běží vedle původního nástroje a porovnává se s ním položku po položce.",
+      "images": [],
+      "numbers": [
+        {
+          "id": "polozky",
+          "value": "6 866",
+          "label": "položek se shoduje 1 : 1 s placeným nástrojem",
+          "source": "zadani"
+        },
+        {
+          "id": "kanaly",
+          "value": "5",
+          "label": "kanálů: Google, Meta, Heureka, Zboží.cz, Biano",
+          "source": "zadani"
+        }
+      ],
+      "allowed": [
+        "připraveno k přepnutí, shoda 1 : 1 na 6 866 položkách"
+      ],
+      "forbidden": [
+        "jméno placeného nástroje",
+        "„nahradili jsme“, „ušetřili“, „0 Kč za licenci“ (klient původní nástroj zatím platí)",
+        "„běží naostro“"
+      ]
+    },
+    {
+      "key": "dreamy-web",
+      "client": "Dreamy",
+      "field": "e-shop s matracemi a postelemi na Shoptetu",
+      "nameAllowed": true,
+      "kind": "klient",
+      "category": "weby",
+      "showOnReferencePage": true,
+      "title": "Předělaný e-shop na Shoptetu a poradce výběru",
+      "status": "běží",
+      "description": "Redesign e-shopu po částech, hodnocení na kartě produktu, okno s uvítací slevou, poradce výběru matrace, samostatný B2B e-shop, nový košík, SEO titulky a popisky.",
+      "images": [
+        {
+          "src": "/weby/dreamy/kategorie.webp",
+          "alt": "E-shop Dreamy: kategorie s filtry podle potřeby",
+          "width": 1200,
+          "height": 617,
+          "sample": false
+        },
+        {
+          "src": "/weby/dreamy/produkt.webp",
+          "alt": "E-shop Dreamy: produktový detail s hodnocením",
+          "width": 1200,
+          "height": 617,
+          "sample": false
+        },
+        {
+          "src": "/weby/dreamy/poradna.webp",
+          "alt": "E-shop Dreamy: Poradna",
+          "width": 1200,
+          "height": 617,
+          "sample": false
+        },
+        {
+          "src": "/weby/dreamy/prodejny.webp",
+          "alt": "E-shop Dreamy: stránka prodejen",
+          "width": 1200,
+          "height": 617,
+          "sample": false
+        },
+        {
+          "src": "/weby/dreamy-full.webp",
+          "alt": "E-shop Dreamy: celá homepage",
+          "width": 960,
+          "height": 3200,
+          "sample": false
+        }
+      ],
+      "numbers": [
+        {
+          "id": "upravy",
+          "value": "30+",
+          "label": "nasazených úprav e-shopu za 3 měsíce",
+          "source": "zadani"
+        },
+        {
+          "id": "seo",
+          "value": "238",
+          "label": "produktů s novými SEO titulky a popisky",
+          "source": "zadani"
+        },
+        {
+          "id": "popisky",
+          "value": "102",
+          "label": "nových popisků produktů",
+          "source": "cases"
+        },
+        {
+          "id": "kombinace",
+          "value": "545 112",
+          "label": "kombinací odpovědí poradce otestovaných před spuštěním",
+          "source": "cases"
+        },
+        {
+          "id": "poradce",
+          "value": "34 + 21",
+          "label": "matrací a řad polštářů, ze kterých poradce vybírá",
+          "source": "cases"
+        },
+        {
+          "id": "editor",
+          "value": "165",
+          "label": "stránek převedených z placeného editoru obsahu do Shoptetu",
+          "source": "sada",
+          "approved": false,
+          "note": "Zakázáno (rozhodnutí bod 5): jen „vlastní kód místo placeného editoru“ bez čísla."
+        }
+      ],
+      "caseStudy": "/weby/dreamy/",
+      "allowed": [
+        "redesign, hodnocení, uvítací sleva, poradce výběru, B2B e-shop"
+      ],
+      "forbidden": [
+        "jméno placeného editoru",
+        "převzetí marketingu od agentury",
+        "audity webu u Dreamy",
+        "tvrzení, že předplatné editoru je zrušené (v taháku otevřená otázka)",
+        "dopad na tržby nebo konverze (neměřeno)"
+      ]
+    },
+    {
+      "key": "ecoterm-crm",
+      "client": "ECOTERM s.r.o.",
+      "field": "měřidla a montáže v bytových domech",
+      "nameAllowed": true,
+      "kind": "klient",
+      "category": "aplikace",
+      "showOnReferencePage": true,
+      "title": "Vlastní CRM na vlastním serveru",
+      "status": "nasazeno, převod dat probíhá",
+      "description": "Klienti, objekty a obchodní případy, pošta ze dvou obchodních schránek tříděná ke klientům, zakázky, elektronický podpis smluv v mobilu, role a oprávnění.",
+      "images": [
+        {
+          "src": "/ukazky/ecora-obchodni-pripady.webp",
+          "alt": "Vlastní CRM ECOTERMu: obchodní případy",
+          "width": 1600,
+          "height": 1000,
+          "sample": true
+        },
+        {
+          "src": "/ukazky/ecora-karta-klienta.webp",
+          "alt": "Vlastní CRM ECOTERMu: karta klienta",
+          "width": 1600,
+          "height": 1000,
+          "sample": true
+        }
+      ],
+      "numbers": [
+        {
+          "id": "kontroly",
+          "value": "257",
+          "label": "automatických kontrol před každou změnou",
+          "source": "zadani"
+        },
+        {
+          "id": "schranky",
+          "value": "2",
+          "label": "obchodní schránky, ze kterých se pošta sama třídí ke klientům",
+          "source": "zadani"
+        }
+      ],
+      "allowed": [
+        "vlastní CRM na vlastním serveru firmy",
+        "dvoufázové přihlášení, noční zálohy s ověřením obnovy",
+        "nasazeno, převod dat probíhá"
+      ],
+      "forbidden": [
+        "nahradili jsme Raynet (Raynet je obchodní partner)",
+        "jméno jakéhokoli dřívějšího softwaru",
+        "úspora licencí v Kč",
+        "„celá firma v tom denně pracuje“",
+        "název poskytovatele serveru"
+      ],
+      "note": "POZOR: dnešní stránky /raynet/, /abra/, /pohoda/ a lib/running.ts uvádějí ECOTERM jako klienta, kterému jsme zavedli Raynet. Vedle této reference z toho čtenář složí „nahradili Raynet“. Viz položka raynet-ecoterm."
+    },
+    {
+      "key": "ecoterm-montaze",
+      "client": "ECOTERM s.r.o.",
+      "field": "montáže v bytových domech",
+      "nameAllowed": true,
+      "kind": "klient",
+      "category": "aplikace",
+      "showOnReferencePage": true,
+      "title": "Od obchodního případu po plán montáží a výjezdy",
+      "status": "nasazeno, převod dat probíhá",
+      "description": "Zakázky, plán montáží a výjezdy techniků na vlastním CRM. Lhůtu pro oznámení obyvatelům hlídá systém.",
+      "images": [
+        {
+          "src": "/ukazky/ecora-zakazka.webp",
+          "alt": "Zakázka s hlídáním lhůty pro oznámení obyvatelům",
+          "width": 1600,
+          "height": 1000,
+          "sample": true
+        },
+        {
+          "src": "/ukazky/ecora-plan-montazi.webp",
+          "alt": "Plán montáží",
+          "width": 1600,
+          "height": 1000,
+          "sample": true
+        }
+      ],
+      "numbers": [
+        {
+          "id": "lhuta",
+          "value": "21 dní",
+          "label": "lhůtu pro oznámení obyvatelům hlídá systém",
+          "source": "zadani"
+        }
+      ],
+      "allowed": [
+        "jeden systém od nabídky přes plán montáží po výjezdy"
+      ],
+      "forbidden": [
+        "technici v tom jezdí",
+        "úspora času na dokumentech",
+        "„50 stran pro 25 bytů jedním kliknutím“ (je jen v obsah.md, v zadání ani v PDF stránce není: na web ne)"
+      ]
+    },
+    {
+      "key": "ecoterm-podpis",
+      "client": "ECOTERM s.r.o.",
+      "field": "smlouvy s bytovými domy",
+      "nameAllowed": true,
+      "kind": "klient",
+      "category": "aplikace",
+      "showOnReferencePage": true,
+      "title": "Elektronický podpis smluv v mobilu, napojený na CRM",
+      "status": "napojeno na systém klienta",
+      "description": "Smlouva odejde z karty klienta, protistrana ji po ověření kódem podepíše prstem v telefonu, podepsané PDF s protokolem se uloží zpátky ke klientovi.",
+      "images": [
+        {
+          "src": "/ukazky/podpis-crm-panel.webp",
+          "alt": "Panel podpisu v kartě klienta",
+          "width": 866,
+          "height": 810,
+          "sample": true
+        },
+        {
+          "src": "/ukazky/podpis-4-podpis.webp",
+          "alt": "Podpis prstem v telefonu",
+          "width": 780,
+          "height": 1688,
+          "sample": true
+        },
+        {
+          "src": "/ukazky/podpis-2-kod.webp",
+          "alt": "Ověření kódem v telefonu",
+          "width": 780,
+          "height": 1688,
+          "sample": true
+        },
+        {
+          "src": "/ukazky/podpis-3-dokument.webp",
+          "alt": "Smlouva v telefonu před podpisem",
+          "width": 780,
+          "height": 1688,
+          "sample": true
+        },
+        {
+          "src": "/ukazky/podpis-5-hotovo.webp",
+          "alt": "Podepsáno",
+          "width": 780,
+          "height": 1688,
+          "sample": true
+        },
+        {
+          "src": "/ukazky/podpis-1-uvod.webp",
+          "alt": "Úvodní obrazovka podpisu",
+          "width": 780,
+          "height": 1688,
+          "sample": true
+        },
+        {
+          "src": "/ukazky/podpis-protokol.webp",
+          "alt": "Protokol o podpisu",
+          "width": 1060,
+          "height": 668,
+          "sample": true
+        }
+      ],
+      "numbers": [],
+      "allowed": [
+        "podpis napojený na vlastní CRM ECOTERMu",
+        "prostý elektronický podpis podle eIDAS, kde zákon chce vyšší, řekneme předem"
+      ],
+      "forbidden": [
+        "„první firma přes něj podepisuje své dokumenty“ (dnes na webu; podle taháku tam ostrá smlouva zatím podepsaná není)",
+        "počty podepsaných dokumentů",
+        "cena 15 Kč za dokument, dokud Tomáš nerozhodne (ceny jsou z webu skryté)",
+        "„právně nenapadnutelné“ a podobné právní sliby"
+      ]
+    },
+    {
+      "key": "packlabs-app",
+      "client": "PackLabs",
+      "field": "balení a kompletace",
+      "nameAllowed": true,
+      "kind": "vlastni-firma",
+      "category": "aplikace",
+      "showOnReferencePage": true,
+      "title": "PackLabsApp: provoz v telefonu",
+      "status": "v provozu",
+      "description": "Docházka, směny, které si lidé sami zabírají, zápis práce a výkon proti normě, podklady pro mzdy, příjem materiálu s fotkou dodacího listu, HACCP, školení BOZP s podpisem prstem. Česky a ukrajinsky.",
+      "images": [
+        {
+          "src": "/ukazky/packlabsapp-smeny.webp",
+          "alt": "PackLabsApp: směny v mobilu",
+          "width": 780,
+          "height": 1688,
+          "sample": true
+        },
+        {
+          "src": "/ukazky/packlabsapp-dnes.webp",
+          "alt": "PackLabsApp: přehled dne",
+          "width": 780,
+          "height": 1688,
+          "sample": true
+        },
+        {
+          "src": "/aplikace/packlabsapp-v2-dnes.webp",
+          "alt": "PackLabsApp: přehled dne v mobilu",
+          "width": 780,
+          "height": 1688,
+          "sample": true
+        },
+        {
+          "src": "/aplikace/packlabsapp-v2-kontroly.webp",
+          "alt": "PackLabsApp: kontroly",
+          "width": 780,
+          "height": 1688,
+          "sample": true
+        },
+        {
+          "src": "/aplikace/packlabsapp-v2-souhrn.webp",
+          "alt": "PackLabsApp: souhrn",
+          "width": 780,
+          "height": 1688,
+          "sample": true
+        }
+      ],
+      "numbers": [
+        {
+          "id": "oblasti",
+          "value": "12",
+          "label": "oblastí provozu v jedné aplikaci",
+          "source": "zadani"
+        },
+        {
+          "id": "jazyky",
+          "value": "2",
+          "label": "jazyky: čeština a ukrajinština",
+          "source": "zadani"
+        },
+        {
+          "id": "finsko",
+          "value": "16 expedic",
+          "label": "zpětně dohledaných z 515 fotek palet a 70 faktur",
+          "source": "repo",
+          "approved": false,
+          "note": "Rozhodnutí bod 6: zůstává jen tam, kde je na webu dnes (homepage, lib/apps.ts); na nové stránky ne."
+        }
+      ],
+      "caseStudy": "/#packlabsapp",
+      "allowed": [
+        "ve vlastní firmě PackLabs",
+        "školení BOZP s podpisem prstem"
+      ],
+      "forbidden": [
+        "„klient PackLabs“",
+        "mzdy, počty zaměstnanců, výkony lidí",
+        "kontrola etikety u linky (dnešní web sám píše, že neběží)"
+      ]
+    },
+    {
+      "key": "packlabs-asistent",
+      "client": "PackLabs",
+      "field": "balení a kompletace",
+      "nameAllowed": true,
+      "kind": "vlastni-firma",
+      "category": "ai",
+      "showOnReferencePage": true,
+      "title": "Firemní AI asistent nad dokumenty a postupy",
+      "status": "běží ve vlastní firmě",
+      "description": "Zná firemní dokumenty a postupy a odpovídá týmu. Nové znalosti navrhuje sám, do paměti je pustí až člověk.",
+      "images": [],
+      "numbers": [],
+      "allowed": [
+        "změny ve znalostech schvaluje správce"
+      ],
+      "forbidden": [
+        "počty dotazů, přesnost odpovědí"
+      ],
+      "note": "Zdroj jen repo (lib/running.ts, lib/cases.ts). V zadání redesignu není, potvrdit u Tomáše."
+    },
+    {
+      "key": "packlabs-web",
+      "client": "PackLabs",
+      "field": "balení, kompletace a automatizace",
+      "nameAllowed": true,
+      "kind": "vlastni-firma",
+      "category": "weby",
+      "showOnReferencePage": true,
+      "title": "Tři weby z jednoho kódu, česky a anglicky",
+      "status": "běží",
+      "description": "Web skupiny a dvou divizí, kalkulačka balení, tři bezplatné nástroje, kontrolní skript před každým nasazením.",
+      "images": [
+        {
+          "src": "/weby/packlabs-full.webp",
+          "alt": "Web PackLabs: homepage",
+          "width": 960,
+          "height": 3200,
+          "sample": false
+        }
+      ],
+      "numbers": [
+        {
+          "id": "url",
+          "value": "168",
+          "label": "URL ve třech sitemapách",
+          "source": "cases"
+        },
+        {
+          "id": "clanky",
+          "value": "56",
+          "label": "článků (28 česky, 28 anglicky)",
+          "source": "cases"
+        },
+        {
+          "id": "nastroje",
+          "value": "3",
+          "label": "bezplatné online nástroje",
+          "source": "cases"
+        }
+      ],
+      "caseStudy": "/weby/packlabs/",
+      "allowed": [],
+      "forbidden": [
+        "„klient“"
+      ]
+    },
+    {
+      "key": "grig-web",
+      "client": "Grig",
+      "field": "e-shop s jedlým hmyzem, CZ a SK",
+      "nameAllowed": true,
+      "kind": "klient",
+      "category": "weby",
+      "showOnReferencePage": true,
+      "title": "Nový vzhled dvou e-shopů bez zásahu do košíku",
+      "status": "běží",
+      "description": "Vzhled jako vrstva nad šablonou Shoptetu, slovenská verze generovaná z české, rychlejší mobil.",
+      "images": [
+        {
+          "src": "/weby/grig-sk-full.webp",
+          "alt": "E-shop grig.sk: homepage",
+          "width": 960,
+          "height": 3200,
+          "sample": false
+        }
+      ],
+      "numbers": [
+        {
+          "id": "sk",
+          "value": "4,9 → 2,6 s",
+          "label": "načtení homepage grig.sk na mobilu",
+          "source": "zadani"
+        },
+        {
+          "id": "cz",
+          "value": "8,0 → 4,3 s",
+          "label": "načtení homepage grig.cz na mobilu",
+          "source": "cases"
+        },
+        {
+          "id": "presmerovani",
+          "value": "41",
+          "label": "opravených přesměrování",
+          "source": "cases"
+        }
+      ],
+      "caseStudy": "/weby/grig/",
+      "allowed": [
+        "košík a objednávky zůstaly netknuté"
+      ],
+      "forbidden": [
+        "dopad na tržby nebo konverze",
+        "nálezy z auditů reklamy"
+      ]
+    },
+    {
+      "key": "fs-composites-web",
+      "client": "FS Composites",
+      "field": "sklolaminátové profily a rošty",
+      "nameAllowed": true,
+      "kind": "klient",
+      "category": "weby",
+      "showOnReferencePage": true,
+      "title": "Web v pěti jazycích a poptávky rovnou do CRM",
+      "status": "běží",
+      "description": "Předgenerované HTML pro každou stránku a jazyk, blog s kontrolou faktů, poptávka z webu se založí jako lead v CRM (Raynet).",
+      "images": [
+        {
+          "src": "/weby/fscomposites-full.webp",
+          "alt": "Web FS Composites: homepage",
+          "width": 960,
+          "height": 1947,
+          "sample": false
+        }
+      ],
+      "numbers": [
+        {
+          "id": "index",
+          "value": "4 → 209",
+          "label": "stránek v indexu Googlu",
+          "source": "zadani"
+        },
+        {
+          "id": "jazyky",
+          "value": "5",
+          "label": "jazykových verzí",
+          "source": "zadani"
+        },
+        {
+          "id": "clanky",
+          "value": "16",
+          "label": "článků v každém jazyce",
+          "source": "cases"
+        }
+      ],
+      "caseStudy": "/weby/fs-composites/",
+      "allowed": [
+        "poptávka se založí jako lead v CRM, označená podle zdroje"
+      ],
+      "forbidden": [
+        "měsíce měření (září, listopad) jako datum spuštění",
+        "počty poptávek"
+      ]
+    },
+    {
+      "key": "foller-web",
+      "client": "Foller",
+      "field": "výroba pultruzních strojů",
+      "nameAllowed": true,
+      "kind": "klient",
+      "category": "weby",
+      "showOnReferencePage": true,
+      "title": "Web v pěti jazycích s technickým poptávkovým dotazníkem",
+      "status": "běží",
+      "description": "Stránka pro každý stroj, dotazník s přílohami výkresů, poptávka rovnou do CRM (Raynet).",
+      "images": [
+        {
+          "src": "/weby/foller-full.webp",
+          "alt": "Web Foller: homepage",
+          "width": 960,
+          "height": 3200,
+          "sample": false
+        }
+      ],
+      "numbers": [
+        {
+          "id": "jazyky",
+          "value": "5",
+          "label": "jazykových verzí",
+          "source": "cases"
+        },
+        {
+          "id": "index",
+          "value": "4 → 21",
+          "label": "stránek v indexu Googlu",
+          "source": "cases"
+        },
+        {
+          "id": "lighthouse",
+          "value": "100",
+          "label": "Lighthouse SEO na mobilu",
+          "source": "cases"
+        }
+      ],
+      "caseStudy": "/weby/foller/",
+      "allowed": [],
+      "forbidden": [
+        "cokoli o shodě příjmení s obchodním zástupcem"
+      ],
+      "note": "Zadání uvádí Foller bez čísel. Čísla výše jsou z veřejné case study."
+    },
+    {
+      "key": "tereza-web",
+      "client": "Tereza Nossková",
+      "field": "svatební a portrétní fotografka",
+      "nameAllowed": true,
+      "kind": "klient",
+      "category": "weby",
+      "showOnReferencePage": true,
+      "title": "Portfolio s lokálním SEO bez měsíčních poplatků",
+      "status": "běží",
+      "description": "Fotky přes celou obrazovku, čtyři stránky pro lokální hledání, deník s příběhy, poptávkový formulář.",
+      "images": [
+        {
+          "src": "/weby/tereza-full.webp",
+          "alt": "Portfolio Terezy Nossková: homepage",
+          "width": 960,
+          "height": 3200,
+          "sample": false
+        }
+      ],
+      "numbers": [
+        {
+          "id": "provoz",
+          "value": "0 Kč",
+          "label": "měsíčně za provoz, platí jen doménu",
+          "source": "zadani"
+        },
+        {
+          "id": "seo",
+          "value": "4",
+          "label": "stránky pro lokální vyhledávání",
+          "source": "cases"
+        },
+        {
+          "id": "sitemap",
+          "value": "18",
+          "label": "stránek v sitemapě",
+          "source": "cases"
+        }
+      ],
+      "caseStudy": "/weby/tereza-nosskova/",
+      "allowed": [
+        "bez měsíčních poplatků za provoz, platí jen doménu"
+      ],
+      "forbidden": [
+        "„web zdarma“"
+      ]
+    },
+    {
+      "key": "biolevel",
+      "client": "E-shop se zdravou výživou",
+      "field": "e-shop, 2 000+ produktů",
+      "nameAllowed": false,
+      "kind": "anonymni",
+      "category": "weby",
+      "showOnReferencePage": false,
+      "title": "Úklid katalogu velkého e-shopu",
+      "status": "hotové podklady; návrh designu je návrh, ne nasazený web",
+      "description": "Titulky a popisy, zařazení produktů do kategorií Heureky, nové texty produktů, e-mailing.",
+      "images": [],
+      "numbers": [
+        {
+          "id": "stranky",
+          "value": "2 600+",
+          "label": "stránek s opravenými titulky a popisy",
+          "source": "zadani"
+        },
+        {
+          "id": "heureka",
+          "value": "523",
+          "label": "produktů zařazených do kategorií Heureky",
+          "source": "zadani"
+        },
+        {
+          "id": "texty",
+          "value": "1 117",
+          "label": "nových textů produktů",
+          "source": "zadani"
+        },
+        {
+          "id": "kampane",
+          "value": "26",
+          "label": "e-mailových kampaní",
+          "source": "zadani"
+        }
+      ],
+      "allowed": [
+        "e-shop se zdravou výživou, 2 000+ produktů"
+      ],
+      "forbidden": [
+        "jméno, doména, logo, screenshot",
+        "kritika jejich dnešního webu",
+        "ROAS, marže a nálezy z auditů",
+        "návrh designu jako hotový web"
+      ],
+      "note": "Doporučení: na webu maximálně na dvou stránkách (pro-e-shopy, shoptet), jinak vůbec."
+    },
+    {
+      "key": "anon-projekty",
+      "client": "Firma s desítkami souběžných projektů",
+      "field": "jméno ani obor neuvádíme",
+      "nameAllowed": false,
+      "kind": "anonymni",
+      "category": "data",
+      "showOnReferencePage": true,
+      "title": "Přehled projektů a úkolů pro vedení",
+      "status": "běží",
+      "description": "Firma s desítkami souběžných projektů: semafor projektů, lhůty po týdnech, kdo co má.",
+      "images": [
+        {
+          "src": "/ukazky/prehled-projektu.webp",
+          "alt": "Přehled projektů a úkolů pro vedení",
+          "width": 1600,
+          "height": 1000,
+          "sample": true
+        }
+      ],
+      "numbers": [
+        {
+          "id": "projekty",
+          "value": "16",
+          "label": "projektů v jednom přehledu",
+          "source": "zadani"
+        },
+        {
+          "id": "obnova",
+          "value": "každé 3 h",
+          "label": "se data obnoví sama",
+          "source": "zadani"
+        },
+        {
+          "id": "opravneni",
+          "value": "5",
+          "label": "úrovní oprávnění, každý vidí jen své",
+          "source": "zadani"
+        }
+      ],
+      "allowed": [
+        "firma s desítkami souběžných projektů, kterou neuvádíme jménem"
+      ],
+      "forbidden": [
+        "jméno, obor, město, velikost",
+        "názvy systémů, ze kterých se čte"
+      ]
+    },
+    {
+      "key": "anon-obchod-agent",
+      "client": "Obchodní firma",
+      "field": "",
+      "nameAllowed": false,
+      "kind": "poptavka",
+      "category": "ai",
+      "showOnReferencePage": false,
+      "title": "CRM, ve kterém má žít AI agent",
+      "status": "poptávka. Nic hotového.",
+      "description": "Obchodní firma nás poptala: vyčistit data v CRM a přidat agenta, kterému obchodník zavolá a on zapíše ke kartě klienta.",
+      "images": [],
+      "numbers": [],
+      "allowed": [
+        "„poptali nás“"
+      ],
+      "forbidden": [
+        "„běží“, „postavili jsme“, „nasadili jsme“",
+        "jméno, obor, počet obchodníků (dnešní web píše „poradenská firma s 11 obchodníky“ na /raynet/ a „s více než deseti obchodníky“ na /analyza-procesu/: obojí pryč)",
+        "katalog automatizací pro tuto firmu jako reference"
+      ],
+      "note": "Není to reference. Smí se objevit jen jako věta „na tohle se nás firmy ptají“, nikdy v sekci Reference."
+    },
+    {
+      "key": "raynet-ecoterm",
+      "client": "ECOTERM s.r.o.",
+      "field": "",
+      "nameAllowed": false,
+      "kind": "stazeno",
+      "category": "aplikace",
+      "showOnReferencePage": false,
+      "title": "Zavedení Raynetu a zápis e-mailů k obchodním případům",
+      "status": "NEPOUŽÍVAT",
+      "description": "Dnes je na /raynet/, /abra/, /pohoda/ a v lib/running.ts. ECOTERM mezitím přechází na vlastní CRM (reference ecoterm-crm). Obě reference vedle sebe říkají „nahradili Raynet“, což je zakázané.",
+      "images": [],
+      "numbers": [],
+      "allowed": [],
+      "forbidden": [
+        "celá reference, dokud Tomáš nerozhodne jinak"
+      ],
+      "note": "Důsledek: stránka /raynet/ nemá pojmenovanou referenci na zavedení Raynetu. Viz redesign-plan.json, slug raynet."
+    }
+  ]
+}
