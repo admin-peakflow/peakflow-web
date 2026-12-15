@@ -2,386 +2,310 @@
   "slug": "elektronicky-podpis",
   "draft": false,
   "navTitle": "Elektronický podpis",
-  "title": "Elektronický podpis dokumentů přímo z CRM a ERP",
-  "description": "Elektronický podpis dokumentů napojený na vaše CRM nebo ERP. Smlouva vznikne z dat, protistrana ji podepíše z mobilu a podepsaná se uloží k zakázce.",
-  "kicker": "PeakFlow Podpis · e-podpis pro firmy",
-  "h1": "Elektronický podpis dokumentů rovnou ve vašem CRM nebo ERP",
-  "lead": "Smlouva nemusí týden cestovat poštou a vracet se jako rozmazaný sken. PeakFlow Podpis napojíme na vaše CRM nebo ERP: dokument vznikne z dat, která tam už máte, protistrana dostane e-mail s odkazem a podepíše z mobilu nebo počítače. Podepsanou verzi pak **najdete u zakázky**, kde ji hledáte.",
-  "hero": {
-    "points": [
-      "Dokument ze šablony a z dat, která už v systému máte",
-      "Podpis na dálku přes odkaz v e-mailu, bez instalace",
-      "Podepsaná verze u zakázky, žádné přeposílání",
-      "Na začátku projdeme, pro které dokumenty tenhle podpis stačí"
-    ]
+  "title": "Elektronický podpis smluv v mobilu, napojený na CRM",
+  "description": "Elektronický podpis smluv v mobilu: protistrana podepíše prstem bez registrace a bez aplikace, podepsané PDF s protokolem se uloží ke klientovi do CRM.",
+  "pageType": "system",
+  "accent": "blue",
+  "kicker": "Elektronický podpis · smlouvy v telefonu",
+  "h1": "Elektronický podpis v mobilu: smlouva se vrátí podepsaná rovnou ke klientovi",
+  "lead": "Pro firmy, které posílají smlouvy k podpisu každý týden. Protistrana se ověří kódem z e-mailu a podepíše prstem v telefonu, bez registrace a bez aplikace. Takhle je podpis napojený na systém zakázek ECOTERMu.",
+  "heroVisual": {
+    "kind": "screenshot",
+    "shots": [
+      {
+        "src": "/ukazky/podpis-2-kod.webp",
+        "alt": "Krok 2 v telefonu: protistrana zadává kód, který jí přišel e-mailem (ukázková verze)",
+        "frame": "phone"
+      },
+      {
+        "src": "/ukazky/podpis-3-dokument.webp",
+        "alt": "Krok 3 v telefonu: smlouva otevřená k přečtení před podpisem (ukázková verze)",
+        "frame": "phone"
+      },
+      {
+        "src": "/ukazky/podpis-4-podpis.webp",
+        "alt": "Krok 4 v telefonu: podpis prstem na displeji (ukázková verze)",
+        "frame": "phone"
+      }
+    ],
+    "caption": "PeakFlow Podpis, ukázková verze s vymyšlenými daty: kód z e-mailu, smlouva před podpisem a podpis prstem."
   },
-  "demo": {
-    "label": "Second Brain · podpisy",
-    "ask": "Které smlouvy a protokoly nám ještě visí nepodepsané?",
-    "tools": [
-      "**Raynet CRM** · obchodní případy ve fázi Smlouva",
-      "**PeakFlow Podpis** · stav odeslaných dokumentů",
-      "**Sdílená schránka** · odpovědi zákazníků",
-      "**Google Disk** · podepsané verze u zakázek"
-    ],
-    "answer": [
-      "**Na podpis čeká 7 dokumentů**",
-      "- 4 odešly tento týden, jsou v obvyklé lhůtě.",
-      "- Dodatek pro zákazníka Alfa visí 9 dní, otevřený je, podepsaný ne.",
-      "- 2 předávací protokoly podepsal zákazník, chybí podpis vedoucího montáží. Čekají na ně faktury za 186 400 Kč.",
-      "**Doporučuji:** připomenout dodatek a poslat protokoly vedoucímu."
-    ],
-    "sources": [
-      [
-        "Podpis · před 3 min",
-        "7 odeslaných dokumentů a stav podepisujících"
-      ],
-      [
-        "Raynet · dnes 7:00",
-        "Obchodní případy ve fázi Smlouva"
-      ],
-      [
-        "Schránka · včera",
-        "Dotaz zákazníka Alfa k dodatku č. 2"
-      ]
-    ],
-    "approval": {
-      "title": "Odeslat připomínky?",
-      "rows": [
-        [
-          "Připomínka",
-          "Zákazník Alfa · dodatek č. 2 (koncept e-mailu)"
-        ],
-        [
-          "K podpisu",
-          "2 protokoly vedoucímu montáží (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Odesláno po vašem schválení · zapsáno v historii dokumentu"
-    }
+  "sampleLabel": "ukázková verze s vymyšlenými daty",
+  "proofBar": {
+    "note": "Než cokoli zapojíme, podepíšete si ukázkovou smlouvu ve vlastním telefonu, stejně jako to pak udělá váš zákazník."
   },
   "pains": {
-    "title": "Posíláte smlouvy a protokoly k podpisu poštou nebo skenem? Poznáváte se?",
+    "kicker": "Co řešíme",
+    "title": "Zakázka stojí, protože smlouva je pořád v obálce",
     "items": [
       {
-        "title": "Smlouva je na cestě týden",
-        "body": "Vytisknout, podepsat, obálka, pošta. Zákazník ji podepíše až po dovolené a pošle zpátky. Zakázka mezitím stojí, protože bez podpisu se nezačíná."
+        "title": "Týden na poště",
+        "body": "Smlouvu vytisknete, podepíšete a pošlete. Zákazník se k ní dostane po dovolené a vrací ji zase poštou. Do té doby se nezačíná."
       },
       {
-        "title": "Sken podpisu v e-mailu",
-        "body": "Protistrana smlouvu vytiskne, podepíše, vyfotí telefonem a pošle jako přílohu. Někdo ji pak musí stáhnout, přejmenovat a uložit. Nebo taky ne."
+        "title": "Podpis vyfocený na kuchyňském stole",
+        "body": "Protistrana smlouvu vytiskne, podepíše a vyfotí telefonem. Křivý snímek pak někdo stahuje z přílohy, přejmenovává a ukládá. Někdy na to zapomene."
       },
       {
-        "title": "Která verze vlastně platí?",
-        "body": "V e-mailu jsou tři přílohy s názvem smlouva_final, smlouva_final2 a smlouva_opravena. Podepsaná je jedna z nich. Která, ví jen ten, kdo ji posílal."
+        "title": "smlouva_final2.pdf",
+        "body": "V poště leží tři verze s podobným názvem. Která je ta podepsaná, ví jen kolega, který ji posílal. A ten je zrovna na stavbě."
       },
       {
-        "title": "Předávací protokol na papíře v autě",
-        "body": "Technik dokončí montáž, zákazník podepíše protokol na kapotě. Papír se do kanceláře dostane za týden, někdy vůbec, a faktura čeká na něj."
-      },
-      {
-        "title": "Nikdo neví, co visí",
-        "body": "Kolik nabídek a dodatků čeká na podpis? Kdo je měl urgovat? Odpověď je rozházená po schránkách obchodníků."
+        "title": "Kdo ještě nepodepsal?",
+        "body": "Přehled nikde není. Obchodník obvolává zákazníky a ptá se, jestli smlouva dorazila a kdy ji vrátí."
       }
     ]
   },
-  "story": {
-    "title": "Tři situace, kdy se ve firmě čeká na podpis",
-    "intro": "Vyberte si tu, kterou znáte.",
-    "tabs": [
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Protistrana podepíše v telefonu a vy vidíte, v jakém stavu smlouva je",
+    "items": [
       {
-        "label": "Smlouva poštou",
-        "before": "Smlouva se vytiskne, podepíše a pošle obálkou. Zákazník ji vrátí za týden, někdy jako vyfocený sken, a zakázka do té doby stojí.",
-        "after": "Smlouva vznikne ze šablony a z dat v CRM, obchodník ji zkontroluje a pošle odkazem. Zákazník **podepíše z mobilu** a podepsaná verze je hned u zakázky.",
-        "ai": [
-          "Vybere šablonu a doplní údaje z obchodního případu",
-          "Text smlouvy od vašeho právníka nechá beze změny",
-          "Odeslání k podpisu schvaluje obchodník"
-        ]
+        "title": "Protistrana podepíše ve čtyřech krocích.",
+        "body": "Otevře odkaz, zadá kód z e-mailu, přečte si dokument a podepíše prstem. Nic neinstaluje a nikde se neregistruje."
       },
       {
-        "label": "Protokol na kapotě",
-        "before": "Technik dokončí montáž a zákazník podepíše papírový protokol. Do kanceláře se dostane za týden, někdy vůbec, a faktura čeká na něj.",
-        "after": "Zákazník podepíše **prstem na tabletu technika**. Protokol je u zakázky hned po podpisu a fakturace nečeká na papír.",
-        "ai": [
-          "Upozorní, když dokončená zakázka nemá podepsaný protokol",
-          "Připraví koncept faktury, vystaví ji až člověk"
-        ]
+        "title": "Podepsané PDF s protokolem dostanou obě strany.",
+        "body": "Ke klientovi, ze kterého smlouva odešla, se uloží bez ručního nahrávání."
       },
       {
-        "label": "Co visí na podpis",
-        "before": "Kolik nabídek a dodatků čeká na podpis, ví každý obchodník jen za sebe. V e-mailu leží smlouva_final, smlouva_final2 a nikdo neví, která je podepsaná.",
-        "after": "Na jednom **přehledu** vidíte, co odešlo, kdo už podepsal a kde se čeká. U zakázky je jedna podepsaná verze a obchodník nemusí hlídat urgence v kalendáři.",
-        "ai": [
-          "Ráno řekne, koho dnes urgovat",
-          "Na otázku „Má zákazník podepsaný dodatek?“ odpoví i s odkazem na dokument",
-          "Navrhne text urgence, odejde až po schválení"
-        ]
+        "title": "Stav dokumentu vidíte u klienta.",
+        "body": "Je vidět, kdy smlouva odešla a jestli ji protistrana už otevřela. Když se čeká moc dlouho, připomenutí odejde jedním klikem."
+      },
+      {
+        "title": "Podepisuje víc lidí, najednou nebo v pořadí.",
+        "body": "Třeba oba jednatelé zákazníka zároveň, nebo nejdřív zákazník a po něm váš ředitel."
       }
     ]
   },
-  "how": {
-    "title": "Jak elektronický podpis dokumentů funguje ve firmě",
-    "intro": "Podepisování dokumentů na dálku má smysl teprve tehdy, když podpis není samostatný krok mimo systém. Dokument vzniká tam, kde máte data o zákazníkovi a zakázce, a podepsaný se tam i vrátí.",
-    "steps": [
+  "references": {
+    "kicker": "Reference",
+    "title": "Kam je podpis napojený a kde podpis prstem používáme sami",
+    "items": [
       {
-        "title": "Dokument ze šablony",
-        "body": "Ze šablony smlouvy, nabídky nebo protokolu a z údajů v CRM či ERP vznikne hotový dokument. Firma, IČO, adresa, položky a ceny se doplní samy."
+        "key": "ecoterm-podpis",
+        "angle": "ECOTERM uzavírá smlouvy s bytovými domy, kde za dům podepisuje předseda výboru. Podpis je napojený na jeho systém zakázek: obchodník pošle smlouvu z panelu v kartě klienta a předseda ji po ověření kódem podepíše v telefonu.",
+        "numbers": [],
+        "image": "/ukazky/podpis-crm-panel.webp"
       },
       {
-        "title": "Kontrola a odeslání",
-        "body": "Obchodník nebo vedoucí dokument zkontroluje, případně doplní, co systém vědět nemůže, a jedním krokem ho pošle k podpisu."
-      },
-      {
-        "title": "Podpis smlouvy online, z mobilu nebo počítače",
-        "body": "Protistrana dostane e-mail s odkazem a podepíše tam, kde zrovna je. Nic netiskne, neskenuje ani neinstaluje."
-      },
-      {
-        "title": "Uložení k zakázce",
-        "body": "Jakmile podepíšou všichni, podepsanou verzi uložíme k zákazníkovi a zakázce ve vašem systému, případně i do sdíleného úložiště. Platí jedna verze a všichni vědí kde."
+        "key": "packlabs-app",
+        "angle": "Ve vlastní firmě PackLabs lidé z provozu stvrzují školení BOZP podpisem prstem v PackLabsApp.",
+        "numbers": [],
+        "image": "/aplikace/packlabsapp-v2-dnes.webp"
       }
     ]
   },
-  "feed": {
-    "title": "Co se s dokumenty děje, zatímco děláte jinou práci",
-    "intro": "Agenti připraví a pohlídají, k podpisu odesílá **vždy člověk**.",
-    "agents": [
-      {
-        "name": "Příprava dokumentů",
-        "owner": "obchodník",
-        "level": "L1"
-      },
-      {
-        "name": "Hlídání podpisů",
-        "owner": "vedoucí obchodu",
-        "level": "L2"
-      },
-      {
-        "name": "Protokoly z terénu",
-        "owner": "vedoucí montáží",
-        "level": "L1"
-      }
-    ],
-    "events": [
-      {
-        "who": "PeakFlow Podpis",
-        "text": "Smlouvu pro zákazníka Alfa podepsaly obě strany, uložena k zakázce",
-        "tone": "ok"
-      },
-      {
-        "who": "Příprava dokumentů",
-        "text": "Návrh dodatku z obchodního případu připraven, čeká na kontrolu obchodníka",
-        "tone": "info"
-      },
-      {
-        "who": "PeakFlow Podpis",
-        "text": "Předávací protokol podepsán na tabletu technika, zakázka může k fakturaci",
-        "tone": "ok"
-      },
-      {
-        "who": "Hlídání podpisů",
-        "text": "Nabídka pro zákazníka Beta visí 8 dní, připomínka čeká na schválení",
-        "tone": "warn"
-      },
-      {
-        "who": "Hlídání podpisů",
-        "text": "U zákazníka Gama podepsal první jednatel, druhý zatím ne",
-        "tone": "info"
-      },
-      {
-        "who": "Protokoly z terénu",
-        "text": "Zakázka dokončená včera nemá podepsaný protokol, dotaz pro technika připraven",
-        "tone": "warn"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "12",
-        "label": "dokumentů dnes odesláno"
-      },
-      {
-        "value": "9",
-        "label": "podepsáno"
-      },
-      {
-        "value": "5",
-        "label": "čeká na podpis"
-      },
-      {
-        "value": "2",
-        "label": "připomínky ke schválení"
-      }
-    ]
+  "midCta": {
+    "text": "Ukážeme vám podpis naživo: na hovoru vám pošleme ukázkovou smlouvu a projdete ji v telefonu z pohledu zákazníka, včetně protokolu na konci.",
+    "button": "Vyzkoušet podpis na ukázce",
+    "href": "/kontakt/"
   },
   "features": {
-    "title": "Co PeakFlow Podpis umí a co k němu nastavíme",
-    "intro": "Služba, kterou provozujeme a napojujeme na vaše systémy. Nemusíte si kupovat další aplikaci, ve které by smlouvy ležely odděleně od zbytku firmy.",
+    "kicker": "Co dostanete",
+    "title": "Co je součástí PeakFlow Podpisu",
+    "intro": "Službu provozujeme my a zapojíme ji do vašeho CRM nebo ERP. Smlouvy tak neleží v další aplikaci vedle.",
     "items": [
       {
-        "title": "Více podepisujících",
-        "body": "Jednatel zákazníka, jeho kolega i váš jednatel. Dokument je hotový, až když podepíše každý, kdo má."
+        "title": "Panel podpisu v kartě klienta",
+        "body": "Vyberete dokument, doplníte podepisující a odešlete. Všechny odeslané dokumenty i jejich historie zůstávají u klienta."
       },
       {
-        "title": "Podpis na displeji u technika",
-        "body": "Když potřebujete podpis předávacího protokolu přímo na místě, nastavíme podpis prstem na telefonu nebo tabletu. Do kanceláře pak nic nevozíte."
+        "title": "Ověření kódem z e-mailu",
+        "body": "Smlouva se otevře až po zadání kódu, který přijde do schránky podepisujícího. Ověřený e-mail i čas ověření pak stojí v protokolu."
       },
       {
-        "title": "Připomínky, když podpis visí",
-        "body": "Podle potřeby doplníme připomínky pro ty, kdo ještě nepodepsali. Obchodník nemusí psát „jen se připomínám“ a hlídat si to v kalendáři."
+        "title": "Protokol o podpisu",
+        "body": "K podepsanému PDF patří list s časem každého kroku: kdy dokument odešel, kdy ho kdo otevřel, ověřil a podepsal."
       },
       {
-        "title": "Přehled, co čeká na podpis",
-        "body": "Na přání připravíme přehled, které dokumenty odešly, kdo už podepsal a kde se čeká. Třeba podle zákazníka, obchodníka nebo typu dokumentu."
+        "title": "Otisk dokumentu mimo váš systém",
+        "body": "Z dokumentu, který jde k podpisu, se spočítá otisk. Je uvedený v protokolu a ukládá se i do záznamu u nás, kam se dá jen přidávat. Pozdější úprava smlouvy by se prozradila."
       },
       {
-        "title": "Smlouvy, nabídky, dodatky, protokoly",
-        "body": "Obchodní smlouvy, objednávky, předávací a servisní protokoly, souhlasy, dohody. Každý typ má vlastní schválenou šablonu."
+        "title": "Provoz a dohled",
+        "body": "Hlídáme, že e-maily s odkazem odcházejí a podepsané soubory se ukládají, kam mají. Když se změní váš vzor smlouvy, upravíme ho."
+      }
+    ]
+  },
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "Podpis funguje i bez AI. S asistentem navíc víte, co visí",
+    "body": "Kdo má nad svým systémem AI asistenta, může ho pustit i k dokumentům k podpisu. Nabízíme to jako nadstavbu.",
+    "can": [
+      {
+        "title": "Návrh smlouvy z karty klienta",
+        "body": "Ze vzoru a z údajů, které v systému už jsou, připraví dokument: firmu, adresu, rozsah a termíny. Ujednání od vašeho právníka nepřepisuje."
       },
       {
-        "title": "Podepsaná verze tam, kde ji hledáte",
-        "body": "U firmy a zakázky v CRM nebo ERP, případně ve sdíleném úložišti. Najdete ji, i když obchodník, který ji posílal, už ve firmě není."
+        "title": "Ranní seznam čekajících podpisů",
+        "body": "Upozorní na smlouvy, které leží nepodepsané déle, než je u vás obvyklé, a řekne, komu patří."
       },
       {
-        "title": "Šablony se při vyplňování nemění",
-        "body": "Text smlouvy od vašeho právníka zůstává, jak je. Doplňují se jen údaje z dat, takže nikdo omylem nepřepíše ujednání ze staré verze."
+        "title": "Odpověď i s odkazem na PDF",
+        "body": "Na otázku, jestli má konkrétní zákazník podepsaný dodatek, odpoví ano nebo ne a přiloží odkaz na podepsanou verzi."
+      }
+    ],
+    "needsApproval": [
+      "Odeslání dokumentu k podpisu vždy spouští člověk.",
+      "Připomenutí protistraně odejde, až ho někdo odklikne."
+    ],
+    "labels": {
+      "can": "Co přidá asistent",
+      "needsApproval": "Co spouští člověk",
+      "log": "Historie dokumentu",
+      "data": "Kde dokumenty leží"
+    },
+    "log": "U každého dokumentu zůstává historie s časem odeslání, ověření a podpisu. Návrh od asistenta se do ní dostane až ve chvíli, kdy ho člověk odešle.",
+    "data": "Podepsané dokumenty zůstávají ve vašem systému. Služba podpisu u sebe drží jen počty a otisky dokumentů a běží v EU.",
+    "status": "nabizime"
+  },
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Co stojí za podpisem prstem",
+    "intro": "Podpis má cenu, jen když se dá později ukázat, kdo co podepsal a že dokument od té chvíle nikdo nezměnil.",
+    "principles": [
+      "zalohy",
+      "prihlaseni",
+      "testy",
+      "log"
+    ],
+    "items": [
+      {
+        "name": "Prostý elektronický podpis podle eIDAS",
+        "body": "Základní úroveň podpisu podle evropského nařízení eIDAS. U nás ji tvoří podpis prstem na displeji, kód z e-mailu a protokol.",
+        "provenBy": "ecoterm-podpis"
+      },
+      {
+        "name": "Cloudflare Workers",
+        "logo": "/logos/cloudflare.svg",
+        "body": "Malý program v datacentrech Cloudflare, ve kterém služba vede evidenci podepsaných dokumentů: počty a otisky. Smlouvy samotné se do něj neukládají.",
+        "provenBy": "ecoterm-podpis"
+      },
+      {
+        "name": "Otisk dokumentu a záznam jen pro zápis",
+        "body": "Otisk je krátký řetězec znaků spočítaný ze souboru. Změní se i po jediném přepsaném písmenu, takže porovnáním poznáte, jestli držíte tentýž dokument, který šel k podpisu.",
+        "provenBy": "ecoterm-podpis"
+      },
+      {
+        "name": "Napojení na CRM a ERP",
+        "body": "Podpis zapojíme do systému, který umí přijmout soubor ke kartě klienta. U ECOTERMu je to jeho vlastní CRM."
       }
     ]
   },
   "table": {
-    "title": "Kdy elektronický podpis stačí a kdy ne",
+    "kicker": "Srovnání",
+    "title": "Cesta smlouvy na papíře a v telefonu",
     "head": [
-      "Situace",
-      "Jaký podpis je potřeba",
+      "Na co se ptáte",
+      "Papír, pošta, sken",
       "PeakFlow Podpis"
     ],
     "rows": [
       [
-        "**Smlouvy, objednávky, nabídky a protokoly** mezi firmami a se zákazníky",
-        "Zvláštní typ podpisu se obvykle nevyžaduje. Podle [nařízení eIDAS (čl. 25)](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32014R0910) nelze elektronickému podpisu upřít právní účinky jen proto, že je elektronický nebo že není kvalifikovaný.",
-        "Sem patří."
+        "Jak se smlouva dostane k protistraně",
+        "Obálkou, nebo jako příloha, kterou musí vytisknout",
+        "Odkazem v e-mailu, otevře se v telefonu"
       ],
       [
-        "**Protistrana nebo zákon chce podpis rovný vlastnoručnímu**",
-        "Kvalifikovaný elektronický podpis. Podle eIDAS má stejný právní účinek jako vlastnoruční. Každý podepisující k němu potřebuje vlastní kvalifikovaný certifikát a prostředek, pro běžnou firemní agendu je proto těžkopádný.",
-        "Nestačí."
+        "Kdo podepisuje",
+        "Kdokoli, kdo má smlouvu zrovna v ruce",
+        "Ten, kdo zadá kód poslaný do jeho schránky"
       ],
       [
-        "**Podání vůči státu a úřadům**",
-        "Uznávaný elektronický podpis, např. s kvalifikovaným certifikátem ([zákon č. 297/2016 Sb., § 6](https://www.zakonyprolidi.cz/cs/2016-297)), nebo datová schránka.",
-        "Sem nepatří."
+        "Čím se podpis dokládá",
+        "Podpisem na papíře nebo jeho fotkou",
+        "Protokolem s časy kroků a otiskem dokumentu"
       ],
       [
-        "**Listiny, u kterých se vyžaduje úředně ověřený podpis**",
-        "Řešte s právníkem nebo notářem.",
-        "Nestačí."
+        "Kde skončí podepsaná verze",
+        "V šanonu nebo v něčí poště",
+        "U klienta v systému, PDF dostanou obě strany"
+      ],
+      [
+        "Kdo ví, co čeká na podpis",
+        "Ten, kdo smlouvu odesílal",
+        "Každý, kdo vidí kartu klienta"
       ]
     ]
   },
-  "proof": {
-    "title": "Co už běží",
-    "body": "PeakFlow Podpis provozujeme jako vlastní službu a je napojený na systém zakázek klienta z oboru montáží. Podpis na displeji používáme i ve vlastní firmě PackLabs: lidé v provozu v aplikaci PackLabsApp v telefonu stvrzují absolvovaná školení. Víc v [referencích](/reference/). U každého druhu dokumentu s vámi na začátku projdeme, jestli pro něj PeakFlow Podpis stačí. Právní radu nedáváme, u citlivých smluv doporučíme ověřit postup s vaším právníkem."
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Kde prostý elektronický podpis stačí a kde ne",
+    "forLabel": "Sem patří",
+    "notForLabel": "Sem ne",
+    "for": [
+      "Smlouvy, objednávky, dodatky a předávací protokoly, které posíláte firmám a zákazníkům pořád dokola.",
+      "Firmy, které vedou klienty a zakázky v CRM nebo ERP a chtějí podepsanou verzi mít právě tam.",
+      "Interní stvrzení typu školení nebo převzetí pracovních pomůcek."
+    ],
+    "notFor": [
+      "Podání úřadům a listiny, u kterých zákon chce uznávaný, kvalifikovaný nebo úředně ověřený podpis. Tam patří kvalifikovaný certifikát, datová schránka nebo notář.",
+      "Pár smluv za rok. Vytisknout a podepsat vyjde levněji.",
+      "Obchod v Raynetu, kde stačí podepsat nabídku přímo z něj. Raynet má vlastní doplněk pro elektronické podpisy ([ceník Raynetu](https://raynet.cz/cenik/))."
+    ]
   },
-  "ai": {
-    "title": "Podpis uzavírá tok, který začíná v CRM",
-    "body": "AI umí připravit dokument z dat, člověk ho zkontroluje a odešle, podpis ho uzavře a [Second Brain](/second-brain/) pak může hlídat, co zůstává nepodepsané. Second Brain je vrstva nad vašimi systémy: zeptáte se ho na zákazníka nebo zakázku a dostanete odpověď i se stavem dokumentů. AI do systémů zapisuje jen to, co člověk schválí, a data zpracováváme v EU. Tuhle vrstvu **stavíme na míru** nad vašimi daty, samotný podpis funguje i bez ní.",
+  "guarantee": {
+    "kicker": "Garance",
+    "title": "Začíná se jedním typem dokumentu a papír zůstává v záloze",
     "items": [
       {
-        "title": "Návrh smlouvy z dat",
-        "body": "Z obchodního případu, nabídky a historie komunikace AI vybere správnou šablonu a doplní do ní údaje, rozsah, termíny a ceny. Ujednání od vašeho právníka nemění. Obchodník návrh projde a pošle. Bez slepování z loňského Wordu."
+        "title": "Typ podpisu projdeme dokument po dokumentu",
+        "body": "U každého druhu dokumentu předem řekneme, jestli prostý podpis stačí. Kde ne, doporučíme kvalifikovaný podpis nebo papír. Právní radu nedáváme, u citlivých smluv doporučíme vašeho právníka."
       },
       {
-        "title": "Hlídání nepodepsaných dokumentů",
-        "body": "Second Brain může hlídat, která smlouva visí déle, než je u vás zvykem, a upozornit odpovědného člověka. Ráno víte, koho dnes urgovat."
+        "title": "Zbytek se dál podepisuje na papíře",
+        "body": "Začíná se jedním typem dokumentu. Ostatní se podepisují postaru, dokud si neověříte, že se podepsaná PDF ukládají ke správným klientům."
       },
       {
-        "title": "Zeptáte se a máte odpověď",
-        "body": "„Má ten zákazník podepsaný servisní dodatek?“ Odpověď přijde i s odkazem na podepsanou verzi, nikdo neprochází tři schránky."
-      },
-      {
-        "title": "Člověk rozhoduje",
-        "body": "AI navrhuje a hlídá. Co se odešle k podpisu, schvaluje vždy člověk, a u každého dokumentu je vidět kdo."
+        "title": "Dokumenty u nás nezůstanou",
+        "body": "Když se službou skončíte, nemusíte nic stahovat ani převádět. Podepsaná PDF i protokoly už u svých klientů máte."
       }
-    ]
-  },
-  "systems": {
-    "title": "Napojíme podpis na systémy, které už máte",
-    "items": [
-      "[Raynet CRM](/raynet/)",
-      "[CRM na míru](/crm/)",
-      "[ERP na míru](/erp/)",
-      "[Google Workspace](/google-workspace/) a Google Disk",
-      "e-mail",
-      "sdílené úložiště dokumentů"
-    ]
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
-    "items": [
-      "Potřebujete podpis pro jednání s úřady nebo tam, kde ho v určité podobě vyžaduje zákon. Na to je uznávaný nebo kvalifikovaný podpis, případně datová schránka.",
-      "Podepisujete pár dokumentů ročně. Vytisknout a podepsat vás vyjde levněji a nikdo se nemusí nic učit. Smysl to začíná dávat, když podpisy řešíte každý týden a čeká na ně zakázka nebo faktura.",
-      "Máte Raynet a stačí vám podepsat nabídku nebo smlouvu přímo z něj. Raynet má vlastní doplněk pro elektronické podpisy ([ceník Raynetu](https://raynet.cz/cenik/)) a my vám řekneme, jestli vám stačí.",
-      "Chcete jen podepisovat a dokumenty nepotřebujete mít u zakázky. Pak stačí samostatná aplikace na podpis. Když je to váš případ, řekneme vám to rovnou."
-    ]
-  },
-  "process": {
-    "title": "Jak spolupráce probíhá",
-    "steps": [
+    ],
+    "risksLabel": "Co se stává u protistrany",
+    "risks": [
       {
-        "title": "30 minut nad vašimi dokumenty",
-        "body": "Ukážete nám, co a s kým podepisujete a kde dnes dokumenty vznikají a končí. Řekneme, jestli vám PeakFlow Podpis pomůže, nebo stačí něco jednoduššího."
+        "title": "E-mail s odkazem skončí ve spamu",
+        "body": "Stav dokumentu pak ukáže, že ho nikdo neotevřel. Odkaz jde poslat znovu nebo zákazníkovi zavolat, ať se podívá do nevyžádané pošty."
       },
       {
-        "title": "Šablony a typ podpisu",
-        "body": "Vybereme dokumenty, kterými začít, a připravíme šablony z vašich vzorů. U každého typu dokumentu s vámi projdeme, jestli pro něj tenhle podpis stačí, nebo potřebujete kvalifikovaný. Rozsah a cenu dostanete předem a písemně."
-      },
-      {
-        "title": "Napojení a první dokument",
-        "body": "Podpis napojíme na vaše CRM, ERP nebo úložiště. První ostré dokumenty pošlete vy a zkontrolujeme spolu, že se podepsaná verze uložila, kam má."
-      },
-      {
-        "title": "Provoz",
-        "body": "PeakFlow Podpis provozujeme jako službu. Hlídáme, že podpis i ukládání fungují, a šablony upravíme, když se změní váš vzor smlouvy."
+        "title": "Zákazník chce papír",
+        "body": "Někdo podpis v telefonu odmítne. Pak dostane papír jako dřív a smlouvu nahrajete ke klientovi ručně."
       }
     ]
   },
   "faq": [
     {
       "q": "Je elektronický podpis smlouvy platný?",
-      "a": "Ano, u většiny obchodních dokumentů. Podle [nařízení eIDAS](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32014R0910) nelze elektronickému podpisu upřít právní účinky jen proto, že je elektronický, a [občanský zákoník (§ 561)](https://www.zakonyprolidi.cz/cs/2012-89) u písemné formy elektronický podpis připouští. Rozhoduje typ dokumentu a to, na čem se strany dohodnou. Kdy nestačí, je v tabulce výše. Druhy podpisu podrobně rozebírá článek [elektronický podpis smluv](/blog/elektronicky-podpis-smluv/)."
+      "a": "U většiny obchodních dokumentů ano. Podle [nařízení eIDAS](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32014R0910) nelze podpisu upřít právní účinky jen proto, že je elektronický, a [občanský zákoník (§ 561 a 562)](https://www.zakonyprolidi.cz/cs/2012-89) připouští u písemné formy i elektronickou podobu, pokud jde zachytit obsah a určit, kdo jednal. Záleží na typu dokumentu a na dohodě stran. Podrobněji v článku [elektronický podpis smluv](/blog/elektronicky-podpis-smluv/)."
     },
     {
       "q": "Jaký je rozdíl mezi prostým, zaručeným a kvalifikovaným elektronickým podpisem?",
-      "a": "Prostý podpis je jakékoli elektronické stvrzení, třeba podpis prstem na displeji nebo potvrzení přes odkaz v e-mailu. Zaručený je jednoznačně spojený s podepisujícím a je z něj poznat, kdyby se dokument po podpisu změnil. Kvalifikovaný se vytváří kvalifikovaným prostředkem na základě kvalifikovaného certifikátu a podle [eIDAS](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32014R0910) má stejný účinek jako vlastnoruční podpis. Pro běžné obchodní dokumenty firmám obvykle stačí nižší úroveň, vůči úřadům zákon chce uznávaný podpis."
+      "a": "Prostý je jakékoli elektronické stvrzení, třeba podpis prstem na displeji. Zaručený je jednoznačně spojený s podepisujícím a prozradí, kdyby se dokument po podpisu změnil. Kvalifikovaný vzniká s kvalifikovaným certifikátem a má stejný účinek jako vlastnoruční podpis. PeakFlow Podpis je prostý podpis doplněný ověřením kódem, protokolem a otiskem dokumentu."
     },
     {
-      "q": "Jak podepsat smlouvu online, když zákazník nemá žádnou aplikaci?",
-      "a": "Nic instalovat nemusí. Dostane e-mail s odkazem, dokument si přečte a podepíše z mobilu nebo počítače. Podepsanou verzi pak uložíme k jeho zakázce ve vašem systému."
+      "q": "Musí zákazník něco instalovat nebo se registrovat?",
+      "a": "Ne. Přijde mu e-mail s odkazem. Po otevření dostane do stejné schránky kód, smlouvu si přečte v telefonu nebo na počítači a podepíše prstem. Podepsané PDF mu pak přijde e-mailem."
     },
     {
-      "q": "Jde podepsat předávací protokol přímo u zákazníka?",
-      "a": "Ano, podpis prstem na telefonu nebo tabletu technika vám nastavíme. Podepsaný protokol se uloží k zakázce hned po podpisu a fakturace nečeká na papír."
+      "q": "Jak se pozná, že dokument po podpisu nikdo nezměnil?",
+      "a": "Z dokumentu, který odchází k podpisu, se spočítá otisk. Najdete ho v protokolu a uložený je i mimo váš systém. Kdyby někdo text smlouvy později upravil, otisk nebude sedět."
     },
     {
-      "q": "Napojí se elektronický podpis na Raynet nebo naše ERP?",
-      "a": "Napojení je hlavní smysl služby. Dokument vzniká z dat v [CRM](/crm/) nebo [ERP](/erp/) a podepsaný se vrací k firmě a zakázce. [Raynet](/raynet/) zavádíme a rozšiřujeme, takže napojení podpisu na obchodní proces v něm s vámi probereme na začátku."
+      "q": "Na jaký systém se podpis napojí?",
+      "a": "Na ten, ve kterém vedete klienty a zakázky: [CRM](/crm/), [ERP](/erp/) nebo vlastní aplikaci. Potřebujeme do něj umět zapsat soubor ke klientovi. U ECOTERMu je panel podpisu přímo v kartě klienta."
     },
     {
-      "q": "Kolik stojí elektronický podpis pro firmu?",
-      "a": "Ceník na webu nemáme, cena záleží na počtu dokumentů a na tom, na co se podpis napojuje. Cenu za konkrétní rozsah dostanete předem a písemně. Z čeho se cena automatizace skládá obecně, rozebírá článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/)."
-    },
-    {
-      "q": "Kdy elektronický podpis nestačí?",
-      "a": "U podání vůči úřadům, kde zákon chce uznávaný nebo kvalifikovaný podpis, a u listin, kde se vyžaduje úředně ověřený podpis. Tam PeakFlow Podpis nepoužívejte. U citlivých smluv doporučujeme konzultaci s právníkem, právní rady nedáváme."
+      "q": "Kolik elektronický podpis pro firmu stojí?",
+      "a": "Záleží na tom, kolik dokumentů měsíčně podepisujete a na co se podpis napojuje. Částku znáte před zapojením. Z čeho se cena automatizace skládá obecně, popisuje článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/)."
     }
   ],
   "related": {
     "landings": [
-      "automatizace",
       "crm",
+      "evidence-smluv",
       "erp",
-      "google-workspace"
+      "automatizace"
     ],
     "articles": [
       "elektronicky-podpis-smluv",
@@ -391,8 +315,12 @@
     ]
   },
   "cta": {
-    "title": "Ukažte nám dokument, na jehož podpis čekáte nejdéle",
-    "body": "Zavolejte nebo napište. Za 30 minut projdeme, co a s kým podepisujete, a řekneme, jak by podpis fungoval napojený na vaše systémy. Stačí jeden vzor smlouvy nebo protokolu a vědět, v čem vedete zákazníky a zakázky.",
-    "button": "Chci vidět, jak by podpis fungoval u nás"
+    "title": "První smlouvu si podepíšete sami, na zkoušku",
+    "body": "Zavolejte nebo napište, co a s kým podepisujete. Na hovoru si podepíšete ukázkovou smlouvu a projdeme vaše typy dokumentů jeden po druhém.",
+    "button": "Ukázka podpisu naživo",
+    "heroLink": {
+      "text": "Napojení u ECOTERMu",
+      "href": "#reference"
+    }
   }
 }
