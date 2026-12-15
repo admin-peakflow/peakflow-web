@@ -281,7 +281,7 @@
   },
   "proof": {
     "title": "Co už běží",
-    "body": "PeakFlow Podpis provozujeme jako vlastní službu od prosince 2026 a první firma přes něj podepisuje své dokumenty. Podpis na displeji používáme i ve vlastní firmě PackLabs: lidé v provozu v aplikaci PackLabsApp v telefonu stvrzují absolvovaná školení. Víc v [referencích](/reference/). U každého druhu dokumentu s vámi na začátku projdeme, jestli pro něj PeakFlow Podpis stačí. Právní radu nedáváme, u citlivých smluv doporučíme ověřit postup s vaším právníkem."
+    "body": "PeakFlow Podpis provozujeme jako vlastní službu a je napojený na systém zakázek klienta z oboru montáží. Podpis na displeji používáme i ve vlastní firmě PackLabs: lidé v provozu v aplikaci PackLabsApp v telefonu stvrzují absolvovaná školení. Víc v [referencích](/reference/). U každého druhu dokumentu s vámi na začátku projdeme, jestli pro něj PeakFlow Podpis stačí. Právní radu nedáváme, u citlivých smluv doporučíme ověřit postup s vaším právníkem."
   },
   "ai": {
     "title": "Podpis uzavírá tok, který začíná v CRM",

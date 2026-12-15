@@ -4,7 +4,8 @@
  *
  * Pravidla: jen ověřené funkce a stav. Screenshoty jen z ukázkové verze
  * s vymyšlenými daty, nikdy z ostrého provozu (osobní údaje zaměstnanců
- * a zákazníků). Žádná provozní čísla klienta bez podkladu.
+ * a zákazníků). Žádná provozní čísla klienta bez podkladu. Žádná data spuštění
+ * ve stavech (rozhodnutí majitele 15. 12. 2026).
  *
  * Zdroje (ověřeno 2026-12-11):
  * - PackLabs vault: 18 - PackLabs ERP/(C) PackLabsApp - Manuál (screenshoty
@@ -57,7 +58,7 @@ export const APPS: App[] = [
       "Výkon každého pracovníka vůči normě produktu",
       "Česky i ukrajinsky, instaluje se na plochu jako aplikace",
     ],
-    status: "V provozu od listopadu 2026",
+    status: "V provozu",
     stack: "Cloudflare Workers + D1",
     story: {
       before:
@@ -93,7 +94,7 @@ export const APPS: App[] = [
         "Zapíše hovor, založí úkol, připraví a pošle nabídku nebo ji převede na objednávku s dopravou. Obchodníkovi stačí napsat jednu větu.",
         "Najde, komu se ozvat, a odpoví, kdy a čím se zákazníkovi veze. Pracuje s oprávněními daného člověka a zapisuje až po jeho potvrzení.",
       ],
-      aiStatus: "Běží od října 2026",
+      aiStatus: "Běží",
     },
     caseLink: {
       href: "/weby/dreamy/",

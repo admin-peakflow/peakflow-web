@@ -266,7 +266,7 @@
   },
   "ai": {
     "title": "Z odpovědi poptávka, úkol nebo zápis. A první krok k Second Brainu",
-    "body": "Asistent, který jen odpovídá, ušetří čas. Asistent napojený na vaše systémy z rozhovoru rovnou udělá práci: založí poptávku v [Raynetu](/raynet/), připraví úkol pro obchodníka nebo návrh zápisu do znalostí firmy. Je to zároveň nejmenší první krok k [Second Brainu](/second-brain/). Začíná nad dokumenty a postupy, později se dá rozšířit o živá data ze systémů a o agenty, kteří sami hlídají provoz. Do systémů se zapisuje jen to, co schválí člověk.",
+    "body": "Asistent, který jen odpovídá, je dobrý začátek. Asistent napojený na vaše systémy z rozhovoru rovnou udělá práci: založí poptávku v [Raynetu](/raynet/), připraví úkol pro obchodníka nebo návrh zápisu do znalostí firmy. Je to zároveň nejmenší první krok k [Second Brainu](/second-brain/). Začíná nad dokumenty a postupy, později se dá rozšířit o živá data ze systémů a o agenty, kteří sami hlídají provoz. Do systémů se zapisuje jen to, co schválí člověk.",
     "items": [
       {
         "title": "Poptávka rovnou v CRM",

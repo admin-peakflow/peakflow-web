@@ -2,102 +2,75 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { CASES } from "@/lib/cases";
-import { RUNNING } from "@/lib/running";
-import { APPS } from "@/lib/apps";
-import styles from "../subpage.module.css";
+import { ReferenceFilter } from "@/components/ReferenceFilter";
+import { AutoScrollShots } from "@/components/AutoScrollShots";
+import { ReferenceCard } from "@/components/landing/sections/References";
+import { getAllReferences, isNumberAllowed, isUsableReference, type ReferenceCategory } from "@/lib/references";
+import styles from "./page.module.css";
+
+/**
+ * /reference/ z knihovny referencí (content/reference/library.json).
+ * Karty s obrázkem a čísly, filtr podle kategorie. Štítky stavu se nezobrazují
+ * (pokyn majitele 15. 12. 2026), poptávky a stažené reference se nevypisují.
+ */
 
 export const metadata: Metadata = {
-  title: "Reference",
+  title: "Reference: aplikace, data a weby s čísly",
   description:
-    "Aplikace v provozu (PackLabsApp, DreamyApp), rozpracované systémy (ERP, automatizace nad Raynetem) a šest webů naostro. Bez vymyšlených referencí.",
+    "Reference PeakFlow: DreamyApp, vlastní CRM ECOTERMu, PackLabsApp, hlídač účetnictví a weby FS Composites, Foller či Grig. U každé čísla, která můžeme doložit.",
+  alternates: { canonical: "/reference/" },
 };
 
+const CATEGORIES: { value: ReferenceCategory; label: string }[] = [
+  { value: "aplikace", label: "Aplikace" },
+  { value: "data", label: "Data" },
+  { value: "weby", label: "Weby" },
+  { value: "ai", label: "AI" },
+];
+
 export default function ReferencePage() {
+  const refs = getAllReferences().filter((r) => r.showOnReferencePage && isUsableReference(r));
+  const options = [
+    { value: "vse", label: "Vše", count: refs.length },
+    ...CATEGORIES.map((c) => ({ ...c, count: refs.filter((r) => r.category === c.value).length })).filter((c) => c.count > 0),
+  ];
+
   return (
     <>
       <SiteHeader active="reference" />
 
-      <main>
+      <main data-accent="teal">
         <section className={styles.hero} data-track-location="hero">
           <div className={styles.heroInner}>
-            <h1 className={styles.h1}>Co právě běží</h1>
-            <p className={styles.heroLead}>
-              <strong>Žádné vymyšlené reference a čísla bez podkladu.</strong> Tohle
-              stavíme nebo provozujeme teď. Jména klientů uvádíme až s jejich souhlasem
-              a case studies s čísly přidáme, jakmile budou změřené.
-            </p>
-          </div>
-        </section>
-
-        <section className={styles.section}>
-          <div className={styles.inner}>
-            <h2 className={styles.h2}>Aplikace v provozu</h2>
-            <ul className={styles.rows}>
-              {APPS.map((app) => (
-                <li key={app.id} className={styles.row}>
-                  <div>
-                    <h3 className={styles.rowTitle}>
-                      <Link href={`/#${app.id}`}>{app.name}</Link>: {app.title.charAt(0).toLowerCase() + app.title.slice(1)}
-                    </h3>
-                    <p className={styles.rowBody}>
-                      {app.client}. {app.points.slice(0, 2).join(". ")}.
-                    </p>
-                  </div>
-                  <span className={`${styles.status} ${styles.status_live}`}>{app.status}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
-        <section className={styles.section}>
-          <div className={styles.inner}>
-            <h2 className={styles.h2}>Rozpracované projekty</h2>
-            <ul className={styles.rows}>
-              {RUNNING.map((item) => (
-                <li key={item.title} className={styles.row}>
-                  <div>
-                    <h3 className={styles.rowTitle}>
-                      {item.href ? <Link href={item.href}>{item.title}</Link> : item.title}
-                    </h3>
-                    <p className={styles.rowBody}>{item.body}</p>
-                  </div>
-                  <span className={`${styles.status} ${styles[`status_${item.tone}`]}`}>
-                    {item.status}
-                  </span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-
-        <section className={`${styles.section} ${styles.sectionWhite}`} id="weby">
-          <div className={styles.inner}>
-            <h2 className={styles.h2}>Weby, které jsme postavili</h2>
+            <h1 className={styles.h1}>Reference</h1>
             <p className={styles.lead}>
-              Web je u nás vstupní brána do systému: poptávka z formuláře jde rovnou do
-              CRM, obsah se dá měřit a rozšiřovat. Všechny běží naostro.
+              Aplikace, přehledy z dat a weby pro firmy, které můžeme jmenovat, a u každé čísla,
+              která umíme doložit. Obrazovky aplikací jsou z ukázkové verze s vymyšlenými daty,
+              weby jsou skutečné.
             </p>
-            <ul className={styles.rows}>
-              {CASES.map((c) => (
-                <li key={c.slug} className={styles.row}>
-                  <div>
-                    <h3 className={styles.rowTitle}>
-                      <Link href={`/weby/${c.slug}/`} data-track-select={`reference-${c.slug}`}>
-                        {c.name}
-                      </Link>
-                    </h3>
-                    <p className={styles.rowBody}>{c.headline}</p>
-                  </div>
-                  <span className={styles.rowMeta}>{c.field}</span>
-                </li>
-              ))}
-            </ul>
-            <p className={styles.more}>
-              <Link href="/weby/">Všechny weby s ukázkami</Link>
-            </p>
+            <ReferenceFilter
+              targetId="reference-grid"
+              options={options}
+              className={styles.filter}
+              buttonClassName={styles.filterBtn}
+            />
           </div>
+        </section>
+
+        <section className={styles.section}>
+          <div id="reference-grid" className={styles.grid} data-filter="vse">
+            {refs.map((r) => {
+              const numbers = r.numbers.filter(isNumberAllowed).slice(0, 3).map((n) => `${r.key}.${n.id}`);
+              return (
+                <div key={r.key} data-cat={r.category} className={styles.cell}>
+                  <ReferenceCard r={r} numbers={numbers} image={r.images[0]?.src} />
+                </div>
+              );
+            })}
+          </div>
+          <p className={styles.more}>
+            <Link href="/weby/">Všechny weby s ukázkami a case studies →</Link>
+          </p>
         </section>
 
         <section className="wrap wrapTight" style={{ paddingBottom: 112 }} data-track-location="final_cta">
@@ -119,6 +92,7 @@ export default function ReferencePage() {
       </main>
 
       <SiteFooter />
+      <AutoScrollShots />
     </>
   );
 }

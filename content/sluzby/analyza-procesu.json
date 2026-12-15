@@ -98,7 +98,7 @@
       {
         "label": "Každý chce něco jiného",
         "before": "Obchod chce řešit CRM, účetní faktury, provoz plán výjezdů. Porada skončí bez rozhodnutí, protože nikdo neví, co by přineslo nejvíc.",
-        "after": "Všechny procesy jsou v jednom katalogu s odhadem hodin týdně a **doporučeným pořadím**. Rozhoduje se nad čísly, ne podle toho, kdo je na poradě nejhlasitější.",
+        "after": "Všechny procesy jsou v jednom katalogu s odhadem pracnosti a **doporučeným pořadím**. Rozhoduje se nad čísly, ne podle toho, kdo je na poradě nejhlasitější.",
         "ai": [
           "Ze zápisů z rozhovorů sestaví seznam procesů, který pak projdeme s vámi",
           "Upozorní, když dva týmy popisují stejný přepis z opačné strany"
@@ -342,8 +342,8 @@
     ]
   },
   "proof": {
-    "title": "Z praxe: katalog pro poradenskou firmu s více než deseti obchodníky",
-    "body": "Pro poradenskou firmu s více než deseti obchodníky na Raynetu jsme vedli analytické sezení s obchodem a vedením a sepsali katalog automatizací. Obchod nám popsal svůj běžný týden: zápisy po schůzkách večer u počítače, poptávky z webu, které se k obchodníkovi dostaly až za dny, a čísla do reportu opisovaná ručně. V katalogu skončil mimo jiné asistent obchodníka, doplňování údajů o firmách do CRM, pravidla, kterému obchodníkovi klient patří, a plánování cest. Začít jsme **doporučili opravou dat v Raynetu a napojením formulářů**, teprve nad tím stavět další automatizace. Firma si k tomu sama stanovila pravidla: žádné nahrávání telefonátů, nic neodchází klientům automaticky a obchodníci nebudou data čistit ručně. Realizace je před startem, proto žádné naměřené úspory neuvádíme. Jak takový výstup vypadá, ukazuje náš veřejný [katalog 15 automatizací](/katalog/)."
+    "title": "Z praxe: jak vypadá katalog automatizací",
+    "body": "Jak výstup analýzy vypadá, ukazuje náš veřejný [katalog 15 automatizací](/katalog/): co která automatizace dělá, kdy se vyplatí a co k ní potřebujete. Katalogy, které sepisujeme pro konkrétní firmy, zůstávají interní."
   },
   "notFor": {
     "title": "Kdy analýzu nepotřebujete",
@@ -406,7 +406,7 @@
     },
     {
       "q": "Co když analýza ukáže, že automatizovat nemáme co?",
-      "a": "Pak to napíšeme. Někdy stačí zapnout funkci, kterou váš systém už má, nebo upravit postup bez jakéhokoli vývoje. I to je výsledek, který ušetří peníze za nástroj, který byste nepotřebovali."
+      "a": "Pak to napíšeme. Někdy stačí zapnout funkci, kterou váš systém už má, nebo upravit postup bez jakéhokoli vývoje. I to je výsledek: nekoupíte nástroj, který byste nepotřebovali."
     }
   ],
   "related": {

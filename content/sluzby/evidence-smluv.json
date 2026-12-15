@@ -347,7 +347,7 @@
   },
   "proof": {
     "title": "Na čem stavíme",
-    "body": "Na evidenci smluv zatím nemáme hotový klientský projekt, a proto ho tu neukazujeme. Stavíme ji ze stejných dílů, které už provozujeme: [PeakFlow Podpis](/elektronicky-podpis/) běží jako naše vlastní služba od prosince 2026 a první firma přes něj podepisuje své dokumenty. A platí u nás pravidlo „hotovo = důkaz“: každé řešení má automatickou kontrolu, která ověří, že dělá, co má, a bez ní ho nepředáme."
+    "body": "Na evidenci smluv zatím nemáme hotový klientský projekt, a proto ho tu neukazujeme. Stavíme ji ze stejných dílů, které už provozujeme: [PeakFlow Podpis](/elektronicky-podpis/) běží jako naše vlastní služba, napojená na systém zakázek klienta z oboru montáží. A platí u nás pravidlo „hotovo = důkaz“: každé řešení má automatickou kontrolu, která ověří, že dělá, co má, a bez ní ho nepředáme."
   },
   "notFor": {
     "title": "Kdy nás nepotřebujete",

@@ -162,7 +162,7 @@ const TILES = [
     track: "sluzba-automatizace",
     title: "Raynet CRM a automatizace obchodu",
     body: "Zavedeme Raynet do firmy a postavíme nad ním automatizace: zápisy e‑mailů, připomínky, objednávky i faktury. Člověk schvaluje jen výjimky.",
-    ref: "Například ECOTERM s.r.o.: e‑maily z obchodní schránky se do Raynetu zapisují samy, každý den.",
+    ref: "Například FS Composites a Foller: poptávka z webu se v Raynetu sama založí jako lead.",
     mock: <FlowMock />,
     wide: true,
   },

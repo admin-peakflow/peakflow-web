@@ -11,7 +11,7 @@
     "points": [
       "Fáze, pole a záložky podle vašeho obchodního procesu",
       "Data z Excelu a starého CRM bez duplicitních firem",
-      "E-maily se samy zapisují k obchodním případům, u ECOTERM s.r.o. od října 2026",
+      "E-maily se samy zapisují k obchodním případům",
       "AI připraví podklady a návrh, zapisuje **až po potvrzení**"
     ]
   },
@@ -336,8 +336,8 @@
     ]
   },
   "proof": {
-    "title": "Z praxe: ECOTERM s.r.o.",
-    "body": "Pro ECOTERM s.r.o. jsme zavedli Raynet a nastavili automatický zápis e-mailů z obchodní schránky k obchodním případům. **Běží každý den od října 2026.** Další příklady najdete v [referencích](/reference/). Pro poradenskou firmu s 11 obchodníky na Raynetu jsme sepsali katalog automatizací: asistenta obchodníka, hájení klientů, plánování tras a doplňování dat do Raynetu. Realizace je před startem."
+    "title": "Z praxe: poptávky z webu rovnou v Raynetu",
+    "body": "U webů FS Composites a Foller se každá poptávka z formuláře sama založí v Raynetu jako lead, označená podle zdroje, takže obchodník ví, odkud přišla. Další příklady najdete v [referencích](/reference/)."
   },
   "notFor": {
     "title": "Kdy nás nepotřebujete",

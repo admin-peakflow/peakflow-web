@@ -233,7 +233,7 @@
   },
   "features": {
     "title": "Párování faktur s objednávkami a co dalšího hlídáme",
-    "intro": "Samotné přečtení faktury dnes umí leckterý program, někdy i účetní program, který už máte. Čas a peníze ušetří až kontrola kolem ní. Jak spočítat, jestli se vám to vyplatí, popisuje článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/).",
+    "intro": "Samotné přečtení faktury dnes umí leckterý program, někdy i účetní program, který už máte. Víc práce vrátí až kontrola kolem ní. Jak spočítat, jestli se vám to vyplatí, popisuje článek [kolik stojí automatizace](/blog/kolik-stoji-automatizace/).",
     "items": [
       {
         "title": "Duplicity",
@@ -267,46 +267,6 @@
         "title": "Přehled toho, co se zaseklo",
         "body": "Jedno místo, kde účetní vidí, co prošlo kontrolou bez výjimky, co čeká na schválení a co bylo vráceno dodavateli. Uzávěrka bez honění kolegů."
       }
-    ]
-  },
-  "table": {
-    "title": "Jak si spočítat, kolik času vytěžování vrátí",
-    "head": [
-      "Co dosadit",
-      "Kde to vzít",
-      "Příklad (ilustrační čísla, dosaďte svá)"
-    ],
-    "rows": [
-      [
-        "Počet přijatých faktur za měsíc",
-        "Z účetního systému, kniha přijatých faktur za poslední 3 měsíce, průměr",
-        "400 faktur"
-      ],
-      [
-        "Minut na fakturu",
-        "Změřte stopkami na 20 fakturách: dohledání, opsání, dohledání objednávky, schválení",
-        "6 minut"
-      ],
-      [
-        "Hodin měsíčně",
-        "faktury × minuty ÷ 60",
-        "400 × 6 ÷ 60 = 40 hodin"
-      ],
-      [
-        "Podíl, který odpadne",
-        "Váš odhad. Výjimky a kontrola zůstávají na člověku, skutečný podíl ukáže až souběh",
-        "70 % → zhruba 28 hodin měsíčně"
-      ],
-      [
-        "Náklad na hodinu",
-        "(hrubá mzda + odvody zaměstnavatele) ÷ odpracované hodiny",
-        "500 Kč → zhruba 14 000 Kč měsíčně"
-      ],
-      [
-        "Co ve vzorci není",
-        "Faktura zaplacená dvakrát, propadlé skonto, úrok z prodlení, uzávěrka závislá na jednom člověku",
-        "Jedna dvakrát zaplacená faktura může převážit měsíc opisování. Spočítejte zvlášť"
-      ]
     ]
   },
   "ai": {
@@ -384,7 +344,7 @@
   "faq": [
     {
       "q": "Co je vytěžování faktur?",
-      "a": "Vytěžování faktur, někdy též vytěžování dokladů, je automatické zpracování faktur od dodavatelů: údaje z PDF nebo skenu se přečtou a zapíšou do účetního systému, takže je účetní neopisuje, jen kontroluje. Samotná digitalizace přijatých faktur ale ušetří jen část práce. Víc vrátí porovnání s objednávkou, hlídání duplicit a schvalování."
+      "a": "Vytěžování faktur, někdy též vytěžování dokladů, je automatické zpracování faktur od dodavatelů: údaje z PDF nebo skenu se přečtou a zapíšou do účetního systému, takže je účetní neopisuje, jen kontroluje. Samotná digitalizace přijatých faktur ale pokryje jen část práce. Víc vrátí porovnání s objednávkou, hlídání duplicit a schvalování."
     },
     {
       "q": "Je to hotový program, nebo řešení na míru?",

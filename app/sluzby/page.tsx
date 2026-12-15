@@ -39,7 +39,7 @@ const SERVICES: Service[] = [
       ["Zakázka od poptávky po fakturu", "Obchod, plánování, realizace a vyúčtování v jednom toku, bez přepisování."],
       ["Montáže a technici v terénu", "Plán, podklady a protokoly v mobilu. Zákazník dostane oznámení sám."],
       ["Napojení na to, co máte", "Raynet, účetnictví, e‑shop i starší systémy bez API."],
-      ["Bez licencí za uživatele", "Provoz v cloudu za jednotky dolarů měsíčně. Kód a data patří vám."],
+      ["Bez licencí za uživatele", "Platíte vývoj a provoz, ne licenci za každého uživatele. Kód a data patří vám."],
     ],
   },
   {
@@ -47,7 +47,7 @@ const SERVICES: Service[] = [
     track: "sluzba-automatizace",
     title: "Raynet CRM a automatizace obchodu",
     body: "Zavedeme Raynet do firmy: obchodní proces, vlastní pole a záložky, převod dat a zaškolení týmu. Nad ním postavíme automatizace, které převezmou rutinu pozice. Zapíšou komunikaci, připomenou další krok, zpracují objednávku nebo fakturu. Člověk jen schvaluje výjimky.",
-    reference: "Například ECOTERM s.r.o.: e‑maily z obchodní schránky se do Raynetu zapisují samy každý den, od října 2026.",
+    reference: "Například FS Composites a Foller: poptávka z webu se v Raynetu sama založí jako lead, označená podle zdroje.",
     audience:
       "obchodní týmy v Raynetu nebo jiném CRM a back‑office, které tráví hodiny přepisováním.",
     white: true,

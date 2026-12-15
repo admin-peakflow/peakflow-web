@@ -3,8 +3,10 @@
  * a /reference/.
  *
  * Pravidla:
- * - Stav psát poctivě („připraveno k nasazení“, ne „nasazeno“).
+ * - Stav psát poctivě („připraveno k nasazení“, ne „nasazeno“). Žádná data spuštění.
  * - Klienty anonymně, dokud písemně neschválí jméno. Žádná čísla bez podkladu.
+ * - Poptávky nejsou reference. ECOTERM vedle Raynetu nikdy (content/reference/library.json,
+ *   klíč raynet-ecoterm: zavedení Raynetu je stažené).
  * - Až bude case study s čísly, přidat sem odkaz `href` na detail.
  */
 export type Running = {
@@ -17,22 +19,10 @@ export type Running = {
 
 export const RUNNING: Running[] = [
   {
-    title: "Raynet CRM pro ECOTERM s.r.o.",
-    body: "Zavedení Raynetu a automatický zápis e‑mailové komunikace z obchodní schránky k obchodním případům. Běží každý den a výpadky se samy dohánějí.",
-    status: "Běží od října 2026",
-    tone: "live",
-  },
-  {
-    title: "ERP pro montážní firmu",
-    body: "Obchod, montáže, odečty a správa v jednom systému místo tabulek. Provoz vyjde na jednotky dolarů měsíčně.",
-    status: "Připraveno k nasazení",
+    title: "Vlastní CRM pro ECOTERM s.r.o.",
+    body: "Obchodní případy, pošta ze dvou obchodních schránek tříděná ke klientům, zakázky s plánem montáží a podpis smluv v mobilu. Na vlastním serveru firmy, s dvoufázovým přihlášením a nočními zálohami.",
+    status: "Nasazeno, převod dat probíhá",
     tone: "ready",
-  },
-  {
-    title: "Automatizace obchodu pro poradenskou firmu",
-    body: "Asistent obchodníka a automatické doplňování dat do Raynetu pro celý obchodní tým.",
-    status: "Před startem realizace",
-    tone: "next",
   },
   {
     title: "Firemní AI asistent v PackLabs",

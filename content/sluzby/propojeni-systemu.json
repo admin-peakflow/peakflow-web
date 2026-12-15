@@ -337,7 +337,7 @@
   },
   "proof": {
     "title": "Co už běží",
-    "body": "**ECOTERM s.r.o.**: zavedli jsme Raynet CRM a propojili ho s obchodní schránkou. Od října 2026 se e-maily každý den samy zapisují k obchodním případům, a když se zápis kvůli výpadku zastaví, po obnovení se sám dožene. U webů, které jsme postavili, jde každá poptávka z formuláře rovnou do CRM, například u výrobce strojů. Propojení s účetními programy POHODA, Money a ABRA nabízíme, klientskou referenci k nim zatím nemáme. Proto u nich vždy začínáme souběhem na vašich datech a ruční postup vypínáme, až když čísla sedí. Víc v [referencích](/reference/)."
+    "body": "U webů, které jsme postavili, jde každá poptávka z formuláře rovnou do CRM, například u výrobce strojů. Propojení s účetními programy POHODA, Money a ABRA nabízíme, klientskou referenci k nim zatím nemáme. Proto u nich vždy začínáme souběhem na vašich datech a ruční postup vypínáme, až když čísla sedí. Víc v [referencích](/reference/)."
   },
   "notFor": {
     "title": "Kdy nás nepotřebujete",
@@ -392,7 +392,7 @@
     },
     {
       "q": "Co když propojení vypadne?",
-      "a": "Každé předání se zaznamenává a co se nepovede, jde do přehledu výjimek. Propojení stavíme tak, aby po obnovení dohnalo, co zameškalo, a stejný doklad nevznikl dvakrát. Zameškané se po výpadku samo dohání například u zápisu e-mailů do Raynetu pro ECOTERM."
+      "a": "Každé předání se zaznamenává a co se nepovede, jde do přehledu výjimek. Propojení stavíme tak, aby po obnovení dohnalo, co zameškalo, a stejný doklad nevznikl dvakrát."
     },
     {
       "q": "Musíme kvůli propojení měnit systémy?",
