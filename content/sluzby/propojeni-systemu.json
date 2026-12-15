@@ -2,7 +2,7 @@
   "slug": "propojeni-systemu",
   "draft": true,
   "navTitle": "Propojení systémů",
-  "title": "Propojení systémů: e-shop, CRM a účetnictví | PeakFlow",
+  "title": "Propojení systémů: e-shop, CRM a účetnictví",
   "description": "Propojení systémů: e-shop, CRM, účetnictví a sklad si předávají objednávky, faktury a úhrady samy. Za 30 minut řekneme, co u vás jde propojit.",
   "kicker": "Propojení systémů · integrace na míru",
   "h1": "Propojení systémů: e-shop, CRM, účetnictví a sklad, které si předávají data samy",
@@ -146,7 +146,11 @@
   },
   "table": {
     "title": "Hotový doplněk, nebo propojení na míru? Kdy stačí co",
-    "head": ["Situace", "Hotový doplněk", "Propojení na míru"],
+    "head": [
+      "Situace",
+      "Hotový doplněk",
+      "Propojení na míru"
+    ],
     "rows": [
       [
         "Které systémy",
@@ -244,7 +248,12 @@
     }
   ],
   "related": {
-    "landings": ["pohoda", "shoptet", "abra", "vytezovani-faktur"],
+    "landings": [
+      "pohoda",
+      "shoptet",
+      "abra",
+      "vytezovani-faktur"
+    ],
     "articles": [
       "pohoda-money-abra-srovnani",
       "pohoda-automatizace",

@@ -2,7 +2,7 @@
   "slug": "reporting",
   "draft": true,
   "navTitle": "Data a reporting",
-  "title": "Reporting pro vedení firmy bez ručního Excelu | PeakFlow",
+  "title": "Reporting pro vedení firmy bez ručního Excelu",
   "description": "Reporting pro vedení firmy bez opisování do Excelu. Data z ERP, e-shopu, CRM a účetnictví na jednom místě, každé ráno aktuální. Domluvte si úvodní hovor.",
   "kicker": "Data a reporting",
   "h1": "Reporting pro vedení firmy: přehledy, které se poskládají samy",
@@ -215,7 +215,11 @@
     }
   ],
   "related": {
-    "landings": ["second-brain", "erp", "propojeni-systemu"],
+    "landings": [
+      "second-brain",
+      "erp",
+      "propojeni-systemu"
+    ],
     "articles": [
       "manazersky-reporting-bez-excelu",
       "kdy-excel-nestaci",

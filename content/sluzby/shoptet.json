@@ -2,7 +2,7 @@
   "slug": "shoptet",
   "draft": true,
   "navTitle": "Shoptet na míru",
-  "title": "Úpravy Shoptetu na míru a propojení se systémy | PeakFlow",
+  "title": "Úpravy Shoptetu na míru a propojení se systémy",
   "description": "Úpravy Shoptetu na míru bez odstávky: rychlejší mobil, přehlednější kategorie a košík, objednávky napojené na účetnictví. Homepage klienta z 8,0 na 4,3 s.",
   "kicker": "Shoptet · úpravy, propojení a AI",
   "h1": "Shoptet na míru: úpravy e-shopu, propojení se systémy a AI poradce",
@@ -18,46 +18,112 @@
   "pains": {
     "title": "Poznáváte se?",
     "items": [
-      { "title": "Kód od tří dodavatelů", "body": "E-shop rostl po kouscích. Jeden dodavatel dělal menu, druhý košík, třetí popisky v externím editoru. Dnes nikdo neví, co na co navazuje, a každá změna je sázka do loterie." },
-      { "title": "Mobil se načítá věčnost", "body": "Zákazníci nakupují z telefonu a homepage se jim načítá několik sekund. Obrázky v popiscích mají klidně několik megabajtů za kus. Než se stránka načte, zákazník je pryč." },
-      { "title": "Objednávky ručně do účetnictví", "body": "Objednávka je v Shoptetu, faktura se píše znovu v účetním programu. Jméno, IČO, položky, doprava. Překlep ve variabilním symbolu a platba se nespáruje." },
-      { "title": "Sklad v e-shopu nesedí", "body": "E-shop ukazuje skladem, účetnictví ne. Někdo stavy dorovnává ručně a mezitím zákazník koupí poslední kus, který ráno odešel jinam." },
-      { "title": "Závozy v Excelu", "body": "Velké zboží rozvážíte vlastními auty. Adresy z objednávek se kopírují do tabulky, trasa se skládá v hlavě a řidič dostane papír." },
-      { "title": "Zákazník neví, co chce", "body": "U dražšího zboží se zákazník bojí vybrat špatně. Píše, volá, nebo nakoupí jinde, kde mu s výběrem pomohli." }
+      {
+        "title": "Kód od tří dodavatelů",
+        "body": "E-shop rostl po kouscích. Jeden dodavatel dělal menu, druhý košík, třetí popisky v externím editoru. Dnes nikdo neví, co na co navazuje, a každá změna je sázka do loterie."
+      },
+      {
+        "title": "Mobil se načítá věčnost",
+        "body": "Zákazníci nakupují z telefonu a homepage se jim načítá několik sekund. Obrázky v popiscích mají klidně několik megabajtů za kus. Než se stránka načte, zákazník je pryč."
+      },
+      {
+        "title": "Objednávky ručně do účetnictví",
+        "body": "Objednávka je v Shoptetu, faktura se píše znovu v účetním programu. Jméno, IČO, položky, doprava. Překlep ve variabilním symbolu a platba se nespáruje."
+      },
+      {
+        "title": "Sklad v e-shopu nesedí",
+        "body": "E-shop ukazuje skladem, účetnictví ne. Někdo stavy dorovnává ručně a mezitím zákazník koupí poslední kus, který ráno odešel jinam."
+      },
+      {
+        "title": "Závozy v Excelu",
+        "body": "Velké zboží rozvážíte vlastními auty. Adresy z objednávek se kopírují do tabulky, trasa se skládá v hlavě a řidič dostane papír."
+      },
+      {
+        "title": "Zákazník neví, co chce",
+        "body": "U dražšího zboží se zákazník bojí vybrat špatně. Píše, volá, nebo nakoupí jinde, kde mu s výběrem pomohli."
+      }
     ]
   },
   "how": {
     "title": "Jak propojení Shoptetu funguje: od objednávky po závoz",
     "intro": "Shoptet zůstává místem, kde zákazník nakupuje. Objednávka z něj pokračuje sama do systémů, kde se z ní stane faktura, výdej ze skladu a zásilka, a zpátky se vrací stav, který potřebuje zákazník. Co se zapisuje samo a co schvaluje člověk, určíte vy. Širší pohled na propojování dává stránka [Propojení systémů](/propojeni-systemu/).",
     "steps": [
-      { "title": "Objednávka v Shoptetu", "body": "Zákazník objedná a nikdo ji nemusí přeposílat ani přepisovat. Žádná se neztratí a žádná se nezapíše dvakrát." },
-      { "title": "Doklad v účetnictví", "body": "V POHODĚ, ABRA nebo Money vznikne faktura podle vašich číselných řad a se správným zákazníkem. Co nesedí, například neznámá sazba DPH, jde účetní, nezapíše se naslepo." },
-      { "title": "Sklad na jednom místě", "body": "Stav zásob platí v jednom systému a e-shop ho přebírá. Rozdíl se ukáže dřív, než na něj narazí zákazník." },
-      { "title": "Expedice a závozy", "body": "Zásilka k dopravci, nebo objednávka do plánu vlastních závozů. Stav a číslo zásilky se vrátí k objednávce." },
-      { "title": "Zákazník a obchod v CRM", "body": "Firemní zákazník a jeho objednávky se propíšou do CRM. Obchodník vidí, co kdo koupil a jestli zaplatil. Raynet zavádíme a rozšiřujeme, víc na stránce [Raynet CRM](/raynet/)." }
+      {
+        "title": "Objednávka v Shoptetu",
+        "body": "Zákazník objedná a nikdo ji nemusí přeposílat ani přepisovat. Žádná se neztratí a žádná se nezapíše dvakrát."
+      },
+      {
+        "title": "Doklad v účetnictví",
+        "body": "V POHODĚ, ABRA nebo Money vznikne faktura podle vašich číselných řad a se správným zákazníkem. Co nesedí, například neznámá sazba DPH, jde účetní, nezapíše se naslepo."
+      },
+      {
+        "title": "Sklad na jednom místě",
+        "body": "Stav zásob platí v jednom systému a e-shop ho přebírá. Rozdíl se ukáže dřív, než na něj narazí zákazník."
+      },
+      {
+        "title": "Expedice a závozy",
+        "body": "Zásilka k dopravci, nebo objednávka do plánu vlastních závozů. Stav a číslo zásilky se vrátí k objednávce."
+      },
+      {
+        "title": "Zákazník a obchod v CRM",
+        "body": "Firemní zákazník a jeho objednávky se propíšou do CRM. Obchodník vidí, co kdo koupil a jestli zaplatil. Raynet zavádíme a rozšiřujeme, víc na stránce [Raynet CRM](/raynet/)."
+      }
     ]
   },
   "features": {
     "title": "Úpravy Shoptetu na míru: co na e-shopu měníme",
     "intro": "Šablona Shoptetu je dobrý základ. Měníme jen to, co brzdí prodej, a do toho, co funguje, nesaháme. Takhle vypadaly úpravy na e-shopech, které jsme dělali.",
     "items": [
-      { "title": "Menu a kategorie", "body": "Navigace a filtry podle toho, co zákazník opravdu řeší. Ne „Matrace › Pěnové“, ale „spím na boku“ nebo „bolí mě záda“." },
-      { "title": "Produktový detail", "body": "Popisky, které odpovídají na otázky dřív, než je zákazník napíše. Hodnocení, sjednocené parametry a lišta s termínem doručení, která zůstane na očích." },
-      { "title": "Košík", "body": "Přehlednější košík a odznak s počtem kusů v hlavičce. Když nechcete, do košíku a objednávkového procesu nesaháme vůbec a měníme jen vzhled kolem." },
-      { "title": "Rychlost na mobilu", "body": "Těžké obrázky a skripty, které už nic nedělají. Rychlost změříme před úpravou a po ní, ať víte, co jste dostali." },
-      { "title": "Obsah a stránky", "body": "Nová homepage, stránky prodejen s mapou, značky, poradna s články. Popisky z externích editorů převedeme přímo do Shoptetu, kde je upravíte sami." },
-      { "title": "Úklid po předchozích dodavatelích", "body": "Začínáme rozborem vlastního kódu, který na e-shopu běží. Co se překrývá nebo nic nedělá, uklidíme. Další změny pak jdou rychleji a nic se při nich nerozbije jinde." },
-      { "title": "Druhá jazyková verze", "body": "Slovenský nebo jiný e-shop poskládaný z českého: přepočtené ceny, upravený sortiment a kontrola, že v překladu nezůstala čeština." }
+      {
+        "title": "Menu a kategorie",
+        "body": "Navigace a filtry podle toho, co zákazník opravdu řeší. Ne „Matrace › Pěnové“, ale „spím na boku“ nebo „bolí mě záda“."
+      },
+      {
+        "title": "Produktový detail",
+        "body": "Popisky, které odpovídají na otázky dřív, než je zákazník napíše. Hodnocení, sjednocené parametry a lišta s termínem doručení, která zůstane na očích."
+      },
+      {
+        "title": "Košík",
+        "body": "Přehlednější košík a odznak s počtem kusů v hlavičce. Když nechcete, do košíku a objednávkového procesu nesaháme vůbec a měníme jen vzhled kolem."
+      },
+      {
+        "title": "Rychlost na mobilu",
+        "body": "Těžké obrázky a skripty, které už nic nedělají. Rychlost změříme před úpravou a po ní, ať víte, co jste dostali."
+      },
+      {
+        "title": "Obsah a stránky",
+        "body": "Nová homepage, stránky prodejen s mapou, značky, poradna s články. Popisky z externích editorů převedeme přímo do Shoptetu, kde je upravíte sami."
+      },
+      {
+        "title": "Úklid po předchozích dodavatelích",
+        "body": "Začínáme rozborem vlastního kódu, který na e-shopu běží. Co se překrývá nebo nic nedělá, uklidíme. Další změny pak jdou rychleji a nic se při nich nerozbije jinde."
+      },
+      {
+        "title": "Druhá jazyková verze",
+        "body": "Slovenský nebo jiný e-shop poskládaný z českého: přepočtené ceny, upravený sortiment a kontrola, že v překladu nezůstala čeština."
+      }
     ]
   },
   "ai": {
     "title": "AI v e-shopu a Second Brain nad jeho daty",
     "body": "Na webu AI pomáhá zákazníkovi vybrat a poptávky, které nejdou vyřídit hned, předá dál. Uvnitř firmy jsou objednávky, sklad a zákazníci z e-shopu další zdroj pro [Second Brain](/second-brain/), vrstvu nad vašimi systémy, která zná celou firmu. Smysl to dává ve chvíli, kdy jsou objednávky, sklad a účetnictví propojené. Bez toho by AI odpovídala z půlky dat. Do systémů zapisuje jen po schválení člověkem a data zpracováváme v EU.",
     "items": [
-      { "title": "Produktový poradce", "body": "Pár otázek a zákazník dostane doporučení jednoho produktu a dvou alternativ s odkazem přímo na správnou variantu. Osobní údaje si poradce neukládá." },
-      { "title": "Příprava na AI vyhledávání", "body": "Část zákazníků se místo Googlu ptá ChatGPT. Upravíme e-shop a články tak, aby jim AI asistenti rozuměli, a měříme, jestli vás ChatGPT a Google AI Mode zmiňují." },
-      { "title": "Otázky nad daty e-shopu", "body": "„Které produkty se prodávají, ale za dva týdny dojdou?“ „Kdo z firemních zákazníků letos nenakoupil?“ Odpověď z e-shopu, skladu i CRM a u každého čísla vidíte, odkud je." },
-      { "title": "Poptávky z webu na správné místo", "body": "Dotaz z formuláře nebo od poradce se zapíše tam, kde s ním obchod pracuje, i s tím, na co se zákazník ptal. Nikdo ho nemusí přeposílat." }
+      {
+        "title": "Produktový poradce",
+        "body": "Pár otázek a zákazník dostane doporučení jednoho produktu a dvou alternativ s odkazem přímo na správnou variantu. Osobní údaje si poradce neukládá."
+      },
+      {
+        "title": "Příprava na AI vyhledávání",
+        "body": "Část zákazníků se místo Googlu ptá ChatGPT. Upravíme e-shop a články tak, aby jim AI asistenti rozuměli, a měříme, jestli vás ChatGPT a Google AI Mode zmiňují."
+      },
+      {
+        "title": "Otázky nad daty e-shopu",
+        "body": "„Které produkty se prodávají, ale za dva týdny dojdou?“ „Kdo z firemních zákazníků letos nenakoupil?“ Odpověď z e-shopu, skladu i CRM a u každého čísla vidíte, odkud je."
+      },
+      {
+        "title": "Poptávky z webu na správné místo",
+        "body": "Dotaz z formuláře nebo od poradce se zapíše tam, kde s ním obchod pracuje, i s tím, na co se zákazník ptal. Nikdo ho nemusí přeposílat."
+      }
     ]
   },
   "systems": {
@@ -91,25 +157,71 @@
   "process": {
     "title": "Jak spolupráce probíhá: po částech, bez odstávky",
     "steps": [
-      { "title": "30 minut nad vaším e-shopem", "body": "Ukážete nám e-shop a to, co vás trápí: pomalý mobil, kategorie, ruční přepisování objednávek. Řekneme, co dává smysl, co vyřeší hotový doplněk a čím začít." },
-      { "title": "Rozbor a plán", "body": "Projdeme vlastní kód a doplňky, které na e-shopu běží, a napojené systémy. Rozsah, cenu a termín dostanete předem a písemně, rozdělené na samostatné části." },
-      { "title": "Úpravy po částech", "body": "Každá část jde na živý e-shop zvlášť a před nasazením projde kontrolou vzhledu a odkazů. E-shop celou dobu prodává, žádná odstávka ani velký přepínací den." },
-      { "title": "Kontrola a předání", "body": "Co má fungovat, sepíšeme na začátku, a hotovo je, až to projde kontrolou. Rychlost měříme před a po. Kód, přístupy i data zůstávají vám." },
-      { "title": "Provoz a další kroky", "body": "Po předání můžeme hlídat, že úpravy a napojení fungují i po aktualizacích Shoptetu. Pak můžeme přidat další systém, poradce nebo AI nad daty e-shopu." }
+      {
+        "title": "30 minut nad vaším e-shopem",
+        "body": "Ukážete nám e-shop a to, co vás trápí: pomalý mobil, kategorie, ruční přepisování objednávek. Řekneme, co dává smysl, co vyřeší hotový doplněk a čím začít."
+      },
+      {
+        "title": "Rozbor a plán",
+        "body": "Projdeme vlastní kód a doplňky, které na e-shopu běží, a napojené systémy. Rozsah, cenu a termín dostanete předem a písemně, rozdělené na samostatné části."
+      },
+      {
+        "title": "Úpravy po částech",
+        "body": "Každá část jde na živý e-shop zvlášť a před nasazením projde kontrolou vzhledu a odkazů. E-shop celou dobu prodává, žádná odstávka ani velký přepínací den."
+      },
+      {
+        "title": "Kontrola a předání",
+        "body": "Co má fungovat, sepíšeme na začátku, a hotovo je, až to projde kontrolou. Rychlost měříme před a po. Kód, přístupy i data zůstávají vám."
+      },
+      {
+        "title": "Provoz a další kroky",
+        "body": "Po předání můžeme hlídat, že úpravy a napojení fungují i po aktualizacích Shoptetu. Pak můžeme přidat další systém, poradce nebo AI nad daty e-shopu."
+      }
     ]
   },
   "faq": [
-    { "q": "Jak upravit Shoptet šablonu na míru?", "a": "Šablonu Shoptetu jde upravit nad rámec nastavení v administraci: menu, kategorie, produktový detail, košík i nové stránky. Úpravy jsou vrstva nad šablonou. Objednávky a platby dál běží na Shoptetu, jak jste zvyklí. Důležité je, aby kód od různých dodavatelů nebojoval mezi sebou, proto začínáme jeho rozborem." },
-    { "q": "Jak propojit Shoptet s účetnictvím?", "a": "Pro POHODU, Money S3 i ABRA existují hotové doplňky v katalogu Shoptetu a pro běžný e-shop často stačí. Na míru dává propojení smysl, když máte víc skladů, střediska, vlastní číselné řady nebo do toho chcete zapojit CRM. Podrobněji to rozebíráme u [napojení na POHODU](/pohoda/) a v článku [jak propojit Shoptet s účetnictvím](/blog/shoptet-propojeni-s-ucetnictvim/)." },
-    { "q": "Potřebuji kvůli propojení tarif Shoptet Premium?", "a": "Ne vždy. Přímý přístup k datům e-shopu pro vlastní napojení nabízí Shoptet jen u tarifu Premium ([ceník Shoptetu](https://www.shoptet.cz/cenik/), stav k 14. 12. 2026). Řada propojení ale funguje i na nižších tarifech přes doplňky. Co vám stačí, řekneme po úvodním hovoru." },
-    { "q": "Rozbijí úpravy košík nebo objednávky?", "a": "Ne. Úpravy nasazujeme po částech a každá před nasazením projde kontrolou. Když chcete, do košíku a objednávkového procesu vůbec nesaháme a měníme jen vzhled kolem. Tak jsme upravili e-shop, který má českou i slovenskou verzi." },
-    { "q": "Jak zrychlit e-shop na Shoptetu na mobilu?", "a": "U e-shopů, které jsme upravovali, brzdily hlavně obrázky v popiscích o několika megabajtech a skripty od dřívějších dodavatelů, které už nic nedělaly. Rychlost změříme před úpravou a po ní. U jednoho e-shopu se homepage na mobilu zrychlila z 8,0 na 4,3 s." },
-    { "q": "Co je produktový poradce pro e-shop?", "a": "Interaktivní průvodce, který se zákazníka zeptá na pár věcí a doporučí produkt a alternativy s odkazem přímo do e-shopu. Hodí se tam, kde se zákazník bojí vybrat špatně, třeba u matrací. Poradce neukládá osobní údaje a nenahrazuje prodavače, jen zákazníka dovede k užšímu výběru." },
-    { "q": "Kolik stojí úpravy Shoptetu na míru?", "a": "Záleží na rozsahu a na tom, kolik vlastního kódu už na e-shopu běží. Ceník na webu nemáme. Cenu a termín za konkrétní části dostanete po úvodním hovoru, předem a písemně. Licenci Shoptetu a doplňky platíte přímo jejich prodejcům." }
+    {
+      "q": "Jak upravit Shoptet šablonu na míru?",
+      "a": "Šablonu Shoptetu jde upravit nad rámec nastavení v administraci: menu, kategorie, produktový detail, košík i nové stránky. Úpravy jsou vrstva nad šablonou. Objednávky a platby dál běží na Shoptetu, jak jste zvyklí. Důležité je, aby kód od různých dodavatelů nebojoval mezi sebou, proto začínáme jeho rozborem."
+    },
+    {
+      "q": "Jak propojit Shoptet s účetnictvím?",
+      "a": "Pro POHODU, Money S3 i ABRA existují hotové doplňky v katalogu Shoptetu a pro běžný e-shop často stačí. Na míru dává propojení smysl, když máte víc skladů, střediska, vlastní číselné řady nebo do toho chcete zapojit CRM. Podrobněji to rozebíráme u [napojení na POHODU](/pohoda/) a v článku [jak propojit Shoptet s účetnictvím](/blog/shoptet-propojeni-s-ucetnictvim/)."
+    },
+    {
+      "q": "Potřebuji kvůli propojení tarif Shoptet Premium?",
+      "a": "Ne vždy. Přímý přístup k datům e-shopu pro vlastní napojení nabízí Shoptet jen u tarifu Premium ([ceník Shoptetu](https://www.shoptet.cz/cenik/), stav k 14. 12. 2026). Řada propojení ale funguje i na nižších tarifech přes doplňky. Co vám stačí, řekneme po úvodním hovoru."
+    },
+    {
+      "q": "Rozbijí úpravy košík nebo objednávky?",
+      "a": "Ne. Úpravy nasazujeme po částech a každá před nasazením projde kontrolou. Když chcete, do košíku a objednávkového procesu vůbec nesaháme a měníme jen vzhled kolem. Tak jsme upravili e-shop, který má českou i slovenskou verzi."
+    },
+    {
+      "q": "Jak zrychlit e-shop na Shoptetu na mobilu?",
+      "a": "U e-shopů, které jsme upravovali, brzdily hlavně obrázky v popiscích o několika megabajtech a skripty od dřívějších dodavatelů, které už nic nedělaly. Rychlost změříme před úpravou a po ní. U jednoho e-shopu se homepage na mobilu zrychlila z 8,0 na 4,3 s."
+    },
+    {
+      "q": "Co je produktový poradce pro e-shop?",
+      "a": "Interaktivní průvodce, který se zákazníka zeptá na pár věcí a doporučí produkt a alternativy s odkazem přímo do e-shopu. Hodí se tam, kde se zákazník bojí vybrat špatně, třeba u matrací. Poradce neukládá osobní údaje a nenahrazuje prodavače, jen zákazníka dovede k užšímu výběru."
+    },
+    {
+      "q": "Kolik stojí úpravy Shoptetu na míru?",
+      "a": "Záleží na rozsahu a na tom, kolik vlastního kódu už na e-shopu běží. Ceník na webu nemáme. Cenu a termín za konkrétní části dostanete po úvodním hovoru, předem a písemně. Licenci Shoptetu a doplňky platíte přímo jejich prodejcům."
+    }
   ],
   "related": {
-    "landings": ["pohoda", "abra", "propojeni-systemu", "tvorba-webu"],
-    "articles": ["shoptet-propojeni-s-ucetnictvim", "automatizace-skladu", "pohoda-automatizace", "kolik-stoji-web"]
+    "landings": [
+      "pohoda",
+      "abra",
+      "propojeni-systemu",
+      "tvorba-webu"
+    ],
+    "articles": [
+      "shoptet-propojeni-s-ucetnictvim",
+      "automatizace-skladu",
+      "pohoda-automatizace",
+      "kolik-stoji-web"
+    ]
   },
   "cta": {
     "title": "Co vás na vašem e-shopu zdržuje nejvíc?",

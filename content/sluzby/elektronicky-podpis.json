@@ -2,7 +2,7 @@
   "slug": "elektronicky-podpis",
   "draft": true,
   "navTitle": "Elektronický podpis",
-  "title": "Elektronický podpis dokumentů přímo z CRM a ERP | PeakFlow",
+  "title": "Elektronický podpis dokumentů přímo z CRM a ERP",
   "description": "Elektronický podpis dokumentů napojený na vaše CRM nebo ERP. Smlouva vznikne z dat, protistrana ji podepíše z mobilu a podepsaná se uloží k zakázce.",
   "kicker": "PeakFlow Podpis · e-podpis pro firmy",
   "h1": "Elektronický podpis dokumentů rovnou ve vašem CRM nebo ERP",
@@ -98,7 +98,11 @@
   },
   "table": {
     "title": "Kdy elektronický podpis stačí a kdy ne",
-    "head": ["Situace", "Jaký podpis je potřeba", "PeakFlow Podpis"],
+    "head": [
+      "Situace",
+      "Jaký podpis je potřeba",
+      "PeakFlow Podpis"
+    ],
     "rows": [
       [
         "**Smlouvy, objednávky, nabídky a protokoly** mezi firmami a se zákazníky",
@@ -220,7 +224,12 @@
     }
   ],
   "related": {
-    "landings": ["automatizace", "crm", "erp", "google-workspace"],
+    "landings": [
+      "automatizace",
+      "crm",
+      "erp",
+      "google-workspace"
+    ],
     "articles": [
       "elektronicky-podpis-smluv",
       "automatizace-obchodu",

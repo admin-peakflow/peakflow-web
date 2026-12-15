@@ -2,7 +2,7 @@
   "slug": "google-workspace",
   "draft": true,
   "navTitle": "Google Workspace",
-  "title": "Přechod na Google Workspace a migrace pošty | PeakFlow",
+  "title": "Přechod na Google Workspace a migrace pošty",
   "description": "Přechod na Google Workspace bez ztráty pošty. Přestěhujeme e-maily, kalendáře a soubory z Microsoft 365 i Seznamu a výsledek porovnáme se zdrojem.",
   "kicker": "Google Workspace · zavedení a migrace",
   "h1": "Přechod na Google Workspace: pošta, kalendáře a soubory na firemních účtech",
@@ -140,12 +140,32 @@
   },
   "table": {
     "title": "Licence Google Workspace: ceny Googlu k 14. 12. 2026",
-    "head": ["Edice", "Cena za uživatele a měsíc", "Úložiště na uživatele"],
+    "head": [
+      "Edice",
+      "Cena za uživatele a měsíc",
+      "Úložiště na uživatele"
+    ],
     "rows": [
-      ["Business Starter", "6,80 €", "30 GB"],
-      ["Business Standard", "13,60 €", "2 TB"],
-      ["Business Plus", "21,10 €", "5 TB"],
-      ["Poznámka", "Ceny bez DPH při ročním závazku podle [ceníku Googlu](https://workspace.google.com/intl/cs/pricing.html) k 14. 12. 2026. Google pro nové zákazníky vypisuje i úvodní slevy, aktuální podmínky ověřte na ceníku.", "Licence si kupujete na svou firmu. S výběrem edice a nastavením pomůžeme."]
+      [
+        "Business Starter",
+        "6,80 €",
+        "30 GB"
+      ],
+      [
+        "Business Standard",
+        "13,60 €",
+        "2 TB"
+      ],
+      [
+        "Business Plus",
+        "21,10 €",
+        "5 TB"
+      ],
+      [
+        "Poznámka",
+        "Ceny bez DPH při ročním závazku podle [ceníku Googlu](https://workspace.google.com/intl/cs/pricing.html) k 14. 12. 2026. Google pro nové zákazníky vypisuje i úvodní slevy, aktuální podmínky ověřte na ceníku.",
+        "Licence si kupujete na svou firmu. S výběrem edice a nastavením pomůžeme."
+      ]
     ]
   },
   "proof": {
@@ -220,7 +240,12 @@
     }
   ],
   "related": {
-    "landings": ["automatizace", "elektronicky-podpis", "sprava-webu-a-hostingu", "second-brain"],
+    "landings": [
+      "automatizace",
+      "elektronicky-podpis",
+      "sprava-webu-a-hostingu",
+      "second-brain"
+    ],
     "articles": [
       "google-workspace-vs-microsoft-365",
       "kolik-stoji-prechod-na-google-workspace",

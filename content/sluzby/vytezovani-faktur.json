@@ -2,7 +2,7 @@
   "slug": "vytezovani-faktur",
   "draft": true,
   "navTitle": "Vytěžování faktur",
-  "title": "Vytěžování faktur s párováním na objednávky | PeakFlow",
+  "title": "Vytěžování faktur s párováním na objednávky",
   "description": "Vytěžování faktur na míru: doklad z e-mailu se přečte, spáruje s objednávkou a připraví k zaúčtování (POHODA, ABRA a další). Co nesedí, rozhodne člověk.",
   "kicker": "Vytěžování faktur · pro firmy se stovkami dokladů měsíčně",
   "h1": "Vytěžování faktur: přijaté doklady v účetnictví bez přepisování",
@@ -110,14 +110,42 @@
   },
   "table": {
     "title": "Jak si spočítat, kolik času vytěžování vrátí",
-    "head": ["Co dosadit", "Kde to vzít", "Příklad (ilustrační čísla, dosaďte svá)"],
+    "head": [
+      "Co dosadit",
+      "Kde to vzít",
+      "Příklad (ilustrační čísla, dosaďte svá)"
+    ],
     "rows": [
-      ["Počet přijatých faktur za měsíc", "Z účetního systému, kniha přijatých faktur za poslední 3 měsíce, průměr", "400 faktur"],
-      ["Minut na fakturu", "Změřte stopkami na 20 fakturách: dohledání, opsání, dohledání objednávky, schválení", "6 minut"],
-      ["Hodin měsíčně", "faktury × minuty ÷ 60", "400 × 6 ÷ 60 = 40 hodin"],
-      ["Podíl, který odpadne", "Váš odhad. Výjimky a kontrola zůstávají na člověku, skutečný podíl ukáže až souběh", "70 % → zhruba 28 hodin měsíčně"],
-      ["Náklad na hodinu", "(hrubá mzda + odvody zaměstnavatele) ÷ odpracované hodiny", "500 Kč → zhruba 14 000 Kč měsíčně"],
-      ["Co ve vzorci není", "Faktura zaplacená dvakrát, propadlé skonto, úrok z prodlení, uzávěrka závislá na jednom člověku", "Jedna dvakrát zaplacená faktura může převážit měsíc opisování. Spočítejte zvlášť"]
+      [
+        "Počet přijatých faktur za měsíc",
+        "Z účetního systému, kniha přijatých faktur za poslední 3 měsíce, průměr",
+        "400 faktur"
+      ],
+      [
+        "Minut na fakturu",
+        "Změřte stopkami na 20 fakturách: dohledání, opsání, dohledání objednávky, schválení",
+        "6 minut"
+      ],
+      [
+        "Hodin měsíčně",
+        "faktury × minuty ÷ 60",
+        "400 × 6 ÷ 60 = 40 hodin"
+      ],
+      [
+        "Podíl, který odpadne",
+        "Váš odhad. Výjimky a kontrola zůstávají na člověku, skutečný podíl ukáže až souběh",
+        "70 % → zhruba 28 hodin měsíčně"
+      ],
+      [
+        "Náklad na hodinu",
+        "(hrubá mzda + odvody zaměstnavatele) ÷ odpracované hodiny",
+        "500 Kč → zhruba 14 000 Kč měsíčně"
+      ],
+      [
+        "Co ve vzorci není",
+        "Faktura zaplacená dvakrát, propadlé skonto, úrok z prodlení, uzávěrka závislá na jednom člověku",
+        "Jedna dvakrát zaplacená faktura může převážit měsíc opisování. Spočítejte zvlášť"
+      ]
     ]
   },
   "ai": {
@@ -223,8 +251,18 @@
     }
   ],
   "related": {
-    "landings": ["pohoda", "abra", "automatizace", "second-brain"],
-    "articles": ["vytezovani-faktur-jak-funguje", "pohoda-automatizace", "kolik-stoji-automatizace", "co-automatizovat-ve-firme"]
+    "landings": [
+      "pohoda",
+      "abra",
+      "automatizace",
+      "second-brain"
+    ],
+    "articles": [
+      "vytezovani-faktur-jak-funguje",
+      "pohoda-automatizace",
+      "kolik-stoji-automatizace",
+      "co-automatizovat-ve-firme"
+    ]
   },
   "cta": {
     "title": "Kolik faktur u vás měsíčně někdo opisuje?",

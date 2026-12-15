@@ -2,7 +2,7 @@
   "slug": "tvorba-webu",
   "draft": true,
   "navTitle": "Tvorba webu",
-  "title": "Tvorba webu pro firmy s napojením na CRM | PeakFlow",
+  "title": "Tvorba webu pro firmy s napojením na CRM",
   "description": "Tvorba webu pro firmy: rychlý web v jednom i pěti jazycích, který zákazníci najdou v Googlu i v AI odpovědích. Poptávky jdou rovnou do CRM. Šest webů naostro.",
   "kicker": "Tvorba webu · obsah, SEO a poptávky do CRM",
   "h1": "Tvorba webu pro firmy: web, který přivádí poptávky a posílá je rovnou do CRM",
@@ -213,8 +213,18 @@
     }
   ],
   "related": {
-    "landings": ["weby-pro-instituce", "sprava-webu-a-hostingu", "shoptet", "ai-asistenti"],
-    "articles": ["kolik-stoji-web", "sprava-webu-co-obnasi", "ai-chatbot-na-web", "web-skoly-povinne-informace"]
+    "landings": [
+      "weby-pro-instituce",
+      "sprava-webu-a-hostingu",
+      "shoptet",
+      "ai-asistenti"
+    ],
+    "articles": [
+      "kolik-stoji-web",
+      "sprava-webu-co-obnasi",
+      "ai-chatbot-na-web",
+      "web-skoly-povinne-informace"
+    ]
   },
   "cta": {
     "title": "Co má umět váš nový web?",

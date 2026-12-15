@@ -2,7 +2,7 @@
   "slug": "sprava-webu-a-hostingu",
   "draft": true,
   "navTitle": "Správa webu a hostingu",
-  "title": "Správa webu a webhosting pro firmy | PeakFlow",
+  "title": "Správa webu a webhosting pro firmy",
   "description": "Správa webu pro firmy: převezmeme web, doménu i hosting po jiném dodavateli, hlídáme výpadky, zálohy a formuláře. Úpravy obsahu na zavolání, přístupy vaše.",
   "kicker": "Správa webu · hosting, doména, zálohy a úpravy obsahu",
   "h1": "Správa webu a webhostingu: web, který běží, je aktuální a někdo se o něj stará",
@@ -220,8 +220,17 @@
     }
   ],
   "related": {
-    "landings": ["tvorba-webu", "weby-pro-instituce", "google-workspace"],
-    "articles": ["sprava-webu-co-obnasi", "kolik-stoji-web", "web-skoly-povinne-informace", "servery-mimo-eu-gdpr"]
+    "landings": [
+      "tvorba-webu",
+      "weby-pro-instituce",
+      "google-workspace"
+    ],
+    "articles": [
+      "sprava-webu-co-obnasi",
+      "kolik-stoji-web",
+      "web-skoly-povinne-informace",
+      "servery-mimo-eu-gdpr"
+    ]
   },
   "cta": {
     "title": "Chcete mít web, doménu a hosting konečně v pořádku?",
