@@ -2,429 +2,310 @@
   "slug": "raynet",
   "draft": false,
   "navTitle": "Raynet CRM",
-  "title": "Implementace Raynet CRM a automatizace na míru",
-  "description": "Implementace Raynet CRM podle vašeho obchodu: nastavení, převod dat, zaškolení. Automatizace zapíšou e-maily a pohlídají follow-upy. 30 minut nezávazně.",
-  "kicker": "Raynet CRM · implementace a automatizace",
-  "h1": "Implementace Raynet CRM: zavedení, nastavení na míru a automatizace pro váš obchodní tým",
-  "lead": "Raynet zavádíme a rozšiřujeme. Pracujeme pro firmy, které Raynet teprve zavádějí, nebo ho už mají a půlka věcí zůstává v Excelu a v e-mailech. Nastavíme ho podle toho, jak váš obchod opravdu funguje, převedeme data a zaškolíme tým. Nad tím postavíme automatizace a AI, které zapisují komunikaci, hlídají follow-upy a připravují podklady. Obchodníci pak prodávají, místo aby přepisovali.",
-  "hero": {
-    "points": [
-      "Fáze, pole a záložky podle vašeho obchodního procesu",
-      "Data z Excelu a starého CRM bez duplicitních firem",
-      "E-maily se samy zapisují k obchodním případům",
-      "AI připraví podklady a návrh, zapisuje **až po potvrzení**"
-    ]
+  "title": "Implementace Raynet CRM a napojení webu na Raynet",
+  "description": "Zavedeme Raynet CRM podle toho, jak prodáváte, a napojíme na něj web. Poptávka z formuláře se v Raynetu založí jako lead se zdrojem, nikdo ji neopisuje.",
+  "pageType": "integrace",
+  "accent": "teal",
+  "kicker": "Raynet CRM · zavedení a napojení webu",
+  "h1": "Implementace Raynet CRM: poptávka z webu je v Raynetu dřív, než ji někdo opíše",
+  "lead": "Pro firmy, které Raynet zavádějí nebo už mají a poptávky z webu do něj přepisují z e-mailu. U FS Composites a Folleru se každá poptávka z formuláře založí v Raynetu jako lead se zdrojem. Fáze a pole nastavíme podle vašeho obchodu.",
+  "heroVisual": {
+    "kind": "flow",
+    "nodes": [
+      {
+        "name": "Formulář na webu",
+        "note": "krátký dotaz, nebo technický dotazník s výkresy",
+        "proven": true
+      },
+      {
+        "name": "Ochrana proti botům",
+        "note": "spam a automaty do Raynetu neprojdou",
+        "proven": true
+      },
+      {
+        "name": "Lead v Raynetu",
+        "note": "označený podle zdroje, přílohy jako odkazy",
+        "proven": true
+      },
+      {
+        "name": "E-mail obchodníkovi",
+        "note": "o poptávce ví hned, i když zrovna Raynet nemá otevřený",
+        "proven": true
+      }
+    ],
+    "caption": "Takhle teče poptávka na webech FS Composites a Foller."
   },
-  "demo": {
-    "label": "Second Brain · Raynet",
-    "ask": "Které nabídky mi visí bez odpovědi a komu bych se měl dnes ozvat?",
-    "tools": [
-      "**Raynet CRM** · 23 otevřených obchodních případů",
-      "**Obchodní schránka** · e-maily za 30 dní",
-      "**POHODA** · faktury a úhrady",
-      "**Kalendář** · schůzky na tento týden"
-    ],
-    "answer": [
-      "**Máte 7 nabídek ve fázi „Nabídka odeslána“**",
-      "- 3 jsou bez odpovědi déle než 10 dní, dohromady 412 000 Kč.",
-      "- Firma Alfa minulý týden psala, že čeká na schválení rozpočtu.",
-      "- Firma Beta má fakturu 9 dní po splatnosti, s novou nabídkou počkejte.",
-      "**Doporučuji:** u 3 nabídek založit follow-up na dnešek a připravit krátký e-mail."
-    ],
-    "sources": [
-      [
-        "Raynet · dnes 7:30",
-        "Obchodní případy ve fázi Nabídka odeslána"
-      ],
-      [
-        "Obchodní schránka · včera",
-        "Vlákno s firmou Alfa, 4 zprávy"
-      ],
-      [
-        "POHODA · dnes 6:00",
-        "Neuhrazené faktury, firma Beta"
-      ]
-    ],
-    "approval": {
-      "title": "Založit 3 follow-upy a připravit e-maily?",
-      "rows": [
-        [
-          "Raynet",
-          "3 úkoly s termínem dnes k obchodním případům (koncept)"
-        ],
-        [
-          "E-maily",
-          "3 koncepty odpovědí klientům, odešlete sami"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Zapsáno do Raynetu po vašem schválení · dohledatelné v historii"
-    }
+  "proofBar": {
+    "note": "Napojení webu na Raynet běží u FS Composites a Folleru, dvou firem s webem v pěti jazycích."
   },
   "pains": {
-    "title": "Poznáváte se?",
+    "kicker": "Co řešíme",
+    "title": "Raynet máte, ale poptávky a výkresy pořád žijí v e-mailu",
     "items": [
       {
-        "title": "„Raynet máme, ale…“",
-        "body": "Licence se platí, jenže půlka věcí žije dál v Excelu, v e-mailech a v hlavách obchodníků. Do Raynetu se chodí pro telefonní číslo."
+        "title": "Formulář chodí na info@",
+        "body": "Poptávka z webu čeká ve společné poště. Než ji někdo přepošle obchodníkovi a ten ji ručně založí v Raynetu, zákazník už mezitím psal konkurenci."
       },
       {
         "title": "Stejná firma třikrát",
-        "body": "Jednou s IČO, jednou bez a jednou s překlepem v názvu. Každý obchodník si založil svoji a nikdo neví, která je ta pravá."
+        "body": "Jednou s IČO, jednou bez a jednou s překlepem v názvu. Každý obchodník si založil vlastní kartu a nikdo neví, která je ta pravá."
       },
       {
-        "title": "Prázdné zápisy ze schůzek",
-        "body": "Obchodník přijede ze schůzky, napíše „probráno, ozvou se“ a jede dál. Za půl roku nikdo neví, co se slíbilo a komu."
+        "title": "O výkresu ví jen obchodník",
+        "body": "Zákazník přiložil k poptávce výkres profilu. Obchodník ho má v osobní poště a technik, který počítá cenu, o něm vůbec neví."
       },
       {
-        "title": "Komunikace v osobních schránkách",
-        "body": "Historie s klientem je v Outlooku jednoho člověka. Když odejde nebo je na dovolené, kolega začíná od nuly."
-      },
-      {
-        "title": "Nabídka odešla a dál nic",
-        "body": "Follow-up hlídá paměť obchodníka. Některé nabídky se týdny nikdo nezeptá, jestli klient ještě má zájem."
-      },
-      {
-        "title": "Report před poradou ručně",
-        "body": "V pondělí ráno někdo exportuje data z Raynetu do Excelu a skládá přehled pro vedení. Každý týden znovu."
-      }
-    ]
-  },
-  "story": {
-    "title": "Tři situace, které znáte z obchodu",
-    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po nastavení Raynetu a co k tomu přidá AI.",
-    "tabs": [
-      {
-        "label": "Nabídka bez odpovědi",
-        "before": "Nabídka odešla a follow-up hlídá paměť obchodníka. Po třech týdnech se ukáže, že klient mezitím podepsal s konkurencí.",
-        "after": "S odeslanou nabídkou se v Raynetu sám založí úkol a připomínka v rytmu, který si obchodník nastaví. **Běží, dokud obchod neuzavřete.**",
-        "ai": [
-          "Ráno shrne, které nabídky visí a co klient naposledy napsal",
-          "Připraví návrh krátkého e-mailu, odešle ho obchodník"
-        ]
-      },
-      {
-        "label": "Zápis po schůzce",
-        "before": "Obchodník přijede ze schůzky, napíše „probráno, ozvou se“ a jede dál. Za půl roku nikdo neví, co se slíbilo a komu.",
-        "after": "Po schůzce nadiktuje pár vět do telefonu. Zápis, úkoly a termíny se uloží k obchodnímu případu **po jeho potvrzení**.",
-        "ai": [
-          "Z nadiktovaných vět udělá přehledný zápis",
-          "Navrhne úkoly s termíny a kdo za ně odpovídá"
-        ]
-      },
-      {
-        "label": "Kolega na dovolené",
-        "before": "Historie s klientem je v Outlooku jednoho člověka. Klient volá, kolega neví, co se domluvilo, a začíná od nuly.",
-        "after": "E-maily z obchodní schránky se každý den samy zapíšou k firmě a obchodnímu případu. **Historii vidí celý tým.**",
-        "ai": [
-          "Před hovorem shrne historii komunikace a otevřené nabídky",
-          "Upozorní, když má klient neuhrazenou fakturu"
-        ]
+        "title": "Nastavení z doby, kdy se prodávalo jinak",
+        "body": "Raynet se nastavil při nákupu a od té doby na něj nikdo nesáhl. Půlka polí zůstává prázdná a fáze obchodu popisují prodej, jaký už neděláte."
       }
     ]
   },
   "how": {
-    "title": "Zavedení Raynetu: od obchodního procesu po zaškolený tým",
-    "intro": "Raynet umí hodně, ale bez nastavení podle vaší firmy je to prázdná krabice. Proto začínáme tím, jak u vás obchod běží, a funkce vybíráme až potom. Jak zavedení CRM probíhá obecně, popisujeme v článku [Jak zavést CRM do firmy](/blog/jak-zavest-crm-do-firmy/).",
+    "kicker": "Jak to funguje",
+    "title": "Raynet drží pravdu o zákazníkovi, web mu jen dodává poptávky",
+    "intro": "O firmách, kontaktech a obchodních případech rozhoduje Raynet. Web, schránka nebo účetnictví do něj údaje posílají, jeho záznamy ale nepřepisují. Obecný postup popisujeme v článku [Jak zavést CRM do firmy](/blog/jak-zavest-crm-do-firmy/).",
     "steps": [
       {
-        "title": "Obchodní proces",
-        "body": "Projdeme, jak u vás obchod běží od poptávky po fakturu. Z toho vzniknou fáze obchodních případů, typy aktivit a pravidla, kdo za co odpovídá."
+        "title": "Fáze a pole podle cesty k zakázce",
+        "body": "Projdeme, co se u vás děje od poptávky po fakturu. Z toho vzniknou fáze obchodních případů, typy aktivit a jen ta vlastní pole, která obchodník vyplní, třeba typ zakázky."
       },
       {
-        "title": "Nastavení na míru: vlastní pole a záložky",
-        "body": "Údaje, které potřebujete právě vy: počty zařízení, typ zakázky, zdroj poptávky. Na kartě firmy jen to, co obchodník opravdu vyplní."
+        "title": "Převod a úklid dat",
+        "body": "Firmy, kontakty a rozjednané obchody z Excelu nebo starého CRM. Duplicity sloučíme, IČO ověříme v ARES a Excel nevypínáme, dokud se s Raynetem neshoduje."
       },
       {
-        "title": "Převod dat",
-        "body": "Firmy, kontakty a rozjednané obchody z Excelu nebo starého CRM. Duplicity sloučíme, IČO ověříme v ARES a chybějící údaje doplníme."
+        "title": "Formulář na webu zakládá lead",
+        "body": "Po odeslání vznikne v Raynetu lead s poznámkou, ze které stránky přišel. Výkresy a další přílohy u něj najdete jako odkazy na soubory."
       },
       {
-        "title": "Zaškolení na vašich datech",
-        "body": "Obchodníky učíme na vlastních klientech, ne na ukázce. Vedení ukážeme, kde uvidí rozjednané obchody bez ptaní."
-      },
-      {
-        "title": "První týdny provozu",
-        "body": "Sledujeme, co se v Raynetu reálně vyplňuje a co ne. Co nikdo nepoužívá, zjednodušíme."
+        "title": "Zaškolení na vlastních klientech",
+        "body": "Obchodníci se učí na svých firmách a obchodech, ne na ukázce. Vedoucímu ukážeme, kde v Raynetu vidí rozjednané nabídky bez ptaní na poradě."
       }
     ]
   },
-  "feed": {
-    "title": "Co se v Raynetu děje, zatímco obchodníci prodávají",
-    "intro": "Zápis e-mailů běží podle pravidel, která jste předem schválili. Co navrhne AI, jde do Raynetu **až po schválení člověkem**. Každý krok je dohledatelný.",
-    "agents": [
-      {
-        "name": "Zápis e-mailů",
-        "owner": "obchodní ředitel",
-        "level": "L3"
-      },
-      {
-        "name": "Follow-upy",
-        "owner": "obchodník",
-        "level": "L2"
-      },
-      {
-        "name": "Poptávky z webu",
-        "owner": "vedoucí obchodu",
-        "level": "L2"
-      },
-      {
-        "name": "Týdenní report",
-        "owner": "obchodní ředitel",
-        "level": "L1"
-      }
-    ],
-    "events": [
-      {
-        "who": "Zápis e-mailů",
-        "text": "46 e-mailů z obchodní schránky zapsáno k 19 obchodním případům",
-        "tone": "ok"
-      },
-      {
-        "who": "Poptávky z webu",
-        "text": "Nová poptávka z formuláře: firma už v Raynetu je, návrh přiřadit k ní",
-        "tone": "info"
-      },
-      {
-        "who": "Follow-upy",
-        "text": "3 nabídky bez odpovědi déle než 10 dní, úkoly čekají na schválení",
-        "tone": "warn"
-      },
-      {
-        "who": "Raynet",
-        "text": "Nalezena duplicitní firma se stejným IČO, sloučení čeká na kontrolu",
-        "tone": "warn"
-      },
-      {
-        "who": "Follow-upy",
-        "text": "Obchodník schválil 3 úkoly, založeny k obchodním případům",
-        "tone": "ok"
-      },
-      {
-        "who": "Zápis e-mailů",
-        "text": "Výpadek schránky 20 minut, zameškané e-maily dohnány",
-        "tone": "info"
-      },
-      {
-        "who": "Týdenní report",
-        "text": "Přehled pro pondělní poradu předvyplněn, komentář čeká na vedení",
-        "tone": "info"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "46",
-        "label": "e-mailů dnes zapsáno"
-      },
-      {
-        "value": "3",
-        "label": "follow-upy čekají na schválení"
-      },
-      {
-        "value": "1",
-        "label": "duplicita ke kontrole"
-      },
-      {
-        "value": "19",
-        "label": "obchodních případů s novou komunikací"
-      }
-    ]
-  },
-  "features": {
-    "title": "Rozšíření Raynetu: rutina, kterou dnes dělají obchodníci ručně",
-    "intro": "Nemusíte brát všechno. Začneme tím, co vašemu týmu bere nejvíc času. Další nápady najdete na stránce [Automatizace](/automatizace/).",
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Co obchodník najde v Raynetu, aniž to někdo opsal",
     "items": [
       {
-        "title": "E-maily u obchodních případů",
-        "body": "Komunikace z obchodní schránky se každý den sama zapíše k firmě a obchodnímu případu. Když napojení vypadne, zameškané se dožene samo."
+        "ref": "fs-composites-web.jazyky",
+        "title": "Poptávka z kterékoli jazykové verze webu skončí v Raynetu jako lead se zdrojem.",
+        "body": "Obchodník vidí, odkud zákazník přišel, a nikdo ji nezakládá ručně."
       },
       {
-        "title": "Zápis po schůzce hlasem",
-        "body": "Obchodník po schůzce nadiktuje pár vět do telefonu. Asistent z toho udělá zápis, navrhne úkoly a termíny a po potvrzení je uloží do Raynetu."
+        "title": "Poptávka se neztratí ani při chybě.",
+        "body": "Když Raynet celý záznam odmítne, třeba kvůli poli, které nesedí, uloží se aspoň základní údaje a obchodník je dohledá."
       },
       {
-        "title": "Follow-up, který se nezapomene",
-        "body": "Když odejde nabídka, sám se založí úkol a připomínka v rytmu, který si obchodník nastaví. Běží, dokud obchod neuzavřete."
+        "title": "Přílohy z dotazníku leží u leadu.",
+        "body": "U Folleru dostane lead z technického dotazníku výkresy jako odkazy. Technik je otevře přímo z Raynetu."
       },
       {
-        "title": "Poptávky z webu rovnou v Raynetu",
-        "body": "Formulář nebo e-mail založí v Raynetu poptávku se zdrojem a odpovědným obchodníkem. Předtím se ověří, jestli firmu už nemáte."
-      },
-      {
-        "title": "Údaje z veřejných rejstříků",
-        "body": "IČO, sídlo, obor a jednatele doplníme z ARES a obchodního rejstříku. Jednou hromadně, pak u každé nové firmy."
-      },
-      {
-        "title": "Nabídka a smlouva ze šablony",
-        "body": "Z údajů v Raynetu vznikne návrh nabídky nebo smlouvy ze správné šablony. Obchodník ho zkontroluje a odešle."
-      },
-      {
-        "title": "Report, který se poskládá sám",
-        "body": "Týdenní přehled pro vedení se předvyplní čísly z Raynetu a dalších systémů. Komentář dál píše člověk, vlastními slovy."
-      },
-      {
-        "title": "Raynet propojený s účetnictvím a e-shopem",
-        "body": "Faktury, úhrady a objednávky mezi Raynetem a [POHODOU](/pohoda/), ABROU, Money nebo Shoptetem. Obchodník vidí, kdo nezaplatil, bez volání do účtárny. Podrobnosti na stránce [Propojení systémů](/propojeni-systemu/)."
+        "title": "Fáze v Raynetu se jmenují tak, jak o zakázkách mluvíte.",
+        "body": "Pole zbyla jen ta, která má kdo vyplnit, a proto v nich něco je."
       }
     ]
   },
+  "references": {
+    "kicker": "Reference",
+    "title": "Dva weby, ze kterých poptávky chodí rovnou do Raynetu",
+    "intro": "Oba weby jsme stavěli a oba jsme na Raynet napojili sami. Pojmenovanou referenci na samotné zavedení Raynetu zatím nemáme, postup výš proto popisujeme bez ní.",
+    "items": [
+      {
+        "key": "foller-web",
+        "angle": "Technický dotazník se ptá na výztuž, pryskyřici a rozměr profilu. Lead v Raynetu dostane i přiložené výkresy DWG nebo STEP, uložené jako odkazy.",
+        "numbers": [],
+        "image": "/weby/foller-full.webp"
+      },
+      {
+        "key": "fs-composites-web",
+        "angle": "Formulář ve všech jazykových verzích zakládá v Raynetu lead a zároveň pošle e-mail obchodníkovi. Před Raynetem stojí ochrana proti botům, takže v něm nepřibývá spam.",
+        "numbers": [
+          "fs-composites-web.jazyky"
+        ],
+        "image": "/weby/fscomposites-full.webp"
+      }
+    ]
+  },
+  "midCta": {
+    "text": "Jak vypadá dotazník, ze kterého u Folleru vzniká lead v Raynetu, ukazuje case study krok po kroku.",
+    "button": "Otevřít case study Foller",
+    "href": "/weby/foller/"
+  },
   "table": {
-    "title": "Raynet bez dražšího tarifu: co jde doplnit automatizací",
+    "kicker": "Raynet, nebo napojení",
+    "title": "Co Raynet zvládne bez nás a kde dává smysl napojení",
+    "intro": "Ceny jsou podle [ceníku Raynetu](https://raynet.cz/cenik/) platného od 4. 12. 2026, bez DPH, stav k 14. 12. 2026.",
     "head": [
-      "Co potřebujete",
-      "Co nabízí Raynet",
-      "Co doplníme my"
+      "Úkol",
+      "Přímo v Raynetu",
+      "Napojení od nás"
     ],
     "rows": [
       [
-        "Tarif a cena",
-        "START 449 Kč, PROFESSIONAL 949 Kč, ULTIMATE 1 199 Kč za uživatele a měsíc, bez DPH ([ceník Raynetu](https://raynet.cz/cenik/) platný od 4. 12. 2026, stav k 14. 12. 2026). Rozbor najdete v článku [Raynet ceník a tarify](/blog/raynet-cenik-tarify/).",
-        "Pomůžeme vybrat tarif, který vám stačí. Často to není ten nejdražší."
+        "Výběr tarifu",
+        "Start 449 Kč, Professional 949 Kč, Ultimate 1 199 Kč za uživatele a měsíc. Rozbor najdete v článku [Raynet ceník a tarify](/blog/raynet-cenik-tarify/).",
+        "Doporučíme nejnižší tarif, na kterém vaše napojení poběží. Dražší kupovat nemusíte."
       ],
       [
-        "Víc automatizací uvnitř Raynetu",
-        "Doplňky Stavitel (650 Kč měsíčně, 3 000 průběhů) a Architekt (1 500 Kč měsíčně, 10 000 průběhů) podle [ceníku Raynetu](https://raynet.cz/cenik/), bez DPH, stav k 14. 12. 2026.",
-        "Opakované úlohy, které by průběhy rychle vyčerpaly, umíme nechat běžet mimo Raynet. Kde se vyplatí doplněk, řekneme to."
+        "Úkoly a připomínky",
+        "Vestavěné automatizace. Víc průběhů přidají doplňky Stavitel (650 Kč měsíčně, 3 000 průběhů) a Architekt (1 500 Kč měsíčně, 10 000 průběhů).",
+        "Nic. Na připomínky uvnitř Raynetu napojení zvenku nepotřebujete."
       ],
       [
-        "Testovací prostředí",
-        "Sandbox je součástí tarifu Ultimate, k nižším tarifům ho Raynet nabízí jako placený doplněk ([srovnání tarifů](https://raynetcrm.com/pricing/)).",
-        "Změny nejdřív ověříme nanečisto a do ostrého Raynetu jdou až po kontrole."
-      ],
-      [
-        "Napojení na další systémy",
+        "Poptávky z webu",
         "Napojení na další systémy Raynet uvádí od tarifu Professional ([srovnání tarifů](https://raynetcrm.com/pricing/)). Start je pro nejvýš 3 uživatele.",
-        "Propojení s účetnictvím, e-shopem, webem a rejstříky na míru vašeho procesu."
+        "Formulář s ochranou proti botům, lead v Raynetu a e-mail obchodníkovi."
+      ],
+      [
+        "Zkoušení změn",
+        "Zkušební prostředí (sandbox) má podle našich podkladů tarif Ultimate. Jak je to u vašeho tarifu, ověřte u Raynetu ([srovnání tarifů](https://raynetcrm.com/pricing/)).",
+        "Nový formulář nejdřív posílá testovací poptávky. Ostrý provoz zapneme, až v Raynetu sedí každé pole."
+      ],
+      [
+        "AI asistent",
+        "Vlastní AI funkce a připojení externích asistentů v tarifech Professional, Ultimate a Enterprise ([Raynet](https://raynetcrm.com/blog/mcp-server-raynet/)).",
+        "Asistenta nastavíme tak, aby do Raynetu ukládal teprve po kliknutí obchodníka."
       ]
     ]
   },
-  "ai": {
-    "title": "AI nad Raynetem a Second Brain",
-    "body": "Raynet bývá prvním zdrojem, ze kterého se [Second Brain](/second-brain/) učí: kdo je klient, co se mu nabídlo a co slíbilo. AI asistent obchodníka z toho připraví podklady, shrne hovor a navrhne další krok. Data zpracováváme v EU.",
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Raynet a to, co na něj napojujeme",
+    "principles": [
+      "vlastnictvi",
+      "soubeh",
+      "log"
+    ],
     "items": [
       {
-        "title": "Podklady před schůzkou",
-        "body": "Ráno před schůzkou dostane obchodník shrnutí: historii komunikace, otevřené nabídky, neuhrazené faktury a co se slíbilo minule."
+        "name": "Raynet CRM",
+        "body": "CRM z Česka, se kterým jsme obchodní partneři. Firmy, obchody i historie komunikace zůstávají v něm, pod vaším účtem.",
+        "provenBy": "fs-composites-web"
       },
       {
-        "title": "Shrnutí hovoru a další krok",
-        "body": "Z poznámek nebo nadiktovaného zápisu vznikne shrnutí, úkoly s termíny a návrh odpovědi klientovi."
+        "name": "Raynet API",
+        "body": "Rozhraní, přes které formulář na webu zakládá leady a jiné programy do Raynetu čtou a zapisují. Potřebuje tarif Professional nebo vyšší.",
+        "provenBy": "foller-web"
       },
       {
-        "title": "Zapisuje až po potvrzení",
-        "body": "Asistent ukáže, co přesně a kam chce zapsat. Obchodník potvrdí, opraví, nebo zamítne. Každý zápis je dohledatelný."
+        "name": "Cloudflare Workers",
+        "body": "Na nich běží weby FS Composites i Foller, odkud poptávky do Raynetu odcházejí. Vlastní server kvůli tomu nepotřebujete.",
+        "provenBy": "fs-composites-web"
       },
       {
-        "title": "Odpovědi přes celou firmu",
-        "body": "Když Second Brain zná i účetnictví a dokumenty, zeptáte se třeba „Kteří klienti z Moravy mají otevřenou nabídku a dluží nám?“ a dostanete odpověď i se zdrojem."
+        "name": "Konektor Raynetu pro AI asistenty (MCP)",
+        "body": "Oficiální cesta, kudy asistent čte firmy, obchodní případy a aktivity. Přístup se dá omezit jen na čtení."
+      },
+      {
+        "name": "ARES",
+        "body": "Veřejný registr firem. Při převodu dat podle něj ověříme IČO a doplníme sídlo, aby stejná firma nevznikla dvakrát."
+      },
+      {
+        "name": "POHODA, ABRA a Money",
+        "logo": "Pohoda",
+        "body": "Úhrady z účetnictví umíme propsat k firmě v Raynetu, ať obchodník ví, kdo nezaplatil. Víc u [POHODY](/pohoda/) a [ABRY](/abra/)."
       }
     ]
   },
-  "systems": {
-    "title": "Raynet integrace: propojíme ho s tím, co už používáte",
-    "items": [
-      "Raynet CRM",
-      "POHODA",
-      "ABRA",
-      "Money",
-      "Shoptet",
-      "Google Workspace",
-      "Microsoft 365",
-      "Webové formuláře",
-      "ARES a veřejné rejstříky"
-    ]
-  },
-  "proof": {
-    "title": "Z praxe: poptávky z webu rovnou v Raynetu",
-    "body": "U webů FS Composites a Foller se každá poptávka z formuláře sama založí v Raynetu jako lead, označená podle zdroje, takže obchodník ví, odkud přišla. Další příklady najdete v [referencích](/reference/)."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
-    "items": [
-      "Stačí vám základní nastavení, pár fází a import kontaktů. To zvládnete sami s podporou Raynetu a my bychom vám jen účtovali čas.",
-      "Chcete jen úkoly a připomínky uvnitř Raynetu. Na to od tarifu Professional stačí vestavěné automatizace Raynetu, které už platíte.",
-      "Váš proces Raynet ohýbá natolik, že většinu práce děláte mimo něj. Pak se podívejte na [CRM na míru](/crm/), srovnání najdete v článku [Raynet, nebo CRM na míru](/blog/raynet-nebo-crm-na-miru/)."
-    ]
-  },
-  "process": {
-    "title": "Jak spolupráce probíhá",
-    "steps": [
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "Co asistent nad Raynetem připraví a co nechá na obchodníkovi",
+    "body": "Raynet dovoluje od tarifu Professional připojit externího AI asistenta. Ten nad Raynetem nabízíme, dnes nejčastěji postavený na Claudovi, model jde vyměnit. Víc v článku [Raynet a AI](/blog/raynet-ai/).",
+    "can": [
       {
-        "title": "30 minut nad vaším Raynetem",
-        "body": "Ukážete nám, jak dnes obchod funguje a kde se zasekává. Jako Raynet konzultant vám řekneme, co dává smysl řešit a co klidně vynechat."
+        "title": "Podklad na schůzku",
+        "body": "Než obchodník vyjede, asistent by z Raynetu složil historii firmy, otevřené obchodní případy a poslední aktivity na jednu obrazovku."
       },
       {
-        "title": "Návrh předem a písemně",
-        "body": "Co nastavíme, co převedeme a co bude hotové v první etapě. Cenu i termín znáte dřív, než začneme."
+        "title": "Zápis ze schůzky",
+        "body": "Obchodník v autě nadiktuje pár vět. Asistent z nich připraví zápis a úkoly s termíny k obchodnímu případu."
       },
       {
-        "title": "Zavedení po etapách",
-        "body": "Nejdřív nastavení a data, pak první automatizace. Tým pracuje v Raynetu dřív, než je hotové všechno."
-      },
-      {
-        "title": "Kontrola a předání",
-        "body": "Co má fungovat, sepíšeme s vámi předem. Dokud to neprojde kontrolou, nepředáváme. Přístupy i data zůstávají vám."
-      },
-      {
-        "title": "Další kroky",
-        "body": "Když první automatizace běží, přidáme další nebo AI asistenta. Jen pokud se vyplatí."
+        "title": "Odpověď s kontextem",
+        "body": "Při našem testování konektor Raynetu e-maily jen čte, založit ani odeslat přes něj nový nejde. Odpověď klientovi proto asistent připraví jako koncept."
       }
+    ],
+    "needsApproval": [
+      "Zápis aktivity, úkolu nebo změna fáze. Asistent ukáže, co a kam chce uložit, a do Raynetu to jde až po kliknutí obchodníka.",
+      "Každý e-mail klientovi. Odesílá ho obchodník ze své schránky."
+    ],
+    "labels": {
+      "can": "Co asistent připraví",
+      "needsApproval": "Co potvrzuje obchodník",
+      "log": "Stopa v Raynetu",
+      "data": "Kde jsou data"
+    },
+    "log": "Asistent pracuje pod účtem obchodníka. Co obchodník potvrdí, uloží se v Raynetu pod jeho jménem a je to vidět v historii záznamu.",
+    "data": "Firmy a obchody zůstávají ve vašem Raynetu. Asistent běží tam, kde řeknete: u vás na serveru, nebo v EU.",
+    "status": "nabizime"
+  },
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Kdy se vyplatí zavádět Raynet s námi",
+    "forLabel": "Hodíme se, když",
+    "notForLabel": "Zvládnete bez nás, když",
+    "for": [
+      "Poptávky vám chodí z webu, klidně ve více jazycích, a do Raynetu je zakládá ten, kdo má zrovna čas.",
+      "Raynet zavádíte pro celý obchodní tým a data máte rozházená mezi Excelem a starým CRM.",
+      "Raynet už roky máte, ale fáze a pole neodpovídají tomu, jak dnes prodáváte.",
+      "Chcete nad Raynetem AI asistenta, který do něj bez kontroly obchodníka nic neuloží."
+    ],
+    "notFor": [
+      "Stačí vám pár fází a import kontaktů. To nastavíte s podporou Raynetu a my bychom vám jen účtovali hodiny.",
+      "Hledáte jen úkoly a připomínky uvnitř Raynetu. Na ty stačí jeho vestavěné automatizace.",
+      "Váš proces se do Raynetu nevejde a většinu práce děláte mimo něj. Pak zvažte [CRM na míru](/crm/), srovnání je v článku [Raynet, nebo CRM na míru](/blog/raynet-nebo-crm-na-miru/)."
     ]
   },
   "faq": [
     {
-      "q": "Jak dlouho trvá implementace Raynet CRM?",
-      "a": "Záleží na počtu obchodníků, stavu dat a na tom, kolik systémů se napojuje. Termín dostanete po úvodním hovoru spolu s návrhem."
+      "q": "Kolik stojí implementace Raynet CRM?",
+      "a": "Podle toho, kolik dat převádíme a kolik systémů napojujeme. Nejvíc práce bývá s úklidem duplicit ve starých datech. Cenu a termín první etapy znáte dřív, než začneme. Licence platíte zvlášť přímo Raynetu."
     },
     {
-      "q": "Kolik stojí implementace Raynet CRM?",
-      "a": "Cena se skládá ze tří věcí: nastavení podle vašeho procesu, převod a úklid dat a zaškolení. Nejvíc s ní hýbe stav dat a počet systémů, které se napojují. Po úvodním hovoru dostanete písemný návrh s cenou první etapy. Licence Raynetu se platí zvlášť podle ceníku Raynetu."
+      "q": "Jak napojit webový formulář na Raynet?",
+      "a": "Formulář po odeslání založí lead přes rozhraní Raynetu a označí ho podle zdroje. Výkresy a další přílohy u leadu najdete jako odkazy na soubory. Napojení potřebuje tarif Professional nebo vyšší. Takhle to funguje na webech FS Composites a Foller."
     },
     {
       "q": "Jaký tarif Raynetu potřebujeme?",
-      "a": "Start je pro nejvýš 3 uživatele a napojení na další systémy Raynet uvádí až od tarifu Professional ([srovnání tarifů](https://raynetcrm.com/pricing/)). Ceny tarifů jsou v tabulce výš a v článku [Raynet ceník a tarify](/blog/raynet-cenik-tarify/). Který vám stačí, probereme na úvodním hovoru."
-    },
-    {
-      "q": "Prodáváte licence Raynetu?",
-      "a": "Raynet zavádíme a rozšiřujeme. S výběrem tarifu, licencemi i samotným zavedením vám pomůžeme. Když vám stačí to, co Raynet umí sám, řekneme vám to."
-    },
-    {
-      "q": "Jde na Raynet napojit AI?",
-      "a": "Ano. Raynet má vlastní AI funkce a umožňuje připojit i externí AI asistenty, a to v tarifech Professional, Ultimate a Enterprise. Přístup jde omezit jen na čtení ([Raynet](https://raynetcrm.com/blog/mcp-server-raynet/)). U nás asistent do Raynetu zapisuje až po potvrzení člověkem. Víc v článku [Raynet a AI](/blog/raynet-ai/)."
+      "a": "Start je pro nejvýš 3 uživatele a napojení na další systémy Raynet uvádí až od tarifu Professional ([srovnání tarifů](https://raynetcrm.com/pricing/)). Ceny jsou v tabulce výš a v článku [Raynet ceník a tarify](/blog/raynet-cenik-tarify/). Který vám stačí, záleží na počtu lidí v Raynetu a na tom, co na něj chcete napojit."
     },
     {
       "q": "Převedete data z Excelu nebo z jiného CRM?",
-      "a": "Ano. Firmy, kontakty i rozjednané obchody převedeme, duplicity sloučíme a IČO ověříme v ARES. Než se starý systém vypne, zkontrolujeme, že v Raynetu nic nechybí."
+      "a": "Ano, včetně rozjednaných obchodů. Firmu zapsanou třikrát spojíme do jedné karty. Než starý systém vypnete, porovnáme, že v Raynetu nic nechybí. Na co si dát pozor, popisujeme v článku [Import dat do Raynetu](/blog/raynet-import-dat/)."
+    },
+    {
+      "q": "Jde na Raynet napojit AI?",
+      "a": "Ano. Raynet má vlastní AI funkce a v tarifech Professional, Ultimate a Enterprise umožňuje připojit i externí AI asistenty. Přístup jde omezit jen na čtení ([Raynet](https://raynetcrm.com/blog/mcp-server-raynet/)). Asistent, kterého nad Raynetem nabízíme, do něj uloží až to, co obchodník potvrdí."
     },
     {
       "q": "Raynet už roky máme, má smysl ho přenastavit?",
-      "a": "Často ano, hlavně když část polí nikdo nevyplňuje nebo fáze neodpovídají tomu, jak se dnes prodává. Začneme úklidem dat a jednou automatizací, která vrátí nejvíc času."
-    },
-    {
-      "q": "Kdy je lepší CRM na míru než Raynet?",
-      "a": "Když většinu práce děláte mimo Raynet, protože se do něj váš proces nevejde, a obchodníci ho otevírají jen kvůli adrese a telefonu. Pak dává smysl [CRM na míru](/crm/). Pro běžný obchod s nabídkami a obchodními případy je Raynet obvykle lepší volba."
+      "a": "Často ano, hlavně když část polí nikdo nevyplňuje nebo fáze neodpovídají dnešnímu prodeji. Začínáme úklidem dat a napojením, které obchodníkům ubere nejvíc opisování, typicky poptávek z webu."
     }
   ],
   "related": {
     "landings": [
-      "crm",
-      "automatizace",
+      "propojeni-systemu",
       "pohoda",
-      "second-brain"
+      "tvorba-webu",
+      "automatizace"
     ],
     "articles": [
       "raynet-cenik-tarify",
-      "raynet-crm-zkusenosti",
       "raynet-ai",
-      "raynet-nebo-crm-na-miru",
-      "jak-zavest-crm-do-firmy",
-      "raynet-crm-automatizace"
+      "raynet-import-dat",
+      "raynet-crm-automatizace",
+      "raynet-pohoda-propojeni",
+      "jak-zavest-crm-do-firmy"
     ]
   },
   "cta": {
-    "title": "Ukažte nám svůj Raynet",
-    "body": "Pošlete poptávku nebo zavolejte. Za 30 minut projdeme, co ve vašem Raynetu funguje, co zůstává v Excelu a čím začít. **Bez prezentace a bez závazku.**",
-    "button": "Probrat náš Raynet na 30 minutách"
+    "title": "Kdo u vás dnes zakládá poptávku z webu do Raynetu?",
+    "body": "[Napište nám](/kontakt/) nebo zavolejte. Stačí odkaz na web a pár vět o tom, jak máte Raynet nastavený. Ukážeme, kudy by poptávka tekla a co v Raynetu upravit jako první.",
+    "button": "Zavolat si o vašem Raynetu",
+    "heroLink": {
+      "text": "Weby, které už posílají poptávky do Raynetu",
+      "href": "#reference"
+    }
   }
 }
