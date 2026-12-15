@@ -2,366 +2,269 @@
   "slug": "sprava-webu-a-hostingu",
   "draft": false,
   "navTitle": "Správa webu a hostingu",
-  "title": "Správa webu a webhosting pro firmy",
-  "description": "Správa webu pro firmy: převezmeme web, doménu i hosting po jiném dodavateli, hlídáme výpadky, zálohy a formuláře. Úpravy obsahu na zavolání, přístupy vaše.",
-  "kicker": "Správa webu · hosting, doména, zálohy a úpravy obsahu",
-  "h1": "Správa webu a webhostingu: web, který běží, je aktuální a někdo se o něj stará",
-  "lead": "Převezmeme web, doménu a hosting po kterémkoli dodavateli a dáme je do pořádku. Doména bude psaná na vás, přístupy budete mít v ruce, zálohy se dělají samy, aktualizace neshodí formulář a výpadek hlásí automatická kontrola nám, ne zákazník vám. Když potřebujete změnit text nebo přidat stránku, napíšete nám a nečekáte tři týdny.",
-  "hero": {
-    "points": [
-      "Doména psaná na vaši firmu a přístupy u vás, ne u bývalého dodavatele",
-      "Výpadky, zálohy, certifikát a konec platnosti domény hlídáme za vás",
-      "Úprava textu nebo nová fotka bez fronty a bez cenové nabídky na každou drobnost",
-      "Poptávky z formulářů dorazí, a když chcete, rovnou do CRM"
-    ]
-  },
-  "demo": {
-    "label": "Second Brain · správa webu",
-    "ask": "Je s webem něco, co musím tento týden rozhodnout?",
-    "tools": [
-      "**Hlídání dostupnosti** · kontroly za 7 dní",
-      "**Doména a certifikát** · data konce platnosti",
-      "**Formuláře** · zkušební odeslání",
-      "**Google Search Console** · chyby na webu"
+  "title": "Správa webu a hosting pro firmy: přístupy na vás",
+  "description": "Správa webu a hostingu: převezmeme web po jiném dodavateli, doménu a přístupy přepíšeme na vás, hlídáme výpadky a formuláře. Úpravy obsahu bez čekání.",
+  "pageType": "sluzba",
+  "accent": "coral",
+  "kicker": "Správa webu · doména, hosting, zálohy a úpravy obsahu",
+  "h1": "Správa webu a hostingu: doména a přístupy na vás, o výpadku víme dřív než zákazník",
+  "lead": "Pro firmy, které po bývalém dodavateli zdědily web bez hesel a doménu vedenou na cizí e-mail. Převezmeme ho, přístupy přepíšeme na vás a hlídáme výpadky i formuláře. Že úpravy nemusí čekat ve frontě, ukazuje Dreamy: 30+ nasazených úprav e-shopu za 3 měsíce.",
+  "heroVisual": {
+    "kind": "document",
+    "title": "Přehled webu · pondělí 7:00",
+    "meta": "firma-ukazka.cz, týden 7. až 13. 12.",
+    "rows": [
+      ["Dostupnost", "2 016 kontrol, jeden výpadek 6 minut ve středu ve 3:10"],
+      ["Doména", "vyprší 18. 1. 2027, faktura za prodloužení přijde na vaši firmu"],
+      ["Certifikát", "obnovený, platí do 12. 3. 2027"],
+      ["Formulář Poptávka", "zkušební zpráva v pátek doručena do schránky i do CRM"],
+      ["Search Console", "12 starých adres ceníku končí chybovou stránkou"]
     ],
-    "answer": [
-      "**Za týden jeden výpadek, 6 minut v noci na středu, vyřešil se sám.**",
-      "- Doména vyprší za 34 dní, faktura za prodloužení přijde na vaši firmu.",
-      "- Zkušební poptávka z formuláře dorazila do schránky i do Raynetu.",
-      "- Google hlásí 12 starých adres ceníku, které vedou na chybovou stránku.",
-      "**Doporučuji:** přesměrovat je na nový ceník."
-    ],
-    "sources": [
-      [
-        "Dostupnost · 8.–14. 12.",
-        "2 016 kontrol, 1 výpadek 6 minut"
-      ],
-      [
-        "Doména · dnes 6:00",
-        "Konec platnosti 18. 1. 2027"
-      ],
-      [
-        "Formulář Poptávka · pátek",
-        "Zkušební zpráva doručena"
-      ],
-      [
-        "Search Console · včera",
-        "12 adres hlásí chybu"
-      ]
-    ],
-    "approval": {
-      "title": "Přesměrovat 12 starých adres na nový ceník?",
-      "rows": [
-        [
-          "Přesměrování",
-          "12 adres /cenik-2025/… na /cenik/ (koncept)"
-        ],
-        [
-          "Kontrola",
-          "Po zveřejnění ověřit všech 12 adres (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Zveřejněno po vašem schválení · zapsáno v přehledu změn"
-    }
+    "highlight": "K rozhodnutí: přesměrovat 12 adres /cenik-2025/ na nový ceník. Návrh je připravený, zveřejní se po vašem souhlasu.",
+    "sampleLabel": "ukázka s vymyšlenými daty"
   },
-  "pains": {
-    "title": "Poznáváte se?",
-    "items": [
-      {
-        "title": "Přístupy má bývalý dodavatel",
-        "body": "Web před lety udělala agentura nebo známý, který už nebere telefon. Heslo do administrace nikdo nemá a k hostingu se přihlašuje e-mailem, který ve firmě dávno nefunguje."
-      },
-      {
-        "title": "Web spadl a nikdo si toho nevšiml",
-        "body": "V sobotu přestal web odpovídat. V pondělí ráno volá zákazník, že mu nejde odeslat poptávka. Jak dlouho byl web mimo a kolik poptávek se ztratilo, už nikdo nezjistí."
-      },
-      {
-        "title": "Doména málem propadla",
-        "body": "Upozornění na prodloužení chodilo na adresu kolegy, který odešel. Na to, že něco nehraje, jste přišli, až přestal fungovat web a s ním i firemní e-maily."
-      },
-      {
-        "title": "Formulář měsíc nic neposlal",
-        "body": "Po nějaké aktualizaci přestaly chodit zprávy z kontaktního formuláře. Na webu vypadá všechno v pořádku, jen poptávky nepřicházejí. Došlo vám to, až když se ozval zákazník, proč mu nikdo neodpověděl."
-      },
-      {
-        "title": "Změna otevírací doby trvá tři týdny",
-        "body": "Napíšete dodavateli, ten pošle cenovou nabídku, pak má dovolenou. Na webu mezitím visí stará otevírací doba a telefon na člověka, který už u vás nepracuje."
-      },
-      {
-        "title": "Web hlásí, že je nebezpečný",
-        "body": "Redakční systém nikdo tři roky neaktualizoval. Jednoho dne prohlížeč zákazníkům místo vašeho webu ukáže červené varování a vy nevíte, komu zavolat."
-      }
-    ]
-  },
-  "story": {
-    "title": "Tři situace, které u firemních webů vídáme nejčastěji",
-    "intro": "Vyberte si situaci. Ukážeme, jak to obvykle probíhá dnes, jak se správou a co k tomu přidá AI.",
-    "tabs": [
-      {
-        "label": "Výpadek o víkendu",
-        "before": "Web přestal v sobotu odpovídat. V pondělí ráno volá zákazník, že mu nejde odeslat poptávka. Jak dlouho byl web mimo, už nikdo nezjistí.",
-        "after": "Výpadek zachytí automatická kontrola a hlášení přijde **nám, ne zákazník vám**. Vy se dozvíte, co se stalo a že web zase běží.",
-        "ai": [
-          "Odliší krátký výpadek, který se vyřešil sám, od problému, který potřebuje rozhodnutí",
-          "Shrne, kolik poptávek mohl výpadek stát"
-        ]
-      },
-      {
-        "label": "Formulář, který mlčí",
-        "before": "Po aktualizaci přestaly chodit zprávy z kontaktního formuláře. Web vypadá v pořádku, jen poptávky nepřicházejí. Přijdete na to po měsíci.",
-        "after": "Před aktualizací záloha, po ní kontrola formulářů. Zkušební zpráva se posílá pravidelně a ověřuje se, že **opravdu dorazila**.",
-        "ai": [
-          "Upozorní, když poptávek nečekaně ubude",
-          "Připraví poptávku do CRM i se stránkou, ze které přišla, obchodník ji potvrdí"
-        ]
-      },
-      {
-        "label": "Nová otevírací doba",
-        "before": "Napíšete dodavateli, ten pošle cenovou nabídku a pak má dovolenou. Na webu tři týdny visí stará otevírací doba.",
-        "after": "Napíšete, co a kam, a změna je na webu. Běžné úpravy jsou **součástí správy**, bez nabídky na každou drobnost.",
-        "ai": [
-          "Z vaší zprávy připraví návrh změny ke schválení",
-          "Najde další stránky, kde je stará otevírací doba uvedená"
-        ]
-      }
-    ]
-  },
-  "how": {
-    "title": "Jak správa webu vypadá z vaší strany",
-    "intro": "Nic nevypínáme a nestěhujeme bez vašeho souhlasu. Od vás potřebujeme na začátku pár informací, pak už jen to, co chcete na webu změnit.",
-    "steps": [
-      {
-        "title": "Jednou nám řeknete, co víte",
-        "body": "Kdo web dělal, odkud chodí faktury, komu chodí poptávky. Zbytek dohledáme a sepíšeme na jedno místo, i s tím, kdy co vyprší."
-      },
-      {
-        "title": "Uklidíme přístupy",
-        "body": "Doménu, hosting a administraci převedeme na vaši firmu, hesla změníme a staré účty bývalých dodavatelů a kolegů zrušíme. Když bývalý dodavatel nespolupracuje, řekneme vám, co s tím jde dělat."
-      },
-      {
-        "title": "Pak o webu slyšíte, jen když je co rozhodnout",
-        "body": "Hlídání, zálohy a aktualizace běží bez vás. Úpravy pošlete e-mailem nebo zavoláte a jednou za čas dostanete krátký přehled, co se dělo a co doporučujeme."
-      }
-    ]
-  },
-  "feed": {
-    "title": "Co se kolem webu za den stane, aniž byste to museli hlídat",
-    "intro": "Kontroly běží samy a hlásí jen to, co potřebuje člověka. Na webu se mění **jen to, co schválíte**.",
-    "agents": [
-      {
-        "name": "Dostupnost",
-        "owner": "správce webu",
-        "level": "L1"
-      },
-      {
-        "name": "Doména a certifikát",
-        "owner": "jednatel",
-        "level": "L1"
-      },
-      {
-        "name": "Formuláře",
-        "owner": "obchod",
-        "level": "L2"
-      },
-      {
-        "name": "Obsah",
-        "owner": "marketing",
-        "level": "L2"
-      }
-    ],
-    "events": [
-      {
-        "who": "Zálohy",
-        "text": "Noční záloha webu i obsahu hotová, uložená mimo hosting",
-        "tone": "ok"
-      },
-      {
-        "who": "Dostupnost",
-        "text": "Web, formuláře a 8 hlavních stránek odpovídají",
-        "tone": "ok"
-      },
-      {
-        "who": "Doména a certifikát",
-        "text": "Doména vyprší za 34 dní, upozornění odesláno jednateli",
-        "tone": "info"
-      },
-      {
-        "who": "Formuláře",
-        "text": "Zkušební poptávka dorazila do schránky i do Raynetu",
-        "tone": "ok"
-      },
-      {
-        "who": "Obsah",
-        "text": "Návrh nového ceníku od ledna připraven, čeká na schválení",
-        "tone": "warn"
-      },
-      {
-        "who": "Dostupnost",
-        "text": "Výpadek 4 minuty, web znovu odpovídá, zapsáno do přehledu",
-        "tone": "info"
-      },
-      {
-        "who": "Obsah",
-        "text": "Ceník zveřejněn po schválení, předchozí verze uložena",
-        "tone": "ok"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "0",
-        "label": "nevyřešených výpadků"
-      },
-      {
-        "value": "5",
-        "label": "poptávek z formulářů"
-      },
-      {
-        "value": "34 dní",
-        "label": "do konce platnosti domény"
-      },
-      {
-        "value": "1",
-        "label": "úprava po schválení"
-      }
-    ]
+  "sampleLabel": "ukázka s vymyšlenými daty",
+  "sectionOrder": ["proofBar", "features", "process", "pains", "outcomes", "references", "guarantee", "midCta", "stack", "aiReady", "fit"],
+  "proofBar": {
+    "items": ["dreamy-web.upravy", "grig-web.presmerovani", "tereza-web.provoz"]
   },
   "features": {
-    "title": "Co při správě webu hlídáme a děláme",
-    "intro": "Údržba webu je hlavně spousta drobností, na které se snadno zapomene. Které to jsou a co se stane, když je nikdo nedělá, rozebíráme v článku [správa webu: co obnáší](/blog/sprava-webu-co-obnasi/).",
+    "kicker": "Výstupy",
+    "title": "Soupis, přístupy, přehled a úpravy: co za správu dostanete",
     "items": [
       {
-        "title": "Dostupnost",
-        "body": "Web kontroluje automat ve dne i v noci. Když přestane odpovídat, přijde hlášení nám a pustíme se do toho. Do kdy reagujeme, máte napsané v nabídce."
+        "title": "Soupis webu",
+        "body": "Kde web leží, kdo je držitelem domény, kdy vyprší doména a certifikát, kdo má do administrace přístup. Tabulka, kterou dostanete hned po převzetí a kterou průběžně doplňujeme."
       },
       {
-        "title": "Hosting",
-        "body": "Když je současný hosting spolehlivý, web může zůstat, kde je. Když nestačí, pomůžeme vybrat lepší a web přestěhujeme. V obou případech víte, kde web leží, kolik to stojí a jak se k němu dostanete. Proč záleží na tom, ve které zemi servery stojí, rozebíráme v článku [servery mimo EU a GDPR](/blog/servery-mimo-eu-gdpr/)."
+        "title": "Přístupy vedené na firmu",
+        "body": "Doména, hosting, administrace i Search Console na vaši firmu a firemní e-mail. Účty bývalých dodavatelů a kolegů, kteří odešli, zrušíme."
       },
       {
-        "title": "Zálohy, které jdou obnovit",
-        "body": "Web i obsah se zálohují pravidelně a mimo místo, kde web běží. Občas zálohu zkusíme obnovit, protože záloha, kterou nikdo nezkoušel, je jen naděje."
+        "title": "Pravidelný přehled",
+        "body": "Výpadky, termíny prodloužení, výsledek zkušební poptávky a chyby, které hlásí Google. Nahoře stojí jen to, o čem máte rozhodnout vy."
       },
       {
-        "title": "Aktualizace bez rozbitého webu",
-        "body": "Před každou aktualizací záloha, po ní kontrola, že web, formuláře a důležité stránky fungují. Když aktualizace něco rozbije, vrátíme předchozí stav."
-      },
-      {
-        "title": "Doména a certifikát",
-        "body": "Hlídáme konec platnosti domény i certifikátu, aby web nepřestal fungovat a prohlížeč návštěvníkům neukazoval varování o nezabezpečeném spojení. Fakturu za prodloužení dostanete vy, doména je psaná na vás."
-      },
-      {
-        "title": "Formuláře a poptávky",
-        "body": "Pravidelně zkoušíme, že zpráva z formuláře opravdu dorazí. Poptávka nemusí končit v jedné schránce, může se rovnou založit ve vašem CRM. Raynet zavádíme a rozšiřujeme, takže když CRM teprve vybíráte, pomůžeme s [výběrem, licencí i zavedením Raynetu](/raynet/)."
-      },
-      {
-        "title": "Rychlost a Google",
-        "body": "Sledujeme, jak rychle se web načítá na mobilu, a v Google Search Console, které stránky Google zná a kde hlásí chyby. Když něco vypadne z vyhledávání, zjistíme proč."
-      },
-      {
-        "title": "E-maily na vaší doméně",
-        "body": "Nastavení domény pro firemní poštu v Google Workspace nebo Microsoft 365, aby e-maily z vaší adresy nekončily u odběratelů ve spamu. Když poštu teprve stěhujete, pomůžeme s [přechodem na Google Workspace](/google-workspace/)."
-      },
-      {
-        "title": "Úpravy obsahu bez čekání",
-        "body": "Nový ceník, změna hodin, fotka nového kolegy, aktualita. Napíšete nám, co a kam, a změna je na webu. Běžné úpravy jsou součástí správy. Kolik jich je, máte v nabídce."
-      },
-      {
-        "title": "Drobný rozvoj",
-        "body": "Nová stránka služby, další jazyková verze, poptávkový formulář nebo přesměrování starých adres. Když web potřebuje víc než úpravy, řekneme to rovnou a probereme nový web."
+        "title": "Úpravy obsahu na e-mail",
+        "body": "Nový ceník, posunutá otevírací doba, fotka nové kolegyně. Pošlete text a fotku, změna je na webu a v přehledu vidíte, co se upravilo. Kolik úprav měsíčně je v ceně, stojí v nabídce."
       }
-    ]
-  },
-  "ai": {
-    "title": "AI a Second Brain: hlídání bez ruční práce a web napojený na firmu",
-    "body": "Automatické kontroly můžeme doplnit o AI, která z jejich výsledků vybere jen to, co potřebuje člověka. Web pak není ostrov mimo firemní systémy: poptávky jdou do CRM a odtud do [Second Brainu](/second-brain/), vrstvy nad vašimi systémy, která zná celou firmu. AI navrhuje, zapisuje a zveřejňuje jen to, co schválí člověk, a data zpracováváme v EU.",
-    "items": [
-      {
-        "title": "Hlásí jen to, co potřebuje rozhodnutí",
-        "body": "Krátký výpadek, který se sám vyřešil, vás nezajímá. Doména, která vyprší za měsíc, nebo formulář, který přestal posílat zprávy, ano. Hlášení dostanete srozumitelně, bez technických logů."
-      },
-      {
-        "title": "Přehled o webu běžnou řečí",
-        "body": "Co se na webu za poslední měsíc změnilo, které stránky Google přestal zobrazovat, odkud přišly poptávky. Přehled může vznikat sám, u každého čísla uvidíte, odkud je."
-      },
-      {
-        "title": "Návrh úpravy z pár řádků",
-        "body": "Pošlete dvě věty, třeba „od ledna nový ceník, v příloze“, a AI může připravit návrh změny na webu. Zveřejní se až poté, co ho schválíte."
-      },
-      {
-        "title": "Poptávka z webu do CRM",
-        "body": "Poptávka se založí v CRM i s označením stránky, ze které přišla. Kdo má Second Brain, dostane k ní rovnou podklad z historie zákazníka. Odpověď posílá obchodník."
-      }
-    ]
-  },
-  "systems": {
-    "title": "S čím při správě webu pracujeme",
-    "items": [
-      "doména a DNS",
-      "hosting",
-      "certifikát pro zabezpečené spojení",
-      "redakční systém webu",
-      "zálohy",
-      "Google Workspace",
-      "Microsoft 365",
-      "Google Search Console",
-      "měření návštěvnosti",
-      "formuláře a poptávky",
-      "Raynet CRM",
-      "Second Brain"
-    ]
-  },
-  "proof": {
-    "title": "Weby, které jsme postavili, běží naostro",
-    "body": "Šest webů, které jsme postavili, běží naostro: od e-shopu přes vícejazyčné weby výrobců, u jednoho s poptávkami rovnou v CRM, po portfolio fotografky. Najdete je v [referencích](/reference/). Čísla o dostupnosti neuvádíme, dokud je nemáme změřená."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
-    "items": [
-      "Máte web na pronajaté platformě, která se o provoz, zálohy a aktualizace stará sama, a obsah si upravujete bez potíží. Pak platíte za správu už dnes a druhou nepotřebujete.",
-      "Máte vlastní IT oddělení nebo správce, který web, doménu a poštu drží v pořádku. Rádi pomůžeme s napojením poptávek do CRM, správa by ale byla zbytečně dvakrát.",
-      "Web je tak zastaralý, že se už nedá bezpečně aktualizovat. Udržovat ho při životě by stálo víc než nový. Řekneme vám to po soupisu a probereme [tvorbu webu](/tvorba-webu/).",
-      "Jste škola nebo školka a zřizovatel vám dává jednotný web zdarma. Zůstaňte u něj. Když hledáte vlastní, podívejte se na [weby pro instituce](/weby-pro-instituce/)."
     ]
   },
   "process": {
-    "title": "Jak spolupráce probíhá",
+    "kicker": "Jak začneme",
+    "title": "Převzetí webu ve čtyřech krocích: soupis, přístupy, záloha, přehled",
     "steps": [
       {
-        "title": "30 minut na telefonu",
-        "body": "[Domluvte si hovor](/kontakt/) a pošlete adresu webu. Řeknete, co vás trápí, my řekneme, jestli správu potřebujete a co by se dělo jako první. Bez závazku."
+        "title": "Adresa a pár otázek",
+        "body": "Pošlete adresu webu a řekněte, co víte: kdo web dělal, odkud chodí faktury za doménu a komu chodí poptávky. Zbytek dohledáme.",
+        "output": "Odpověď, jestli správu potřebujete a co je nejvíc na spěch"
       },
       {
-        "title": "Soupis a nabídka písemně",
-        "body": "Projdeme web, doménu, hosting a přístupy. Dostanete soupis, co je v pořádku a co ne, a k tomu rozsah správy a cenu, předem a písemně."
+        "title": "Inventura přístupů",
+        "body": "Projdeme doménu, hosting, administraci a formuláře. Zjistíme, co kdy vyprší, kdo drží klíče a jestli jde systém webu bezpečně aktualizovat.",
+        "output": "Soupis webu a nabídka s rozsahem správy a cenou"
       },
       {
         "title": "Převzetí",
-        "body": "Přístupy převedeme na vás, uděláme první zálohu a opravíme, co nesnese odklad. Pokud je potřeba web přestěhovat na jiný hosting, domluvíme termín, aby výpadek nikoho nezaskočil."
+        "body": "Přístupy přepíšeme na vás, uděláme první zálohu a opravíme, co nesnese odklad. Když je potřeba změnit hosting, stěhujeme v hodinu, kterou odsouhlasíte a kdy krátká odstávka nikomu nevadí.",
+        "output": "Přístupy na vaší firmě a první záloha uložená mimo hosting"
       },
       {
         "title": "Běžný provoz",
-        "body": "Hlídání, zálohy a aktualizace běží průběžně, úpravy obsahu posíláte, kdy potřebujete. Přehled o webu dostáváte pravidelně."
+        "body": "Kontroly a zálohy běží průběžně, úpravy obsahu posíláte e-mailem nebo zavoláte.",
+        "output": "Pravidelný přehled webu s tím, co čeká na vaše rozhodnutí"
+      }
+    ]
+  },
+  "pains": {
+    "kicker": "Co řešíme",
+    "title": "Web běží, dokud se něco nerozbije. Pak nikdo neví, kdo má heslo",
+    "items": [
+      {
+        "title": "Heslo má člověk, který nebere telefon",
+        "body": "Web před lety dělal známý. K hostingu se přihlašuje e-mailem, který ve firmě dávno nefunguje, a do administrace se nedostane nikdo."
       },
       {
-        "title": "Když budete chtít odejít",
-        "body": "Doména, přístupy, zálohy i obsah jsou vaše. Předáme všechno novému správci nebo vašim lidem i s popisem, co kde běží."
+        "title": "Doména na adrese kolegy, co odešel",
+        "body": "Upozornění na prodloužení chodilo jemu. Přišli jste na to, až přestal fungovat web a s ním i firemní pošta."
+      },
+      {
+        "title": "Formulář měsíc mlčí",
+        "body": "Po aktualizaci přestaly chodit zprávy z kontaktního formuláře. Web vypadá v pořádku. Ozval se až zákazník, proč mu nikdo neodpověděl."
+      },
+      {
+        "title": "Stará otevírací doba visí tři týdny",
+        "body": "Dodavatel na drobnou změnu pošle cenovou nabídku a odjede na dovolenou. Zákazníci mezitím chodí v pátek odpoledne k zamčeným dveřím."
       }
+    ]
+  },
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Na webu se nic nestane, aniž by o tom někdo věděl",
+    "items": [
+      {
+        "title": "Doména a hesla patří firmě, ne člověku",
+        "body": "Když odejde kolega nebo dodavatel, web s ním neodchází. Fakturu za prodloužení domény dostáváte vy."
+      },
+      {
+        "title": "Výpadek nám ohlásí kontrola, která běží i ve tři ráno",
+        "body": "Web zkouší po celý den i noc. Vy se dozvíte, co se stalo a že zase odpovídá."
+      },
+      {
+        "title": "Poptávka z formuláře prokazatelně dorazí",
+        "body": "Zkušební zpráva odchází pravidelně a ověřujeme, že došla do schránky, a když chcete, i do CRM."
+      },
+      {
+        "title": "Drobná změna bez nabídky a bez fronty",
+        "body": "Běžné úpravy obsahu jsou v ceně správy až do počtu, který stojí v nabídce. Na výměnu jedné fotky nikdo nepíše rozpočet."
+      }
+    ]
+  },
+  "references": {
+    "kicker": "Reference",
+    "title": "Úpravy, přesměrování a provoz: tři weby, na kterých jsme to dělali",
+    "intro": "Další weby najdete ve [všech referencích](/reference/). Procento dostupnosti nepíšeme, dokud ho nemáme změřené.",
+    "items": [
+      {
+        "key": "dreamy-web",
+        "angle": "E-shop s matracemi předěláváme po částech: hodnocení na kartě produktu, poradce výběru, nový košík. Každá úprava se nasazuje zvlášť a e-shop mezitím prodává dál.",
+        "numbers": ["dreamy-web.upravy"]
+      },
+      {
+        "key": "grig-web",
+        "angle": "Úklid po starém webu: opravená přesměrování, aby lidé z Googlu nepadali na neexistující stránky. Košík a objednávky zůstaly netknuté.",
+        "numbers": ["grig-web.presmerovani"]
+      },
+      {
+        "key": "tereza-web",
+        "angle": "Portfolio fotografky z hotových stránek, bez pluginů, které by čekaly na aktualizaci. Platí jen doménu.",
+        "numbers": ["tereza-web.provoz"]
+      }
+    ]
+  },
+  "guarantee": {
+    "kicker": "Garance",
+    "title": "Když budete chtít odejít, odejdete i s webem",
+    "items": [
+      {
+        "title": "Předávací balík",
+        "body": "Doména, přístupy, zálohy i obsah jsou vaše. Novému správci nebo vašim lidem předáme všechno, včetně popisu, co kde běží a kdy co vyprší."
+      },
+      {
+        "title": "Rozsah znáte před převzetím",
+        "body": "Které úpravy jsou v ceně a do kdy reagujeme na výpadek, stojí v nabídce dřív, než sáhneme na první heslo."
+      },
+      {
+        "title": "Starý web neudržujeme za každou cenu",
+        "body": "Když systém webu nejde bezpečně aktualizovat, napíšeme to do soupisu a probereme, jestli se vyplatí oprava, nebo nový web."
+      }
+    ],
+    "risksLabel": "Co se může pokazit",
+    "risks": [
+      {
+        "title": "Aktualizace rozbije formulář",
+        "body": "Před aktualizací záloha, po ní zkušební odeslání. Když zpráva nedorazí, vracíme předchozí stav a hledáme příčinu."
+      },
+      {
+        "title": "Bývalý dodavatel nespolupracuje",
+        "body": "Když je doména psaná na něj, připravíme vám přesný seznam, co po něm chtít, a provedeme vás převodem u registrátora."
+      }
+    ]
+  },
+  "midCta": {
+    "text": "Jak vypadá úklid přesměrování na dvou e-shopech, aniž by se sáhlo na košík, ukazuje case study Grigu.",
+    "button": "Projít case study Grigu",
+    "href": "/weby/grig/"
+  },
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Kde web běží a čím ho hlídáme",
+    "principles": ["vlastnictvi", "zalohy", "testy"],
+    "items": [
+      {
+        "name": "Cloudflare",
+        "logo": "/logos/cloudflare.svg",
+        "body": "Vede záznamy domény a malý web z hotových stránek na něm běží celý, bez dalšího hostingu.",
+        "provenBy": "tereza-web"
+      },
+      {
+        "name": "Váš dnešní hosting",
+        "body": "Web necháme, kde je, a zálohu si k němu ukládáme zvlášť, mimo jeho servery.",
+        "badge": "převezmeme"
+      },
+      {
+        "name": "Google Search Console",
+        "body": "Hlásí stránky, které Google nenačetl, a adresy, které vypadly z hledání. Tyhle chyby přepisujeme do pravidelného přehledu.",
+        "provenBy": "foller-web"
+      },
+      {
+        "name": "Raynet CRM",
+        "logo": "/logos/raynet.svg",
+        "body": "U FS Composites se poptávka z webu zakládá přímo v Raynetu. Při správě ověřujeme, že tam zkušební zpráva opravdu dorazí.",
+        "provenBy": "fs-composites-web"
+      },
+      {
+        "name": "Pošta na vaší doméně",
+        "body": "Záznamy domény pro Google Workspace nebo Microsoft 365, aby e-maily z vaší adresy nepadaly odběratelům do spamu.",
+        "badge": "nastavujeme"
+      }
+    ]
+  },
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "AI může z hlášení vybrat, co čeká na vás. Na web bez vás nic nepustí",
+    "can": [
+      {
+        "title": "Přehled bez technických logů",
+        "body": "Krátký noční výpadek do přehledu jen zapíše. Doménu měsíc před koncem platnosti nebo formulář, ze kterého přestaly chodit zprávy, dá nahoru."
+      },
+      {
+        "title": "Návrh změny z vašeho e-mailu",
+        "body": "Napíšete dvě věty a přiložíte nový ceník. AI připraví úpravu stránky a najde další místa na webu, kde je stará verze."
+      }
+    ],
+    "needsApproval": [
+      "Návrh od AI se na webu objeví, až ho potvrdíte.",
+      "Přesměrování a mazání stránek pouští správce až po kontrole."
+    ],
+    "labels": {
+      "can": "Co nabízíme",
+      "needsApproval": "Na co čeká váš souhlas",
+      "log": "Záznam",
+      "data": "Data"
+    },
+    "log": "Každá změna webu má v přehledu datum, autora a předchozí verzi, ke které se dá vrátit.",
+    "data": "Zálohy i poptávky z formulářů patří vaší firmě a leží tam, kde se při převzetí domluvíme.",
+    "status": "nabizime"
+  },
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Komu se správa webu od nás vyplatí",
+    "forLabel": "Hodí se, když",
+    "notForLabel": "Nepotřebujete ji, když",
+    "for": [
+      "Web vám dělal dodavatel, který se už neozývá, a přístupy skládáte dohromady po kouskách.",
+      "Z webu chodí poptávky, takže výpadek nebo tichý formulář znamená ztracené zakázky.",
+      "Obsah měníte několikrát do měsíce a nechcete na každou drobnost čekat týden."
+    ],
+    "notFor": [
+      "Máte web na pronajaté platformě, která zálohy a aktualizace řeší za vás, a obsah si upravujete bez potíží.",
+      "Web, doménu a poštu u vás drží vlastní správce. Dvojí správa by byla zbytečná.",
+      "Web je tak zastaralý, že ho nejde bezpečně aktualizovat. Pak dává větší smysl [nový web](/tvorba-webu/)."
     ]
   },
   "faq": [
     {
       "q": "Co obnáší správa webu?",
-      "a": "Hlídání dostupnosti, pravidelné zálohy, aktualizace, prodlužování domény a certifikátu, kontrola formulářů a úpravy obsahu. K tomu patří přehled o tom, kdo má k webu přístup a kde web běží. Bez toho se o web nikdo doopravdy nestará, jen ho platí."
+      "a": "Hlídání dostupnosti, zálohy, aktualizace, prodlužování domény a certifikátu, kontrola formulářů a úpravy obsahu. Patří k tomu i přehled, kdo má k webu přístup a kde web leží. Podrobně to rozebírá článek [správa webu: co obnáší](/blog/sprava-webu-co-obnasi/)."
     },
     {
       "q": "Kolik stojí správa webu a hostingu?",
-      "a": "Záleží na velikosti webu, na tom, jak často měníte obsah, a jestli spravujeme i doménu a e-maily. Ceník na webu nemáme. Rozsah a cenu dostanete po soupisu, předem a písemně. Z čeho se skládá cena webu a jeho provozu, rozebírá článek [kolik stojí web](/blog/kolik-stoji-web/)."
+      "a": "Podle velikosti webu, počtu úprav za měsíc a toho, jestli spravujeme i doménu a poštu. Cenu dostanete po prohlídce webu v nabídce. Z čeho se skládá, popisuje článek [kolik stojí správa webu](/blog/kolik-stoji-sprava-webu/)."
     },
     {
       "q": "Jak převzít web od bývalého dodavatele?",
-      "a": "Nejdřív zjistíme, kdo je držitelem domény a na koho je psaný hosting. Když jsou na vaši firmu, přístupy převedeme i bez spolupráce bývalého dodavatele. Někdy je nejdřív potřeba opravit kontaktní e-mail u domény, a s tím vám pomůžeme. Když jsou psané na něj, je potřeba s ním převod domluvit a my vám připravíme, co přesně po něm chtít."
+      "a": "Nejdřív zjistíme, kdo je držitelem domény a na koho je psaný hosting. Když jsou vedené na vaši firmu, přístupy převedeme i bez jeho pomoci, někdy po opravě kontaktního e-mailu u domény. Když jsou psané na něj, je potřeba převod domluvit a my vám připravíme, co přesně po něm chtít."
     },
     {
       "q": "Co se stane, když vyprší doména .cz?",
@@ -369,37 +272,28 @@
     },
     {
       "q": "Jak rychle reagujete, když web spadne?",
-      "a": "O výpadku se dozvíme z automatické kontroly, nečekáme na váš telefonát. Reakční dobu v pracovní době a mimo ni dostanete písemně v nabídce, podle toho, jak moc na webu stojí váš obchod."
-    },
-    {
-      "q": "Komu patří doména, web a přístupy?",
-      "a": "Vám. Doména je psaná na vaši firmu, přístupy k hostingu a administraci máte i vy a zálohy jsou vaše. Když spolupráci ukončíte, všechno předáme."
+      "a": "O výpadku se dozvíme z automatické kontroly, na váš telefonát nečekáme. Reakční dobu v pracovní době i mimo ni máte v nabídce, podle toho, jak moc na webu stojí váš obchod."
     },
     {
       "q": "Musíme kvůli správě měnit hosting?",
-      "a": "Ne vždycky. Když je současný hosting spolehlivý a máte k němu přístup, web může zůstat, kde je. Stěhujeme, když hosting nedělá zálohy, nejde aktualizovat nebo nevíte, kde leží data z formulářů. Kde web po převzetí poběží, se dozvíte předem."
+      "a": "Ne vždycky. Spolehlivý hosting, ke kterému máte přístup, může zůstat. Stěhujeme, když nedělá zálohy, nejde na něm aktualizovat systém webu, nebo když nevíte, kde leží data z formulářů. Proč záleží i na zemi, kde servery stojí, vysvětluje článek [servery mimo EU a GDPR](/blog/servery-mimo-eu-gdpr/)."
     },
     {
       "q": "Spravujete i web, který jste nedělali?",
-      "a": "Ano, převzetí webu po jiném dodavateli je pro správu běžný začátek. Po soupisu řekneme, jestli se dá bezpečně udržovat. Když ne, poradíme, jestli se vyplatí opravit, nebo rovnou postavit nový."
+      "a": "Ano, převzetí po jiném dodavateli je nejčastější začátek. Po prohlídce řekneme, jestli se web dá bezpečně udržovat. Když ne, stojí to v soupisu i s důvodem."
     }
   ],
   "related": {
-    "landings": [
-      "tvorba-webu",
-      "weby-pro-instituce",
-      "google-workspace"
-    ],
-    "articles": [
-      "sprava-webu-co-obnasi",
-      "kolik-stoji-web",
-      "web-skoly-povinne-informace",
-      "servery-mimo-eu-gdpr"
-    ]
+    "landings": ["tvorba-webu", "google-workspace", "weby-pro-instituce"],
+    "articles": ["sprava-webu-co-obnasi", "kolik-stoji-sprava-webu", "servery-mimo-eu-gdpr", "kolik-stoji-web"]
   },
   "cta": {
-    "title": "Chcete mít web, doménu a hosting konečně v pořádku?",
-    "body": "Pošlete adresu webu nebo zavolejte. Za 30 minut probereme, co vás na webu trápí, co o něm víte a co je potřeba zjistit jako první. Když vám bude stačit to, co máte, řekneme vám to. **Bez závazku.**",
-    "button": "Probrat správu webu (30 minut)"
+    "title": "Pošlete adresu webu a zjistíme, kdo k němu má klíče",
+    "body": "Dohledáme, na koho je doména psaná, kdy vyprší a u koho web leží. E-mailem pak dostanete, co z toho je na spěch.",
+    "button": "Prověřit doménu a přístupy",
+    "heroLink": {
+      "text": "Weby, na kterých jsme pracovali",
+      "href": "#reference"
+    }
   }
 }
