@@ -42,12 +42,12 @@
         "image": "/ukazky/dreamyapp-eshop-sklad.webp"
       },
       {
-        "key": "biolevel",
+        "key": "eshop-zdrava-vyziva",
         "angle": "E-shop se zdravou výživou a víc než 2 000 produkty. Uklidili jsme katalog: titulky, popisy, nové texty produktů a zařazení do kategorií Heureky.",
         "numbers": [
-          "biolevel.texty",
-          "biolevel.stranky",
-          "biolevel.heureka"
+          "eshop-zdrava-vyziva.texty",
+          "eshop-zdrava-vyziva.stranky",
+          "eshop-zdrava-vyziva.heureka"
         ]
       }
     ]
