@@ -2,425 +2,349 @@
   "slug": "propojeni-systemu",
   "draft": false,
   "navTitle": "Propojení systémů",
-  "title": "Propojení systémů: e-shop, CRM a účetnictví",
-  "description": "Propojení systémů: e-shop, CRM, účetnictví a sklad si předávají objednávky, faktury a úhrady samy. Za 30 minut řekneme, co u vás jde propojit.",
-  "kicker": "Propojení systémů · integrace na míru",
-  "h1": "Propojení systémů: e-shop, CRM, účetnictví a sklad, které si předávají data samy",
-  "lead": "Napojíme systémy, které už máte, aby si samy předávaly objednávky, faktury, zákazníky, úhrady a stavy skladu. Pro každý údaj určíme jeden systém, kde platí, a ostatní ho jen přebírají.",
-  "hero": {
-    "points": [
-      "Napojíme, co máte: POHODU, Money, ABRU, Shoptet, Raynet",
-      "Pro každý údaj jeden systém, kterému se věří",
-      "Co nesedí, dostane člověk k rozhodnutí",
-      "Po výpadku se zameškané dožene samo"
-    ]
+  "title": "Propojení systémů: e-shop, účetnictví, sklad a CRM",
+  "description": "Propojíme e-shop, účetnictví, sklad, CRM i dopravce, aby si data předávaly samy a rozdíly odhalila kontrola. U Dreamy sedí 7 029 variant zboží se skladem.",
+  "pageType": "integrace",
+  "accent": "blue",
+  "kicker": "Integrace · Shoptet, ABRA, Raynet, PPL",
+  "h1": "Propojení systémů: e-shop, účetnictví, sklad a CRM si předávají data samy",
+  "lead": "Pro firmy, kde objednávku z e-shopu někdo opisuje do účetnictví a zákazníka do CRM. U Dreamy je vlastní aplikace napojená na ABRU, Shoptet i dopravce PPL a kontrola zásob na e-shopu nenašla u 7 029 variant jediný rozdíl proti skladu.",
+  "heroVisual": {
+    "kind": "flow",
+    "nodes": [
+      {
+        "name": "Shoptet",
+        "note": "objednávky a počet kusů, který vidí zákazník",
+        "proven": true
+      },
+      {
+        "name": "ABRA",
+        "note": "doklady a zásoby, aplikace z nich čte",
+        "proven": true
+      },
+      {
+        "name": "Sklad a prodejny",
+        "note": "převodky a kontrola zásob proti e-shopu",
+        "proven": true
+      },
+      {
+        "name": "Dopravce PPL",
+        "note": "napojený na stejnou aplikaci jako sklad",
+        "proven": true
+      },
+      {
+        "name": "Raynet CRM",
+        "note": "poptávka z webu v něm vznikne jako lead",
+        "proven": true
+      },
+      {
+        "name": "POHODA, Money, banka",
+        "note": "umíme napojit, klientský projekt zatím ne",
+        "proven": false
+      }
+    ],
+    "caption": "Plné uzly jsou doložené projekty u Dreamy a FS Composites. Šedý uzel umíme napojit."
   },
-  "demo": {
-    "label": "Second Brain · propojení systémů",
-    "ask": "Co dnes z e-shopu čeká na zápis do POHODY a sedí u toho sklad?",
-    "tools": [
-      "**Shoptet** · 46 dnešních objednávek",
-      "**POHODA** · adresář, zásoby a faktury",
-      "**Raynet** · zákazníci a obchodní případy",
-      "**ARES** · ověření IČO"
-    ],
-    "answer": [
-      "**Dnes 46 objednávek z e-shopu**",
-      "- 41 sedí se zákazníkem i položkami, jsou připravené k zápisu.",
-      "- 3 mají zákazníka, který je v POHODĚ dvakrát s jinou adresou.",
-      "- 2 položky jsou v e-shopu skladem, v POHODĚ chybí 6 ks.",
-      "**Doporučuji:** 41 zapsat, 3 zákazníky sloučit podle IČO a sklad dát přepočítat."
-    ],
-    "sources": [
-      [
-        "Shoptet · před 10 min",
-        "Objednávky od 0:00, 46 dokladů"
-      ],
-      [
-        "POHODA · dnes 7:00",
-        "Adresář a stav zásob"
-      ],
-      [
-        "ARES · dnes 7:05",
-        "IČO u 3 zákazníků ověřeno"
-      ]
-    ],
-    "approval": {
-      "title": "Zapsat 41 objednávek a sloučit 3 zákazníky?",
-      "rows": [
-        [
-          "Objednávky",
-          "41 dokladů, 187 340 Kč (koncept v POHODĚ)"
-        ],
-        [
-          "Adresář",
-          "Sloučení 3 duplicitních zákazníků podle IČO (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Zapsáno po vašem schválení · každý zápis je v záznamu předávání"
-    }
+  "proofBar": {
+    "items": [
+      "dreamy-data.varianty",
+      "dreamy-feed.polozky",
+      "dreamy-app.kontroly"
+    ]
   },
   "pains": {
-    "title": "Poznáváte se?",
+    "kicker": "Co řešíme",
+    "title": "Mezi vašimi systémy běhá člověk s Excelem",
     "items": [
       {
-        "title": "Stejná objednávka dvakrát",
-        "body": "Objednávka přijde do e-shopu a někdo ji ráno opíše do účetnictví. Zákazníka, položky, dopravu. Ve dnech, kdy objednávek přibude, padne na to celé dopoledne."
+        "title": "Ranní opisování",
+        "body": "Objednávky z e-shopu někdo každé ráno ťuká do účetnictví. Odběratel, položky, doprava. V týdnu výprodeje mu na to padne celé dopoledne."
       },
       {
-        "title": "Kdo má pravdu: e-shop, nebo účetnictví?",
-        "body": "E-shop ukazuje, že zboží je skladem. Účetnictví tvrdí, že ne. Skladník jde počítat regál a zákazník mezitím objednal něco, co nemáte."
+        "title": "Tři čísla pro jeden regál",
+        "body": "E-shop ukazuje dvanáct kusů, účetnictví osm a skladník jich u regálu napočítá devět. Zákazník mezitím zaplatil ten, který nikde neleží."
       },
       {
-        "title": "Obchodník neví, kdo nezaplatil",
-        "body": "Úhrady vidí jen účtárna. Obchodník volá klientovi kvůli nové zakázce a netuší, že má dvě faktury po splatnosti."
+        "title": "Doplněk, který týden mlčel",
+        "body": "Přenos faktur se zasekl v pondělí. Přišlo se na to v pátek, když volal odběratel, že mu nic nedošlo. Teď se dohání ručně."
       },
       {
-        "title": "Překlep, který se táhne",
-        "body": "Firma je jednou v CRM, podruhé ve fakturaci a pokaždé trochu jinak. Faktura odejde na starou adresu, vrátí se a nikdo neví, který záznam opravit."
-      },
-      {
-        "title": "Propojení, o kterém víte, až když spadne",
-        "body": "Doplněk jednou za čas přestane přenášet. Zjistí se to za týden od zákazníka, kterému nepřišla faktura. Pak se dohání ručně."
-      },
-      {
-        "title": "Hotový doplněk neumí vaše pravidla",
-        "body": "Hotový doplněk přenese objednávku, ale neumí vaše střediska, číselné řady nebo druhý sklad. Zbytek se dál dodělává ručně."
-      }
-    ]
-  },
-  "story": {
-    "title": "Tři situace, kde se systémy dnes rozcházejí",
-    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po propojení a co k tomu přidá AI.",
-    "tabs": [
-      {
-        "label": "Ranní přepisování objednávek",
-        "before": "Objednávky z e-shopu někdo každé ráno opisuje do účetnictví: zákazníka, položky, dopravu. Ve dnech, kdy jich přibude, na to padne celé dopoledne.",
-        "after": "Objednávka se do účetnictví zapíše sama i se zákazníkem, položkami a dopravou. Faktura vznikne **bez přepisování** a stav se vrátí do e-shopu.",
-        "ai": [
-          "Před zápisem pozná, že zákazník už v účetnictví je, jen s jinou adresou",
-          "Objednávky, které nesedí, shrne do jednoho přehledu k rozhodnutí"
-        ]
-      },
-      {
-        "label": "Sklad, který nesedí",
-        "before": "E-shop ukazuje, že zboží je skladem, účetnictví tvrdí, že ne. Skladník jde počítat regál a zákazník mezitím objedná, co nemáte.",
-        "after": "Stav zásob platí v jednom systému a ostatní ho přebírají. Čísla v e-shopu, skladu a účetnictví **se nerozjíždějí**.",
-        "ai": [
-          "Každé ráno porovná sklad v e-shopu a v účetnictví a ukáže rozdíly",
-          "Upozorní na položky, u kterých se rozdíl opakuje"
-        ]
-      },
-      {
-        "label": "Kdo nezaplatil",
-        "before": "Úhrady vidí jen účtárna. Obchodník volá klientovi kvůli nové zakázce a netuší, že má dvě faktury po splatnosti.",
-        "after": "Platba z banky se spáruje s fakturou a „zaplaceno“ se propíše do účetnictví i CRM. Obchodník **vidí neuhrazené faktury** dřív, než zvedne telefon.",
-        "ai": [
-          "Na dotaz obchodníka odpoví, co klient dluží, i s odkazem na faktury",
-          "Připraví upomínku, odejde až po schválení člověkem"
-        ]
+        "title": "Lead opsaný s chybou",
+        "body": "Poptávka přišla přes formulář v sobotu. V pondělí ji někdo z e-mailu přepsal do CRM, bez telefonu a s překlepem v názvu firmy."
       }
     ]
   },
   "how": {
-    "title": "Jak propojení systémů funguje: jeden zdroj pravdy a hlídané předávání",
-    "intro": "U každého údaje musí být jasné, ve kterém systému platí, kam se předává a co rozhoduje člověk. Pak se nikdo nehádá, které číslo je správně.",
+    "kicker": "Jak to funguje",
+    "title": "Který program má u kterého údaje poslední slovo",
+    "intro": "Než se cokoli napojí, musí být jasné, kde který údaj platí. Podrobnosti k jednotlivým programům najdete u [ABRY](/abra/), [POHODY](/pohoda/), [Shoptetu](/shoptet/) a [Raynetu](/raynet/).",
     "steps": [
       {
-        "title": "Každý údaj má svůj systém",
-        "body": "Určíme s vámi, kde co platí. Třeba zákazníci v CRM, sklad a ceny v účetnictví, objednávky v e-shopu. Ostatní systémy údaj přebírají a nikdo ho nepřepisuje."
+        "title": "Mapa toků na jedné stránce",
+        "body": "Odběratel patří do CRM, doklady a zásoby do účetnictví, objednávka do e-shopu. Sepíšeme, kdo údaj vlastní a kdo ho jen přebírá. Pak už se nikdo nepře, které číslo je správně."
       },
       {
-        "title": "Změna se předá sama",
-        "body": "Nová objednávka, vystavená faktura, přijatá úhrada nebo změna stavu se propíše všude, kde je potřeba. Hned, nebo v pravidelném rytmu, podle toho, co který systém dovolí."
+        "title": "Napřed čtení a srovnání",
+        "body": "Propojení začne tím, že načte obě strany a porovná je. Do cílového programu v téhle fázi nezapíše ani řádek."
       },
       {
-        "title": "Kontrola před zápisem",
-        "body": "Než se údaj zapíše, porovná se s tím, co cílový systém už má. Jestli zákazník neexistuje dvakrát, jestli sedí částka, jestli IČO odpovídá ARES."
+        "title": "Kontrola u každého předání",
+        "body": "Před zápisem se ověří, jestli odběratel není v adresáři dvakrát, jestli sedí částka a jestli IČO odpovídá ARES. Co nesedí, dostane i s důvodem účetní nebo obchodník a rozhodne.",
+        "human": true
       },
       {
-        "title": "Výjimky jdou člověku",
-        "body": "Co nesedí, se naslepo nezapíše. Odpovědný člověk dostane zprávu, co se zaseklo a proč, a rozhodne."
+        "title": "Souběh, potom přepnutí",
+        "body": "Ruční postup jede dál vedle nového. Vypne se, až výsledky souhlasí položku po položce a vy to vidíte na vlastních datech."
       },
       {
-        "title": "Hlídání a dohnání výpadku",
-        "body": "Každé předání se zaznamená. Propojení stavíme tak, aby po výpadku dohnalo, co zameškalo, a aby stejná faktura nevznikla dvakrát."
+        "title": "Výpadek bez dvojích dokladů",
+        "body": "Když e-shop nebo účetnictví na chvíli nejede, předávání počká a po obnovení dožene, co zmeškalo. Doklad se pozná podle čísla, takže **dvakrát nevznikne**."
       }
     ]
   },
-  "feed": {
-    "title": "Co si systémy předaly, zatímco jste dělali jinou práci",
-    "intro": "Propojení předává data podle pravidel, která jste odsouhlasili. Agenti hlídají rozdíly, a co nesedí, zapíšou **jen po schválení**.",
-    "agents": [
-      {
-        "name": "Předávání objednávek",
-        "owner": "vedoucí e-shopu",
-        "level": "L2"
-      },
-      {
-        "name": "Párování úhrad",
-        "owner": "hlavní účetní",
-        "level": "L2"
-      },
-      {
-        "name": "Hlídání rozdílů",
-        "owner": "provozní ředitel",
-        "level": "L1"
-      }
-    ],
-    "events": [
-      {
-        "who": "Předávání objednávek",
-        "text": "46 objednávek ze Shoptetu převzato, 41 zapsáno do POHODY po schválení",
-        "tone": "ok"
-      },
-      {
-        "who": "Hlídání rozdílů",
-        "text": "3 zákazníci jsou v POHODĚ dvakrát, návrh sloučení čeká na schválení",
-        "tone": "warn"
-      },
-      {
-        "who": "Párování úhrad",
-        "text": "27 plateb spárováno s fakturou, po schválení propsáno do POHODY a Raynetu",
-        "tone": "ok"
-      },
-      {
-        "who": "Párování úhrad",
-        "text": "2 platby bez variabilního symbolu předány účetní k dořešení",
-        "tone": "warn"
-      },
-      {
-        "who": "Hlídání rozdílů",
-        "text": "U 2 položek chybí v POHODĚ 6 ks proti e-shopu, úkol poslán skladníkovi",
-        "tone": "info"
-      },
-      {
-        "who": "Propojení",
-        "text": "Shoptet 20 minut nedostupný, zameškané objednávky dohnány bez duplicit",
-        "tone": "ok"
-      },
-      {
-        "who": "Předávání objednávek",
-        "text": "Vyhraný obchod v Raynetu připraven jako podklad faktury (koncept)",
-        "tone": "info"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "46",
-        "label": "objednávek předáno"
-      },
-      {
-        "value": "27",
-        "label": "úhrad spárováno"
-      },
-      {
-        "value": "3",
-        "label": "čekají na rozhodnutí"
-      },
-      {
-        "value": "0",
-        "label": "dokladů přepsaných ručně"
-      }
-    ]
-  },
-  "features": {
-    "title": "Co se nejčastěji propojuje",
-    "intro": "Dvojice systémů, mezi kterými se ve firmách přepisuje nejvíc. Nemusíte brát všechno, začneme dvojicí, kde se u vás dnes přepisuje nejvíc. Propojení bývá první krok [automatizace firemních procesů](/automatizace/).",
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Co poznáte v běžném dni, když systémy mluví spolu",
     "items": [
       {
-        "title": "Propojení e-shopu s účetnictvím",
-        "body": "Objednávka z e-shopu se zapíše do účetního programu i se zákazníkem, položkami a dopravou, faktura vznikne bez přepisování a stav se vrátí do e-shopu. Pro Shoptet to podrobně rozebírá článek [jak propojit Shoptet s účetnictvím](/blog/shoptet-propojeni-s-ucetnictvim/)."
+        "ref": "dreamy-data.varianty",
+        "title": "Rozdíl mezi e-shopem a skladem se ukáže v kontrole, ne v reklamaci."
       },
       {
-        "title": "Propojení CRM a účetnictví",
-        "body": "Vyhraný obchod v CRM založí podklad pro fakturu v účetnictví. Obchodník pak v CRM vidí, co je vyfakturované a co zaplacené, a nemusí volat do účtárny."
+        "ref": "dreamy-feed.polozky",
+        "title": "Nový tok dat se zapíná až po souběhu, ve kterém sedí každá položka.",
+        "body": "U Dreamy jde vlastní feed do srovnávačů souběžně s dosavadním placeným nástrojem a výstupy obou se srovnávají kus po kusu. Přepne se až potom."
       },
       {
-        "title": "Sklad a objednávky",
-        "body": "Stav zásob platí v jednom systému a ostatní ho přebírají, takže se čísla mezi e-shopem, skladem a účetnictvím nerozjíždějí."
+        "title": "Poptávka z webu je v CRM i se zdrojem a nikdo ji neopisuje.",
+        "body": "U FS Composites z formuláře rovnou vzniká lead v Raynetu."
       },
       {
-        "title": "Banka a úhrady",
-        "body": "Platba z banky se spáruje s fakturou podle variabilního symbolu a částky. „Zaplaceno“ se propíše do účetnictví, CRM i e-shopu. Platby, které nesedí, dořeší člověk."
-      },
-      {
-        "title": "Poptávky z webu a e-mailu do CRM",
-        "body": "Formulář na webu nebo e-mail založí poptávku v CRM se zdrojem a odpovědným obchodníkem. Předtím se ověří, jestli firmu už v CRM nemáte."
-      },
-      {
-        "title": "Přijaté faktury do účetnictví",
-        "body": "Faktura od dodavatele z e-mailu se vytěží, spáruje s objednávkou a připraví k zaúčtování. Víc na stránce [vytěžování faktur](/vytezovani-faktur/)."
-      },
-      {
-        "title": "E-mail a dokumenty",
-        "body": "Google Workspace nebo Microsoft 365 propojené s CRM: e-maily z obchodní schránky u obchodních případů, dokumenty u zakázky. S přechodem na [Google Workspace](/google-workspace/) taky pomůžeme."
-      },
-      {
-        "title": "Starší systémy",
-        "body": "Program, který s okolím sám nekomunikuje, kvůli propojení měnit nemusíte. Data z něj převezmeme a vrátíme tak, aby lidé dál pracovali, jak jsou zvyklí."
+        "title": "U každého údaje víte, kde platí.",
+        "body": "Spor, jestli má pravdu e-shop, nebo účetnictví, rozhodne mapa toků."
       }
     ]
   },
-  "ai": {
-    "title": "AI a Second Brain: propojené systémy jsou první vrstva",
-    "body": "AI odpovídá jen z toho, co vidí. Když je zákazník v CRM, faktury v účetnictví a sklad v e-shopu a nikdo je nespojil, AI odpoví z kousku a klidně špatně. Propojení je proto první vrstva [Second Brainu](/second-brain/). Jakmile si systémy předávají data, může nad nimi AI odpovídat napříč firmou a hlídat rozdíly mezi nimi. Do systémů zapisuje jen to, co schválí člověk.",
+  "references": {
+    "kicker": "Reference",
+    "title": "Kde už propojení běží: Dreamy a FS Composites",
+    "intro": "První dvě karty jsou z Dreamy, třetí z výrobní firmy FS Composites. POHODU, Money a výpisy z banky umíme napojit, klientský projekt k nim zatím nemáme, proto jsou ve schématu nahoře šedé.",
     "items": [
       {
-        "title": "Otázky napříč systémy",
-        "body": "„Kteří zákazníci mají otevřenou objednávku a zároveň fakturu po splatnosti?“ Odpověď se poskládá z e-shopu, CRM i účetnictví a u každého čísla vidíte, odkud je."
+        "key": "dreamy-data",
+        "angle": "Kontrola zásob porovná e-shop se skladem variantu po variantě a hlídač každé ráno projde účetní systém i e-shop. Nic nepřepisuje, rozdíly jen ukáže lidem, kteří je opraví.",
+        "numbers": [
+          "dreamy-data.varianty",
+          "dreamy-data.rano"
+        ],
+        "image": "/ukazky/dreamyapp-eshop-sklad.webp"
       },
       {
-        "title": "Hlídání rozdílů",
-        "body": "Sklad v e-shopu nesedí s účetnictvím, úhradu nejde spárovat, zákazník má v CRM jiné IČO než ve fakturaci. AI rozdíl najde a řekne, kde je."
+        "key": "dreamy-app",
+        "angle": "Aplikace pro sklad, prodejny, logistiku a obchod čte doklady a zásoby z ABRY, objednávky ze Shoptetu a je napojená i na dopravce PPL. Doklady do účetnictví chystá, zapisuje je člověk.",
+        "numbers": [],
+        "image": "/aplikace/dreamyapp-pozadavky.webp"
       },
       {
-        "title": "AI navrhne, člověk schválí",
-        "body": "AI připraví opravu nebo další krok, třeba upomínku. Do systémů se zapíše až po schválení člověkem a každý zápis je dohledatelný."
-      },
-      {
-        "title": "Systémy zůstávají, data v EU",
-        "body": "POHODA, Shoptet i Raynet běží dál, jak jsou. Second Brain pracuje nad nimi a data zpracováváme v EU."
+        "key": "fs-composites-web",
+        "angle": "Propojení jen dvou systémů, webu a CRM. Formuláře z pěti jazykových verzí zakládají leady v jednom Raynetu, každý označený podle zdroje.",
+        "numbers": [],
+        "image": "/weby/fscomposites-full.webp"
       }
     ]
   },
-  "systems": {
-    "title": "Na čem jedete? Podrobnosti k jednotlivým systémům",
-    "items": [
-      "[POHODA](/pohoda/)",
-      "[Shoptet](/shoptet/)",
-      "[ABRA Flexi](/abra/)",
-      "[ABRA Gen](/abra/)",
-      "Money S3 / Money ERP (dříve S4 a S5)",
-      "[Raynet CRM](/raynet/)",
-      "[Google Workspace](/google-workspace/)",
-      "Microsoft 365",
-      "starší systémy bez moderního rozhraní"
-    ]
+  "midCta": {
+    "text": "Katalog 15 automatizací vám pošleme e-mailem. Projděte ho s kolegy a zaškrtněte ty, u kterých se u vás dnes opisuje z programu do programu.",
+    "button": "Poslat mi katalog",
+    "href": "/katalog/"
   },
   "table": {
-    "title": "Hotový doplněk, nebo propojení na míru? Kdy stačí co",
+    "kicker": "Doplněk, konektor, nebo kód",
+    "title": "Hotový doplněk, Make, nebo vlastní propojení?",
+    "intro": "V katalogu doplňků Shoptetu najdete napojení na POHODU, Money S3 i ABRA Flexi ([doplňky Shoptetu, Účetnictví](https://doplnky.shoptet.cz/category/ucetnictvi), stav k 14. 12. 2026). Když máte jeden sklad a standardní doklady, bývá to nejlevnější cesta a s výběrem pomůžeme.",
     "head": [
-      "Situace",
-      "Hotový doplněk",
-      "Propojení na míru"
+      "Hledisko",
+      "Doplněk z katalogu",
+      "Make nebo n8n",
+      "Vlastní propojení"
     ],
     "rows": [
       [
-        "Které systémy",
-        "Běžná dvojice, typicky e-shop a účetní program. V katalogu doplňků Shoptetu najdete napojení na POHODU, Money S3 i ABRA Flexi ([doplňky Shoptetu](https://doplnky.shoptet.cz/category/ucetnictvi), stav k 14. 12. 2026).",
-        "Tři a víc systémů najednou, nebo dvojice, pro kterou doplněk neexistuje."
+        "Typická situace",
+        "E-shop a účetní program, jeden sklad, standardní doklady",
+        "Pár kroků mezi dvěma službami, třeba formulář do tabulky a e-mail",
+        "Tři a víc systémů, střediska, víc skladů nebo vlastní číselné řady"
       ],
       [
-        "Vaše pravidla",
-        "Pokryje standardní tok. Střediska, číselné řady, víc skladů nebo vlastní pole často neumí.",
-        "Počítá s vašimi středisky, číselnými řadami, sklady i výjimkami."
+        "Kdo si všimne chyby",
+        "Záleží na doplňku, ověřte si, jestli umí upozornit",
+        "Scénář nahlásí, že spadl, opravu dohledáváte vy",
+        "Záznam každého předání a zpráva účetní nebo skladu dřív, než se ozve zákazník"
       ],
       [
-        "Když se něco pokazí",
-        "Záleží na doplňku. Ověřte si, jestli o chybě dá vědět a jestli zameškané dožene.",
-        "Každé předání se zaznamená a o chybě se dozvíte dřív než zákazník."
+        "Za co platíte",
+        "Měsíční poplatek výrobci doplňku, někdy i licenci v účetním programu",
+        "Předplatné, které roste s objemem přenosů",
+        "Stavbu a podle dohody správu, licence systémů dál jejich výrobcům"
       ],
       [
-        "Cena",
-        "Podle ceníku doplňku, často s licencí navíc v účetním programu. Platíte je výrobcům, ne nám.",
-        "Za konkrétní rozsah ji dostanete předem a písemně."
+        "Čí jsou pravidla",
+        "Výrobce doplňku",
+        "Vaše, ve vašem účtu u poskytovatele",
+        "Vaše včetně kódu, dat a přístupů"
       ],
       [
-        "Kdy volit",
-        "Když dělá přesně to, co potřebujete. Pomůžeme vám ho vybrat.",
-        "Když doplněk nestačí. Obojí jde i kombinovat: doplněk přenese data a my doplníme, co neumí."
+        "Kdy to doporučíme",
+        "Když pokryje vaše doklady bez ručního dodělávání",
+        "Když jde o malý objem a jednoduchý tok",
+        "Když doplněk nestačí nebo se řetěz placených konektorů prodražuje"
       ]
     ]
   },
-  "proof": {
-    "title": "Co už běží",
-    "body": "U webů, které jsme postavili, jde každá poptávka z formuláře rovnou do CRM, například u výrobce strojů. Propojení s účetními programy POHODA, Money a ABRA nabízíme, klientskou referenci k nim zatím nemáme. Proto u nich vždy začínáme souběhem na vašich datech a ruční postup vypínáme, až když čísla sedí. Víc v [referencích](/reference/)."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Vlastní kód tam, kde se řetěz konektorů nevyplatí",
+    "intro": "Programy, které máte, zůstávají. Stavíme to, co mezi nimi chybí.",
+    "principles": [
+      "jenCteni",
+      "soubeh",
+      "log",
+      "vlastnictvi"
+    ],
     "items": [
-      "Pro vaši dvojici systémů existuje hotový doplněk, který dělá přesně to, co potřebujete. Pomůžeme vám ho vybrat a nic na míru stavět nebudeme.",
-      "Objednávek a faktur je pár týdně a jeden člověk je přepíše za chvíli. Propojení se vám nevyplatí a řekneme vám to na rovinu.",
-      "Váš systém potřebnou funkci už má, jen není zapnutá. Účetní programy i CRM toho umí víc, než se běžně využívá, a nejdřív zapneme to, co už platíte.",
-      "Hledáte nový účetní program nebo ERP. Pak začněte výběrem a propojení řešte až potom. Pomůže článek [ERP pro malou firmu](/blog/erp-pro-malou-firmu/)."
+      {
+        "name": "Shoptet",
+        "body": "E-shop, kde vznikají objednávky a kde zákazník vidí, kolik kusů zbývá. U Dreamy z něj objednávky čte firemní aplikace.",
+        "provenBy": "dreamy-app"
+      },
+      {
+        "name": "ABRA",
+        "body": "Účetní systém, ze kterého aplikace Dreamy čte doklady a zásoby. Účetnictví v něm dál vede účetní.",
+        "provenBy": "dreamy-app"
+      },
+      {
+        "name": "PPL",
+        "body": "Dopravce napojený na stejnou aplikaci, ve které Dreamy plánuje logistiku a závozy.",
+        "provenBy": "dreamy-app"
+      },
+      {
+        "name": "Raynet CRM",
+        "body": "CRM, do kterého z webu FS Composites chodí poptávky jako leady. S Raynetem jsme obchodní partneři.",
+        "provenBy": "fs-composites-web"
+      },
+      {
+        "name": "Make a n8n",
+        "logo": "/logos/make.svg",
+        "body": "Nástroje, ve kterých se tok skládá z hotových kroků. Na jednoduché věci stačí, složitější pravidla píšeme jako kód.",
+        "badge": "pro jednodušší toky"
+      },
+      {
+        "name": "POHODA, Money a banka",
+        "logo": "Pohoda",
+        "body": "Napojujeme je stejným postupem: čtení, souběh, potom zápis. POHODU přes její XML rozhraní, podrobnosti na stránce [POHODA](/pohoda/)."
+      }
     ]
   },
-  "process": {
-    "title": "Jak spolupráce probíhá",
-    "steps": [
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "AI vidí celou firmu, až když jsou data propojená",
+    "body": "Asistent nad rozpojenými programy zná jen kousek a odpoví z půlky. Model dnes bývá nejčastěji Claude a dá se vyměnit. Nad propojenými systémy nabízíme:",
+    "can": [
       {
-        "title": "30 minut nad vašimi systémy",
-        "body": "Ukážete nám, co kam přepisujete a kde se čísla rozcházejí. Řekneme, co jde propojit, jestli stačí hotový doplněk a čím začít. Bez prezentace a bez závazku."
+        "title": "Otázka, na kterou jeden program nestačí",
+        "body": "„Které objednávky z minulého týdne jsou zaplacené, ale ještě neodešly ze skladu?“ Odpověď složí z e-shopu, účetnictví a skladu a u každé objednávky ukáže, odkud který údaj vzal."
       },
       {
-        "title": "Mapa toků a návrh",
-        "body": "Sepíšeme, který údaj platí kde, co se předává a kdo řeší výjimky. Rozsah, cenu a termín dostanete předem a písemně. Licence nebo doplňky, které by výrobci systémů vyžadovali, vyjmenujeme dopředu a platíte je přímo jim."
+        "title": "Zpráva o rozdílu",
+        "body": "Rozejdou se zásoby, platba nejde spárovat, IČO v CRM nesedí s fakturací. Účetní nebo skladník se to dozví, aniž by se musel ptát."
       },
       {
-        "title": "Napojení a souběh",
-        "body": "Propojení nejdřív běží vedle dnešního postupu a ověří se na skutečných datech. Ruční přepisování skončí až potom."
-      },
-      {
-        "title": "Kontrola a předání",
-        "body": "Co má fungovat, jsme sepsali na začátku. Dokud propojení neprojde kontrolou, nepředáváme. Přístupy i data zůstávají vám."
-      },
-      {
-        "title": "Provoz a další dvojice",
-        "body": "Domluvíme se, jestli chcete i průběžnou správu: hlídání předávání a úpravy, když výrobce svůj systém změní. Pak můžeme přidat další systém nebo [Second Brain](/second-brain/) nad celkem."
+        "title": "Proč se předání zaseklo",
+        "body": "U objednávky, která do účetnictví neprošla, řekne, na čem stojí a co je potřeba opravit."
       }
+    ],
+    "needsApproval": [
+      "Zápis do cílového systému, sloučení dvou karet zákazníka nebo odeslání upomínky. U kterých kroků chcete klik člověka, určíte vy."
+    ],
+    "labels": {
+      "can": "Co asistent zvládne",
+      "needsApproval": "Co čeká na váš klik",
+      "log": "Záznam",
+      "data": "Kde data leží"
+    },
+    "log": "Každé předání, dotaz i schválení se ukládá s časem a jménem. Záznam vidí správce a lidé, které určíte.",
+    "data": "Data dál žijí ve vašich programech a patří vám. Kde poběží propojení a asistent, si určíte: na vašem serveru, nebo v EU.",
+    "status": "nabizime"
+  },
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Kdy propojení dává smysl a kdy je zbytečné",
+    "forLabel": "Má smysl, když",
+    "notForLabel": "Nemá smysl, když",
+    "for": [
+      "Stejný údaj se u vás píše do tří a více programů: e-shop, účetnictví, sklad, CRM nebo dopravce.",
+      "Doplněk mezi e-shopem a účetnictvím máte, ale část dokladů po něm každý týden někdo opravuje ručně.",
+      "Máte poskládaný řetěz konektorů a nikdo už neví, který krok co dělá.",
+      "Chcete nad firmou AI asistenta, který odpovídá z dat všech programů najednou."
+    ],
+    "notFor": [
+      "Pro vaši dvojici systémů existuje doplněk, který dělá přesně, co chcete. Doporučíme ho a stavět nebudeme nic.",
+      "Mezi programy přenášíte jen pár dokladů týdně. Propojení by stálo víc než práce, kterou s nimi máte.",
+      "Účetní program nebo ERP se chystáte měnit. Propojovat ten starý nemá cenu, s výběrem nového pomůže článek [ERP pro malou firmu](/blog/erp-pro-malou-firmu/)."
     ]
   },
   "faq": [
     {
       "q": "Jak propojit e-shop s účetnictvím?",
-      "a": "Na propojení e-shopu s účetnictvím existují pro běžné e-shopy hotové doplňky, které přenášejí objednávky a faktury do účetního programu. Když doplněk neumí vaše střediska, číselné řady nebo víc skladů, doplníme propojení na míru. Nejdřív si ale ověřte, jestli vám hotový doplněk nestačí."
+      "a": "Nejdřív si ujasněte, co má téct kterým směrem: objednávky a faktury do účetnictví, stav skladu a úhrady zpátky na e-shop. S prvním směrem si u běžného e-shopu poradí doplněk z katalogu platformy. Když potřebujete oba směry nebo máte víc skladů, stavíme vlastní propojení. Celý postup na Shoptetu krok za krokem popisujeme v článku [jak propojit Shoptet s účetnictvím](/blog/shoptet-propojeni-s-ucetnictvim/)."
     },
     {
-      "q": "Jak propojit CRM a účetnictví?",
-      "a": "Nejčastěji tak, aby vyhraný obchod v CRM založil fakturu v účetnictví a úhrada se vrátila zpět do CRM. Obchodník pak vidí, kdo zaplatil, a účetní nepřepisuje údaje o zákazníkovi. Raynet uvádí integrace a napojení na další systémy od tarifu Professional ([srovnání tarifů Raynetu](https://raynetcrm.com/pricing/), stav k 14. 12. 2026). S výběrem tarifu i zavedením Raynetu pomůžeme, víc na stránce [Raynet CRM](/raynet/)."
+      "q": "Jak propojit CRM s účetnictvím?",
+      "a": "Obvykle tak, že vyhraný obchod v CRM připraví podklad faktury a úhrada se z účetnictví vrátí k zákazníkovi do CRM. Kdo nezaplatil, vidí pak obchodník přímo na kartě zákazníka. Raynet nabízí napojení na další systémy od tarifu Professional ([tarify Raynetu](https://raynetcrm.com/pricing/), stav k 14. 12. 2026). Konkrétní postup pro POHODU popisuje článek [Raynet a POHODA](/blog/raynet-pohoda-propojeni/)."
     },
     {
-      "q": "Umíte napojení na Money S3?",
-      "a": "Ano, propojení s Money S3 i Money ERP (dříve S4 a S5) nabízíme. Klientskou referenci k Money zatím nemáme, proto na úvodním hovoru projdeme vaši verzi a moduly a řekneme, co jde. Rozdíly mezi účetními programy rozebírá článek [POHODA, Money, nebo ABRA](/blog/pohoda-money-abra-srovnani/)."
+      "q": "Umíte napojit Money S3 nebo POHODU?",
+      "a": "Ano, obojí nabízíme. Klientskou zakázku k nim zatím nemáme, proto začínáme čtením a souběhem na vašich datech a ruční postup se vypne až po shodě. Na co se u Money dívat, shrnuje článek [Money S3 a e-shop](/blog/money-s3-propojeni-s-e-shopem/)."
     },
     {
-      "q": "Není levnější hotový doplněk než integrace na míru?",
-      "a": "Často ano, a když stačí, doporučíme ho. Na míru se vyplatí, když propojujete víc než dva systémy, máte vlastní pravidla nebo potřebujete o chybě vědět dřív než zákazník. Obojí jde i kombinovat."
+      "q": "Make, n8n, nebo propojení na míru?",
+      "a": "Na pár kroků a malý objem stačí Make nebo n8n a klidně vám ho nastavíme. Vlastní kód se vyplatí, když propojujete víc systémů, máte výjimky, které se do hotových kroků nevejdou, nebo když předplatné roste s každým přenosem. Srovnání je v článku [Make, Power Automate, nebo na míru](/blog/make-power-automate-nebo-na-miru/)."
     },
     {
-      "q": "Co když propojení vypadne?",
-      "a": "Každé předání se zaznamenává a co se nepovede, jde do přehledu výjimek. Propojení stavíme tak, aby po obnovení dohnalo, co zameškalo, a stejný doklad nevznikl dvakrát."
+      "q": "Co se stane, když některý systém vypadne?",
+      "a": "Záleží, který. Když stojí účetnictví, e-shop prodává dál a objednávky se do účetnictví dopíšou, až zase běží. Když stojí e-shop, počká na něj aktualizace skladu. Doklad se hlídá podle čísla, takže ho opakovaný pokus nezaloží podruhé, a o výpadku přijde zpráva tomu, koho určíte."
     },
     {
-      "q": "Musíme kvůli propojení měnit systémy?",
-      "a": "Ne. Propojujeme to, co máte, včetně starších programů bez moderního rozhraní. Nový systém dává smysl, jen když ten dnešní nestačí ani po propojení."
+      "q": "Musíme kvůli propojení měnit programy nebo dodavatele?",
+      "a": "Ne. Napojujeme to, co máte, včetně starších programů, které s okolím samy nekomunikují. Účetní program dál spravuje jeho dodavatel. Potřebujeme od něj jen přístup a požádáme o něj společně s vámi."
     },
     {
-      "q": "Kolik stojí propojení systémů?",
-      "a": "Záleží na počtu systémů, objemu dat a počtu výjimek. Ceník na webu nemáme, cenu za konkrétní rozsah dostanete po úvodním hovoru, předem a písemně. Licence a doplňky platíte přímo jejich výrobcům."
+      "q": "Kolik propojení systémů stojí?",
+      "a": "Cena se počítá po dvojicích systémů a nejvíc ji zvedají výjimky, na které je potřeba napsat vlastní pravidlo. Cenu a termín první dvojice máte na papíře před začátkem prací. O další dvojici se rozhodujete, až první běží. Licence programů a doplňků jdou mimo nás, jejich výrobcům."
     }
   ],
   "related": {
     "landings": [
       "pohoda",
+      "raynet",
       "shoptet",
-      "abra",
       "vytezovani-faktur"
     ],
     "articles": [
-      "pohoda-money-abra-srovnani",
-      "pohoda-automatizace",
       "shoptet-propojeni-s-ucetnictvim",
-      "co-automatizovat-ve-firme",
-      "erp-pro-malou-firmu"
+      "raynet-pohoda-propojeni",
+      "money-s3-propojeni-s-e-shopem",
+      "make-power-automate-nebo-na-miru",
+      "pohoda-money-abra-srovnani"
     ]
   },
   "cta": {
-    "title": "Které systémy u vás přepisujete ručně?",
-    "body": "Pošlete poptávku nebo zavolejte. Za 30 minut projdeme, co používáte, co mezi systémy přepisujete a jestli vám nestačí hotový doplněk. **Bez prezentace a bez závazku.**",
-    "button": "Zjistit, co jde u nás propojit"
+    "title": "Kde se u vás stejný údaj píše dvakrát?",
+    "body": "[Napište nám](/kontakt/) nebo zavolejte. Řekněte nám, které programy používáte a odkud kam se mezi nimi opisuje. Ukážeme, co spojit jako první a kde vám poslouží hotový doplněk.",
+    "button": "Ukázat, kde se u nás opisuje",
+    "heroLink": {
+      "text": "Co už propojené běží",
+      "href": "#reference"
+    }
   }
 }
