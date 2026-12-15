@@ -7,11 +7,22 @@ import { InlineMarkdown as Md } from "@/components/InlineMarkdown";
 import { getAllLandings, getLanding, plainText, shorten } from "@/lib/landings";
 import { getAllPosts } from "@/lib/blog";
 import { contact, site } from "@/lib/site";
+import { SYSTEM_GROUPS, type SystemItem } from "@/lib/systems";
+import { ScrollReveal } from "@/components/ScrollReveal";
+import { PlayOnView } from "@/components/PlayOnView";
+import { LandingDemo } from "@/components/landing/LandingDemo";
+import { LandingStory } from "@/components/landing/LandingStory";
+import { LandingFeed } from "@/components/landing/LandingFeed";
+import { LandingCalculator } from "@/components/landing/LandingCalculator";
+import ix from "@/components/landing/landing.module.css";
 import styles from "./page.module.css";
 
 /**
  * Servisní landing stránky /<slug>/ z content/sluzby/<slug>.json (viz lib/landings.ts).
- * Sekce jdou v pevném pořadí, každá kromě hero, FAQ a CTA je volitelná.
+ * Sekce jdou v pevném pořadí, každá kromě hero, FAQ a CTA je volitelná:
+ * hero (+ demo) → pains → calculator → story → how → feed → features → ai → systems
+ * → table → proof → process/notFor → faq → related → cta.
+ * Interaktivní části jsou klientské komponenty v components/landing/.
  */
 
 export const dynamicParams = false;
@@ -61,6 +72,31 @@ function Cross() {
       <circle cx="10" cy="10" r="10" fill="currentColor" opacity=".12" />
       <path d="M7 7l6 6M13 7l-6 6" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
     </svg>
+  );
+}
+
+/** Název pro porovnání: malá písmena, bez diakritiky a nadbytečných mezer. */
+const norm = (s: string) =>
+  s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/\s+/g, " ").trim();
+
+const SYSTEMS_BY_NAME = new Map<string, SystemItem>(
+  SYSTEM_GROUPS.flatMap((g) => g.items).map((it) => [norm(it.name), it]),
+);
+
+/** Ikona nebo monogram systému stejně jako v SystemsGrid na homepage. */
+function SystemIcon({ item }: { item: SystemItem }) {
+  return (
+    <span className={styles.chipIc}>
+      {item.icon ? (
+        <svg viewBox={item.icon.viewBox} aria-hidden="true" focusable="false">
+          <path fill="currentColor" d={item.icon.d} />
+        </svg>
+      ) : (
+        <span className="sb-mono" aria-hidden="true">
+          {item.mono}
+        </span>
+      )}
+    </span>
   );
 }
 
@@ -122,7 +158,7 @@ export default async function LandingPage({ params }: Props) {
       <main>
         {/* ===== HERO ===== */}
         <section className={styles.hero} data-track-location="hero">
-          <div className={styles.heroInner}>
+          <div className={`${styles.heroInner} ${l.demo ? styles.heroWithDemo : ""}`}>
             <div className={styles.heroCopy}>
               <nav aria-label="Drobečková navigace" className={styles.crumbs}>
                 <Link href="/sluzby/">Služby</Link>
@@ -134,6 +170,18 @@ export default async function LandingPage({ params }: Props) {
               <p className={styles.heroLead}>
                 <Md text={l.lead} />
               </p>
+              {l.demo && (
+                <ul className={styles.heroPoints}>
+                  {l.hero.points.map((p) => (
+                    <li key={p}>
+                      <Check />
+                      <span>
+                        <Md text={p} />
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              )}
               <div className={styles.heroActions}>
                 <Link href={contactHref} className="btn btnPrimary">
                   {l.cta.button}
@@ -145,16 +193,20 @@ export default async function LandingPage({ params }: Props) {
                 )}
               </div>
             </div>
-            <ul className={`glass ${styles.points}`}>
-              {l.hero.points.map((p) => (
-                <li key={p}>
-                  <Check />
-                  <span>
-                    <Md text={p} />
-                  </span>
-                </li>
-              ))}
-            </ul>
+            {l.demo ? (
+              <LandingDemo demo={l.demo} />
+            ) : (
+              <ul className={`glass ${styles.points}`}>
+                {l.hero.points.map((p) => (
+                  <li key={p}>
+                    <Check />
+                    <span>
+                      <Md text={p} />
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
         </section>
 
@@ -166,9 +218,9 @@ export default async function LandingPage({ params }: Props) {
                 <span className={styles.kicker}>Poznáváte se?</span>
                 <h2 className={styles.h2}>{l.pains.title}</h2>
               </div>
-              <div className={styles.painGrid}>
-                {l.pains.items.map((c) => (
-                  <article key={c.title} className={styles.pain}>
+              <div className={`${styles.painGrid} ${styles.revealCards}`} data-reveal>
+                {l.pains.items.map((c, i) => (
+                  <article key={c.title} className={styles.pain} style={{ ["--i" as string]: i }}>
                     <h3 className={styles.cardTitle}>{c.title}</h3>
                     <p className={styles.cardBody}>
                       <Md text={c.body} />
@@ -176,6 +228,70 @@ export default async function LandingPage({ params }: Props) {
                   </article>
                 ))}
               </div>
+            </div>
+          </section>
+        )}
+
+        {/* ===== KALKULAČKA: kolik stojí ruční práce ===== */}
+        {l.calculator && (
+          <section className={`${styles.section} ${styles.sectionGlass}`} data-track-location="calculator">
+            <div className={styles.inner}>
+              <div className={styles.head}>
+                <span className={styles.kicker}>Spočítejte si to</span>
+                <h2 className={styles.h2}>{l.calculator.title}</h2>
+                {l.calculator.intro && (
+                  <p className={styles.lead}>
+                    <Md text={l.calculator.intro} />
+                  </p>
+                )}
+              </div>
+              <LandingCalculator calc={l.calculator} slug={l.slug} />
+            </div>
+          </section>
+        )}
+
+        {/* ===== PŘÍBĚH: Dřív → S námi → Co s tím dělá AI ===== */}
+        {l.story && (
+          <section className={styles.section} data-track-location="story">
+            <div className={styles.inner}>
+              <div className={styles.head}>
+                <span className={styles.kicker}>Jak to vypadá v praxi</span>
+                <h2 className={styles.h2}>{l.story.title}</h2>
+                {l.story.intro && (
+                  <p className={styles.lead}>
+                    <Md text={l.story.intro} />
+                  </p>
+                )}
+              </div>
+              <LandingStory
+                labels={l.story.tabs.map((t) => t.label)}
+                panels={l.story.tabs.map((t, i) => (
+                  <div key={i} className={ix.storyGrid}>
+                    <div className={`${ix.storyCol} ${ix.storyBefore}`}>
+                      <span className={ix.storyLabel}>Dřív</span>
+                      <p>
+                        <Md text={t.before} />
+                      </p>
+                    </div>
+                    <div className={`${ix.storyCol} ${ix.storyAfter}`}>
+                      <span className={ix.storyLabel}>S námi</span>
+                      <p>
+                        <Md text={t.after} />
+                      </p>
+                    </div>
+                    <div className={`${ix.storyCol} ${ix.storyAi}`}>
+                      <span className={ix.storyLabel}>Co s tím dělá AI</span>
+                      <ul className={ix.storyAiList}>
+                        {t.ai.map((a) => (
+                          <li key={a}>
+                            <Md text={a} />
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  </div>
+                ))}
+              />
             </div>
           </section>
         )}
@@ -191,9 +307,9 @@ export default async function LandingPage({ params }: Props) {
                   <Md text={l.how.intro} />
                 </p>
               </div>
-              <ol className={styles.flow} style={{ ["--steps" as string]: l.how.steps.length }}>
+              <ol className={styles.flow} style={{ ["--steps" as string]: l.how.steps.length }} data-play>
                 {l.how.steps.map((s, i) => (
-                  <li key={s.title} className={styles.flowStep}>
+                  <li key={s.title} className={styles.flowStep} style={{ ["--i" as string]: i }}>
                     <span className={styles.flowNum} aria-hidden="true">
                       {i + 1}
                     </span>
@@ -204,6 +320,24 @@ export default async function LandingPage({ params }: Props) {
                   </li>
                 ))}
               </ol>
+            </div>
+          </section>
+        )}
+
+        {/* ===== ŘÍDICÍ MÍSTNOST (navy pás; před „Co dostanete“, aby nenavazoval na navy pás AI) ===== */}
+        {l.feed && (
+          <section className={styles.aiBand} data-track-location="feed">
+            <div className={styles.inner}>
+              <div className={styles.head}>
+                <span className={`${styles.kicker} ${styles.kickerLight}`}>Řídicí místnost</span>
+                <h2 className={styles.h2}>{l.feed.title}</h2>
+                {l.feed.intro && (
+                  <p className={styles.aiBody}>
+                    <Md text={l.feed.intro} />
+                  </p>
+                )}
+              </div>
+              <LandingFeed feed={l.feed} />
             </div>
           </section>
         )}
@@ -221,9 +355,9 @@ export default async function LandingPage({ params }: Props) {
                   </p>
                 )}
               </div>
-              <div className={styles.featureGrid}>
+              <div className={`${styles.featureGrid} ${styles.revealCards}`} data-reveal>
                 {l.features.items.map((c, i) => (
-                  <article key={c.title} className={styles.feature}>
+                  <article key={c.title} className={styles.feature} style={{ ["--i" as string]: i }}>
                     <span className={styles.featureNum} aria-hidden="true">
                       {String(i + 1).padStart(2, "0")}
                     </span>
@@ -274,11 +408,17 @@ export default async function LandingPage({ params }: Props) {
             <div className={styles.inner}>
               <h2 className={styles.h3}>{l.systems.title}</h2>
               <ul className={styles.chips}>
-                {l.systems.items.map((s) => (
-                  <li key={s} className={styles.chip}>
-                    <Md text={s} />
-                  </li>
-                ))}
+                {l.systems.items.map((s) => {
+                  const sys = SYSTEMS_BY_NAME.get(norm(plainText(s)));
+                  return (
+                    <li key={s} className={`${styles.chip} ${sys ? styles.chipWithIcon : ""}`}>
+                      {sys && <SystemIcon item={sys} />}
+                      <span>
+                        <Md text={s} />
+                      </span>
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           </section>
@@ -462,6 +602,8 @@ export default async function LandingPage({ params }: Props) {
       </main>
 
       <SiteFooter />
+      <ScrollReveal />
+      <PlayOnView />
     </>
   );
 }

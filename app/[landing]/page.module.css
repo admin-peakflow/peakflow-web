@@ -161,6 +161,30 @@
   line-height: 1.45;
   font-weight: 500;
 }
+/* Hero s přehrávanou ukázkou (pole `demo`): text vlevo, okno vpravo, odrážky pod perexem. */
+.heroWithDemo {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 540px);
+  align-items: center;
+  gap: 48px;
+}
+.heroPoints {
+  list-style: none;
+  margin: 26px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.heroPoints li {
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  font-size: 16.5px;
+  line-height: 1.45;
+  font-weight: 500;
+}
+.heroPoints li strong { font-weight: 600; }
+
 .checkIcon { color: var(--teal); margin-top: 1px; }
 .crossIcon { color: #B4533A; margin-top: 2px; flex: none; }
 
@@ -179,14 +203,18 @@
   border-top: 3px solid var(--warn-border);
 }
 
-/* ---------- Jak to funguje: vodorovný tok kroků ---------- */
+/* ---------- Jak to funguje: vodorovný tok kroků ----------
+   Když je tok vidět (PlayOnView přidá .isPlaying), kroky se postupně rozsvítí
+   (--i = pořadí) a spojnice mezi nimi se vyplní. Bez JS zůstanou čísla šedá,
+   text je čitelný. Při „omezit pohyb“ se rozsvítí všechno naráz. */
 .flow {
+  --stagger: 420ms;
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
   grid-template-columns: repeat(var(--steps, 4), minmax(0, 1fr));
-  gap: 20px;
+  gap: 32px;
   counter-reset: none;
 }
 .flowStep {
@@ -195,19 +223,33 @@
   border-radius: var(--radius-card);
   background: var(--surface);
   border: 1px solid var(--border);
+  transition: border-color .5s var(--ease), box-shadow .5s var(--ease), transform .5s var(--ease);
+  transition-delay: calc(var(--i, 0) * var(--stagger));
 }
-/* Šipka mezi kroky. */
+.flow:global(.isPlaying) .flowStep {
+  border-color: var(--teal-100);
+  box-shadow: 0 12px 28px -18px rgba(11, 122, 110, .45);
+}
+/* Spojnice mezi kroky: šedá stopa (::before) a výplň (::after). */
+.flowStep:not(:last-child)::before,
 .flowStep:not(:last-child)::after {
   content: "";
   position: absolute;
-  top: 44px;
-  right: -15px;
-  width: 10px;
-  height: 10px;
-  border-top: 2px solid var(--teal-bright);
-  border-right: 2px solid var(--teal-bright);
-  transform: rotate(45deg);
+  top: 45px;
+  right: -33px;
+  width: 32px;
+  height: 2px;
+  border-radius: 1px;
 }
+.flowStep:not(:last-child)::before { background: var(--border-strong); }
+.flowStep:not(:last-child)::after {
+  background: linear-gradient(90deg, var(--teal), var(--teal-bright));
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform .45s var(--ease);
+  transition-delay: calc(var(--i, 0) * var(--stagger) + 260ms);
+}
+.flow:global(.isPlaying) .flowStep::after { transform: none; }
 .flowStep:last-child {
   background: var(--teal-50);
   border-color: var(--teal-100);
@@ -219,13 +261,20 @@
   height: 40px;
   margin-bottom: 18px;
   border-radius: 10px;
-  background: var(--navy);
-  color: #fff;
+  background: var(--fill);
+  color: var(--text-muted);
   font-family: var(--font-outfit), sans-serif;
   font-weight: 600;
   font-size: 17px;
+  transition: background .4s var(--ease), color .4s var(--ease), transform .5s var(--spring);
+  transition-delay: calc(var(--i, 0) * var(--stagger));
 }
-.flowStep:last-child .flowNum { background: var(--teal); }
+.flow:global(.isPlaying) .flowNum {
+  background: var(--navy);
+  color: #fff;
+  transform: scale(1.06);
+}
+.flow:global(.isPlaying) .flowStep:last-child .flowNum { background: var(--teal); }
 
 /* ---------- Co dostanete ---------- */
 .featureGrid {
@@ -318,6 +367,41 @@
   font-size: 15px;
   font-weight: 500;
   color: var(--text);
+}
+/* Systém známý z lib/systems.ts: ikona nebo monogram jako v SystemsGrid. */
+.chipWithIcon {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px 14px 6px 6px;
+  transition: border-color .2s, background .2s;
+}
+.chipWithIcon:hover { border-color: var(--teal-100); background: #fff; }
+.chipIc {
+  width: 28px;
+  height: 28px;
+  flex: none;
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  background: var(--fill);
+  color: var(--text-slate);
+  transition: color .2s, background .2s;
+}
+.chipWithIcon:hover .chipIc { color: var(--teal); background: var(--teal-50); }
+.chipIc svg { width: 16px; height: 16px; display: block; }
+.chipIc :global(.sb-mono) { font-size: 11.5px; }
+
+/* ---------- Jemné odhalení karet (pains, features) ----------
+   Mřížka má data-reveal (ScrollReveal přidá .in), karty pak naběhnou postupně podle --i. */
+.revealCards:global(.in) > * {
+  /* backwards, ne both: po doběhnutí nesmí animace přebíjet hover (.feature:hover). */
+  animation: cardIn .6s var(--ease) backwards;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+@keyframes cardIn {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
 }
 
 /* ---------- Srovnávací tabulka ---------- */
@@ -529,8 +613,15 @@
 .ctaContact a:hover { color: #fff; text-decoration-color: #fff; }
 
 /* ---------- Responzivita ---------- */
+@media (max-width: 1080px) {
+  /* Ukázka by vedle textu byla moc úzká: pod sebou. */
+  .heroWithDemo { grid-template-columns: minmax(0, 1fr); align-items: start; }
+  .heroWithDemo > :last-child { max-width: 620px; width: 100%; }
+}
+
 @media (max-width: 1020px) {
-  .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .flowStep:not(:last-child)::before,
   .flowStep:not(:last-child)::after { display: none; }
   .aiGrid { grid-template-columns: minmax(0, 1fr); gap: 40px; }
 }
@@ -549,16 +640,22 @@
 }
 
 @media (max-width: 640px) {
-  /* Kroky na mobilu svisle, šipka dolů mezi nimi. */
+  /* Kroky na mobilu svisle, svislá spojnice od čísla dolů k dalšímu kroku. */
   .flow { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .flowStep:not(:last-child)::before,
   .flowStep:not(:last-child)::after {
     display: block;
     top: auto;
     right: auto;
-    left: 50%;
-    bottom: -17px;
-    margin-left: -5px;
-    transform: rotate(135deg);
+    left: 41px;
+    bottom: -25px;
+    width: 2px;
+    height: 24px;
+  }
+  .flowStep:not(:last-child)::after {
+    background: linear-gradient(180deg, var(--teal), var(--teal-bright));
+    transform: scaleY(0);
+    transform-origin: center top;
   }
   .aiItems { grid-template-columns: minmax(0, 1fr); }
   .heroActions :global(.btn) { width: 100%; }
@@ -601,6 +698,15 @@
     font-size: 16px;
   }
   .tableWrapCards .table td:first-child::before { content: none; }
+}
+
+/* Omezit pohyb: tok kroků rozsvícený naráz, karty bez náběhu. */
+@media (prefers-reduced-motion: reduce) {
+  .flowStep,
+  .flowNum,
+  .flowStep::after { transition: none !important; }
+  .flow:global(.isPlaying) .flowNum { transform: none; }
+  .revealCards:global(.in) > * { animation: none; }
 }
 
 /* Dotyk: odkazy v CTA a „Jak to funguje“ s dostatečnou plochou. */

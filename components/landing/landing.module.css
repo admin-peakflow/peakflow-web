@@ -1,0 +1,357 @@
+/* Interaktivní sekce servisních stránek (components/landing/*, app/[landing]/page.tsx).
+   Liquid Glass jako homepage, tmavé navy plochy pro ukázku a řídicí místnost.
+   Tlačítka a záložky = zaoblené obdélníky (10 px), štítky 8 px, žádné pilulky ani glow. */
+
+/* ---------- Ukázka v hero ---------- */
+.demoStage {
+  position: relative;
+  padding: 14px;
+  border-radius: 32px;
+  color: #fff;
+  background:
+    radial-gradient(420px 260px at 100% 0%, rgba(18, 181, 163, .32), transparent 70%),
+    linear-gradient(160deg, var(--navy) 0%, var(--navy-grad-end) 100%);
+  box-shadow: 0 30px 60px -30px rgba(14, 27, 46, .55);
+  animation: rise .7s ease .15s both;
+  min-width: 0;
+}
+.fictLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 2px 6px 12px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .08);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12);
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--on-dark);
+}
+.fictLabel::before {
+  content: "";
+  width: 13px;
+  height: 8px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(135deg, currentColor 0 1.5px, transparent 1.5px 4px);
+  opacity: .8;
+}
+.demoWin { border-radius: 22px; }
+.demoFoot { justify-content: flex-end; min-height: 46px; }
+
+/* ---------- Příběh: záložky ---------- */
+.tabs {
+  display: flex;
+  gap: 4px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 4px;
+  border-radius: 14px;
+  background: var(--fill);
+  box-shadow: inset 0 0 0 1px var(--sep);
+  overflow-x: auto;
+  scrollbar-width: none;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+.tabs::-webkit-scrollbar { display: none; }
+.tab {
+  flex: none;
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background .25s var(--ease), color .25s, box-shadow .25s;
+}
+.tab:hover { color: var(--text); }
+.tab[aria-selected="true"] {
+  background: #fff;
+  color: var(--text);
+  box-shadow: 0 1px 2px rgba(14, 27, 46, .08), inset 0 0 0 1px var(--sep);
+}
+.panel { margin-top: 24px; border-radius: var(--radius-card); }
+.panel:focus { outline: none; }
+.panel:focus-visible { outline: 2px solid var(--teal-bright); outline-offset: 4px; }
+.panel:not([hidden]) .storyCol { animation: storyIn .5s var(--ease) both; }
+.panel:not([hidden]) .storyCol:nth-child(2) { animation-delay: .08s; }
+.panel:not([hidden]) .storyCol:nth-child(3) { animation-delay: .16s; }
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.15fr);
+  gap: 28px;
+}
+.storyCol {
+  position: relative;
+  padding: 24px 24px 22px;
+  border-radius: var(--radius-card);
+  min-width: 0;
+}
+/* Šipka mezi sloupci. */
+.storyCol:not(:last-child)::after {
+  content: "→";
+  position: absolute;
+  top: 50%;
+  right: -23px;
+  width: 18px;
+  margin-top: -12px;
+  text-align: center;
+  font-weight: 700;
+  line-height: 24px;
+  color: var(--teal);
+}
+.storyLabel {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.storyCol p { margin: 0; font-size: 16px; line-height: 1.6; }
+.storyBefore { background: var(--warn-bg); border: 1px solid var(--warn-border); }
+.storyBefore .storyLabel { color: var(--warn-text); }
+.storyBefore p { color: var(--text-slate); }
+.storyAfter {
+  background: var(--glass-strong);
+  border: 1px solid var(--glass-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), var(--glass-shadow);
+}
+.storyAfter .storyLabel { color: var(--teal); }
+.storyAfter p { color: var(--text); }
+.storyAi {
+  color: #fff;
+  background:
+    radial-gradient(320px 200px at 100% 0%, rgba(18, 181, 163, .28), transparent 70%),
+    linear-gradient(160deg, var(--navy) 0%, var(--navy-grad-end) 100%);
+}
+.storyAi .storyLabel { color: var(--teal-light); }
+.storyAiList { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.storyAiList li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 15.5px;
+  line-height: 1.55;
+  color: var(--on-dark);
+}
+.storyAiList li strong { color: #fff; }
+.storyAiList li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: .6em;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--teal-bright);
+}
+
+/* ---------- Řídicí místnost ---------- */
+.feedWrap :global(.sb-cr) { margin-top: 0; }
+.tagSquare { border-radius: 8px; }
+.feedGrid2 { grid-template-columns: minmax(0, 1.6fr) minmax(0, .8fr); }
+.feedItem { transition: opacity .45s var(--ease), transform .45s var(--ease), background .5s; }
+.feedItem.feedWait { opacity: 0; transform: translateY(8px); }
+.feedItem.feedNow { background: rgba(18, 181, 163, .12); }
+.illustrative {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 4px 0;
+  font-size: 13px;
+  color: var(--on-dark-dim);
+}
+.illustrative::before {
+  content: "";
+  width: 13px;
+  height: 8px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(135deg, currentColor 0 1.5px, transparent 1.5px 4px);
+  opacity: .8;
+}
+
+/* ---------- Kalkulačka ---------- */
+.calc {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  gap: 20px;
+  align-items: stretch;
+}
+.calcInputs {
+  margin: 0;
+  padding: 30px 30px 26px;
+  border-radius: var(--radius-panel);
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8), var(--glass-shadow);
+  display: grid;
+  gap: 26px;
+  align-content: start;
+}
+.calcRow { min-width: 0; }
+.calcLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text);
+}
+.calcValue {
+  font-family: var(--font-outfit), sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--teal-dark);
+  white-space: nowrap;
+}
+.calcScale {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+/* Posuvník: stopa s vyplněním podle --p, jezdec jako zaoblený čtverec. */
+.range {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 32px;
+  margin: 6px 0 2px;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+.range:focus { outline: none; }
+.range::-webkit-slider-runnable-track {
+  height: 8px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--teal) var(--p, 50%), var(--border-strong) var(--p, 50%));
+}
+.range::-moz-range-track { height: 8px; border-radius: 4px; background: var(--border-strong); }
+.range::-moz-range-progress { height: 8px; border-radius: 4px; background: var(--teal); }
+.range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  margin-top: -8px;
+  border-radius: 8px;
+  background: #fff;
+  border: 2px solid var(--teal);
+  box-shadow: 0 2px 6px rgba(14, 27, 46, .2);
+  transition: transform .15s;
+}
+.range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 8px;
+  background: #fff;
+  border: 2px solid var(--teal);
+  box-shadow: 0 2px 6px rgba(14, 27, 46, .2);
+}
+.range:active::-webkit-slider-thumb { transform: scale(1.08); }
+.range:focus-visible::-webkit-slider-thumb { outline: 2px solid var(--teal-bright); outline-offset: 2px; }
+.range:focus-visible::-moz-range-thumb { outline: 2px solid var(--teal-bright); outline-offset: 2px; }
+
+.calcResult {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 30px 28px;
+  border-radius: var(--radius-panel);
+  color: #fff;
+  background:
+    radial-gradient(420px 260px at 100% 0%, rgba(18, 181, 163, .28), transparent 70%),
+    linear-gradient(160deg, var(--navy) 0%, var(--navy-grad-end) 100%);
+  min-width: 0;
+}
+.calcResultLabel {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--teal-light);
+}
+.calcBig { margin-top: 10px; min-width: 0; }
+.calcBig b {
+  display: block;
+  font-family: var(--font-outfit), sans-serif;
+  font-weight: 600;
+  font-size: clamp(40px, 5vw, 60px);
+  line-height: 1.05;
+  letter-spacing: -.03em;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.calcBig span { display: block; margin-top: 2px; font-size: 14px; color: var(--on-dark-dim); }
+.calcPair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+  margin-top: 22px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+}
+.calcPair .calcBig { margin-top: 0; }
+.calcPair .calcBig b { font-size: clamp(26px, 2.6vw, 34px); }
+.calcYear b { color: var(--teal-light); }
+.calcNote { margin: 20px 0 0; font-size: 13.5px; line-height: 1.55; color: var(--on-dark-dim); }
+.calcCta { margin-top: auto; align-self: flex-start; }
+.calcNote + .calcCta { margin-top: 22px; }
+
+@keyframes storyIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes rise {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* ---------- Responzivita ---------- */
+@media (max-width: 1020px) {
+  .feedGrid2.feedGrid2 { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+  .feedGrid2.feedGrid2 > section:nth-child(2) { grid-column: auto; grid-row: auto; }
+}
+
+@media (max-width: 860px) {
+  .storyGrid { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+  .storyCol:not(:last-child)::after {
+    content: "↓";
+    top: auto;
+    right: auto;
+    left: 50%;
+    bottom: -27px;
+    margin: 0 0 0 -9px;
+  }
+  .calc { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 760px) {
+  .feedGrid2.feedGrid2 { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .demoStage { padding: 10px; border-radius: 26px; }
+  .demoWin { border-radius: 18px; }
+  .storyCol { padding: 20px 18px 18px; }
+  .calcInputs, .calcResult { padding: 24px 20px 22px; }
+  .calcPair { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .calcCta { width: 100%; align-self: stretch; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .demoStage, .panel:not([hidden]) .storyCol { animation: none; }
+  .feedItem { transition: none; }
+}

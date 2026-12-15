@@ -3,8 +3,11 @@
  * Stejný princip jako na secondbrain.peakflow.cz: zrušitelná časová osa (Run),
  * psaní dotazu, postupné odkrývání odpovědi, simulovaný kurzor u schválení.
  *
- * Všechny texty jsou naše vlastní konstanty (DemoScript), žádný vstup od
- * uživatele, proto je vkládání přes innerHTML v pořádku.
+ * Scénář dostává startDemo parametrem: homepage (BrainDemo, vlastní konstanty)
+ * i servisní stránky (components/landing/LandingDemo.tsx, z content/sluzby/*.json).
+ * Pole tools, answer a approval se vkládají přes innerHTML, proto volající musí
+ * dodat bezpečné HTML: LandingDemo text z JSON nejdřív escapuje a pak převede
+ * jen **tučně** na <b>. ask a sources jdou přes textContent.
  */
 
 export type DemoScript = {
