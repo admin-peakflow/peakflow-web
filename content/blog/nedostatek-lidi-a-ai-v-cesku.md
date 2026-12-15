@@ -76,9 +76,9 @@ Vede to k propouštění? Tvrdý důkaz o plošném úbytku míst zatím nikdo n
 
 ## Co to znamená pro firmu s obchodem a back-office
 
-Projděte si, kde ve firmě vzniká práce s textem a daty. Zápis po schůzce. Poptávka z e-mailu přepsaná do CRM. Smlouva složená ze šablony. Pondělní report v Excelu na poradu. Faktura přepisovaná ze zakázky. Takové úkoly spadají do kategorie, kterou ČNB popisuje jako nejvíc vystavenou AI: příprava, zpracování a třídění informací.
+Projděte si, kde ve firmě vzniká práce s textem a daty. Zápis po schůzce. Poptávka z e-mailu přepsaná do CRM. Smlouva složená ze šablony. [Pondělní report v Excelu](/blog/manazersky-reporting-bez-excelu/) na poradu. [Faktura přepisovaná ze zakázky](/blog/automatizace-fakturace/). Takové úkoly spadají do kategorie, kterou ČNB popisuje jako nejvíc vystavenou AI: příprava, zpracování a třídění informací.
 
-Otázka pro firmu s 10–200 lidmi proto nezní, koho propustit. Zní: kterou práci dnes nemá kdo dělat, protože lidi tráví čas přepisováním? Follow-up, na který se zapomnělo. Klient, kterému se nikdo neozval. Zápis, ze kterého za půl roku nikdo nic nevyčte.
+Otázka pro firmu s 10–200 lidmi proto nezní, koho propustit. Zní: kterou práci dnes nemá kdo dělat, protože lidi tráví čas přepisováním? [Follow-up, na který se zapomnělo](/blog/automatizace-obchodu/). Klient, kterému se nikdo neozval. Zápis, ze kterého za půl roku nikdo nic nevyčte.
 
 :::tip Z praxe: obchodní tým s více než deseti obchodníky
 U firmy z dotačního poradenství jsme v analytickém sezení prošli celý obchodní případ krok za krokem. Nejvíc práce padalo až po schůzce: založit v CRM klienta, projekty, obchodní případy a napsat zápis. Dělalo se to ručně, často večer, a zápisy proto byly krátké. Předávací e-mail kolegům z realizace se z mobilu psal špatně, takže čekal na počítač, podle obchodníka někdy dva dny, někdy týden.

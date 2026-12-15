@@ -81,13 +81,13 @@ Anthropic to označuje za méně závažné než nejhorší chování dřívěj�
 
 Model 7 si dnes nikdo z nás nekoupí. Přesto má ta zpráva pro firmu tři praktické dopady.
 
-**Modely se zlepšují rychleji než dřív.** Pokud Anthropic měří správně, za rok budou běžně dostupné modely výrazně schopnější než dnes. Úloha, která dnes AI nejde, může za pár měsíců jít. Proto nemá smysl čekat „až to bude hotové“. Má smysl mít připravené procesy a data, aby se dal lepší model jednoduše vyměnit.
+**Modely se zlepšují rychleji než dřív.** Pokud Anthropic měří správně, za rok budou běžně dostupné modely výrazně schopnější než dnes. Úloha, která dnes AI nejde, může za pár měsíců jít. Proto nemá smysl čekat „až to bude hotové“. Má smysl mít [připravené procesy a data](/blog/firemni-znalostni-baze-pro-ai/), aby se dal [lepší model jednoduše vyměnit](/second-brain/).
 
 **Samostatnější AI potřebuje víc kontroly, ne míň.** Čím víc AI dělá bez člověka, tím důležitější je, kdo a jak ověřuje výsledek. Stejně uvažujeme v článku o tom, [proč při přechodu na nový systém rozhoduje ověření](/blog/ai-prepsala-system-rozhodlo-overeni/).
 
 **Čísla z X ověřujte u zdroje.** Kolem AI vzniká spousta dopočtů, které vypadají jako fakta. U všeho, na čem stavíte rozhodnutí, si najděte původní zprávu.
 
-Pokud přemýšlíte, kde by AI pod kontrolou ušetřila čas u vás, projděte si [katalog automatizací](/katalog/). O širších předpovědích ze stejného dne píšeme v článku [Anthropic: AI do konce roku 2028 nad nejlepšími lidmi?](/blog/anthropic-ai-2028-predpoved/)
+Pokud přemýšlíte, [kde by AI pod kontrolou ušetřila čas](/blog/ai-ve-firme-kde-zacit/) u vás, projděte si [katalog automatizací](/katalog/). O širších předpovědích ze stejného dne píšeme v článku [Anthropic: AI do konce roku 2028 nad nejlepšími lidmi?](/blog/anthropic-ai-2028-predpoved/)
 
 ## Co s tím udělat jako první
 

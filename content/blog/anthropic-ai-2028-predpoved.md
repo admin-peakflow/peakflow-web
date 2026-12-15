@@ -69,9 +69,9 @@ K tomu dvě poznámky od nás. Index i jeho data pocházejí od firmy, která AI
 
 Ať se předpověď splní, nebo ne, směr je jasný. Modely se zlepšují rychleji než před rokem a úlohy, které dnes AI nezvládne, budou zvládat dřív, než většina firem čeká. Pro majitele firmy z toho neplyne panika. Plynou z toho tři praktické věci.
 
-**Neodkládejte, ale nesázejte všechno na jeden nástroj.** Kdo dnes čeká „až to bude hotové“, bude za dva roky dohánět. Kdo ale postaví všechno na jednom konkrétním modelu, bude za rok přestavovat. Rozumné je stavět tak, aby šel model vyměnit a procesy zůstaly.
+**Neodkládejte, ale nesázejte všechno na jeden nástroj.** Kdo dnes čeká „až to bude hotové“, bude za dva roky dohánět. Kdo ale postaví všechno na jednom konkrétním modelu, bude za rok přestavovat. Rozumné je stavět tak, aby [šel model vyměnit a procesy zůstaly](/second-brain/).
 
-**Dejte do pořádku data a procesy.** Lepší model nepomůže, když jsou zakázky ve třech Excelech a ceník v hlavě obchodního ředitele. Kde jsou data čistá a proces popsaný, tam se každé zlepšení AI projeví hned.
+**Dejte do pořádku data a procesy.** Lepší model nepomůže, když jsou [zakázky ve třech Excelech](/blog/kdy-excel-nestaci/) a ceník v hlavě obchodního ředitele. Kde jsou [data čistá a proces popsaný](/blog/firemni-znalostni-baze-pro-ai/), tam se každé zlepšení AI projeví hned.
 
 **Rozhodnutí nechte lidem.** Čím víc AI zvládne, tím důležitější je jasně říct, co smí udělat sama a co musí potvrdit člověk. Platí to dnes a za dva roky to bude platit ještě víc.
 

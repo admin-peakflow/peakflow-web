@@ -32,7 +32,7 @@ Jde o popis obchodníků a vedení, ne o naše měření. Podobné scény ale sl
 
 ## Co jde v Raynet CRM nastavit automaticky
 
-Díky posledním aktualizacím Raynetu umíme napojit AI přímo do CRM a základní úpravy v něm dělat automaticky. Pro firmu z toho plyne osm oblastí, kde se práce dá vrátit lidem.
+Díky posledním aktualizacím Raynetu umíme [napojit AI přímo do CRM](/blog/raynet-ai/) a základní úpravy v něm dělat automaticky. Pro firmu z toho plyne osm oblastí, kde se práce dá vrátit lidem.
 
 ### E-maily z obchodní schránky u klienta
 
@@ -56,11 +56,11 @@ Formulář z webu nebo poptávka z e-mailu se rovnou objeví v Raynetu jako lead
 
 ### Duplicitní firmy
 
-Než se lead nebo klient založí, ověří se podle IČO, e-mailu a telefonu, jestli už firma v Raynetu není. Když je, upozorní se na to. U staré databáze se dá jednorázově najít, které záznamy jsou nejspíš totéž, a připravit je ke sloučení.
+Než se lead nebo klient založí, ověří se podle IČO, e-mailu a telefonu, jestli už firma v Raynetu není. Když je, upozorní se na to. U staré databáze se dá jednorázově najít, [které záznamy jsou nejspíš totéž](/blog/duplicity-v-crm-cisteni-dat/), a připravit je ke sloučení.
 
 ### Pondělní report
 
-Čísla do reportu (schůzky, nabídky, výhry, co je po termínu) přijdou každému obchodníkovi hotová. Komentář, co funguje a co ne, píše dál obchodník sám. Ten má zůstat jeho slovy.
+[Čísla do reportu](/blog/raynet-reporty/) (schůzky, nabídky, výhry, co je po termínu) přijdou každému obchodníkovi hotová. Komentář, co funguje a co ne, píše dál obchodník sám. Ten má zůstat jeho slovy.
 
 ### Hájení klientů mezi obchodníky
 

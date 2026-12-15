@@ -41,7 +41,7 @@ Zajímavější než celkové číslo je, kdo AI používá a na co:
 
 - **Velké firmy ano, malé zatím ne.** Z velkých podniků používá AI 54 %, celkově je to 18 %. U malých firem s 10 až 49 lidmi je to 13 %, u středních s 50 až 249 lidmi 29 %.
 - **Psaní textů vede.** Generování textu, kódu nebo řeči používalo 13 % všech českých podniků, v EU 9 %. Tady jsme nad průměrem.
-- **Zpracování dokumentů zaostává.** Pokročilou analýzu textu, tedy třeba vytěžování dokumentů nebo shrnutí dlouhých textů, používá 41 % českých firem, které s AI pracují. V EU je to 59 %.
+- **Zpracování dokumentů zaostává.** Pokročilou analýzu textu, tedy třeba [vytěžování dokumentů](/blog/vytezovani-faktur-jak-funguje/) nebo shrnutí dlouhých textů, používá 41 % českých firem, které s AI pracují. V EU je to 59 %.
 - **Obory s nejvíc ruční prací jsou nejníž.** V dopravě a skladování používá AI 6 % podniků, ve stavebnictví 8 %.
 
 Pro firmu z toho plyne jednoduchá věc. Nejčastější podobou „používání AI“ v českých firmách je podle ČSÚ generování textu. To je užitečné, ale je to jen začátek. Čas se šetří až tam, kde AI převezme celý opakovaný krok: přečte poptávku, založí ji do systému, připraví podklad a člověk jen potvrdí.
@@ -70,8 +70,8 @@ Několik otázek, které stojí za poctivou odpověď:
 
 - Kolik času týdně stráví obchodníci zápisy, follow-upy a přepisováním poptávek?
 - Kolikrát týdně někdo ručně přepisuje data z jednoho systému do druhého?
-- Kdo dnes připravuje pondělní report a jak dlouho mu to trvá?
-- Víte, jaká firemní data vaši lidé vkládají do veřejných AI nástrojů?
+- Kdo dnes připravuje [pondělní report](/reporting/) a jak dlouho mu to trvá?
+- Víte, jaká [firemní data vaši lidé vkládají do veřejných AI nástrojů](/blog/chatgpt-ve-firme-firemni-data/)?
 
 Když na první tři odpovíte „hodně“ a na poslední „nevím“, je tu co zlepšit. A nejde o drahý projekt. Nejčastěji začínáme jedním procesem, který bolí nejvíc. Inspiraci najdete v [katalogu automatizací](/katalog/) a v přehledu toho, [co pro firmy stavíme](/sluzby/).
 

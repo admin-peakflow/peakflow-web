@@ -20,7 +20,7 @@ Grok Bot od firmy SpaceXSI (dříve xAI) je AI agent, kterému se zadává prác
 
 Podle [oznámení z 11. srpna 2026](https://grok.com/news/introducing-grok-bot) jde o „AI teammates you can give real work to“. Agenti mají vlastní počítač, přihlásí se do nástrojů, které firma používá, a dotáhnou úkol do konce. Člověka volají, jen když je potřeba schválení.
 
-Výrobce uvádí příklady z vlastní firmy: obchodní agent zapisuje poznámky z hovorů do CRM a připravuje follow-upy, provozní agent zpracovává faktury z Gmailu a nástupy nových lidí. Na [produktové stránce](https://grok.com/product/bot) ukazuje agenta, který páruje faktury s objednávkami, a jiného, který skládá nabídku z ceníku, smluvních podmínek a údajů z CRM. U nabídky slibuje zrychlení „3 days“ na „under 3 minutes“. Je to marketingový příklad výrobce, ne měření.
+Výrobce uvádí příklady z vlastní firmy: obchodní agent zapisuje poznámky z hovorů do CRM a připravuje follow-upy, provozní agent [zpracovává faktury z Gmailu](/blog/vytezovani-faktur-jak-funguje/) a [nástupy nových lidí](/nabor-a-onboarding/). Na [produktové stránce](https://grok.com/product/bot) ukazuje agenta, který páruje faktury s objednávkami, a jiného, který skládá nabídku z ceníku, smluvních podmínek a údajů z CRM. U nabídky slibuje zrychlení „3 days“ na „under 3 minutes“. Je to marketingový příklad výrobce, ne měření.
 
 [Verze 1.0 z 11. listopadu 2026](https://grok.com/news/grok-bot-1-0) přidala tři věci: agenty sdílené celým týmem (i ve Slacku a Microsoft Teams), agenty, kteří si práci najdou sami, a vyšší spolehlivost při práci v prohlížeči.
 
@@ -70,7 +70,7 @@ U projektů pro klienty začínáme jednoduchou mapou dat: jaká data proces pou
 
 Hotoví agenti jako Grok Bot jsou dobří na osobní produktivitu a na úkoly, kde jde o veřejné nebo málo citlivé informace. Rychle se nastaví a nic se nemusí stavět.
 
-Méně se hodí tam, kde jde o peníze, osobní údaje nebo procesy s mnoha výjimkami. Tam firma potřebuje vědět přesně, co agent smí, mít výsledky ověřené a data pod kontrolou. Takové řešení stavíme na míru a necháváme ho klientovi: kód, data i přístupy. Co všechno jde takhle zautomatizovat, najdete v [katalogu automatizací](/katalog/) a na stránce [služby](/sluzby/).
+Méně se hodí tam, kde jde o peníze, osobní údaje nebo procesy s mnoha výjimkami. Tam firma potřebuje vědět přesně, co agent smí, mít výsledky ověřené a data pod kontrolou. Takové řešení [stavíme na míru](/ai-asistenti/) a necháváme ho klientovi: kód, data i přístupy. Co všechno jde takhle zautomatizovat, najdete v [katalogu automatizací](/katalog/) a na stránce [služby](/sluzby/).
 
 ## Co s tím udělat jako první
 

@@ -87,7 +87,7 @@ Diktovat umí i systém v počítači a v telefonu, zadarmo. Rozdíl je v tom, c
 | Cena | nic | součást systému | zdarma do limitu, Pro 15 USD měsíčně |
 | Internet | nepotřebuje | podle systému | potřebuje vždy |
 
-Na krátkou zprávu v telefonu vám vestavěné diktování stačí. Wispr Flow dává smysl tam, kde byste nadiktovaný text jinak dlouho upravovali: u e-mailů, zápisů a delších zadání.
+Na krátkou zprávu v telefonu vám vestavěné diktování stačí. Wispr Flow dává smysl tam, kde byste nadiktovaný text jinak dlouho upravovali: [u e-mailů, zápisů a delších zadání](/blog/diktovani-hlasem-ve-firme/).
 
 :::tip Z praxe: půl roku diktování v PeakFlow
 Nejvíc nám Wispr Flow změnil věci, které se dřív odkládaly. Zápis po schůzce nadiktujeme hned, ještě v autě na parkovišti, dokud si pamatujeme detaily. Dlouhé zadání pro kolegu nebo klienta řekneme nahlas jako do telefonu a text pak jen projdeme. Stejně tak e-maily a poznámky po hovoru.
@@ -157,7 +157,7 @@ Stáhněte si Wispr Flow, zapněte češtinu, doplňte slovník a diktujte. Za t
 [Stáhnout Wispr Flow](https://ref.wisprflow.ai/tomas-andrlik "affiliate") Partnerský odkaz
 :::
 
-Diktování je jen jeden kus. Další práci, kterou lidé ve firmě dnes dělají ručně, najdete v [katalogu 15 automatizací](/katalog/) a v přehledu [našich služeb](/sluzby/).
+Diktování je jen jeden kus. Aby se z nadiktovaného zápisu stal rovnou záznam u klienta s úkolem a termínem, stavíme [AI asistenty napojené na CRM](/ai-asistenti/). Další práci, kterou lidé ve firmě dnes dělají ručně, najdete v [katalogu 15 automatizací](/katalog/) a v přehledu [našich služeb](/sluzby/).
 
 ## Časté otázky
 

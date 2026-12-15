@@ -6,7 +6,7 @@ author: Tomáš Andrlík
 category: Automatizace
 ---
 
-NFC tagy ve firmě nejsou novinka. Malý štítek, ke kterému technik přiloží telefon, existuje roky. Nové je to, co se stane potom. Telefon otevře správnou zakázku nebo zařízení a AI z pár nadiktovaných vět připraví protokol, odečet nebo zápis. Člověk ho jen zkontroluje a potvrdí. Pro firmy se servisem, montážemi, odečty nebo skladem je to jeden z nejlevnějších způsobů, jak zrušit přepisování z papíru do systému.
+NFC tagy ve firmě nejsou novinka. Malý štítek, ke kterému technik přiloží telefon, existuje roky. Nové je to, co se stane potom. Telefon otevře správnou zakázku nebo zařízení a AI z pár nadiktovaných vět připraví protokol, odečet nebo zápis. Člověk ho jen zkontroluje a potvrdí. Pro firmy [se servisem, montážemi](/pro-montazni-firmy/), odečty nebo skladem je to jeden z nejlevnějších způsobů, jak zrušit přepisování z papíru do systému.
 
 :::kostka
 - NFC tag je pasivní štítek bez baterie. Telefon ho přečte, když ho přiložíte na pár centimetrů.
@@ -50,7 +50,7 @@ NFC tag se vyplatí tam, kde se opakovaně pracuje u stejné věci a kde je důl
 | Servis zařízení (kotle, klimatizace, stroje) | kartu zařízení s historií zásahů | technik vidí, co se dělalo minule, protokol vznikne z pár vět |
 | Odečty měřidel | konkrétní měřidlo a jeho poslední hodnotu | odečet nejde zapsat k jinému bytu, odchylka se ukáže hned |
 | Montáže | zakázku a její stav | stav zakázky se mění na místě, ne večer v kanceláři |
-| Sklad a regály | umístění a skladovou kartu | inventura a přesuny bez hledání v seznamu |
+| Sklad a regály | umístění a skladovou kartu | [inventura](/blog/inventura-skladu-bez-papiru/) a přesuny bez hledání v seznamu |
 | Revize a kontroly (hasicí přístroje, výtahy, BOZP) | kontrolní seznam pro daný kus | doklad, že kontrola u věci opravdu proběhla |
 | Úklid a údržba budov | místnost a její rozpis | přehled, co je hotové, bez papírových výkazů na dveřích |
 
@@ -78,7 +78,7 @@ Ušetřený čas se u každé firmy liší. Proto ho počítejte na svých čís
 Kolik z toho jde opravdu vrátit, ukáže až pilot na pár technicích. Zápis a kontrolu na místě to nezruší, jen zkrátí.
 :::
 
-K času se přidávají věci, které se hůř počítají: méně chyb v odečtech, protokol hotový hned po zásahu, a faktura, která nečeká, až někdo dopíše papíry.
+K času se přidávají věci, které se hůř počítají: méně chyb v odečtech, [protokol hotový hned po zásahu](/blog/predavaci-protokol-elektronicky/), a faktura, která nečeká, až někdo dopíše papíry.
 
 ## Co NFC tagy nevyřeší
 

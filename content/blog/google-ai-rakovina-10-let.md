@@ -48,7 +48,7 @@ Google k tomu píše, že vysoká přesnost v kontrolovaném prostředí je „o
 - **Nasazení vlastnili místní partneři.** Nemocnice, připojení k internetu, kamery a návaznost na odborníky se lišily místo od místa. Proto Google model licencoval místním partnerům, kteří nasazení vlastní. V Indii a Thajsku získali schválení úřadů, v Austrálii se model používá ve zvláštním režimu tamního regulátora TGA.
 - **Ověření na vlastních datech.** Partner v Austrálii model nejdřív ověřil na populaci, se kterou pracuje, a teprve pak ho nasadil v terénu.
 
-A stipendium v Cancer Research UK začíná stejným krokem jako většina firemních projektů. Než bude AI k užitku, je potřeba dát roztříštěná data do použitelné podoby.
+A stipendium v Cancer Research UK začíná stejným krokem jako většina firemních projektů. Než bude AI k užitku, je potřeba dát [roztříštěná data do použitelné podoby](/blog/firemni-znalostni-baze-pro-ai/).
 
 Všimněte si i toho, kolik to trvalo. Mezi studií, která ukázala, že model funguje, a milionem skutečných vyšetření uběhlo deset let. Partneři museli získat schválení od místních úřadů, což ve zdravotnictví dává smysl. Google ale zmiňuje i věci, které se samotnou AI nesouvisí: kamery na klinikách, připojení k internetu, návaznost na odborníky a důvěru. Firma naštěstí nepotřebuje schválení od regulátora. Ostatní kroky ji ale čekají taky, jen v menším měřítku a v řádu týdnů, ne let.
 
@@ -58,10 +58,10 @@ Ve firmě je to stejné, jen v menším. Ukázka, kde AI přečte poptávku a p�
 
 ## Co z toho plyne pro vás
 
-Nemusíte léčit rakovinu, aby se vás to týkalo. Vzorec je stejný pro fakturaci, obchod i servis:
+Nemusíte léčit rakovinu, aby se vás to týkalo. Vzorec je stejný pro [fakturaci](/blog/automatizace-fakturace/), obchod i servis:
 
 1. **Model nestačí.** Fungující AI nástroj je ta jednodušší část. Rozhoduje, jestli zapadne do toho, jak lidé skutečně pracují.
-2. **Data rozhodují.** Kde jsou data rozházená po Excelech a e-mailech, tam AI nejdřív potřebuje pořádek.
+2. **Data rozhodují.** Kde jsou data [rozházená po Excelech](/blog/kdy-excel-nestaci/) a e-mailech, tam AI nejdřív potřebuje pořádek.
 3. **Ověřujte na svém.** Úspěch u jiné firmy nebo v ukázce neznamená úspěch u vás. Chtějte výsledek na svých datech. Více o tom píšeme v článku o tom, [proč při přechodu na nový systém rozhoduje ověření](/blog/ai-prepsala-system-rozhodlo-overeni/).
 4. **Člověk zůstává v procesu.** I v Googlem popisovaném screeningu AI pracuje jako druhý čtenář a o léčbě rozhoduje lékař.
 

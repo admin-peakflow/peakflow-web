@@ -68,7 +68,7 @@ Kolik může stát, když se předání nepovede ohlídat, ukazuje případ Mety
 
 Velcí američtí poskytovatelé nabízejí servery v Evropě. Pro GDPR to pomáhá, protože data neleží v USA. Americký zákon CLOUD Act ale umožňuje úřadům USA požadovat data po americké firmě bez ohledu na to, kde leží. Ředitel pro veřejné a právní záležitosti Microsoftu ve Francii 10. 6. 2025 [pod přísahou před vyšetřovací komisí francouzského Senátu](https://www.senat.fr/compte-rendu-commissions/20250609/ce_commande_publique.html) potvrdil, že by na řádně podanou žádost amerických úřadů musel data vydat. Dodal, že se to podle jeho slov evropských firem zatím netýkalo.
 
-Pro běžnou firmu to obvykle není důvod americké služby odmítnout. Je to ale důvod vědět, která data kde leží, a nejcitlivější věci (zdravotní údaje, data o dětech, obchodní tajemství) držet u dodavatele, na kterého americké právo nedosáhne.
+Pro běžnou firmu to obvykle není důvod [americké služby](/blog/google-workspace-vs-microsoft-365/) odmítnout. Je to ale důvod vědět, která data kde leží, a nejcitlivější věci (zdravotní údaje, data o dětech, obchodní tajemství) držet u dodavatele, na kterého americké právo nedosáhne. Co z toho plyne pro AI nástroje, do kterých lidé vkládají firemní texty, rozebíráme v článku [ChatGPT ve firmě: co smí zaměstnanci vkládat](/blog/chatgpt-ve-firme-firemni-data/).
 
 ## Výhody a nevýhody pro firmu
 
@@ -90,7 +90,7 @@ Když pro klienta navrhujeme nový systém, sepíšeme na jednu stránku datovou
 
 Poctivě i opačný pohled. Přesunem všeho do EU nevyřešíte bezpečnost. Únik dat ze špatně zabezpečeného serveru v Praze je pořád únik a GDPR ho posuzuje stejně přísně. Zemi serveru ani nemusíte řešit u dat, která neobsahují osobní údaje, třeba u technických logů bez identifikátorů nebo anonymních souhrnů.
 
-Na druhou stranu kvůli serveru mimo EU nemusíte hned měnit dodavatele. U většiny firem stačí zjistit, na jakém základě data odcházejí, a doplnit chybějící dokumenty. Měnit dodavatele se vyplatí hlavně tam, kde jde o citlivá data, kde vám to vyčítají zákazníci, nebo kde dodavatel neumí odpovědět, kde data leží.
+Na druhou stranu kvůli serveru mimo EU nemusíte hned měnit dodavatele. U většiny firem stačí zjistit, na jakém základě data odcházejí, a doplnit chybějící dokumenty. [Měnit dodavatele](/migrace-dat/) se vyplatí hlavně tam, kde jde o citlivá data, kde vám to vyčítají zákazníci, nebo kde dodavatel neumí odpovědět, kde data leží.
 
 ## Co s tím udělat jako první
 

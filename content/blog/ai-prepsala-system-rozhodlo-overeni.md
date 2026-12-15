@@ -6,7 +6,7 @@ author: Tomáš Andrlík
 category: Automatizace
 ---
 
-Anthropic, firma, která vyvíjí AI Claude, nechal Clauda přepsat systém, přes který k Claudovi chodí požadavky zákazníků i jejich vlastních aplikací. Jádro měl Claude v první verzi hotové asi za týden. Ověřování, jestli nový systém dělá to samé co starý, pak na skutečném provozu běželo od dubna do září 2026, tedy zhruba pět měsíců. Pro každou firmu, která plánuje přechod na nový systém, je v tom jednoduchá lekce: psaní softwaru zlevnilo, drahé zůstalo ověření.
+Anthropic, firma, která vyvíjí AI Claude, nechal Clauda přepsat systém, přes který k Claudovi chodí požadavky zákazníků i jejich vlastních aplikací. Jádro měl Claude v první verzi hotové asi za týden. Ověřování, jestli nový systém dělá to samé co starý, pak na skutečném provozu běželo od dubna do září 2026, tedy zhruba pět měsíců. Pro každou firmu, která plánuje [přechod na nový systém](/migrace-dat/), je v tom jednoduchá lekce: psaní softwaru zlevnilo, drahé zůstalo ověření.
 
 :::kostka
 - Anthropic přepsal svůj hlavní systém z Pythonu do Rustu, rychlejšího programovacího jazyka. První verzi jádra napsal Claude asi za týden.
@@ -32,7 +32,7 @@ Tohle je pro firmu nejdůležitější část celé zprávy. V dubnu nový syst�
 
 Proč testy klamou? Píšou je lidé, kteří vědí, jak má systém fungovat, a testují případy, na které si vzpomenou. Skutečný provoz přinese kombinace, na které nepomyslel nikdo. Anthropic navíc při kontrole našel přes 100 míst, kde převedené testy kontrolovaly méně, než měly. Zelená barva tak hlásila úspěch i tam, kde žádný nebyl.
 
-Ve firmě to vypadá úplně stejně, jen se tomu neříká testy. Říká se tomu předvedení. Dodavatel ukáže nový systém na třech vzorových zakázkách, všechno sedí a všichni kývnou. Pak přijde první skutečný měsíc a s ním zakázka se slevou na položku, faktura rozdělená na dvě střediska a zákazník, který je v evidenci dvakrát pod jiným názvem. Tyhle věci ve vzorových datech nebyly.
+Ve firmě to vypadá úplně stejně, jen se tomu neříká testy. Říká se tomu předvedení. Dodavatel ukáže nový systém na třech vzorových zakázkách, všechno sedí a všichni kývnou. Pak přijde první skutečný měsíc a s ním zakázka se slevou na položku, faktura rozdělená na dvě střediska a zákazník, který je v evidenci [dvakrát pod jiným názvem](/blog/duplicity-v-crm-cisteni-dat/). Tyhle věci ve vzorových datech nebyly.
 
 :::pozor
 Úspěšné předvedení není důkaz. Dokazuje jen to, že systém zvládne situace, které si někdo předem připravil. Ptejte se, na jakých datech bylo ověřené, a chtějte vidět výsledek na svých vlastních.
@@ -42,7 +42,7 @@ Ve firmě to vypadá úplně stejně, jen se tomu neříká testy. Říká se to
 
 Anthropic neměl dokonalý popis toho, jak se má nový systém chovat. Měl ale něco lepšího: starý systém, který roky fungoval. Nechali proto obě verze běžet vedle sebe na stejném provozu a výsledky porovnávali. Každý rozdíl roztřídili podle příčiny a postupně odstraňovali. V srpnu se u 99,6 % porovnávaných požadavků shodovalo zadání, které oba systémy posílaly Claudovi.
 
-Tenhle princip funguje i u přechodu z Excelu do CRM nebo z CRM do ERP. Nejlepší měřítko správnosti je to, co ve firmě dnes funguje a čemu lidé věří:
+Tenhle princip funguje i u [přechodu z Excelu do CRM](/blog/jak-zavest-crm-do-firmy/) nebo z CRM do ERP. Nejlepší měřítko správnosti je to, co ve firmě dnes funguje a čemu lidé věří:
 
 - měsíční report, který jde na poradu, vychází v novém systému na stejná čísla,
 - faktury za uzavřený měsíc sedí na korunu,
