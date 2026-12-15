@@ -53,7 +53,8 @@ export type LandingReference = { key: string; angle: string; numbers: NumberRef[
 export type StackPrinciple = "vlastnictvi" | "zalohy" | "prihlaseni" | "testy" | "role" | "log" | "soubeh" | "jenCteni";
 export const STACK_PRINCIPLES: StackPrinciple[] = ["vlastnictvi", "zalohy", "prihlaseni", "testy", "role", "log", "soubeh", "jenCteni"];
 
-export type StackItem = { name: string; body: string; logo?: string; provenBy?: string };
+/** `badge` přepíše štítek „napojujeme“ / „u <klient>“ (např. „používáme“ u nástroje bez reference). */
+export type StackItem = { name: string; body: string; logo?: string; provenBy?: string; badge?: string };
 
 export type AiReady = {
   kicker?: string;
@@ -557,7 +558,9 @@ function readRedesign(c: Check, d: Obj, base: Landing): Landing {
       if (logo && logo.startsWith("/") && !publicFileExists(logo)) c.fail(`${p}.logo „${logo}“ v public/ neexistuje`);
       const provenBy = c.optStr(x, "provenBy", `${p}.provenBy`);
       if (provenBy && !getReference(provenBy)) c.fail(`${p}.provenBy „${provenBy}“ v knihovně referencí není`);
-      return { name: c.str(x, "name", `${p}.name`), body: c.str(x, "body", `${p}.body`), logo, provenBy };
+      const badge = c.optStr(x, "badge", `${p}.badge`);
+      if (badge && provenBy) c.fail(`${p}: badge a provenBy zároveň nejde`);
+      return { name: c.str(x, "name", `${p}.name`), body: c.str(x, "body", `${p}.body`), logo, provenBy, badge };
     });
     if (items.length < 2 || items.length > 6) c.fail(`stack.items má ${items.length} položek (má mít 2–6)`);
     return { kicker: kick(s, "stack"), title: c.str(s, "title", "stack.title"), intro: c.optStr(s, "intro", "stack.intro"), principles, items };

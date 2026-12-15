@@ -2,383 +2,290 @@
   "slug": "reporting",
   "draft": false,
   "navTitle": "Data a reporting",
-  "title": "Reporting pro vedení firmy bez ručního Excelu",
-  "description": "Reporting pro vedení firmy bez opisování do Excelu. Data z ERP, e-shopu, CRM a účetnictví na jednom místě, každé ráno aktuální. Domluvte si úvodní hovor.",
+  "title": "Reporting pro vedení: ráno víte, co řešit",
+  "description": "Reporting pro vedení bez opisování do Excelu. Každé ráno seznam Dnes řešit a přehledy marží, pohledávek a nadzásoby z dat účetního systému. Data se jen čtou.",
+  "pageType": "proces",
+  "accent": "amber",
   "kicker": "Data a reporting",
-  "h1": "Reporting pro vedení firmy: přehledy, které se poskládají samy",
-  "lead": "Pro majitele, finanční a obchodní ředitele, kteří čísla vidí až na konci měsíce nebo je někdo před poradou půl dne opisuje do tabulky. Data z ERP, e-shopu, CRM a účetnictví spojíme na jedno místo, vyčistíme je a postavíme přehledy, kterým vedení věří. Každé ráno aktuální a bez ruční práce.",
-  "hero": {
-    "points": [
-      "Ranní přehled v e-mailu nebo v mobilu, čísla rovnou ze systémů",
-      "Jedna definice marže, obratu i zakázky pro celou firmu",
-      "Report na poradu se předvyplní sám, komentář píšete vy",
-      "Vaše systémy zůstávají, jak jsou, nic neměníte"
-    ]
-  },
-  "demo": {
-    "label": "Second Brain · reporting",
-    "ask": "Připrav mi čísla na pondělní poradu a řekni, co se odchyluje od plánu.",
-    "tools": [
-      "**ERP** · zakázky a náklady, týden 50",
-      "**POHODA** · vydané faktury a úhrady",
-      "**Raynet** · nabídky a rozjednané obchody",
-      "**Slovník čísel** · definice obratu a marže"
-    ],
-    "answer": [
-      "**Týden 50: tržby 2,84 mil. Kč, plán 3,10 mil. Kč (92 %)**",
-      "- Marže zakázek 23,4 %, o 2,1 bodu pod plánem. Dolů ji táhnou 3 montážní zakázky.",
-      "- Po splatnosti je 412 000 Kč, z toho 260 000 Kč u odběratele Beta.",
-      "- Do pátku vyprší 6 nabídek za 1,2 mil. Kč.",
-      "**Doporučuji:** předvyplnit report na poradu, komentář doplníte vy."
-    ],
-    "sources": [
+  "h1": "Reporting pro vedení: ráno víte, co řešit, a čísla nikdo neopisuje",
+  "lead": "Pro vedení, které čísla vidí až po uzávěrce. U Dreamy přijde každé ráno seznam „Dnes řešit“ z účetnictví a e-shopu a 7 029 variant zboží se zkontrolovalo proti skladu bez jediného rozdílu.",
+  "heroVisual": {
+    "kind": "document",
+    "title": "Přehled pro vedení · pondělí 6:00",
+    "meta": "z dat účetního systému a e-shopu, obnoveno v noci",
+    "rows": [
       [
-        "ERP · dnes 5:30",
-        "Zakázky a výrobní náklady za týden 50"
+        "Marže · kategorie A",
+        "28,4 %"
       ],
       [
-        "POHODA · dnes 5:30",
-        "Vydané faktury, úhrady a splatnosti"
+        "Marže · kategorie B",
+        "21,9 %"
       ],
       [
-        "Raynet · dnes 6:00",
-        "Obchodní případy ve fázi nabídka"
+        "Pohledávky po splatnosti",
+        "11 faktur"
       ],
       [
-        "Slovník čísel",
-        "Definice obratu a marže, verze 3"
+        "Nadzásoba nad 90 dní",
+        "37 položek"
       ]
     ],
-    "approval": {
-      "title": "Předvyplnit report a připravit rozeslání?",
-      "rows": [
-        [
-          "Report na poradu",
-          "Týden 50, 5 čísel a 3 odchylky (koncept)"
-        ],
-        [
-          "Rozeslání",
-          "E‑mail vedení, 4 příjemci, odejde po vašem komentáři (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Report připraven po vašem schválení · zapsáno v auditním záznamu"
-    }
+    "highlight": "Kategorie B klesla o 3,1 bodu proti minulému měsíci. Zdroj: účetní systém, načteno v 5:40.",
+    "sampleLabel": "ukázka s vymyšlenými daty"
   },
-  "pains": {
-    "title": "Poznáváte se?",
+  "sampleLabel": "ukázka s vymyšlenými daty",
+  "proofBar": {
     "items": [
-      {
-        "title": "Čísla vidíte až po uzávěrce",
-        "body": "Jak se dařilo v říjnu, víte v polovině listopadu. To už se nedá nic dohnat, jen vysvětlit."
-      },
-      {
-        "title": "Tři verze pravdy",
-        "body": "Obrat z účetnictví, z CRM a z tabulky obchodního ředitele. Každé číslo je jiné a porada se točí kolem toho, které platí, místo co s ním udělat."
-      },
-      {
-        "title": "Report skládá jeden člověk",
-        "body": "Ví, odkud co vytáhnout a které řádky vyhodit. Když je na dovolené nebo nemocný, report prostě nevyjde. A když odejde, odejde s ním i postup."
-      },
-      {
-        "title": "Půl dne kopírování před každou poradou",
-        "body": "Export z ERP, export z e-shopu, vložit do tabulky, opravit vzorec, který se zase rozbil. Každý týden znovu, a pořád s rizikem, že se někde posune řádek."
-      },
-      {
-        "title": "Marži po zakázkách nikdo nezná",
-        "body": "Tržby jsou v jednom systému, náklady v druhém a práce lidí v třetím. Kterou zakázku děláte se ztrátou, zjistíte náhodou, pokud vůbec."
-      }
+      "dreamy-data.varianty",
+      "dreamy-data.rano",
+      "anon-projekty.projekty"
     ]
   },
-  "story": {
-    "title": "Tři situace, které znáte z porad",
-    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
-    "tabs": [
+  "pains": {
+    "kicker": "Co řešíme",
+    "title": "Čísla na poradu skládá člověk, a to půl dne",
+    "items": [
       {
-        "label": "Report na poradu",
-        "before": "Den před poradou někdo exportuje z ERP a e‑shopu, vkládá do tabulky a opravuje vzorec, který se zase rozbil. Když je nemocný, report nevyjde.",
-        "after": "Čísla v reportu jsou **vyplněná dřív, než ho otevřete**, rovnou ze systémů. Postup nezávisí na jednom člověku.",
-        "ai": [
-          "Připraví shrnutí týdne a k odchylkám navrhne, na co se podívat",
-          "Komentář napíšete vy, bez vašeho souhlasu se nic neodešle"
-        ]
+        "title": "Excel před každou poradou",
+        "body": "Jeden vytáhne export z účetnictví, druhý z e-shopu a večer je někdo slepuje do tabulky, která ráno už neplatí."
       },
       {
-        "label": "Tři verze obratu",
-        "before": "Obrat z účetnictví, z CRM a z tabulky obchodního ředitele se liší. Porada se točí kolem toho, které číslo platí.",
-        "after": "Obrat má **jednu písemnou definici** a člověka, který za ni ručí. Obchod i účetní se dívají na stejné číslo.",
-        "ai": [
-          "U každého čísla ukáže zdroj a den, ke kterému platí",
-          "Na rozdíl mezi systémy upozorní dřív, než se dostane do přehledu"
-        ]
+        "title": "Tři čísla pro jeden obrat",
+        "body": "Účetnictví, CRM a tabulka obchodního ředitele ukazují každé jiný obrat. Porada pak řeší, které platí."
       },
       {
-        "label": "Ztrátová zakázka",
-        "before": "Tržby jsou v ERP, náklady v účetnictví a hodiny lidí v tabulce. Že zakázka skončila ve ztrátě, se zjistí náhodou, pokud vůbec.",
-        "after": "Marže je vidět **po zakázkách, zákaznících a produktových řadách**. Když klesne pod hranici, kterou určíte, dozví se to vedoucí provozu.",
-        "ai": [
-          "Na otázku „proč klesla marže“ odpoví s konkrétními zakázkami",
-          "Najde, jestli se stejný problém opakuje i u dalších zakázek"
-        ]
+        "title": "Problém se ukáže po uzávěrce",
+        "body": "Pohledávka po splatnosti nebo ležák ve skladu. Data o tom byla, jen se do nich nikdo nedíval."
+      },
+      {
+        "title": "Nikdo neví, odkud číslo je",
+        "body": "Vzorec v buňce psal kolega, který už ve firmě nepracuje."
       }
     ]
   },
   "how": {
-    "title": "Jak reporting funguje: ze zdrojů na jedno místo a do přehledů",
-    "intro": "Systémy, ve kterých lidé pracují, necháváme beze změny. Data z nich se každou noc sejdou na jednom místě a ráno máte připravené přehledy i souhrn. Samotné [propojení systémů](/propojeni-systemu/) je první krok, reporting na něm stojí.",
+    "kicker": "Jak to funguje",
+    "title": "Od nočního načtení po ranní rozhodnutí",
+    "intro": "Data se jen čtou. Do účetnictví ani do e-shopu se nic nezapisuje.",
     "steps": [
       {
-        "title": "Zdroje",
-        "body": "ERP, Shoptet, Raynet nebo jiné CRM, účetnictví v systému POHODA, ABRA nebo Money, reklamní nástroje i tabulky, které dnes žijí vedle nich."
+        "title": "Noční načtení",
+        "body": "V noci se načtou data z účetního systému a e-shopu. Nic se v nich nemění."
       },
       {
-        "title": "Jedno místo",
-        "body": "Data se pravidelně stahují na jedno místo a spojí se dohromady. Zákazník z e-shopu, z CRM i z účetnictví je pak jeden zákazník, ne tři."
+        "title": "Kontrola proti pravidlům",
+        "body": "Marže pod hranicí, pohledávka po splatnosti, rozdíl mezi e-shopem a skladem. Pravidla domluvíme s vámi."
       },
       {
-        "title": "Úklid a definice",
-        "body": "Duplicity, chybějící údaje a rozdíly mezi systémy se zachytí dřív, než se dostanou do čísel. U každého čísla je sepsáno, co znamená, z čeho se počítá a kdo za něj ve firmě ručí. Obrat je pak jeden, ať se na něj dívá obchod, nebo účetní."
+        "title": "Ranní seznam",
+        "body": "Do e-mailu přijde nejvýš pět věcí na dnešek. Zbytek je v příloze a v přehledech."
       },
       {
-        "title": "Přehledy",
-        "body": "Firemní dashboard pro vedení, obchod a provoz. Každý vidí svoje čísla a může jít o úroveň níž, až ke konkrétní zakázce nebo faktuře."
-      },
-      {
-        "title": "Ranní souhrn",
-        "body": "Každé ráno přijde do e-mailu nebo do mobilu krátký přehled: co přibylo, co je po termínu a co se odchyluje od plánu."
+        "title": "Rozhoduje člověk",
+        "body": "Co s nalezenou věcí udělat, určí vedoucí nebo účetní. Hlídač nic neopravuje.",
+        "human": true
       }
     ]
   },
-  "feed": {
-    "title": "Co se s čísly děje, než přijdete do práce",
-    "intro": "Agenti stáhnou data, zkontrolují je a nahlásí odchylky. Ranní přehled chodí sám, do systémů ale zapisují **jen po schválení** a každý krok je dohledatelný.",
-    "agents": [
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Co má vedení Dreamy na stole každý den",
+    "items": [
       {
-        "name": "Kontrola dat",
-        "owner": "správce dat",
-        "level": "L1"
+        "ref": "dreamy-data.prehledy",
+        "title": "Marže, pohledávky a nadzásoba bez opisování."
       },
       {
-        "name": "Ranní přehled",
-        "owner": "finanční ředitel",
-        "level": "L3"
+        "ref": "dreamy-data.max5",
+        "title": "Ranní e-mail se dá přečíst u kávy."
       },
       {
-        "name": "Hlídání odchylek",
-        "owner": "obchodní ředitel",
-        "level": "L1"
+        "ref": "anon-projekty.obnova",
+        "title": "Přehled projektů se obnovuje bez ruční práce."
       },
       {
-        "name": "Report na poradu",
-        "owner": "vedení firmy",
-        "level": "L2"
+        "title": "U každého čísla vidíte, odkud je a kdy se naposledy načetlo."
+      }
+    ]
+  },
+  "sample": {
+    "kicker": "Ukázka výstupu",
+    "title": "Takhle vypadá e-mail „Dnes řešit“",
+    "intro": "Vymyšlená data, skutečný tvar. Na každém řádku je odkaz do systému, odkud věc pochází.",
+    "documents": [
+      {
+        "title": "Dnes řešit · úterý 6:45",
+        "meta": "z účetního systému a e-shopu",
+        "rows": [
+          [
+            "Faktura 2026-1184",
+            "14 dní po splatnosti"
+          ],
+          [
+            "Postel Nora 160",
+            "na webu skladem, ve skladu 0"
+          ],
+          [
+            "Marže · polštáře",
+            "pod hranicí 20 %"
+          ],
+          [
+            "Dobropis bez párování",
+            "čeká od pátku"
+          ]
+        ],
+        "highlight": "Hlídač nic nezapisuje, jen upozorní.",
+        "note": "Další 3 položky jsou v příloze."
+      }
+    ]
+  },
+  "references": {
+    "kicker": "Reference",
+    "title": "Kde přehledy a hlídač běží",
+    "items": [
+      {
+        "key": "dreamy-data",
+        "angle": "Hlídač každé ráno projde účetní systém a e-shop a pošle seznam „Dnes řešit“. Vedení má k tomu přehledy marží, pohledávek a nadzásoby.",
+        "numbers": [
+          "dreamy-data.rano",
+          "dreamy-data.varianty",
+          "dreamy-data.prehledy"
+        ],
+        "image": "/ukazky/dreamyapp-eshop-sklad.webp"
+      },
+      {
+        "key": "anon-projekty",
+        "angle": "Semafor projektů, lhůty po týdnech a kdo co má na starosti. Jméno firmy ani obor neuvádíme.",
+        "numbers": [
+          "anon-projekty.projekty",
+          "anon-projekty.obnova",
+          "anon-projekty.opravneni"
+        ],
+        "image": "/ukazky/prehled-projektu.webp"
+      }
+    ]
+  },
+  "midCta": {
+    "text": "Katalog 15 automatizací má i část o reportingu: co která automatizace dělá a kdy se vyplatí. Pošleme vám ho e-mailem.",
+    "button": "Chci katalog",
+    "href": "/katalog/"
+  },
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "Na čísla se zeptáte běžnou řečí",
+    "can": [
+      {
+        "title": "Otázka bez vzorců",
+        "body": "Zeptáte se, proč klesla marže u polštářů, a dostanete odpověď s čísly a odkazem na zdroj."
+      },
+      {
+        "title": "Hlídač, který se ozve",
+        "body": "Když je něco mimo pravidla, zpráva přijde dřív než na poradě."
+      },
+      {
+        "title": "Jen čtení",
+        "body": "AI data čte a upozorňuje. Do účetnictví nezapisuje."
       }
     ],
-    "events": [
-      {
-        "who": "Kontrola dat",
-        "text": "Data z 5 systémů načtena, tržby sedí s účetnictvím",
-        "tone": "ok"
-      },
-      {
-        "who": "Kontrola dat",
-        "text": "3 zákazníci jsou v CRM i e‑shopu dvakrát, sloučení čeká na potvrzení",
-        "tone": "warn"
-      },
-      {
-        "who": "Ranní přehled",
-        "text": "Ranní přehled odeslán vedení, 4 příjemci",
-        "tone": "ok"
-      },
-      {
-        "who": "Hlídání odchylek",
-        "text": "Marže zakázky Z‑2417 klesla na 11 % (hranice 18 %), hlášeno vedoucímu provozu",
-        "tone": "warn"
-      },
-      {
-        "who": "Hlídání odchylek",
-        "text": "Tržby e‑shopu za týden 8 % pod obvyklou úrovní",
-        "tone": "info"
-      },
-      {
-        "who": "Hlídání odchylek",
-        "text": "Odběratel Beta 21 dní po splatnosti, 260 000 Kč",
-        "tone": "info"
-      },
-      {
-        "who": "Report na poradu",
-        "text": "Report na pondělí předvyplněn, čeká na komentář a schválení",
-        "tone": "info"
-      }
+    "needsApproval": [
+      "Rozeslání přehledu mimo vedení schvaluje člověk."
     ],
-    "kpis": [
+    "labels": {
+      "can": "Co nabízíme",
+      "needsApproval": "Co schvaluje člověk",
+      "log": "Záznam",
+      "data": "Data"
+    },
+    "log": "Každé noční načtení má záznam: odkud se data vzala a kdy.",
+    "data": "Data zůstávají ve vašich systémech, přehledy je jen čtou. Kde poběží, si určíte: na vašem serveru, nebo v EU.",
+    "status": "nabizime"
+  },
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Na čem přehledy stavíme a kdo za nimi stojí",
+    "intro": "Datovou vrstvu vede Jirka Brtník, datový analytik. Má na starosti napojení systémů, čištění dat a přehledy pro vedení. Víc o týmu na stránce [O nás](/o-nas/).",
+    "principles": [
+      "jenCteni",
+      "role",
+      "vlastnictvi"
+    ],
+    "items": [
       {
-        "value": "5/5",
-        "label": "systémů načteno v noci"
+        "name": "ABRA",
+        "body": "Účetní systém, ze kterého hlídač u Dreamy čte doklady, marže a pohledávky.",
+        "provenBy": "dreamy-data"
       },
       {
-        "value": "6:30",
-        "label": "ranní přehled odeslán"
+        "name": "Shoptet",
+        "body": "E-shop, jehož zásoby se porovnávají se skladem.",
+        "provenBy": "dreamy-data"
       },
       {
-        "value": "3",
-        "label": "odchylky k řešení"
+        "name": "Python a SQL",
+        "logo": "/logos/python.svg",
+        "body": "Načtení a kontrola dat. Skripty jsou vaše a přečte je kterýkoli analytik.",
+        "badge": "používáme"
       },
       {
-        "value": "2",
-        "label": "čekají na schválení"
+        "name": "BigQuery a Looker Studio",
+        "logo": "/logos/googlebigquery.svg",
+        "body": "Při větším rozsahu datový sklad a přehledy v prohlížeči. Jinak přehled přímo v aplikaci, kterou už máte.",
+        "badge": "podle rozsahu"
       }
     ]
   },
-  "features": {
-    "title": "Co dostanete",
-    "intro": "Neskládáme stovku grafů, které nikdo nečte. Začínáme pár čísly, podle kterých firmu opravdu řídíte, a přidáváme podle toho, co vedení používá. Na čem [manažerský reporting v Excelu](/blog/manazersky-reporting-bez-excelu/) dřív nebo později narazí, je pokaždé stejné: ruční skládání a jeden člověk, který ví jak.",
-    "items": [
-      {
-        "title": "Ranní přehled pro vedení",
-        "body": "Nové zakázky, tržby, rozjednané obchody a co je po termínu. Přijde každé ráno a čísla jdou přímo ze systémů, ne z něčí tabulky."
-      },
-      {
-        "title": "Slovník čísel",
-        "body": "Marže, obrat, zakázka, nový zákazník. Každý pojem má jednu písemnou definici a jméno člověka, který za něj ručí. Když se definice změní, ví o tom všichni, kdo číslo čtou."
-      },
-      {
-        "title": "Obchodní pipeline",
-        "body": "Rozjednané obchody podle fáze, obchodníka a pravděpodobnosti, nabídky před vypršením a klienti, kteří utichli. Když máte Raynet, čteme z něj. Raynet také zavádíme a rozšiřujeme, víc na stránce [Raynet CRM](/raynet/)."
-      },
-      {
-        "title": "Marže a náklady",
-        "body": "Marže po zakázkách, zákaznících a produktových řadách. Náklady proti plánu po střediscích. Uvidíte, kde vyděláváte a kde jen točíte peníze."
-      },
-      {
-        "title": "Automatický report na poradu",
-        "body": "Týdenní nebo měsíční report na poradu má čísla vyplněná dřív, než ho otevřete. Komentář, co se stalo a co s tím, dál píše člověk vlastními slovy."
-      },
-      {
-        "title": "E-shop a reklama na jednom místě",
-        "body": "Objednávky a tržby z e-shopu vedle nákladů na reklamu a vratek. Kolik vás doopravdy stojí zákazník, nezjišťujete ze tří různých přehledů."
-      },
-      {
-        "title": "Pohledávky a peníze",
-        "body": "Neuhrazené faktury po splatnosti, kdo platí pozdě a co přijde v příštích týdnech. Bez čekání, až to účetní na konci měsíce vytáhne."
-      },
-      {
-        "title": "Upozornění na odchylky",
-        "body": "Když tržby za týden spadnou pod obvyklou úroveň nebo marže zakázky klesne pod hranici, kterou určíte, dozví se to ten, kdo to má řešit. Nečeká se na poradu."
-      },
-      {
-        "title": "Každý vidí, co má vidět",
-        "body": "Obchodník svoje obchody, vedoucí provozu svoje zakázky, vedení celek. Mzdy a citlivá čísla zůstávají jen těm, kdo k nim mají přístup i dnes."
-      },
-      {
-        "title": "Data z ERP i ze starých tabulek",
-        "body": "Když stavíte [ERP na míru](/erp/), přehledy na něj navážou. Když jedete na starším systému a tabulkách, napojíme se na ně tak, jak jsou."
-      }
-    ]
-  },
-  "ai": {
-    "title": "AI nad daty a Second Brain: ptáte se běžnou řečí, odpověď má zdroj",
-    "body": "Vyčištěná data s jasnými definicemi jsou podmínka, aby AI odpovídala správně. Reporting je proto datový základ [Second Brainu](/second-brain/), vrstvy nad systémy firmy, které se ptáte běžnou řečí. Čísla v odpovědi nejdou z odhadu AI, ale ze stejných definovaných výpočtů, jaké vidíte v ranním přehledu. Do systémů Second Brain zapisuje jen to, co schválí člověk, a data zpracováváme v EU.",
-    "items": [
-      {
-        "title": "Otázka místo hledání v grafech",
-        "body": "„Proč klesla marže u stavebních zakázek ve třetím čtvrtletí?“ Dostanete odpověď s čísly a zakázkami, ze kterých vychází."
-      },
-      {
-        "title": "U každého čísla zdroj a datum",
-        "body": "Vidíte, ze kterého systému číslo pochází a k jakému dni platí. Když číslo nemá oporu v datech, poznáte to podle chybějícího zdroje."
-      },
-      {
-        "title": "Podklad na poradu z hotových čísel",
-        "body": "Second Brain připraví shrnutí týdne a k odchylkám navrhne, na co se podívat. Komentář a závěry zůstávají na vás: návrh přečtete, přepíšete a rozešlete. Bez vašeho souhlasu se nic neodešle ani nezapíše."
-      }
-    ]
-  },
-  "systems": {
-    "title": "Odkud data bereme",
-    "items": [
-      "ERP",
-      "Shoptet",
-      "Raynet CRM",
-      "další CRM",
-      "POHODA",
-      "ABRA",
-      "Money",
-      "reklamní systémy",
-      "analytika webu",
-      "Excel a sdílené tabulky",
-      "sklad a doprava",
-      "starší firemní systémy"
-    ]
-  },
-  "proof": {
-    "title": "Kdo za daty stojí",
-    "body": "Datovou vrstvu u nás vede Jirka Brtník, datový analytik. Má na starosti napojení systémů, čištění dat a přehledy pro vedení. Platí u nás, že hotovo znamená důkaz: každý přehled má automatickou kontrolu a bez ní ho nepředáme. Data, přístupy i přehledy zůstávají vám. Víc o týmu najdete na stránce [O nás](/o-nas/)."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
-    "items": [
-      "Všechna čísla máte v jednom systému a jeho vestavěné přehledy vám stačí. Pak je škoda stavět další vrstvu, spíš si v systému nastavte pár sestav.",
-      "Ještě není jasné, podle čeho firmu řídíte. Pak začněte třemi čísly na papíře a sledujte je měsíc. Až budete vědět, které vám chybějí, [ozvěte se](/kontakt/).",
-      "Potřebujete jen roční čísla pro banku nebo valnou hromadu. To vám připraví účetní z účetnictví, přehledy každé ráno k tomu nepotřebujete."
-    ]
-  },
-  "process": {
-    "title": "Průběh spolupráce",
-    "steps": [
-      {
-        "title": "Úvodní hovor",
-        "body": "Na [úvodním hovoru](/kontakt/) nám ukážete, jak dnes report vzniká, kdo ho skládá a čemu na něm nevěříte. Řekneme vám, jestli dává smysl něco stavět, nebo stačí upravit to, co máte."
-      },
-      {
-        "title": "Čísla a definice písemně",
-        "body": "Sepíšeme s vámi, která čísla chcete vidět, jak se počítají a kdo za každé ručí. Návrh první etapy, cenu i termín dostanete písemně dřív, než začneme."
-      },
-      {
-        "title": "První přehled na vašich datech",
-        "body": "Napojíme první zdroje a postavíme přehled, který vás nejvíc pálí. Čísla porovnáme s tím, co dnes počítáte ručně, a každý rozdíl vysvětlíme."
-      },
-      {
-        "title": "Předání s důkazem",
-        "body": "Co má fungovat, sepíšeme předem. Přehledy mají automatickou kontrolu, a dokud neprojde, nepředáváme. Data, přístupy i přehledy zůstávají vám."
-      },
-      {
-        "title": "Další zdroje a přehledy",
-        "body": "Přidáváme podle toho, co vedení skutečně čte. Co nikdo neotevírá, rušíme."
-      }
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Komu ranní přehledy dávají smysl",
+    "forLabel": "Pro vás, když",
+    "notForLabel": "Nepotřebujete, když",
+    "for": [
+      "Čísla máte v účetnictví, e-shopu a tabulkách a skládá je ručně jeden člověk.",
+      "Vedení chce vědět o problému dřív než po uzávěrce.",
+      "Chcete vědět, odkud které číslo je."
+    ],
+    "notFor": [
+      "Všechno máte v jednom systému a jeho vestavěné sestavy vám stačí.",
+      "Potřebujete jen roční čísla pro banku. Ta připraví účetní.",
+      "Ještě nevíte, podle čeho firmu řídíte. Začněte pár čísly na papíře a [ozvěte se](/kontakt/), až budete vědět, co chybí."
     ]
   },
   "faq": [
     {
-      "q": "Co by měl obsahovat reporting pro vedení firmy?",
-      "a": "Pár čísel, podle kterých se rozhoduje: tržby, marže, rozjednané obchody, pohledávky po splatnosti a co je po termínu. Každé číslo potřebuje jasnou definici a člověka, který za něj ručí. Radši méně čísel, kterým všichni rozumí, než dlouhá stránka, kterou nikdo nečte."
+      "q": "Co má obsahovat reporting pro vedení?",
+      "a": "Pár čísel, podle kterých se rozhoduje: tržby, marže, pohledávky po splatnosti a co je po termínu. Každé číslo potřebuje jasnou definici a člověka, který za něj ručí. Radši méně čísel, kterým všichni rozumí."
     },
     {
-      "q": "Potřebuje menší firma kvůli reportingu business intelligence a drahé licence?",
-      "a": "Velký BI projekt většinou ne. Menší firmě stačí pár přehledů nad daty, která už má. Data bereme ze systémů, které používáte, a nic kvůli tomu neměníte. Co a za kolik je potřeba, uvidíte v návrhu dřív, než začneme. Kód, data i přístupy zůstávají u vás."
+      "q": "Potřebuje menší firma kvůli reportingu drahé BI?",
+      "a": "Většinou ne. Stačí pár přehledů nad daty, která už máte. Kód, data i přístupy zůstávají u vás."
     },
     {
-      "q": "Jak propojit data z e-shopu a účetnictví do jednoho přehledu?",
-      "a": "Objednávky z e-shopu a doklady z účetnictví se sejdou na jednom místě, takže u každé objednávky vidíte i fakturu a úhradu. Pak vedle sebe vidíte tržby, náklady i úhrady. Stejně to funguje třeba pro [Shoptet](/shoptet/) a účetnictví v systému [POHODA](/pohoda/)."
-    },
-    {
-      "q": "Jak často se čísla aktualizují?",
-      "a": "Běžně jednou denně přes noc, aby byl ranní přehled aktuální. Kde to dává smysl, třeba u objednávek z e-shopu, i častěji. Frekvenci určíme podle toho, jak rychle na čísla potřebujete reagovat."
+      "q": "Jak často se čísla obnovují?",
+      "a": "Běžně jednou za noc, aby byl ranní přehled čerstvý. Přehled projektů u jednoho klienta se obnovuje každé tři hodiny. Frekvenci určíme podle toho, jak rychle potřebujete reagovat."
     },
     {
       "q": "Můžeme report dál mít v Excelu?",
-      "a": "Ano. Když je vedení zvyklé na tabulku, čísla se do ní předvyplní sama a nikdo je neopisuje. Excel zůstane jako výstup, jen přestane být místem, kde se data ručně skládají."
+      "a": "Ano. Čísla se do tabulky předvyplní a nikdo je neopisuje. Excel zůstane jako výstup, jen přestane být místem, kde se data ručně skládají."
     },
     {
       "q": "Co když jsou data v systémech špatně?",
-      "a": "To je obvyklé a začínáme právě tím. Duplicitní zákazníci, chybějící údaje a rozdíly mezi systémy se ukážou hned při prvním napojení. Opravy navrhneme a sporné případy schvalujete vy."
+      "a": "To je běžné a začínáme právě tím. Duplicity, chybějící údaje a rozdíly mezi systémy se ukážou při prvním napojení. Opravy navrhneme, sporné případy rozhodnete vy."
     },
     {
-      "q": "Kolik stojí reporting na míru a jak dlouho trvá?",
-      "a": "Ceník na webu nemáme, protože rozsah se firmu od firmy liší. Cenu i termín určují tři věci: kolik systémů se napojuje, v jakém stavu v nich data jsou a kolik přehledů chcete na začátku. Po úvodním hovoru dostanete písemně návrh první etapy s cenou a termínem. Stavíme po etapách, takže první přehled používáte dřív, než je hotové všechno ostatní."
+      "q": "Kolik stojí reporting pro vedení?",
+      "a": "Podle počtu napojených systémů, stavu dat v nich a počtu přehledů na začátku. Cenu a termín první etapy znáte předem a první přehled používáte dřív, než je hotové všechno ostatní."
     }
   ],
+  "cta": {
+    "title": "Odkud dnes berete čísla na poradu?",
+    "body": "Popište, z jakých systémů a tabulek se report skládá. Navrhneme první přehled a řekneme, co by se v něm dalo hlídat každé ráno.",
+    "button": "Domluvit hovor o reportingu",
+    "heroLink": {
+      "text": "Co hlídáme u Dreamy",
+      "href": "#reference"
+    }
+  },
   "related": {
     "landings": [
       "second-brain",
@@ -391,10 +298,5 @@
       "co-automatizovat-ve-firme",
       "ai-ve-firme-kde-zacit"
     ]
-  },
-  "cta": {
-    "title": "Ukažte nám, jak dnes vzniká váš report",
-    "body": "Zavolejte nebo pošlete poptávku. Projdeme, odkud čísla berete a čemu na nich nevěříte, a řekneme vám, jak by u vás vypadal ranní přehled. **Bez obchodní prezentace a bez závazku.**",
-    "button": "Chci přehled, kterému budu věřit"
   }
 }

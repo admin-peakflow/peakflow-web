@@ -1,5 +1,5 @@
 import { InlineMarkdown as Md } from "@/components/InlineMarkdown";
-import { getReference, numberOrThrow } from "@/lib/references";
+import { getReference } from "@/lib/references";
 import type { Landing, StackPrinciple } from "@/lib/landings";
 import { SYSTEM_GROUPS, type SystemItem } from "@/lib/systems";
 import { Band, SectionHead, type Tone } from "./shared";
@@ -9,11 +9,9 @@ import s from "./sections.module.css";
  * Sdílené principy „Na čem stavíme“. Stránka z nich vybírá 3–4 (stack.principles),
  * texty jsou ve dvou variantách, aby sousední stránky nezněly stejně (varianta podle slugu).
  * Jen doložená tvrzení (spec 2.4): vlastnictví (web, PDF 4), zálohy a 2FA (ECOTERM),
- * kontroly (Dreamy, ECOTERM), role (ECOTERM, anonymní firma), log (DreamyApp).
+ * kontroly (Dreamy 830, ECOTERM 257: čísla si stránka dává sama z knihovny), role (ECOTERM, anonymní firma), log (DreamyApp).
  */
 function principleText(key: StackPrinciple, variant: number): { title: string; body: string } {
-  const dreamy = numberOrThrow("dreamy-app.kontroly").value;
-  const ecoterm = numberOrThrow("ecoterm-crm.kontroly").value;
   const t: Record<StackPrinciple, [string, string][]> = {
     vlastnictvi: [
       ["Kód, data i přístupy jsou vaše", "Údržbu může kdykoli převzít jiný dodavatel. Při odchodu předáme všechno, včetně hesel."],
@@ -28,8 +26,8 @@ function principleText(key: StackPrinciple, variant: number): { title: string; b
       ["Přihlášení ve dvou krocích", "Ukradené heslo samo o sobě do systému nepustí."],
     ],
     testy: [
-      ["Kontroly před každou změnou", `Bez automatických kontrol se nic nenasadí. U Dreamy jich běží ${dreamy}, u ECOTERMu ${ecoterm}.`],
-      ["Změna nerozbije zbytek", `Před nasazením proběhnou automatické kontroly: ${dreamy} u Dreamy, ${ecoterm} u ECOTERMu.`],
+      ["Kontroly před každou změnou", "Bez automatických kontrol se nic nenasadí. Když některá neprojde, změna počká."],
+      ["Změna nerozbije zbytek", "Před nasazením proběhnou automatické kontroly toho, co už funguje."],
     ],
     role: [
       ["Role a oprávnění", "Každý vidí a mění jen to, co potřebuje ke své práci."],
@@ -115,7 +113,7 @@ export function Stack({ l, tone }: { l: Landing; tone: Tone }) {
                 <div>
                   <strong className={s.stackName}>
                     {it.name}
-                    <span className={`${s.stackProof} ${it.provenBy ? "" : s.stackOpen}`}>{provenText(it.provenBy)}</span>
+                    <span className={`${s.stackProof} ${it.provenBy ? "" : s.stackOpen}`}>{it.badge ?? provenText(it.provenBy)}</span>
                   </strong>
                   <p className={s.body}>
                     <Md text={it.body} />

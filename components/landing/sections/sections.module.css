@@ -455,6 +455,10 @@
   font-variant-numeric: tabular-nums;
 }
 .outcomeNumDark .outcomeValue { color: var(--accent-on-dark); }
+.outcomeLabel { font-size: 14px; line-height: 1.4; color: var(--text-muted); }
+.outcomeNumDark .outcomeLabel { color: var(--on-dark-dim); }
+.outcomeTitle { padding-top: 12px; border-top: 1px solid var(--sep); }
+.outcomeNumDark .outcomeTitle { border-top-color: rgba(255, 255, 255, .12); }
 .outcomeTitle { margin: 6px 0 0; font-size: 18px; font-weight: 600; line-height: 1.35; }
 .outcomeBody { margin: 0; font-size: 15px; line-height: 1.5; color: var(--text-slate); }
 .outcomeNumDark .outcomeBody { color: var(--on-dark); }

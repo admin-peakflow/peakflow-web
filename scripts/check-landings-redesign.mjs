@@ -146,8 +146,7 @@ for (const p of fresh) {
 /* 4. ECOTERM a Raynet */
 for (const p of scope) {
   const refs = JSON.stringify([p.data.references, p.data.outcomes, p.data.heroVisual, p.data.proofBar, p.data.stack?.items]);
-  // Princip „testy“ v šabloně cituje kontroly ECOTERMu (components/landing/sections/Stack.tsx).
-  const names = /ECOTERM/i.test(p.full) || /"ecoterm-/.test(refs) || (p.data.stack?.principles || []).includes("testy");
+  const names = /ECOTERM/i.test(p.full) || /"ecoterm-/.test(refs);
   if (!names) continue;
   for (const [path, s] of p.t) {
     if (/raynet/i.test(s) && !path.startsWith("fit.notFor")) err(p.slug, `jmenuje ECOTERM a zároveň Raynet v ${path}`);
@@ -161,7 +160,8 @@ for (const p of fresh) {
   if (count(/na miru/g) > 3) err(p.slug, `„na míru“ ${count(/na miru/g)}× (max. 3)`);
   const sam = count(/\bsam[aoy]?\b/g);
   if (sam > 4) err(p.slug, `„sám/sama/samo“ ${sam}× (max. 4)`);
-  const bold = p.t.reduce((n, [, s]) => n + (s.match(/\*\*[^*]+\*\*/g) || []).length, 0);
+  // Ukázka chatu (demo) je maketa obrazovky, její tučné písmo je formát okna, ne text stránky.
+  const bold = p.t.filter(([path]) => !path.startsWith("demo")).reduce((n, [, s]) => n + (s.match(/\*\*[^*]+\*\*/g) || []).length, 0);
   if (bold > 2) err(p.slug, `tučně ${bold}× (max. 2)`);
 }
 

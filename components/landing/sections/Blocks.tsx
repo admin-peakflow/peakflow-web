@@ -90,6 +90,7 @@ export function Outcomes({ l, tone }: { l: Landing; tone: Tone }) {
                 <span className={s.outcomeValue}>
                   <CountUp value={n.value} />
                 </span>
+                <span className={s.outcomeLabel}>{n.label}</span>
                 <h3 className={s.outcomeTitle}>{x.title}</h3>
                 {x.body && (
                   <p className={s.outcomeBody}>
