@@ -31,7 +31,19 @@
   "proofBar": {
     "note": "Na Google Workspace s firemní doménou jsme převedli vlastní firmu PackLabs. Dřív měl každý z nás samostatný Gmail."
   },
-  "sectionOrder": ["proofBar", "features", "process", "pains", "outcomes", "references", "guarantee", "midCta", "stack", "aiReady", "fit"],
+  "sectionOrder": [
+    "proofBar",
+    "features",
+    "process",
+    "pains",
+    "outcomes",
+    "references",
+    "guarantee",
+    "midCta",
+    "stack",
+    "aiReady",
+    "fit"
+  ],
   "features": {
     "kicker": "Co po přechodu zůstane vám",
     "title": "Soupis na začátku, protokol na konci a tři výstupy mezi nimi",
@@ -166,14 +178,19 @@
     ]
   },
   "midCta": {
-    "text": "Z čeho se cena přechodu skládá a kdy malé firmě stačí nástroj Googlu bez cizí pomoci, rozebírá článek o nákladech.",
-    "button": "Číst, kolik přechod stojí",
-    "href": "/blog/kolik-stoji-prechod-na-google-workspace/"
+    "text": "Chcete vědět, kolik schránek a dat se bude stěhovat a co přechod obnáší u vás? Pošlete nám počet uživatelů a odkud stěhujete.",
+    "button": "Poslat počet schránek",
+    "href": "/kontakt/"
   },
   "stack": {
     "kicker": "Na čem stavíme",
     "title": "Nástroje, přes které přechod běží",
-    "principles": ["vlastnictvi", "soubeh", "role", "prihlaseni"],
+    "principles": [
+      "vlastnictvi",
+      "soubeh",
+      "role",
+      "prihlaseni"
+    ],
     "items": [
       {
         "name": "Google Workspace",
@@ -265,7 +282,7 @@
     },
     {
       "q": "Kolik stojí Google Workspace a kolik přechod?",
-      "a": "Licence platíte Googlu, podle [ceníku](https://workspace.google.com/intl/cs/pricing.html) k 14. 12. 2026 začíná edice Business Starter na 6,80 € měsíčně za každého uživatele, bez DPH a s ročním závazkem. Cenu přechodu dostanete po soupisu, záleží hlavně na počtu schránek a na tom, odkud stěhujete. Rozpad nákladů popisuje článek [kolik stojí přechod na Google Workspace](/blog/kolik-stoji-prechod-na-google-workspace/)."
+      "a": "Licence platíte Googlu, podle [ceníku](https://workspace.google.com/intl/cs/pricing.html) k 14. 12. 2026 začíná edice Business Starter na 6,80 € měsíčně za každého uživatele, bez DPH a s ročním závazkem. Cenu přechodu dostanete po soupisu, záleží hlavně na počtu schránek a na tom, odkud stěhujete."
     },
     {
       "q": "Co se stane se soubory, když někdo odejde?",
@@ -273,7 +290,12 @@
     }
   ],
   "related": {
-    "landings": ["automatizace", "ai-asistenti", "sprava-webu-a-hostingu", "elektronicky-podpis"],
+    "landings": [
+      "automatizace",
+      "ai-asistenti",
+      "sprava-webu-a-hostingu",
+      "elektronicky-podpis"
+    ],
     "articles": [
       "google-workspace-vs-microsoft-365",
       "kolik-stoji-prechod-na-google-workspace",

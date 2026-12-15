@@ -14,11 +14,26 @@
     "title": "MŠ Pod Lípou · úvodní stránka",
     "meta": "zkušební adresa, obsah převzatý ze starého webu",
     "rows": [
-      ["Provoz školky", "po–pá 6:30–16:30, kancelář do 14:00"],
-      ["Telefon do třídy Berušky", "uvedený i s hodinami, kdy učitelky berou telefon"],
-      ["Jídelníček na tento týden", "vyplněno pondělí až pátek"],
-      ["Školní řád", "čitelný text, dřív naskenované PDF"],
-      ["Aktualita nahoře", "Pátek 18. 12. zavřeno kvůli opravě topení"]
+      [
+        "Provoz školky",
+        "po–pá 6:30–16:30, kancelář do 14:00"
+      ],
+      [
+        "Telefon do třídy Berušky",
+        "uvedený i s hodinami, kdy učitelky berou telefon"
+      ],
+      [
+        "Jídelníček na tento týden",
+        "vyplněno pondělí až pátek"
+      ],
+      [
+        "Školní řád",
+        "čitelný text, dřív naskenované PDF"
+      ],
+      [
+        "Aktualita nahoře",
+        "Pátek 18. 12. zavřeno kvůli opravě topení"
+      ]
     ],
     "highlight": "Ze starého webu jsme převzali 4 dokumenty jako sken. U všech je připravená čitelná verze ke kontrole.",
     "sampleLabel": "ukázka, smyšlená školka"
@@ -32,13 +47,18 @@
       {
         "key": "tereza-web",
         "angle": "Portfolio fotografky z Brna je podobně malé jako web školky. Neplatí za něj žádný měsíční poplatek a kdo je, co fotí a jak ji kontaktovat, je v něm zapsané i pro vyhledávače.",
-        "numbers": ["tereza-web.sitemap", "tereza-web.provoz"],
+        "numbers": [
+          "tereza-web.sitemap",
+          "tereza-web.provoz"
+        ],
         "image": "/weby/tereza-full.webp"
       },
       {
         "key": "fs-composites-web",
         "angle": "Web výrobce sklolaminátových roštů znal Google před přestavbou jen z několika stránek. Dnes z něj nabízí i podstránky, a o totéž jde u školního řádu nebo ceníku ordinace.",
-        "numbers": ["fs-composites-web.index"],
+        "numbers": [
+          "fs-composites-web.index"
+        ],
         "image": "/weby/fscomposites-full.webp"
       }
     ],
@@ -116,11 +136,6 @@
         "href": "/sprava-webu-a-hostingu/"
       },
       {
-        "title": "Migrace dat",
-        "body": "Když starý web nebo sdílený disk skrývá stovky dokumentů a nikdo neví, které platí.",
-        "href": "/migrace-dat/"
-      },
-      {
         "title": "Google Workspace",
         "body": "Společný kalendář akcí, který jde zobrazit i na webu.",
         "href": "/google-workspace/"
@@ -158,7 +173,11 @@
     "kicker": "Na čem stavíme",
     "title": "Technika pod webem školky nebo ordinace",
     "intro": "Instituce nepotřebuje server, o který by se musel někdo starat. Stačí rychlé stránky, které nejde snadno rozbít.",
-    "principles": ["vlastnictvi", "testy", "log"],
+    "principles": [
+      "vlastnictvi",
+      "testy",
+      "log"
+    ],
     "items": [
       {
         "name": "Statický web",
@@ -187,7 +206,11 @@
     "kicker": "Přístupnost",
     "title": "Na koho se vztahuje zákon o přístupnosti webů",
     "intro": "Shrnutí [zákona č. 99/2019 Sb.](https://www.zakonyprolidi.cz/cs/2019-99#p3) podle znění k 14. 12. 2026. Právní rada to není. Dodržování zákona kontroluje Digitální a informační agentura.",
-    "head": ["Kdo jste", "Povinnost podle zákona", "Co z toho plyne pro web"],
+    "head": [
+      "Kdo jste",
+      "Povinnost podle zákona",
+      "Co z toho plyne pro web"
+    ],
     "rows": [
       [
         "Mateřská, základní nebo střední škola",
@@ -255,8 +278,16 @@
     }
   ],
   "related": {
-    "landings": ["tvorba-webu", "sprava-webu-a-hostingu", "google-workspace"],
-    "articles": ["web-skoly-povinne-informace", "kolik-stoji-web", "sprava-webu-co-obnasi"]
+    "landings": [
+      "tvorba-webu",
+      "sprava-webu-a-hostingu",
+      "google-workspace"
+    ],
+    "articles": [
+      "web-skoly-povinne-informace",
+      "kolik-stoji-web",
+      "sprava-webu-co-obnasi"
+    ]
   },
   "cta": {
     "title": "Nový web vaší instituce si nejdřív prohlédnete",
@@ -267,5 +298,15 @@
       "href": "#reference"
     }
   },
-  "sectionOrder": ["references", "midCta", "story", "outcomes", "features", "aiReady", "stack", "table", "fit"]
+  "sectionOrder": [
+    "references",
+    "midCta",
+    "story",
+    "outcomes",
+    "features",
+    "aiReady",
+    "stack",
+    "table",
+    "fit"
+  ]
 }
