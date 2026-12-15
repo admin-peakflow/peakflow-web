@@ -2,425 +2,331 @@
   "slug": "pro-vyrobni-firmy",
   "draft": true,
   "navTitle": "Pro výrobní firmy",
-  "title": "Software pro výrobní firmy: zakázky bez Excelu a papíru",
-  "description": "Software pro výrobní firmy od 15 do 200 lidí. Zakázky, materiál, hotová práce a kontroly z telefonu, napojené na POHODU, Money i ABRU. Začneme jedním místem.",
-  "kicker": "Pro zakázkovou i sériovou výrobu",
-  "h1": "Software pro výrobní firmy: zakázky, sklad, kvalita a směny v jednom toku místo tabulek",
-  "lead": "Pro menší a střední výrobu, zakázkovou i sériovou, kde obchod jede v CRM nebo v e-mailu, účetnictví v krabicovém programu a všechno mezi tím v Excelu, na tabuli a na papíře. Propojíme poptávku, zakázku, materiál, výrobu, kontrolu a fakturu tak, aby se každý údaj zadával jednou. Začneme jedním místem, které vás bolí nejvíc. Nic nevyhazujeme, dokud to funguje.",
-  "hero": {
-    "points": [
-      "Stav zakázky vidíte v systému, ne obchůzkou dílny",
-      "Hotová práce, kontroly a docházka z telefonu přímo u stroje",
-      "Materiál hlídaný proti zakázkám dřív, než dojde",
-      "POHODA, Money, ABRA i Raynet zůstávají, napojíme se na ně"
-    ]
+  "title": "Software pro výrobní firmy: dílna v telefonu, poptávky v CRM",
+  "description": "Software pro výrobní firmy od 15 do 200 lidí: zápis práce a příjem materiálu v telefonu, technické poptávky z webu rovnou v CRM. Účetní program zůstává.",
+  "pageType": "obor",
+  "accent": "green",
+  "kicker": "Pro strojírenskou, plastovou a zakázkovou výrobu",
+  "h1": "Software pro výrobní firmy: zápis práce v telefonu a poptávky s výkresem rovnou v CRM",
+  "lead": "Pro výrobu od 15 do 200 lidí, kde se hotová práce píše na lístky a poptávky leží v e-mailu. Zápis práce v telefonu používáme ve vlastní firmě PackLabs, poptávky z webů výrobců FS Composites a Foller jdou rovnou do CRM.",
+  "heroVisual": {
+    "kind": "screenshot",
+    "shots": [
+      {
+        "src": "/aplikace/packlabsapp-v2-souhrn.webp",
+        "alt": "PackLabsApp: kontrola zápisu práce před uložením, produkt, kusy, čas a šarže (ukázková verze)",
+        "frame": "phone"
+      }
+    ],
+    "caption": "PackLabsApp z naší vlastní firmy, ukázková verze s vymyšlenými daty: poslední krok zápisu práce. Pracovník zkontroluje produkt, kusy a čas a uloží."
   },
-  "demo": {
-    "label": "Second Brain · výroba",
-    "ask": "Které zakázky tento týden nestihneme a proč?",
-    "tools": [
-      "**Zakázky** · 34 rozpracovaných, 9 s termínem do pátku",
-      "**Sklad** · rezervace a potvrzené dodávky",
-      "**Zápis z dílny** · hotové kusy za včerejšek",
-      "**POHODA** · objednávky u dodavatelů"
-    ],
-    "answer": [
-      "**Z 9 zakázek s termínem do pátku jsou 2 v ohrožení**",
-      "- Z-2611: chybí 40 m profilu, dodavatel Beta posunul dodávku na pondělí.",
-      "- Z-2618: svařování má 120 z 300 kusů, při dnešním tempu skončí ve čtvrtek večer.",
-      "- Zbylých 7 jde podle plánu.",
-      "**Doporučuji:** objednat profil u dodavatele Gama s dodáním ve středu, zákazníkovi Z-2618 potvrdit expedici v pátek odpoledne."
-    ],
-    "sources": [
-      [
-        "Zakázky · dnes 6:00",
-        "Termíny a stav operací, týden 51"
-      ],
-      [
-        "Sklad · před 10 min",
-        "Profil 40×40: 12 m skladem, 52 m rezervováno"
-      ],
-      [
-        "Zápis z dílny · včera 22:00",
-        "Svařování Z-2618, 2 směny"
-      ],
-      [
-        "POHODA · objednávky",
-        "Beta, potvrzené datum dodání 21. 12."
-      ]
-    ],
-    "approval": {
-      "title": "Objednat profil a poslat zprávu zákazníkovi?",
-      "rows": [
-        [
-          "Objednávka",
-          "Gama, 40 m profilu 40×40, 18 360 Kč (koncept)"
-        ],
-        [
-          "E‑mail",
-          "Zákazník Z-2618, expedice v pátek odpoledne (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Odesláno po vašem schválení · zapsáno u zakázek i v auditním záznamu"
-    }
-  },
-  "pains": {
-    "title": "Poznáváte to z vlastní výroby?",
+  "sampleLabel": "ukázka s vymyšlenými daty",
+  "references": {
+    "kicker": "Z výroby",
+    "title": "Vlastní provoz a dva výrobci, kterým stavíme weby",
+    "intro": "Dílnu v telefonu máme vyzkoušenou na sobě. Výrobci kompozitů a strojů od nás mají weby, které posílají poptávky do CRM.",
     "items": [
       {
-        "title": "Plán žije na tabuli a v Excelu",
-        "body": "Co se dnes vyrábí, ví vedoucí výroby. Tabulku upravuje on, tabule visí v dílně a obchodník se kvůli termínu pro zákazníka musí jít zeptat osobně."
+        "key": "packlabs-app",
+        "angle": "V PackLabs balíme a kompletujeme zboží. Lidé si v telefonu zapisují příchod, odchod a odvedenou práci a aplikace ji porovná s normou produktu.",
+        "numbers": [
+          "packlabs-app.oblasti",
+          "packlabs-app.jazyky"
+        ],
+        "image": "/aplikace/packlabsapp-v2-dnes.webp"
       },
       {
-        "title": "Materiál se objedná, až chybí",
-        "body": "Nákup se dozví, že došel plech, profil nebo obal, když ho mistr nenajde v regálu. Zakázka stojí a termín, který obchod slíbil, se posouvá o dodací lhůtu dodavatele."
+        "key": "fs-composites-web",
+        "angle": "Zákazníci výrobce sklolaminátových profilů a roštů hledají často německy. Web má pět jazykových verzí a každá poptávka z něj skončí v CRM i s údajem, odkud přišla.",
+        "numbers": [
+          "fs-composites-web.jazyky"
+        ],
+        "image": "/weby/fscomposites-full.webp"
       },
       {
-        "title": "Hotová práce se hlásí na papíře",
-        "body": "Kdo co udělal a kolik kusů, se píše na lístky. Večer je někdo sčítá do tabulky a druhý den se doptává, co znamená škrtnutá sedmička."
-      },
-      {
-        "title": "Nabídka se počítá ručně",
-        "body": "Materiál z ceníku dodavatele, časy podle zkušenosti a přirážka v hlavě obchodníka. Když onemocní, nabídky čekají. A jestli na zakázce firma vydělala, se zjistí až z účetnictví, pokud vůbec."
-      },
-      {
-        "title": "Stejná zakázka na pěti místech",
-        "body": "Poptávka v e-mailu, nabídka ve Wordu, výrobní list na papíře, výdejka ve skladu a faktura v účetnictví. Každý přepis je šance na chybu a nikdo neví, která verze platí."
-      },
-      {
-        "title": "Docházka a výkony do mezd na poslední chvíli",
-        "body": "Hodiny z píchaček, přesčasy z papírů a úkolová mzda z lístků. Mzdová účetní je skládá pár dní před výplatou a doptává se po dílně."
+        "key": "foller-web",
+        "angle": "Výrobce pultruzních strojů má pro každý stroj vlastní stránku a technický dotazník. Zákazník k němu přiloží výkres a obchodník poptávku najde v CRM i s přílohou.",
+        "numbers": [],
+        "image": "/weby/foller-full.webp"
       }
-    ]
+    ],
+    "gapNote": "Zakázky s kusovníkem, plán kapacit a materiál vázaný na zakázku jsme u výrobního klienta zatím nestavěli. Proto navrhujeme začít zápisem z dílny, který používáme sami."
+  },
+  "midCta": {
+    "text": "Dotazník, do kterého zákazník Folleru zadá profil a nahraje výkres, je popsaný v case study.",
+    "button": "Case study výrobce strojů",
+    "href": "/weby/foller/"
   },
   "story": {
-    "title": "Tři situace, které znáte z dílny i z kanceláře",
-    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
+    "kicker": "Směna ve výrobě",
+    "title": "Lístek, výkres v e-mailu, dodací list a prezenční listina",
+    "intro": "Situace jsou smyšlené. Postup po zavedení odpovídá tomu, co běží v PackLabs a na webech obou výrobců.",
+    "labels": {
+      "before": "Postaru",
+      "after": "S aplikací a CRM",
+      "ai": "Nabízíme k tomu AI"
+    },
     "tabs": [
       {
-        "label": "Došel materiál",
-        "before": "Mistr nenajde plech v regálu a jde za nákupem. Zakázka stojí a termín, který obchod slíbil, se posouvá o dodací lhůtu dodavatele.",
-        "after": "Potvrzená zakázka si materiál **rezervuje ve skladu**. Co chybí, nákup vidí jako návrh objednávky dřív, než se na zakázce začne pracovat.",
+        "label": "Lístek ze směny",
+        "before": "Svářeč napíše na lístek 140 držáků a dvě hodiny seřizování. Mistr lístky večer přepíše do tabulky a v pátek už nikdo neví, jestli tam nebylo 110.",
+        "after": "Po směně pracovník zapíše kusy v telefonu k produktu, na kterém dělal. Aplikace je rovnou porovná s normou a mistr má ráno přehled celé směny.",
         "ai": [
-          "Upozorní nákup i vedoucího výroby, když dodavatel posune dodávku",
-          "Připraví objednávku u náhradního dodavatele ke schválení"
+          "Upozorní mistra na produkt, u kterého se zapsané kusy opakovaně rozcházejí s normou"
         ]
       },
       {
-        "label": "Lístky s hotovou prací",
-        "before": "Kusy a časy se píšou na lístky. Večer je někdo sčítá do tabulky a druhý den se doptává, co znamená škrtnutá sedmička.",
-        "after": "Pracovník načte QR kód zakázky a v telefonu zapíše kusy. Vedoucí vidí **stav zakázek hned** a mzdová účetní má hodiny jako hotový podklad.",
+        "label": "Poptávka s výkresem",
+        "before": "Odběratel z Rakouska pošle výkres v PDF na obecnou adresu. E-mail tři dny čeká, než ho někdo přepošle technikovi, a obchodník pak údaje opisuje do CRM.",
+        "after": "Zákazník vyplní technický dotazník na webu v němčině a přiloží výkres. V CRM se založí poptávka i s přílohou a se značkou, odkud přišla.",
         "ai": [
-          "Každé ráno pošle přehled, co se včera vyrobilo a co je po termínu",
-          "Označí zápisy, které nesedí s plánem nebo s docházkou"
+          "Shrne poptávku do pár řádků pro technika",
+          "Připraví dotaz na chybějící rozměry, odešle ho obchodník"
         ]
       },
       {
-        "label": "Zakázka na pěti místech",
-        "before": "Poptávka v e-mailu, nabídka ve Wordu, výrobní list na papíře, výdejka ve skladu a faktura v účetnictví. Nikdo neví, která verze platí.",
-        "after": "Zakázka vznikne jednou a **dál putuje sama**: z nabídky na výrobní list, ze skladu do výdejky a ze zakázky do faktury v POHODĚ, Money nebo ABŘE.",
+        "label": "Příjem granulátu",
+        "before": "Dodací list se založí do šanonu. Když se po měsíci řeší reklamace šarže, hledá se papír podle data a podle paměti skladníka.",
+        "after": "Skladník při příjmu vyfotí dodací list telefonem. Fotka zůstane u záznamu o příjmu, ne v šanonu.",
         "ai": [
-          "Odpoví, kde zakázka právě je, i s odkazem na záznamy",
-          "Připraví podklad k faktuře, odešle ho až účetní"
+          "Přečte z fotky číslo šarže, aby se příjem dal hledat i podle ní. Skladník ho před uložením zkontroluje"
+        ]
+      },
+      {
+        "label": "Nový člověk na lince",
+        "before": "Nastoupí brigádník z Ukrajiny. Školení BOZP mu kolega přeloží ústně a podpis na prezenční listině skončí v šuplíku.",
+        "after": "Školení si projde v telefonu ukrajinsky a podepíše ho prstem na displeji. Podpis zůstane u jeho záznamu, kde ho při kontrole najdete.",
+        "ai": [
+          "Odpoví na dotaz k pracovnímu postupu z firemních dokumentů, v jeho jazyce"
         ]
       }
     ]
   },
-  "how": {
-    "title": "Kudy teče zakázka výrobní firmou a kde se dnes přepisuje",
-    "intro": "Ve většině menších výrob se stejný údaj zapisuje několikrát, od poptávky po fakturu: z e-mailu do nabídky, z nabídky na výrobní list, z lístku do tabulky a z tabulky do faktury. Cílem je, aby vznikl jednou, u toho, kdo ho zná, a dál putoval sám. Nemusíte propojit všechno najednou, každý krok jde řešit zvlášť.",
-    "steps": [
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Méně papíru u strojů, méně opisování v obchodě",
+    "items": [
       {
-        "title": "Poptávka",
-        "body": "Dnes: e-mail nebo telefon, který obchodník opíše do CRM nebo tabulky. Nově: poptávka z webu i z e-mailu se založí sama, s kontaktem a přílohami, a nevznikne duplicita."
+        "ref": "packlabs-app.oblasti",
+        "title": "V PackLabs, naší vlastní firmě, je docházka, zápis práce, příjem materiálu i kontroly v jedné aplikaci v telefonu."
       },
       {
-        "title": "Nabídka a kalkulace",
-        "body": "Dnes: ruční výpočet v Excelu a text ve Wordu. Nově: kalkulace z materiálu a operací podle vašich pravidel, nabídka ze šablony. Cenu před odesláním vždy schválí člověk."
+        "title": "Hodiny pro mzdovou účetní vznikají ze zápisů v telefonu.",
+        "body": "Mistr na konci měsíce nesčítá lístky a nikdo je neopisuje do tabulky."
       },
       {
-        "title": "Zakázka a materiál",
-        "body": "Dnes: výrobní list přepsaný z objednávky a materiál hlídaný od oka. Nově: potvrzená objednávka se stane zakázkou, sklad vidí, co pro ni rezervovat, a co chybí, se ukáže jako návrh objednávky."
+        "ref": "fs-composites-web.index",
+        "title": "Google zná celý web FS Composites, ne jen pár stránek."
       },
       {
-        "title": "Evidence výroby bez papíru",
-        "body": "Dnes: lístky, tabule a obchůzka dílny. Nově: pracovník načte zakázku z QR kódu a v telefonu zapíše hotové kusy a čas. Vedoucí vidí stav i zpoždění bez obcházení strojů."
-      },
-      {
-        "title": "Kontrola a expedice",
-        "body": "Dnes: kontrolní list vyplněný na konci směny. Nově: kontrola zapsaná u stroje, s limitem a fotkou, a k expedici se nabízí jen to, co kontrolou prošlo."
-      },
-      {
-        "title": "Faktura",
-        "body": "Dnes: účetní čeká na papír z výroby a opisuje položky. Nově: podklad k faktuře se poskládá ze zakázky, faktura vznikne v účetním programu, který používáte, a úhrada se vrátí k zakázce."
-      }
-    ]
-  },
-  "feed": {
-    "title": "Co se ve výrobě děje, zatímco se věnujete zakázkám",
-    "intro": "Agenti hlídají materiál, termíny a zápisy z dílny. Připraví a nahlásí, zapisují **jen po schválení** a každý krok je dohledatelný.",
-    "agents": [
-      {
-        "name": "Materiál",
-        "owner": "nákup",
-        "level": "L1"
-      },
-      {
-        "name": "Termíny zakázek",
-        "owner": "vedoucí výroby",
-        "level": "L1"
-      },
-      {
-        "name": "Zápis z dílny",
-        "owner": "mistr",
-        "level": "L2"
-      },
-      {
-        "name": "Podklady k fakturám",
-        "owner": "účetní",
-        "level": "L2"
-      }
-    ],
-    "events": [
-      {
-        "who": "Zápis z dílny",
-        "text": "Ranní směna zapsala 412 hotových kusů na 6 zakázkách",
-        "tone": "ok"
-      },
-      {
-        "who": "Materiál",
-        "text": "Pro Z-2611 chybí 40 m profilu, návrh objednávky čeká na nákup",
-        "tone": "warn"
-      },
-      {
-        "who": "Termíny zakázek",
-        "text": "Z-2618 má 120 z 300 kusů, hotovo nejdřív ve čtvrtek večer, vedoucí upozorněn",
-        "tone": "warn"
-      },
-      {
-        "who": "Kontrola kvality",
-        "text": "Šarže 2604-02 prošla kontrolou, uvolněna k expedici",
-        "tone": "ok"
-      },
-      {
-        "who": "Podklady k fakturám",
-        "text": "3 dokončené zakázky připravené k fakturaci, čekají na účetní",
-        "tone": "info"
-      },
-      {
-        "who": "Materiál",
-        "text": "Objednávka u dodavatele Gama odeslána po schválení nákupem",
-        "tone": "ok"
-      },
-      {
-        "who": "Zápis z dílny",
-        "text": "Hodiny za týden předány mzdové účetní jako podklad",
-        "tone": "info"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "27/34",
-        "label": "zakázek v termínu"
-      },
-      {
-        "value": "412",
-        "label": "kusů zapsáno z dílny"
-      },
-      {
-        "value": "2",
-        "label": "zakázky čekají na materiál"
-      },
-      {
-        "value": "3",
-        "label": "návrhy čekají na schválení"
+        "title": "Poptávka s výkresem čeká v CRM, ne v něčí schránce.",
+        "body": "Obchodník vidí přílohy i zdroj a nic neopisuje."
       }
     ]
   },
   "features": {
-    "title": "Co pro výrobu děláme",
-    "intro": "Automatizace administrativy ve výrobě začíná tam, kde se dnes opisuje. Každá z těchto služeb funguje samostatně a dá se přidat později. Většina firem začíná jednou z nich a další navazují, až se první ujme na dílně.",
+    "kicker": "Kudy dál",
+    "title": "Šest stránek podle toho, co ve výrobě řešíte",
+    "intro": "Pořadí si určíte. My máme nejvíc vyzkoušený zápis z dílny, proto ho navrhujeme jako první.",
     "items": [
       {
-        "title": "ERP na míru",
-        "body": "Systém pro zakázkovou výrobu i sériovou: zakázka od poptávky po fakturu na jednom místě, včetně zápisu hotové práce a kusů z telefonu. Stavíme ho po etapách nad tím, co máte, víc na stránce [ERP na míru](/erp/)."
+        "title": "ERP",
+        "body": "Zakázka od poptávky po fakturu, když už nestačí aplikace pro dílnu.",
+        "href": "/erp/"
       },
       {
-        "title": "Sklad a materiál",
-        "body": "Příjem a výdej skenem z telefonu, rezervace materiálu pro zakázky, hlídání minima a inventura bez papírových soupisů. Stav sedí s regálem i s účetnictvím, viz [skladový systém](/sklad/)."
+        "title": "Sklad",
+        "body": "Příjem a výdej materiálu skenem v telefonu, minima a inventura bez soupisů.",
+        "href": "/sklad/"
       },
       {
         "title": "Kontrola kvality",
-        "body": "Kontrolní listy s tolerancemi u stroje, neshody s vlastníkem a termínem, dohledatelné šarže. Víc na stránce [kontrola kvality](/kontrola-kvality/)."
+        "body": "Kontrolní list u stroje, neshoda s vlastníkem a termínem.",
+        "href": "/kontrola-kvality/"
       },
       {
         "title": "Směny a docházka",
-        "body": "Rozpis podle plánu zakázek, docházka z telefonu a hodiny jako hotový podklad pro mzdy. Upozornění na limity přijde dřív, než rozpis zveřejníte. Podrobnosti najdete u [plánování směn](/planovani-smen/)."
+        "body": "Rozpis, který si lidé obsadí v telefonu, a hodiny připravené k výplatě.",
+        "href": "/planovani-smen/"
       },
       {
         "title": "Propojení s účetnictvím",
-        "body": "Faktury, příjemky a výdejky se dostanou do POHODY, Money nebo ABRY bez opisování a úhrady se vrátí k zakázkám. Jak propojujeme programy, které už máte, popisuje stránka [propojení systémů](/propojeni-systemu/)."
+        "body": "Doklady z výroby a skladu do POHODY, Money nebo ABRY.",
+        "href": "/propojeni-systemu/"
       },
       {
-        "title": "Reporting pro vedení",
-        "body": "Rozpracované zakázky, plnění termínů, vytížení dílny a marže po zakázkách. Čísla jdou přímo ze systémů a nikdo je v pondělí ráno neskládá v tabulce. Víc na stránce [reporting](/reporting/)."
-      },
-      {
-        "title": "Web s poptávkami rovnou do CRM",
-        "body": "Web, na kterém zákazník vyplní technický poptávkový formulář, a poptávka se založí v CRM, například v [Raynetu](/raynet/), i s přílohami. Obchodník nic neopisuje a žádná poptávka nezapadne v e-mailu. Víc o tom, jak stavíme [weby](/tvorba-webu/)."
+        "title": "Web pro výrobce",
+        "body": "Stránka pro každý výrobek, jazykové verze a dotazník, ze kterého jde poptávka do CRM.",
+        "href": "/tvorba-webu/"
       }
     ]
   },
-  "table": {
-    "title": "Kde začít: obvyklé první kroky podle velikosti výroby",
-    "head": [
-      "Velikost výroby",
-      "Co bývá nejbolavější",
-      "Obvyklý první krok"
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "Asistent nad postupy u nás běží, čtení dokladů z fotek nabízíme",
+    "body": "Asistenta nad postupy provozujeme ve vlastní firmě. Čtení dokladů z fotek a ranní souhrny nabízíme jako další krok.",
+    "can": [
+      {
+        "title": "Asistent nad postupy a dokumenty",
+        "body": "V PackLabs odpovídá týmu z firemních dokumentů. Nové znalosti navrhne, do paměti je pustí až správce."
+      },
+      {
+        "title": "Fotka místo opisování",
+        "body": "Z fotky dodacího listu nebo štítku předvyplní záznam o příjmu, uložit ho musí skladník."
+      },
+      {
+        "title": "Ranní souhrn pro vedoucího výroby",
+        "body": "Co včera vzniklo, kde se práce odchýlila od normy a které poptávky čekají na technika."
+      }
     ],
-    "rows": [
-      [
-        "Zhruba 15 až 40 lidí, majitel řídí i výrobu",
-        "Hotová práce na papíře, docházka do mezd, stav zakázky jen v hlavě majitele",
-        "Zápis hotové práce a docházky z telefonu. Rychle se ujme a data z něj potřebuje všechno další"
-      ],
-      [
-        "Zhruba 40 až 100 lidí, vlastní vedoucí výroby a nákup",
-        "Materiál objednaný pozdě, plán v Excelu, kterému rozumí jeden člověk",
-        "Zakázky a materiál v jednom místě: rezervace pro zakázky, hlídání minima a přehled, co kde stojí"
-      ],
-      [
-        "Zhruba 100 až 200 lidí, víc směn a provozů",
-        "Data rozdělená mezi obchod, sklad, dílnu a účetnictví, pondělní report skládaný ručně",
-        "Propojení stávajících systémů a přehledy pro vedení, potom postupně nahradit tabulky, které nic nepropojuje"
-      ]
-    ]
+    "needsApproval": [
+      "Záznam o příjmu ukládá skladník a dotaz zákazníkovi odesílá obchodník. AI oba jen připraví."
+    ],
+    "labels": {
+      "can": "Co AI zvládne",
+      "needsApproval": "Potvrzuje člověk",
+      "log": "Kdo to potvrdil",
+      "data": "Data výroby"
+    },
+    "log": "Zápis z dílny i návrh od AI nese jméno toho, kdo ho potvrdil, a čas.",
+    "data": "Zápisy z výroby patří vaší firmě. Kde aplikace poběží, si určíte: na vašem serveru, nebo v EU.",
+    "status": "nabizime"
   },
-  "ai": {
-    "title": "AI a Second Brain ve výrobě: podklady pro vedení každé ráno",
-    "body": "Výroba má data rozdělená mezi obchod, sklad, dílnu a účetnictví. [Second Brain](/second-brain/) je vrstva, která je spojí. Vedení se zeptá běžnou řečí, které zakázky jsou v ohrožení a proč, a dostane odpověď i se zdrojem, ze kterého vychází. Data zpracováváme v EU. Do systémů zapisuje jen to, co schválí člověk. O termínu, ceně i tom, co se bude vyrábět, dál rozhodují vaši lidé.",
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Co je pod aplikací v dílně a pod webem výrobce",
+    "principles": [
+      "role",
+      "zalohy",
+      "testy"
+    ],
     "items": [
       {
-        "title": "Ranní přehled pro vedení",
-        "body": "Každé ráno v e-mailu nebo v mobilu: co se včera vyrobilo, co je po termínu, které zakázky čekají na materiál a co se má dnes expedovat. Čísla jdou přímo ze systémů, nikdo je večer nesčítá."
+        "name": "Cloudflare (Workers a D1)",
+        "body": "Servery a databáze, na kterých běží PackLabsApp. Na stejné síti jsou i weby FS Composites a Folleru.",
+        "provenBy": "packlabs-app"
       },
       {
-        "title": "Zakázky v ohrožení i s důvodem",
-        "body": "„Které zakázky tento týden nestihneme a proč?“ Odpověď ukáže zakázky, chybějící materiál nebo zdrženou operaci a odkaz na záznamy, ze kterých vychází."
+        "name": "Předgenerované HTML a strukturovaná data",
+        "body": "Každá stránka webu FS Composites leží hotová v pěti jazycích, takže ji vyhledávač přečte celou.",
+        "provenBy": "fs-composites-web"
       },
       {
-        "title": "Hlídání materiálu a termínů",
-        "body": "Když pro potvrzenou zakázku chybí materiál nebo dodavatel posunul dodávku, upozorní nákup a vedoucího výroby dřív, než zakázka stojí u stroje."
+        "name": "Raynet CRM",
+        "body": "Sem míří poptávky z dotazníku Folleru i s výkresy v příloze.",
+        "provenBy": "foller-web"
       },
       {
-        "title": "Návrhy připraví, rozhodnutí nechá na vás",
-        "body": "Objednávku materiálu, e-mail zákazníkovi o posunu termínu nebo podklad k faktuře připraví hotové. Člověk je zkontroluje, opraví a odešle. U každého zápisu je vidět, kdo ho schválil."
+        "name": "POHODA, Money a ABRA",
+        "logo": "Pohoda",
+        "body": "Účetnictví a mzdy zůstávají v nich. Napojení na ABRU běží u Dreamy, POHODU a Money napojujeme bez klientské reference z výroby."
       }
     ]
   },
-  "systems": {
-    "title": "Napojíme se na to, co ve výrobě používáte",
-    "items": [
-      "POHODA",
-      "Money",
-      "ABRA",
-      "Raynet CRM",
-      "ERP na míru",
-      "Excel a sdílené tabulky",
-      "telefony a tablety v dílně",
-      "QR štítky na zakázkách a paletách",
-      "Google Workspace",
-      "poptávkové formuláře na webu"
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Kterým výrobám to sedne",
+    "forLabel": "Začněte s námi, když",
+    "notForLabel": "Nezačínejte, když",
+    "for": [
+      "Máte 15 až 200 lidí a hotová práce, příjem materiálu nebo školení se dnes zapisují na papír.",
+      "Vyrábíte kovové díly, plasty nebo kompozity a poptávky chodí i ze zahraničí, často s výkresem.",
+      "Účetnictví vede POHODA, Money nebo ABRA a měnit ho nechcete."
+    ],
+    "notFor": [
+      "Potřebujete řídit stroje, sbírat data přímo z linek nebo automaticky rozvrhovat výrobu na jednotlivé stroje. To specializovaní dodavatelé výrobních systémů umí lépe.",
+      "Výrobní modul vašeho ERP lidé používají a sedí jim. Dotáhněte ho s jeho dodavatelem.",
+      "Výroba je malá, plán udrží jedna tabulka a nic se v ní nepřepisuje."
     ]
   },
-  "proof": {
-    "title": "Z praxe: provoz ve vlastní firmě a weby pro výrobce",
-    "body": "Ve vlastní firmě PackLabs (balení a kompletace potravin) používáme provozní aplikaci: docházka a zápis hotové práce z telefonu krok za krokem, směny a hygienické kontroly se školením podepsaným na displeji. Pro výrobce sklolaminátových profilů jsme postavili web v pěti jazycích, se kterým se počet stránek v indexu Googlu zvedl ze 4 na 209. Výrobci strojů jsme dodali web s technickým poptávkovým dotazníkem, ze kterého jde každá poptávka rovnou do CRM. Ukázky najdete u [webů](/weby/). Na rovinu: výrobní systém u klienta v ostrém provozu zatím nemáme, provozní zkušenost je z vlastní firmy. Co právě běží, ukazují [reference](/reference/)."
-  },
-  "notFor": {
-    "title": "Pro koho to je a kdy nás nepotřebujete",
+  "guarantee": {
+    "kicker": "Jistoty",
+    "title": "Když se zápis v telefonu neujme, lístky zůstávají",
     "items": [
-      "Jsme pro vás, když máte 15 až 200 lidí, obchod, sklad, dílna i účetnictví mají každý svoje tabulky a přehled pro vedení se skládá ručně. Nepotřebujete nás v těchto případech:",
-      "Potřebujete řídit stroje, sbírat data přímo z linek nebo plánovat výrobu s automatickým rozvrhováním na jednotlivé stroje. To dodávají specializovaní výrobci výrobních systémů a dělají to lépe. Pomůžeme vám s tím, co je kolem: zakázky, sklad, kvalita a napojení na účetnictví.",
-      "Standardní výrobní modul vašeho ERP vám sedí a lidé ho používají. Pak stačí ho dotáhnout s jeho dodavatelem, nový systém vedle něj nepotřebujete.",
-      "Výroba je malá a přehledná: plán udrží jedna tabulka, nic se nepřepisuje a o stavu zakázek víte. Systém by vám jen přidal práci."
-    ]
-  },
-  "process": {
-    "title": "Průběh spolupráce",
-    "steps": [
       {
-        "title": "Úvodní hovor",
-        "body": "Popíšete nám, jak u vás zakázka putuje od poptávky po fakturu a kde se zasekává. Řekneme vám rovnou, jestli dává smysl něco stavět, nebo stačí lépe využít program, který už máte."
+        "title": "Lístky běží souběžně",
+        "body": "První týdny se píše do telefonu i na papír. Lístky skončí, až mistr potvrdí, že čísla z aplikace sedí."
       },
       {
-        "title": "Prohlídka provozu",
-        "body": "Projdeme dílnu, sklad a kancelář, na místě nebo přes video. Zajímají nás papíry, tabulky a místa, kde se údaj opisuje. Návrh první etapy s cenou a termínem dostanete písemně dřív, než začneme."
+        "title": "Platíte po pracovištích",
+        "body": "První návrh pokrývá jedno pracoviště a je v něm cena i termín. O dalším pracovišti rozhodnete, až to první uvidíte v provozu."
       },
       {
-        "title": "První etapa na jednom místě",
-        "body": "Jedno pracoviště, jedna linka nebo jeden typ zápisu. Formuláře ladíme přímo s lidmi v dílně, dokud nejsou rychlejší než papír. Staré tabulky mezitím běží dál."
+        "title": "Aplikace patří vaší firmě",
+        "body": "Zápisy z dílny, kód i přístupy dostanete při předání. Kdo bude aplikaci dál udržovat, je na vás."
+      }
+    ],
+    "risksLabel": "Dvě věci, které se v dílnách stávají",
+    "risks": [
+      {
+        "title": "Lidé u strojů zápis obcházejí",
+        "body": "Když někdo zápis přeskakuje, sedneme si k němu ke stroji a formulář zkrátíme. Na prvním školení každý uvidí, jaké údaje o jeho práci vznikají a kdo k nim má přístup."
       },
       {
-        "title": "Předání s důkazem",
-        "body": "Co má fungovat, sepíšeme s vámi předem. Každá etapa má automatickou kontrolu a dokud neprojde, nepředáváme. Kód, data i přístupy zůstávají vám."
-      },
-      {
-        "title": "Další etapy podle toho, co se vyplatí",
-        "body": "Až se první část ujme, přidáváme další: sklad, kvalitu, směny nebo přehledy. Pořadí určuje to, co vám vrátí nejvíc času."
+        "title": "Čísla z dílny nesedí s účetnictvím",
+        "body": "Napojení na účetní program nejdřív běží nanečisto a rozdíly ukážeme účetní dřív, než se cokoli zapíše."
       }
     ]
   },
   "faq": [
     {
-      "q": "Koupit krabicový výrobní systém, nebo stavět na míru po etapách?",
-      "a": "Krabicový systém dává smysl, když se váš postup vejde do toho, jak ho systém předpokládá, a jste ochotni se mu přizpůsobit. Stavba po etapách se vyplatí u zakázkové výroby, kde se každá zakázka trochu liší, a tam, kde už máte účetnictví a CRM, které nechcete měnit. Výhodou je, že první část používáte dřív, než je hotový celek, a o další rozhodujete podle toho, co se osvědčilo. Náš názor: u zakázkové výroby do 200 lidí je stavba po etapách nad účetnictvím a CRM, které už máte, bezpečnější cesta než přizpůsobit celou firmu krabici naráz. Víc o rozhodování v článku [ERP pro malou firmu](/blog/erp-pro-malou-firmu/)."
-    },
-    {
       "q": "Jaký informační systém je vhodný pro malou výrobu?",
-      "a": "Takový, který lidé v dílně opravdu používají. U malé výroby bývá lepší začít zápisem hotové práce a materiálu z telefonu nad účetním programem, který už máte, než kupovat velký systém, který se dlouho zavádí. Když vám hotový výrobní modul sedí, doporučíme ho, a když ne, postavíme to, co chybí."
+      "a": "Ten, do kterého lidé u strojů opravdu zapisují. U výroby do sta lidí bývá lepší začít zápisem práce a materiálu v telefonu nad účetním programem, který už máte, než kupovat velký systém a rok ho zavádět. Když vám hotový výrobní modul sedí, doporučíme ho. Víc v článku [ERP pro malou firmu](/blog/erp-pro-malou-firmu/)."
     },
     {
       "q": "Musíme kvůli tomu měnit POHODU, Money nebo ABRU?",
-      "a": "Ne. Účetnictví a mzdy zůstávají tam, kde je vede vaše účetní. Systém do nich posílá faktury a skladové doklady a bere si z nich zpátky úhrady. Podrobnosti k jednotlivým programům jsou na stránkách [POHODA](/pohoda/) a [ABRA](/abra/)."
+      "a": "Ne. Účetnictví a mzdy zůstávají tam, kde je vede vaše účetní. Aplikaci na účetní program napojíme: předá mu doklady a přečte si z něj, co potřebuje. Jak to propojujeme, popisuje stránka [propojení systémů](/propojeni-systemu/)."
     },
     {
-      "q": "Jak sbírat data z výroby v telefonu, když lidé na dílně nechtějí nic vyplňovat?",
-      "a": "Zápis musí být rychlejší než papír: načíst QR kód zakázky, zadat počet kusů, hotovo. Formuláře proto ladíme přímo s lidmi u strojů a co jde vyplnit samo, jako čas nebo jméno, nikdo nevyplňuje. Lidé předem vědí, co se eviduje a kdo to uvidí."
+      "q": "Jak sbírat data z výroby v telefonu, když lidé v dílně nechtějí nic vyplňovat?",
+      "a": "Zápis musí být rychlejší než lístek. Vybrat produkt, zadat kusy, hotovo. Jméno a čas aplikace zná, takže je nikdo nevyplňuje. Formulář ladíme u pracoviště s lidmi, kteří do něj budou psát."
+    },
+    {
+      "q": "Zvládne aplikace i lidi, kteří nemluví česky?",
+      "a": "Ano. PackLabsApp v naší firmě běží česky a ukrajinsky a každý si jazyk přepne tlačítkem nahoře na obrazovce. Další jazyk je otázka překladu textů, ne nové aplikace."
     },
     {
       "q": "Kde začít s digitalizací výroby?",
-      "a": "Místem, kde se dnes nejvíc přepisuje nebo kde vám nejčastěji chybí informace, typicky hotová práce, materiál nebo kontrolní listy. Jedno pracoviště, jeden typ zápisu, a až se to ujme, přidává se další. Jak poznat, že tabulky už nestačí, popisuje článek [Kdy Excel nestačí](/blog/kdy-excel-nestaci/)."
+      "a": "U papíru, který se nejčastěji přepisuje. Bývají to lístky s odvedenou prací, potom příjem materiálu a kontrolní listy. Jedno pracoviště, jeden formulář, a další přijde, až se první ujme. Podrobný postup je v článku [Digitalizace výroby: kde začít](/blog/digitalizace-vyroby-kde-zacit/)."
     },
     {
-      "q": "Kolik stojí software pro výrobní firmu na míru?",
-      "a": "Ceník na webu nemáme, protože se liší systémy, počet pracovišť i stav dat. Po úvodním hovoru a prohlídce provozu dostanete písemně návrh první etapy s cenou a termínem. Protože stavíme po etapách, platíte nejdřív za část, kterou hned používáte."
-    },
-    {
-      "q": "Jde vést evidenci výroby bez papíru i v malé dílně?",
-      "a": "Jde, a právě tam se ujme nejrychleji. Stačí telefon nebo tablet u pracoviště a štítek na zakázce. Pracovník zapíše kusy a čas, vedoucí vidí stav hned a večer nikdo nesčítá lístky. Papír může první týdny běžet souběžně, dokud si lidé nezvyknou."
+      "q": "Kolik stojí software pro výrobní firmu?",
+      "a": "Cenu určuje hlavně to, kolik pracovišť má zapisovat a jestli zápisy mají pokračovat do účetního programu. Po hovoru a prohlídce provozu dostanete návrh první etapy s cenou a termínem. Platíte nejdřív za část, kterou dílna hned používá. Rozpočty podobných projektů rozebírá článek [Kolik stojí ERP na míru](/blog/kolik-stoji-erp-na-miru/)."
     }
   ],
   "related": {
     "landings": [
       "erp",
       "sklad",
-      "kontrola-kvality",
-      "planovani-smen"
+      "tvorba-webu",
+      "raynet"
     ],
     "articles": [
+      "digitalizace-vyroby-kde-zacit",
+      "kontrolni-list-ve-vyrobe",
+      "dochazkovy-system-jak-vybrat",
       "kdy-excel-nestaci",
-      "erp-pro-malou-firmu",
-      "kolik-stoji-erp-na-miru",
-      "automatizace-skladu",
-      "manazersky-reporting-bez-excelu"
+      "kolik-stoji-erp-na-miru"
     ]
   },
   "cta": {
-    "title": "Ukažte nám, kde se u vás zakázka zasekává",
-    "body": "Zavolejte nebo pošlete poptávku. Stačí popsat, co se u vás dnes píše na papír nebo opisuje do tabulky. Za půl hodiny hovoru budete vědět, kterým místem ve výrobě začít, nebo že vám stačí lépe využít program, který už máte. **Bez obchodní prezentace a bez závazku.**",
-    "button": "Probrat, kde ve výrobě začít"
-  }
+    "title": "Začněte jedním lístkem z dílny",
+    "body": "Vyfoťte výrobní lístek nebo výdejku, které se u vás vyplňují ručně, a připište, kdo je pak přepisuje a kam. Na hovoru z nich spolu složíme první etapu, nebo zjistíme, že stačí lépe nastavit program, který už máte.",
+    "button": "Ukázat nám lístek z dílny",
+    "heroLink": {
+      "text": "Zápis z dílny v PackLabs",
+      "href": "#reference"
+    }
+  },
+  "sectionOrder": [
+    "references",
+    "midCta",
+    "story",
+    "outcomes",
+    "features",
+    "aiReady",
+    "stack",
+    "fit",
+    "guarantee"
+  ]
 }
