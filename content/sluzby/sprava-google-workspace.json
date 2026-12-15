@@ -1,0 +1,275 @@
+{
+  "slug": "sprava-google-workspace",
+  "draft": true,
+  "navTitle": "Správa Google Workspace",
+  "title": "Správa Google Workspace pro firmy",
+  "description": "Externí správa Google Workspace pro firmy. Uklidíme účty, práva a sdílené disky, pohlídáme nástupy, odchody i licence a odpovíme na dotazy týmu.",
+  "kicker": "Google Workspace · správa účtů, práv a zabezpečení",
+  "h1": "Správa Google Workspace pro firmy, kde se o účty a práva nikdo nestará",
+  "lead": "Google Workspace máte, jen se o něj nikdo nestará. Administrátorem je majitel, nebo kolega, který už ve firmě není, soubory leží na osobních discích a účty po lidech, co odešli, se dál platí. Uděláme v tom pořádek a pak ho držíme: nástup a odchod člověka, licence, doručitelnost pošty i formuláře a tabulky na firemních účtech.",
+  "hero": {
+    "points": [
+      "Víte, kdo má práva správce a kdo vidí jaké soubory",
+      "Když někdo odejde, pošta a soubory zůstanou firmě",
+      "Dvoufázové ověření a sdílení ven nastavené pro celou firmu",
+      "Licence po lidech, kteří odešli, neplatíte déle, než musíte"
+    ]
+  },
+  "pains": {
+    "title": "Poznáváte se?",
+    "items": [
+      {
+        "title": "Kdo je vlastně správce?",
+        "body": "Workspace kdysi založil kolega, který už u vás nepracuje. Heslo k účtu správce má možná ještě on, možná nikdo. Práva správce mají dnes tři lidé a nikdo neví proč."
+      },
+      {
+        "title": "Soubory patří lidem, kteří odešli",
+        "body": "Ceník, šablona nabídky a smlouvy s dodavateli leží na Mém disku obchodníka, který skončil před rokem. Jeho účet běží dál jen proto, že se ho nikdo neodvážil smazat."
+      },
+      {
+        "title": "Faktura za licence po bývalých kolezích",
+        "body": "Google účtuje za každý účet, i za pozastavený. Ve faktuře je dvacet licencí a ve firmě patnáct lidí. Kdo z těch pěti účtů ještě něco potřebuje, by musel někdo obvolat."
+      },
+      {
+        "title": "E-maily padají zákazníkům do spamu",
+        "body": "Nabídka odešla, zákazník ji nikdy neviděl. Našel ji až po telefonátu ve spamu. Doménu kdysi nastavoval někdo jiný a od té doby se na ni nesáhlo."
+      },
+      {
+        "title": "Odkaz „kdokoli s odkazem“ na všem",
+        "body": "Mzdová tabulka, smlouvy i nabídky jsou nasdílené odkazem, který otevře kdokoli. Kolik takových souborů máte a kdo je kam přeposlal, dnes nikdo nezjistí bez prohledání celého disku."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak správa funguje pro firmu",
+    "intro": "Nejdřív zjistíme, jak to u vás vypadá, pak uklidíme a potom se o Workspace staráme průběžně. Nic nemažeme ani nevypínáme bez vašeho souhlasu.",
+    "steps": [
+      {
+        "title": "Úvodní kontrola (audit Google Workspace)",
+        "body": "Projdeme účty, role správců, dvoufázové ověření, sdílené disky, soubory sdílené ven, nastavení domény a licence. Dostanete písemný soupis: co je v pořádku, co je riziko a co vás zbytečně stojí peníze."
+      },
+      {
+        "title": "Úklid",
+        "body": "Zrušíme nepotřebná práva správce, soubory po odešlých lidech přesuneme na sdílené disky, nastavíme dvoufázové ověření a pravidla sdílení ven. Licence po bývalých kolezích zrušíme, až rozhodnete, co s jejich daty."
+      },
+      {
+        "title": "Pravidla sepsaná na jednu stránku",
+        "body": "Kdo kam smí, co se sdílí ven a jak se zakládá nový účet. Krátce a česky, aby to pochopil i vedoucí, který Workspace nikdy nenastavoval."
+      },
+      {
+        "title": "Průběžná péče",
+        "body": "Nástup a odchod člověka, nový sdílený disk, změna práv, licence a dotazy týmu. Napíšete nebo zavoláte, lhůtu na vyřízení máte ve smlouvě. Pravidelně dostanete přehled, co se změnilo a co doporučujeme."
+      }
+    ]
+  },
+  "features": {
+    "title": "Co při správě Google Workspace kontrolujeme a nastavujeme",
+    "intro": "Fakta o funkcích jsou z dokumentace Googlu, stav k 14. 12. 2026. Co přesně jde nastavit, záleží i na edici, kterou máte.",
+    "items": [
+      {
+        "title": "Účty a role správců",
+        "body": "Každý člověk má jeden firemní účet a práva správce mají jen ti, kdo je potřebují. Hlavní účet správce je na firmu, ne na jednoho zaměstnance, a víte, kdo se k němu dostane."
+      },
+      {
+        "title": "Dvoufázové ověření",
+        "body": "Heslo nestačí, k přihlášení je potřeba i telefon nebo bezpečnostní klíč. Správce ho podle [nápovědy Googlu](https://knowledge.workspace.google.com/admin/security/deploy-2-step-verification) může vyžadovat pro celou firmu nebo jen pro vybrané skupiny, třeba od zvoleného data. Lidem to předem oznámíme, aby je to v pondělí ráno nezaskočilo."
+      },
+      {
+        "title": "Sdílené disky a práva",
+        "body": "Disky podle oddělení nebo podle toho, kdo co smí vidět: Obchod, Účtárna, Vedení, Zakázky. Na sdíleném disku patří soubory firmě, takže zůstanou, i když autor odejde."
+      },
+      {
+        "title": "Sdílení mimo firmu",
+        "body": "Podle [nápovědy Googlu](https://knowledge.workspace.google.com/admin/drive/manage-external-sharing-for-your-organization) jde sdílení ven vypnout, povolit jen vybraným doménám, třeba účetní kanceláři, nebo nechat lidi před sdílením varovat. Najdeme soubory, které už ven nasdílené jsou, a s vámi rozhodneme, co z nich má zůstat."
+      },
+      {
+        "title": "Doména a doručitelnost pošty",
+        "body": "Gmail podle [pravidel pro odesílatele](https://support.google.com/a/answer/81126?hl=cs) vyžaduje od všech odesílatelů ověření domény a od velkých odesílatelů ještě víc. Nastavíme doménu tak, aby vaše nabídky nekončily ve spamu."
+      },
+      {
+        "title": "Licence",
+        "body": "Pozastavený uživatel se podle [Googlu](https://knowledge.workspace.google.com/admin/support/troubleshooting/i-got-charged-for-too-many-users) platí stejně jako aktivní. Hlídáme, aby počet licencí odpovídal lidem ve firmě a aby edice odpovídala tomu, co používáte. U ročního závazku jde počet licencí snížit až při obnovení, proto termín obnovení hlídáme a připravíme vás na něj předem."
+      },
+      {
+        "title": "Automatizace na firemních účtech",
+        "body": "Poptávkový formulář, objednávková tabulka nebo docházka často běží pod účtem kolegy, který to kdysi rychle založil. Převedeme je na firemní účet, aby neodešly s člověkem. Totéž platí pro [automatizace](/automatizace/), které ze schránky zapisují do [Raynetu](/raynet/) nebo posílají smlouvy k [elektronickému podpisu](/elektronicky-podpis/). Raynet zavádíme a rozšiřujeme."
+      },
+      {
+        "title": "Podpisy a společné adresy",
+        "body": "Stejný podpis pro celý tým, se správnou funkcí a telefonem. Když někdo změní pozici, změní se i podpis. Jak má podpis vypadat, rozebírá článek [firemní e-mailový podpis](/blog/firemni-emailovy-podpis/). Adresy info@ nebo fakturace@ přitom čte ten, kdo má, ne jen člověk, který je kdysi založil."
+      },
+      {
+        "title": "Telefony a počítače zaměstnanců",
+        "body": "Víte, ze kterých zařízení se kdo přihlašuje do firemní pošty. Když někdo ztratí telefon nebo odejde, firemní účet z jeho zařízení odhlásíme."
+      }
+    ]
+  },
+  "table": {
+    "title": "Nástup a odchod zaměstnance: co se stane s účtem, poštou a soubory",
+    "head": [
+      "Situace",
+      "Co zařídíme",
+      "Co rozhodujete vy"
+    ],
+    "rows": [
+      [
+        "Nástup",
+        "Firemní účet, zařazení do skupin a na sdílené disky podle role, podpis, dvoufázové ověření při prvním přihlášení. Člověk má první den přístup k tomu, co potřebuje, a k ničemu navíc.",
+        "Na jakou pozici nastupuje a od kdy. Víc o celém nástupu na stránce [nábor a onboarding](/nabor-a-onboarding/)."
+      ],
+      [
+        "Odchod: účet",
+        "Když nám dáte vědět předem, účet zablokujeme v den odchodu a odhlásíme ho ze všech zařízení. Hesla ke sdíleným službám, která znal, s vámi projdeme.",
+        "Den odchodu a jestli má někdo převzít agendu."
+      ],
+      [
+        "Odchod: pošta",
+        "Poštu přesměrujeme na kolegu nebo na sdílenou schránku, aby zákazníci nepsali do prázdna. Dosavadní poštu zachováme, jak dlouho určíte.",
+        "Kdo přebírá komunikaci a jak dlouho poštu držet."
+      ],
+      [
+        "Odchod: soubory",
+        "Soubory z Mého disku převedeme na nástupce nebo na sdílený disk. Formuláře a tabulky, které člověk vlastnil, převedeme na firemní účet.",
+        "Kdo soubory přebírá."
+      ],
+      [
+        "Odchod: licence",
+        "Licenci uvolníme, nebo účet převedeme na placenou [licenci pro archivovaného uživatele](https://knowledge.workspace.google.com/admin/users/archive-former-employee-accounts), když data musí zůstat dohledatelná a vaše edice ji umožňuje. Poštu pro jeho adresu pak směrujeme na kolegu.",
+        "Jestli data archivovat, nebo po převodu smazat."
+      ]
+    ]
+  },
+  "ai": {
+    "title": "Workspace, Gemini a Second Brain: práva jsou podmínkou pro AI nad dokumenty",
+    "body": "AI v dokumentech vidí to, co vidí přihlášený účet. Google to v [Privacy Hubu](https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub) píše přímo: Gemini se řídí existujícími oprávněními ve Workspace. Když jsou práva nastavená nahodile, AI buď nevidí nic užitečného, nebo vidí i to, co nemá. Správa účtů a sdílených disků je proto první krok k [asistentovi nad dokumenty](/ai-asistenti/) a k [Second Brainu](/second-brain/).",
+    "items": [
+      {
+        "title": "Mzdy nejsou pro každého",
+        "body": "Když je mzdová tabulka nasdílená celé firmě, může se její obsah dostat do odpovědi Gemini i člověku, který ji nikdy vidět neměl. Práva proto projdeme dřív, než AI zapnete."
+      },
+      {
+        "title": "Odpověď z platné verze",
+        "body": "Ceník na jednom místě, na disku obchodu. Ne tři verze v přílohách a na osobních discích, ze kterých AI nepozná, která platí."
+      },
+      {
+        "title": "Second Brain nad celou firmou",
+        "body": "Second Brain je vrstva nad vašimi systémy: poštou, dokumenty, CRM i účetnictvím. Každému odpoví jen z toho, k čemu má oprávnění, takže stojí na stejných pravidlech, která nastavíme ve Workspace."
+      },
+      {
+        "title": "Zápis jen po schválení, data v EU",
+        "body": "Platí pro Second Brain: AI hledá a připravuje návrhy, do systémů zapisuje až po schválení člověkem a zpracování držíme v EU."
+      }
+    ]
+  },
+  "systems": {
+    "title": "S čím při správě pracujeme",
+    "items": [
+      "Gmail",
+      "Disk a sdílené disky",
+      "Kalendář",
+      "Meet",
+      "administrátorská konzole Google Workspace",
+      "Formuláře a Tabulky",
+      "Gemini",
+      "doména a DNS",
+      "Microsoft 365 (souběh a přechody)",
+      "Raynet CRM",
+      "PeakFlow Podpis",
+      "telefony a počítače zaměstnanců"
+    ]
+  },
+  "proof": {
+    "title": "Vlastní Workspace spravujeme sami",
+    "body": "Vlastní firmu PackLabs jsme převedli ze samostatných účtů Gmail na Google Workspace s vlastní doménou. Partner Googlu nejsme a licence neprodáváme. Kupujete si je přímo na svou firmu, my pomůžeme s výběrem edice a [nastavením](/google-workspace/)."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Jste do pěti lidí a účty zvládá majitel. Pár účtů v administraci Googlu založíte a zrušíte sami a správa by byla zbytečný výdaj.",
+      "Máte vlastní IT oddělení nebo externího správce IT, který Workspace obsluhuje. Rádi pomůžeme s automatizacemi nebo napojením na CRM, správa by ale byla dvakrát.",
+      "Workspace ještě nemáte a pošta je na Seznamu, u hostingu nebo v Microsoft 365. Pak se začíná [přechodem na Google Workspace](/google-workspace/) a správa přijde až po něm."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá",
+    "steps": [
+      {
+        "title": "30 minut na telefonu",
+        "body": "Řeknete nám, kolik vás je, kdo dnes Workspace spravuje a co vás trápí. My řekneme, jestli správu potřebujete, nebo vám stačí pár úprav jednorázově. Bez závazku."
+      },
+      {
+        "title": "Audit a nabídka",
+        "body": "Před kontrolou podepíšeme smlouvu o zpracování osobních údajů, jak ji pro zpracovatele vyžaduje [čl. 28 GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=cs), a dostaneme dočasný přístup správce. Po kontrole dostanete soupis rizik a zbytečných nákladů a k tomu rozsah správy a cenu, předem a písemně."
+      },
+      {
+        "title": "Úklid",
+        "body": "Role správců, dvoufázové ověření, sdílené disky, sdílení ven, doména a licence. Co se dotkne lidí, s vámi předem domluvíme a týmu oznámíme."
+      },
+      {
+        "title": "Průběžná péče",
+        "body": "Nástupy, odchody, změny práv a dotazy týmu. Pravidelně dostáváte krátký přehled, co se změnilo."
+      },
+      {
+        "title": "Když budete chtít odejít",
+        "body": "Účty, doména i data jsou vaše. Náš účet správce zrušíte a předáme sepsaná pravidla i přehled, co kde běží."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Co obnáší správa a administrace Google Workspace?",
+      "a": "Zakládání a rušení účtů, práva správců, dvoufázové ověření, sdílené disky a oprávnění, pravidla sdílení mimo firmu, nastavení domény pro poštu a hlídání licencí. K tomu odpovědi na dotazy týmu, když něco nejde. Kdo to nedělá průběžně, za rok má v účtech zase nepořádek."
+    },
+    {
+      "q": "Kdy se vyplatí externí správce Google Workspace?",
+      "a": "Když je vás víc než pár, lidé se střídají a práva správce má majitel, který na to nemá čas. Externí správce se vyplatí do chvíle, než máte vlastního člověka na IT. Když ho máte, nebo je vás pět a účty zvládáte sami, nepotřebujete nás."
+    },
+    {
+      "q": "Co udělat s účtem Google Workspace, když zaměstnanec odejde?",
+      "a": "Účet zablokovat v den odchodu, poštu přesměrovat na kolegu a soubory z Mého disku převést na nástupce nebo na sdílený disk. Pak licenci uvolnit, nebo účet převést na licenci pro archivovaného uživatele, pokud ji vaše edice nabízí. Smazaný účet jde podle [Googlu](https://knowledge.workspace.google.com/admin/users/delete-or-remove-a-user-from-your-organization?hl=cs) obnovit jen do 20 dnů, proto mažeme až po převodu dat."
+    },
+    {
+      "q": "Platí se v Google Workspace licence za pozastavené uživatele?",
+      "a": "Ano. Podle [nápovědy Googlu](https://knowledge.workspace.google.com/admin/support/troubleshooting/i-got-charged-for-too-many-users) se pozastavený uživatel účtuje stejně jako aktivní. U ročního tarifu se faktura podle téže stránky nesníží ani po smazání uživatele. Proto licence hlídáme průběžně, ne jednou za rok."
+    },
+    {
+      "q": "Jak zabezpečit Google Workspace ve firmě?",
+      "a": "Začněte dvoufázovým ověřením pro všechny a omezením práv správce na lidi, kteří je potřebují. Pak projděte, co je nasdílené mimo firmu nebo odkazem pro kohokoli. Nakonec zkontrolujte nastavení domény, aby nikdo nemohl snadno posílat poštu za vás."
+    },
+    {
+      "q": "Proč naše e-maily z Google Workspace padají do spamu?",
+      "a": "Častá příčina je, že doména nemá správně nastavené ověření odesílatele. Gmail podle [pravidel pro odesílatele](https://support.google.com/a/answer/81126?hl=cs) vyžaduje ověření domény od všech, kdo na Gmail posílají poštu. Při úvodní kontrole nastavení domény projdeme a opravíme ho."
+    },
+    {
+      "q": "Uvidí Gemini dokumenty, ke kterým zaměstnanec nemá přístup?",
+      "a": "Ne. Google v [Privacy Hubu](https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub) uvádí, že Gemini používá jen obsah, ke kterému má přihlášený uživatel přístup. Problém je opačný: když je citlivý soubor nasdílený celé firmě, Gemini ho může ukázat každému. Před zapnutím AI proto projdeme práva."
+    },
+    {
+      "q": "Jste partner Googlu? Prodáváte licence?",
+      "a": "Ne. Partner Googlu nejsme a licence neprodáváme, kupujete si je přímo na svou firmu. S výběrem edice pomůžeme, a když vám stačí levnější, řekneme vám to."
+    },
+    {
+      "q": "Kolik stojí Google Workspace a kolik jeho správa?",
+      "a": "Licence platíte Googlu. Podle [ceníku Googlu](https://workspace.google.com/intl/cs/pricing.html) k 14. 12. 2026 stojí Business Starter 6,80 €, Business Standard 13,60 € a Business Plus 21,10 € za uživatele a měsíc bez DPH při ročním závazku. Cenu správy dostanete od nás po úvodní kontrole, předem a písemně, podle počtu účtů a toho, co je potřeba uklidit."
+    }
+  ],
+  "related": {
+    "landings": [
+      "google-workspace",
+      "sprava-webu-a-hostingu",
+      "nabor-a-onboarding",
+      "second-brain"
+    ],
+    "articles": [
+      "google-workspace-pro-firmy",
+      "firemni-emailovy-podpis",
+      "google-workspace-vs-microsoft-365",
+      "chatgpt-ve-firme-firemni-data"
+    ]
+  },
+  "cta": {
+    "title": "Chcete vědět, jak na tom váš Workspace opravdu je?",
+    "body": "Zavolejte nebo pošlete poptávku. Za 30 minut probereme, kdo dnes účty spravuje, co vás trápí a co by bylo potřeba udělat jako první. Když vám bude stačit pár jednorázových úprav, řekneme vám to. **Bez závazku.**",
+    "button": "Probrat správu našeho Workspace"
+  }
+}
