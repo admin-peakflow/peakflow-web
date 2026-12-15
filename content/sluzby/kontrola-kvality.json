@@ -2,375 +2,293 @@
   "slug": "kontrola-kvality",
   "draft": false,
   "navTitle": "Kontrola kvality",
-  "title": "Digitalizace kontroly kvality ve výrobě",
-  "description": "Kontrolní listy v telefonu u linky, hodnota mimo limit se ozve hned, neshody mají vlastníka a termín, šarži dohledáte. Nad ERP, které už máte.",
-  "kicker": "Kontrola kvality ve výrobě",
-  "h1": "Digitalizace kontroly kvality: kontrolní listy v telefonu, neshody s termínem a dohledatelné šarže",
-  "lead": "Pro menší a střední výrobce potravin, obalů, plastů a kovových dílů, kde kvalita žije v šanonech a v Excelu a před auditem se záznamy týden hledají. Záznam vznikne u linky v telefonu, hodnota mimo limit se ozve hned a šarži dohledáte o krok zpět i vpřed bez listování v papírech. Stavíme to nad účetním programem nebo ERP, které už máte. O výrobku, dodavateli a stažení dál rozhodují vaši lidé.",
-  "hero": {
-    "points": [
-      "Kontrolní list v telefonu u linky, s tolerancemi a fotkou",
-      "Neshoda s vlastníkem, termínem a ověřením, jestli opatření zabralo",
-      "Šarže od suroviny po odběratele v jednom přehledu",
-      "Nad POHODOU, ABROU, Money nebo vaším ERP, nic nevyhazujete"
-    ]
+  "title": "Digitalizace kontroly kvality: kontrolní listy v telefonu",
+  "description": "Kontrolní list v telefonu, hodnota mimo limit se ozve během směny a šarži dohledáte od suroviny po odběratele. Nad účetním programem nebo ERP, které už máte.",
+  "pageType": "system",
+  "accent": "green",
+  "kicker": "Kontrola kvality · výroba a balení",
+  "h1": "Digitalizace kontroly kvality: kontrolní list v telefonu u linky a záznamy připravené pro audit",
+  "lead": "Pro menší výrobce potravin, obalů, plastů a kovových dílů, kterým kvalita leží v šanonech. Kontrola se zapíše u stroje ve chvíli, kdy ji člověk udělá. V naší balírně PackLabs se tak zapisuje sanitace i teplota ve skladu.",
+  "heroVisual": {
+    "kind": "screenshot",
+    "shots": [
+      {
+        "src": "/aplikace/packlabsapp-v2-kontroly.webp",
+        "alt": "PackLabsApp v telefonu: kontroly k vyplnění, sanitace a úklid každou směnu, lapače škůdců týdně, teplota a vlhkost ve skladu denně (ukázková verze)",
+        "frame": "phone"
+      }
+    ],
+    "caption": "PackLabsApp, ukázková verze s vymyšlenými daty: obrazovka Kontroly s tím, co se zapisuje každou směnu, týdně a denně."
   },
-  "demo": {
-    "label": "Second Brain · kontrola kvality",
-    "ask": "Co se dnes na lince 2 dostalo mimo limit a co z toho musím řešit?",
-    "tools": [
-      "**Kontrolní listy** · linka 2, 46 záznamů od 6:00",
-      "**Neshody a opatření** · 7 otevřených",
-      "**POHODA** · výrobní dávky a sklad hotových výrobků",
-      "**Výstupní kontrola** · 38 fotek etiket"
-    ],
-    "answer": [
-      "**Linka 2 dnes: 46 kontrol, 3 mimo limit**",
-      "- Hmotnost balení v 10:20 a 10:40 pod tolerancí o 6 g, dávka 2612-14, 1 840 ks.",
-      "- Dávka zatím neodešla, leží na skladu hotových výrobků.",
-      "- 1 etiketa s datem z předchozí zakázky, zachycená u výstupní kontroly.",
-      "**Doporučuji:** dávku zablokovat a založit neshodu pro mistra linky 2."
-    ],
-    "sources": [
-      [
-        "Kontrolní list L2 · dnes 10:40",
-        "Hmotnost balení, 2 hodnoty pod tolerancí"
-      ],
-      [
-        "POHODA · dnes 11:05",
-        "Dávka 2612-14, sklad hotových výrobků"
-      ],
-      [
-        "Výstupní kontrola · dnes 9:15",
-        "Fotka etikety, datum nesouhlasí se zakázkou"
-      ]
-    ],
-    "approval": {
-      "title": "Zablokovat dávku 2612-14 a založit neshodu?",
-      "rows": [
-        [
-          "Blokace",
-          "Dávka 2612-14, 1 840 ks, do rozhodnutí kvalitáře (koncept)"
-        ],
-        [
-          "Neshoda",
-          "Hmotnost pod limitem, vlastník mistr linky 2, termín pátek (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Zablokováno a založeno po vašem schválení · zapsáno v historii záznamu"
-    }
+  "proofBar": {
+    "note": "Začíná se jedním kontrolním listem na jedné lince. Papír do té doby platí dál."
   },
   "pains": {
-    "title": "Poznáváte to?",
+    "kicker": "Co řešíme",
+    "title": "Na papíře je všechno v toleranci. Jak to bylo u stroje, neví nikdo",
     "items": [
       {
-        "title": "Kontrolní list se vyplňuje na konci směny",
-        "body": "Hodnoty se dopisují zpětně, z hlavy, často jednou propiskou za celou směnu. Na papíře je všechno v toleranci. Jestli to tak bylo i u stroje, už nikdo neřekne."
+        "title": "List se vyplňuje až při předávce směny",
+        "body": "Hodnoty se dopisují z hlavy, jednou propiskou za osm hodin. Auditor pak listuje archem, kde všechno sedí až podezřele přesně."
       },
       {
-        "title": "Hodnota mimo limit se zjistí pozdě",
-        "body": "Teplota, hmotnost nebo rozměr ujely v deset dopoledne. Kvalitář to uvidí druhý den, když přepisuje listy do tabulky. Mezitím se vyrábělo dál."
+        "title": "Hmotnost ujela v deset, kvalitář to čte zítra",
+        "body": "Kvalitář přepisuje listy do tabulky druhý den ráno. Do té doby linka vyrobila další dvě palety mimo limit."
       },
       {
-        "title": "Reklamace bez fotek a čísel",
-        "body": "Vadu z dodávky granulátu nebo plechu by šlo reklamovat, jenže fotka zůstala mistrovi v telefonu a šarži dodavatele nikdo nezapsal. Reklamace dodavateli se tak radši ani nepodá."
+        "title": "Špatné datum na etiketě",
+        "body": "Po přestavení linky zůstalo v tiskárně datum z minulé zakázky. Přišlo se na to až u odběratele, s reklamací celé dodávky."
       },
       {
-        "title": "Etiketa se špatným datem odešla ven",
-        "body": "Při přestavení linky zůstalo na tiskárně datum z předchozí zakázky. Nikdo ho nezkontroloval a přišlo se na to až u odběratele."
-      },
-      {
-        "title": "Nápravné opatření bez vlastníka",
-        "body": "V zápisu z porady stojí, co se má změnit. Kdo to udělá a do kdy, tam není. Za dva měsíce se stejná vada vrátí."
-      },
-      {
-        "title": "Před auditem týden hledání",
-        "body": "Záznamy jsou v šanonech, v e-mailech a ve třech verzích tabulky. Když odběratel chce dohledat šarži, trvá odpověď hodiny a nikdo si není jistý, že je úplná."
+        "title": "Odběratel chce dohledat šarži do zítřka",
+        "body": "Suroviny jsou v příjemkách, výroba v sešitu, expedice v účetním programu. Odpověď se skládá celé odpoledne a stejně v ní může kus chybět."
       }
     ]
   },
-  "story": {
-    "title": "Tři situace, které znáte z výroby",
-    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
-    "tabs": [
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Záznam vzniká při měření a neshoda má majitele",
+    "items": [
       {
-        "label": "Hodnota mimo limit",
-        "before": "Hmotnost nebo teplota ujela v deset dopoledne. Kvalitář to uvidí druhý den, když přepisuje listy do tabulky. Mezitím se vyrábělo dál.",
-        "after": "Hodnota se zapíše u stroje v telefonu a hned se porovná s tolerancí. Mistr se to dozví **v průběhu směny**, ne druhý den.",
-        "ai": [
-          "Upozorní, když kontrola v daném čase chybí",
-          "Ukáže, jestli stejný stroj ujížděl i v minulých týdnech"
-        ]
+        "title": "Záznam vzniká v okamžiku měření, s časem a jménem toho, kdo měřil.",
+        "body": "Arch, který se dopisuje při odchodu ze směny, z provozu zmizí."
       },
       {
-        "label": "Neshoda bez vlastníka",
-        "before": "V zápisu z porady stojí, co se má změnit. Kdo to udělá a do kdy, tam není. Za dva měsíce se stejná vada vrátí.",
-        "after": "Neshoda má fotku, šarži, množství, vlastníka a termín. Po dohodnuté době se ověří, **jestli opatření zabralo**.",
-        "ai": [
-          "Najde podobné neshody z minulosti a co se tehdy udělalo",
-          "Hlídá, jestli se některá vada nezačíná opakovat"
-        ]
+        "title": "O hodnotě mimo limit ví mistr ještě během směny.",
+        "body": "Podezřelou dávku tak jde zastavit, dokud je ještě ve skladu hotových výrobků."
       },
       {
-        "label": "Odběratel chce šarži",
-        "before": "Odběratel se ptá, ze kterých surovin byla dodaná šarže. Hledá se v šanonech, e-mailech a třech verzích tabulky a odpověď trvá hodiny.",
-        "after": "Zadáte šarži výrobku a vidíte suroviny, dodavatele i odběratele **v jednom stromu**. Problémovou dávku zablokujete a přehled vypíše, kam odešla.",
-        "ai": [
-          "Odpoví na dotaz běžnou řečí a ukáže, ze kterých záznamů vychází",
-          "Připraví podklad pro stažení, rozhoduje o něm člověk"
-        ]
+        "title": "Každá neshoda má jméno, termín a připomínku, když termín projde."
+      },
+      {
+        "title": "Na dotaz odběratele odpovídáte z rodokmenu šarže: surovina, dodavatel, dávka, komu odešla."
+      },
+      {
+        "title": "Podklady k auditu vyjedou za zvolené období jedním výběrem, i se všemi opravami záznamů."
       }
     ]
   },
-  "how": {
-    "title": "Jak to funguje: od příjmu po reklamaci, a kde rozhoduje člověk",
-    "intro": "Systém hlídá zápis, limity, termíny a vazby mezi šaržemi. Rozhodnutí o materiálu, výrobku, dodavateli a zákazníkovi zůstávají lidem. Co patří na dobrý [kontrolní list ve výrobě](/blog/kontrolni-list-ve-vyrobe/), sepíšeme s vámi podle toho, co dnes měříte.",
-    "steps": [
+  "references": {
+    "kicker": "Reference",
+    "title": "Kde kontroly v telefonu používáme každý den",
+    "intro": "Aplikaci jsme napsali pro vlastní balírnu PackLabs a kontroly v ní zapisujeme sami. Evidenci neshod a dohledání šarže u klienta nasazené nemáme.",
+    "items": [
       {
-        "title": "Příjem",
-        "body": "Vstupní kontrola v telefonu nebo tabletu. Šarže dodavatele a trvanlivost se zapíšou k příjmu, dodávka s nevyhovujícím výsledkem zůstane zablokovaná. **Člověk** rozhodne, jestli materiál uvolní, nebo reklamuje."
-      },
-      {
-        "title": "Linka",
-        "body": "Kontrolní list s tolerancemi otevřete z QR kódu na stroji. Hodnota mimo limit se vyhodnotí hned a mistr dostane upozornění. Zápis vzniká u stroje, ne na konci směny."
-      },
-      {
-        "title": "Neshoda",
-        "body": "Vada, fotka, množství a šarže na jednom formuláři. Vznikne úkol s vlastníkem a termínem."
-      },
-      {
-        "title": "Výstup",
-        "body": "Výstupní kontrola a kontrola etiket. K expedici se nabízejí jen šarže s vyhovující kontrolou a ke každé dodávce se zapíše, která šarže odešla komu. Dávku uvolňuje člověk."
-      },
-      {
-        "title": "Reklamace a přehled",
-        "body": "Reklamace se napojí na šarži, odběratele i původní neshodu. Přehled ukáže, které vady se opakují a která opatření jsou po termínu."
+        "key": "packlabs-app",
+        "angle": "Sanitaci a úklid zapisují lidé každou směnu, lapače škůdců týdně, teplotu a vlhkost ve skladu denně. K hotové práci patří šarže a datum trvanlivosti, školení se potvrzuje podpisem prstem.",
+        "numbers": [
+          "packlabs-app.oblasti"
+        ],
+        "image": "/aplikace/packlabsapp-v2-souhrn.webp"
       }
     ]
   },
-  "feed": {
-    "title": "Co se na kvalitě děje během jedné směny",
-    "intro": "Agenti hlídají záznamy, limity a termíny. Upozorní a připraví podklady, zapisují **jen po schválení** člověka.",
-    "agents": [
-      {
-        "name": "Kontrolní listy",
-        "owner": "mistr linky",
-        "level": "L1"
-      },
-      {
-        "name": "Etikety",
-        "owner": "výstupní kontrola",
-        "level": "L1"
-      },
-      {
-        "name": "Neshody a opatření",
-        "owner": "vedoucí kvality",
-        "level": "L2"
-      },
-      {
-        "name": "Šarže",
-        "owner": "vedoucí kvality",
-        "level": "L2"
-      }
-    ],
-    "events": [
-      {
-        "who": "Kontrolní listy",
-        "text": "Linka 1 a 3: 52 kontrol zapsáno u strojů, vše v toleranci",
-        "tone": "ok"
-      },
-      {
-        "who": "Kontrolní listy",
-        "text": "Linka 2: hmotnost balení pod limitem, mistr upozorněn",
-        "tone": "warn"
-      },
-      {
-        "who": "Etikety",
-        "text": "Datum na etiketě nesedí se zakázkou, pracovník upozorněn před expedicí",
-        "tone": "warn"
-      },
-      {
-        "who": "Neshody a opatření",
-        "text": "Návrh blokace dávky 2612-14 čeká na schválení kvalitáře",
-        "tone": "info"
-      },
-      {
-        "who": "Kontrolní listy",
-        "text": "Sanitace linky 3 ve 14:00 nezapsána, připomínka odeslána mistrovi",
-        "tone": "info"
-      },
-      {
-        "who": "Neshody a opatření",
-        "text": "Opatření k vadě svaru ověřeno: 30 dní bez opakování",
-        "tone": "ok"
-      },
-      {
-        "who": "Šarže",
-        "text": "Dávka 2612-14 zablokována po schválení kvalitářem",
-        "tone": "ok"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "148/151",
-        "label": "kontrol zapsáno včas"
-      },
-      {
-        "value": "3",
-        "label": "hodnoty mimo limit"
-      },
-      {
-        "value": "2",
-        "label": "čekají na schválení"
-      },
-      {
-        "value": "1",
-        "label": "opatření po termínu"
-      }
-    ]
+  "midCta": {
+    "text": "Vyfoťte jeden vyplněný kontrolní list z linky a pošlete nám ho. Napíšeme vám, jak by vypadal v telefonu a co by k němu přibylo.",
+    "button": "Poslat fotku kontrolního listu",
+    "href": "/kontakt/"
   },
   "features": {
-    "title": "Co umíme postavit",
-    "intro": "Nemusíte brát všechno najednou. Začíná se tím, co vás pálí nejvíc, a když váš program šarže nebo reklamace už umí, nejdřív zapneme a důsledně využijeme to, co platíte.",
+    "kicker": "Co postavíme",
+    "title": "Kontrolní listy, neshody, reklamace a šarže",
+    "intro": "Šarže nebo reklamace už váš program možná eviduje. Pak ten díl nestavíme a zapneme to, co máte zaplacené.",
     "items": [
       {
         "title": "Kontrolní listy s tolerancemi",
-        "body": "Vstupní, mezioperační i výstupní kontrola v telefonu nebo tabletu. U každé hodnoty je limit, výsledek se vyhodnotí hned a k záznamu jde přiložit fotka. Čas a autor se zapíšou samy. Formulář musí být rychlejší než papír, jinak ho na dílně nikdo nepoužije."
+        "body": "List pro vstupní, mezioperační i výstupní kontrolu se otevře z QR kódu na stroji. U každé hodnoty je limit a k záznamu jde přidat fotka. Co na dobrý list patří, rozebíráme v článku [Kontrolní list ve výrobě](/blog/kontrolni-list-ve-vyrobe/)."
       },
       {
-        "title": "Upozornění mimo limit",
-        "body": "Když hodnota vyjede z tolerance nebo kontrola v daném čase chybí, dozví se to mistr nebo kvalitář hned. Ne až při přepisování listů druhý den."
+        "title": "Upozornění během směny",
+        "body": "Hodnota mimo toleranci nebo kontrola, která v určený čas chybí, pošle zprávu mistrovi linky. Komu a kdy, si nastavíte podle toho, kdo může linku zastavit."
       },
       {
-        "title": "Evidence neshod a nápravných opatření",
-        "body": "Neshoda zapsaná u stroje, zablokovaný neshodný výrobek a nápravné opatření jako úkol s vlastníkem, termínem a připomínkou. Po dohodnuté době se ověří, jestli se vada vrátila. Jak z neshody vzniká [8D report](/blog/evidence-neshod-8d-report/), popisujeme v samostatném článku."
+        "title": "Neshody a nápravná opatření",
+        "body": "Vadu, fotku, množství a šarži zapíšete do jednoho formuláře. Opatření dostane vlastníka a termín a po dohodnuté době se ověří, jestli se vada nevrátila. Postup až k [8D reportu](/blog/evidence-neshod-8d-report/) popisujeme zvlášť."
       },
       {
-        "title": "Reklamace od zákazníka i vůči dodavateli",
-        "body": "Reklamace navázaná na šarži a na původní neshodu. U vadného materiálu máte fotky, množství a šarži dodavatele pohromadě, takže reklamace dodavateli má podklady. Formát výstupu přizpůsobíme tomu, co chce váš odběratel."
+        "title": "Reklamace oběma směry",
+        "body": "Reklamace od zákazníka se připojí k šarži a k původní neshodě. Reklamace dodavateli granulátu nebo plechu má fotky, množství a jeho číslo šarže, takže je o čem jednat."
       },
       {
-        "title": "Sledovatelnost šarží",
-        "body": "Šarže suroviny, výrobní dávka, expedice a odběratel v jednom stromu. Zadáte šarži výrobku a uvidíte suroviny a dodavatele. Zadáte dodávku suroviny a uvidíte, kam všude odešla. Zápis šarží na příjmu a hlídání expirací řeší [sklad](/sklad/)."
+        "title": "Rodokmen šarže a blokace",
+        "body": "Zadáte šarži výrobku a vidíte suroviny a dodavatele, zadáte dodávku suroviny a vidíte, ke komu se dostala. Podezřelou dávku zablokujete a přehled vypíše odběratele a množství. Příjem šarží a expirace hlídá [sklad](/sklad/)."
       },
       {
-        "title": "Blokace a podklad pro stažení",
-        "body": "Problémovou šarži nebo dodávku zablokujete a přehled vypíše dotčené výrobky, množství a odběratele. O stažení a o tom, koho informovat, rozhoduje člověk. Stejný přehled poslouží i pro cvičné stažení před auditem."
-      },
-      {
-        "title": "Elektronické záznamy HACCP",
-        "body": "Teploty, sanitace a další kontroly s limity v telefonu, s autorem a časem. Opravený záznam se nemaže, vznikne nová verze, takže při kontrole je vidět celá historie."
-      },
-      {
-        "title": "Přehledy kvality",
-        "body": "Které vady, stroje a dodavatelé se opakují, kolik šlo do šrotu nebo na přepracování a v jakém stavu jsou opatření. Podklady pro audit odběratele nebo certifikační audit máte na jednom místě. Přehledy navazují na firemní [reporting](/reporting/)."
+        "title": "Záznamy HACCP a přehledy pro audit",
+        "body": "U teplot, sanitace i školení je vidět, kdo záznam udělal a kdy. Opravený záznam se nemaže, vznikne nová verze. Opakující se vady, stroje a dodavatelé vyjedou v přehledu, který navazuje na firemní [reporting](/reporting/)."
       }
     ]
   },
-  "ai": {
-    "title": "AI v kontrole kvality: čte etikety a hledá souvislosti",
-    "body": "Záznamy kontrol, neshod a šarží jsou strukturovaná data. Nad nimi dává AI smysl. [Second Brain](/second-brain/) je vrstva nad systémy firmy, které se ptáte běžnou řečí a odpověď dostanete i se zdrojem. Do systémů zapisuje jen to, co schválí člověk, a data zpracováváme v EU. AI vám pomůže číst a hledat. O uvolnění dávky, reklamaci nebo stažení rozhodují vaši lidé.",
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "O dávce rozhoduje kvalitář, AI mu čte štítky a hledá v záznamech",
+    "body": "V PackLabs se fotky štítků z denní výroby čtou každý večer a produkt, kusy, šarže i trvanlivost se zapíšou do evidence. Nad vašimi záznamy kvality to zapojíme přes [Second Brain](/second-brain/), jak říkáme druhému mozku firmy.",
+    "can": [
+      {
+        "title": "Šarže a datum přečtené ze štítku",
+        "body": "U vás může čtení běžet hned při zápisu: pracovník vyfotí štítek hotového balení a šarži s datem už jen zkontroluje."
+      },
+      {
+        "title": "Kontrola etikety proti zakázce",
+        "body": "V provozu ji zatím nemáme, nabízíme ji. Z fotky u výstupní kontroly má porovnat datum, šarži a čárový kód se zakázkou. Začíná se zkouškou na vašich fotkách dobrých i vadných kusů a počítají se i falešné poplachy."
+      },
+      {
+        "title": "Dotazy nad daty kvality",
+        "body": "„Na kterém stroji se letos nejčastěji vrací vada svaru?“ Asistent vypíše stroje podle počtu neshod a u každého otevřete konkrétní záznamy."
+      }
+    ],
+    "needsApproval": [
+      "Blokaci a uvolnění dávky potvrzuje kvalitář. AI smí blokaci jen navrhnout.",
+      "Do ERP a do skladu se zapisuje až po potvrzení odpovědné osoby."
+    ],
+    "never": [
+      "Přepsat nebo smazat původní záznam kontroly.",
+      "Rozhodnout o stažení výrobku z trhu."
+    ],
+    "labels": {
+      "can": "Co AI přečte a najde",
+      "needsApproval": "O čem rozhoduje kvalitář",
+      "never": "Kam AI nepustíme",
+      "log": "Kdo a kdy",
+      "data": "Komu data patří"
+    },
+    "log": "U každého záznamu i dotazu zůstává, kdo ho udělal a kdy. Vidí to vedoucí kvality a auditor, kterému historii otevřete.",
+    "data": "Záznamy kontrol a šarží patří vaší firmě. Umístění vybíráte vy, buď váš server, nebo datacentrum v EU.",
+    "status": "nabizime"
+  },
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Na čem záznamy kvality poběží a s čím se propojí",
+    "intro": "Záznam kvality má cenu, jen když se nedá ztratit ani potichu přepsat. Podle toho volíme techniku.",
+    "principles": [
+      "zalohy",
+      "prihlaseni",
+      "testy",
+      "log"
+    ],
     "items": [
       {
-        "title": "Kontrola etiket a kódů z fotky",
-        "body": "Fotka hotového balení u výstupní kontroly a AI porovná datum, šarži, čárový kód a text etikety se zakázkou. Nesouhlas ukáže pracovníkovi dřív, než krabice odjede."
+        "name": "Cloudflare Workers a D1",
+        "logo": "/logos/cloudflare.svg",
+        "body": "Tady leží záznamy sanitace a teplot z PackLabsApp. Kdo chce mít záznamy u sebe, dostane aplikaci na vlastní server.",
+        "provenBy": "packlabs-app"
       },
       {
-        "title": "Kompletnost balení",
-        "body": "U setů a kompletací AI z fotky zkontroluje, jestli je v balení všechno, co má být. Funguje to tam, kde je stálé světlo a výrobek leží pokaždé podobně. Povrchové vady při vysokém taktu linky jsou práce pro specializovaný kamerový systém, ne pro fotku z telefonu."
+        "name": "Webová aplikace na ploše telefonu (PWA)",
+        "body": "Kontrolní list se otevře z ikony na ploše telefonu, bez instalace z obchodu. Změnu limitu uvidí všechny telefony u linek hned.",
+        "provenBy": "packlabs-app"
       },
       {
-        "title": "Nejdřív zkouška na vašich fotkách",
-        "body": "Spolehlivost AI neslibujeme předem. Začínáme zkouškou na vašich fotkách dobrých i vadných kusů a výsledky včetně falešných poplachů vám ukážeme dřív, než se rozhodnete o nasazení. O zastavení i potom vždy rozhoduje člověk."
+        "name": "ABRA, POHODA, Money S3",
+        "body": "Záznamy kvality napojíme na program, ve kterém vedete příjemky, výrobu a expedici. Šarže se tak neopisují do druhé evidence."
       },
       {
-        "title": "Otázky nad daty kvality",
-        "body": "„Kde se letos nejvíc opakuje vada svaru?“ nebo „Která nápravná opatření jsou po termínu?“ Second Brain odpoví z vašich záznamů a ukáže, ze kterých neshod a šarží odpověď vychází. A hlídá, jestli se některá vada nezačíná opakovat."
+        "name": "Claude a MCP",
+        "logo": "/logos/claude.svg",
+        "body": "Konektor, přes který se AI asistent dostane k datům aplikace s právy toho, kdo se ptá. Zapnutý je v DreamyApp, nad záznamy kvality ho nabízíme. Dnes většinou Claude, model se dá vyměnit.",
+        "provenBy": "dreamy-app"
       }
     ]
   },
-  "systems": {
-    "title": "Nad čím to stojí",
-    "items": [
-      "POHODA",
-      "ABRA Flexi",
-      "ABRA Gen",
-      "Money S3",
-      "ERP na míru",
-      "Raynet CRM (zákazník a historie reklamací)",
-      "telefony a tablety u linky",
-      "QR kódy na strojích a paletách",
-      "Excel a sdílené tabulky"
+  "table": {
+    "kicker": "Srovnání",
+    "title": "Podle čeho vybrat nástroj na kvalitu",
+    "head": [
+      "Vaše situace",
+      "Co doporučíme"
+    ],
+    "rows": [
+      [
+        "Jedna provozovna, hlídáte hlavně teploty a sanitaci",
+        "Hotovou aplikaci na HACCP s měsíčním tarifem. Stavět nic nemusíme."
+      ],
+      [
+        "Váš program šarže i reklamace umí, jen je nikdo nezapisuje",
+        "Pravidla, kdo co a kdy zapisuje, a zaškolení lidí. Projekt na to nepotřebujete."
+      ],
+      [
+        "Dodáváte do automotive a odběratel chce řízenou dokumentaci a statistickou regulaci procesu",
+        "Hotový systém řízení kvality, který to umí v základu. Pomůžeme s výběrem a s napojením na vaše ERP."
+      ],
+      [
+        "Několik linek, listy na papíře, neshody v e-mailech a šarže v tabulkách",
+        "Kontrolní listy, neshody a rodokmen šarže jako vlastní aplikace napojená na účetní program nebo ERP."
+      ],
+      [
+        "Kontroly zapisují stejní lidé, kteří si v telefonu píchají příchod a zapisují práci",
+        "Kontroly přidat do aplikace, kterou už ti lidé otevírají. Tak je máme v PackLabsApp, postup popisuje stránka [Aplikace na míru](/aplikace-na-miru/)."
+      ]
     ]
   },
-  "proof": {
-    "title": "Z praxe: kontroly, štítky a šarže ve vlastní firmě",
-    "body": "Stejné věci nejdřív zkoušíme na sobě. Ve vlastní firmě PackLabs (balení a kompletace potravin) běží provozní aplikace, ve které lidé v telefonu zapisují hotovou práci se šarží a datem trvanlivosti, kontroly sanitace a teploty a potvrzují školení podpisem na displeji. AI tam každý večer přečte fotky štítků z výroby a zapíše produkt, kusy, šarži a trvanlivost, takže je nikdo neopisuje. Zpětně také dohledala 16 expedic z fotek palet, faktur dodavatelů a nákladních listů a u každého řádku uvedla, jak moc si je jistá. Kontrola etikety proti zakázce přímo u linky je nabídka, proto ji začínáme zkouškou na vašich fotkách. Zkušenost máme z potravin a balení. Klientskou referenci na kontrolu kvality zatím nemáme a čísla o rychlosti ani úsporách neuvádíme, dokud je nezměříme. Co právě běží, najdete v [referencích](/reference/)."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
-    "items": [
-      "Jde vám jen o záznamy teplot a sanitace. Na to existují hotové aplikace pro HACCP s měsíčním tarifem. Když vám stačí, doporučíme je a nic stavět nebudeme.",
-      "Váš program šarže a reklamace evidovat umí a chybí jen to, aby je lidé začali důsledně zapisovat. Pak stačí nastavit pravidla a zaškolit lidi, projekt k tomu nepotřebujete.",
-      "Potřebujete právní výklad, nastavení systému kvality nebo certifikaci. To je práce právníka, poradce pro systém kvality a certifikačního orgánu. Za systém kvality odpovídá vaše firma, my postavíme nástroj, ve kterém se záznamy vedou.",
-      "Dodáváte do automotive a odběratel po vás chce řízenou dokumentaci, statistickou regulaci procesu a schvalování dílů podle svých standardů. Na to je hotový systém řízení kvality, který to má v základu. Pomůžeme vám ho vybrat a napojit na váš ERP."
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Výrobci, u kterých to má cenu",
+    "forLabel": "Má cenu, když",
+    "notForLabel": "Nemá cenu, když",
+    "for": [
+      "Vyrábíte nebo balíte na více linkách a kontrolní listy dnes končí v šanonu.",
+      "Odběratelé po vás chtějí dohledání šarže nebo audit a skládáte ho z několika zdrojů.",
+      "Tolerance máte sepsané v dokumentaci, ale operátor je u stroje před očima nemá."
+    ],
+    "notFor": [
+      "Potřebujete certifikaci, výklad legislativy nebo nastavit systém kvality. To je práce poradce, auditora a certifikačního orgánu, my stavíme nástroj pro záznamy.",
+      "Povrchové vady při vysokém taktu linky musí zachytit specializovaný kamerový systém. Fotka z telefonu na to nestačí.",
+      "Hledáte jen úložiště na naskenované papírové listy. Na to stačí sdílená složka."
     ]
   },
-  "process": {
-    "title": "Průběh spolupráce",
-    "steps": [
+  "guarantee": {
+    "kicker": "Garance",
+    "title": "Dokud nový zápis nesedí, auditor čte papír",
+    "items": [
       {
-        "title": "Úvodní hovor",
-        "body": "Na [úvodním hovoru](/kontakt/) projdeme, jak dnes vedete kontroly, neshody, reklamace a šarže a v jakých systémech. Řekneme vám, jestli dává smysl něco stavět, nebo stačí využít to, co už máte."
+        "title": "Auditor najde záznam i během pilotu",
+        "body": "Po dobu pilotu se kontrola zapisuje do telefonu i na dosavadní list. Který z nich je řízený záznam, určuje vaše dokumentace."
       },
       {
-        "title": "Mapa kontrol",
-        "body": "Projdeme papírové listy, tabulky a e-maily od příjmu po expedici, na místě nebo přes video. Návrh první etapy, cenu i termín dostanete písemně dřív, než začneme."
+        "title": "Formulář ladíme s lidmi u stroje",
+        "body": "Dokud mistr linky neřekne, že je zápis v telefonu rychlejší než propiska, na další linku nejdeme."
       },
       {
-        "title": "Pilot na jedné lince",
-        "body": "Jedna linka nebo jeden typ kontroly. Formulář ladíme přímo s lidmi u stroje, dokud není rychlejší než papír. AI kontrolu nejdřív zkoušíme na vašich fotkách. Ostrá data v ERP měníme až po vašem odsouhlasení."
+        "title": "Každý limit má svou zkoušku",
+        "body": "Ke každému listu patří automatická kontrola: hodnota mimo toleranci musí poslat upozornění mistrovi. Dokud to kontrola nepotvrdí, list do provozu nejde."
       },
       {
-        "title": "Rozjetí a předání s důkazem",
-        "body": "Zaškolení u linky a předání. Co má fungovat, sepíšeme předem, řešení má automatickou kontrolu a dokud neprojde, nepředáváme. Data i přístupy zůstávají vám."
+        "title": "Záznamy si odnesete",
+        "body": "Kód i přístupy jsou vaše a záznamy kontrol dostanete celé, i s historií oprav. Správu pak může převzít jiný dodavatel."
+      }
+    ],
+    "risksLabel": "Co ukáže až pilot v hale",
+    "risks": [
+      {
+        "title": "U linky není signál",
+        "body": "Kde je signál slabý, postavíme formulář tak, aby záznam podržel v telefonu a odeslal ho po připojení. Jestli to u vašich strojů stačí, ukáže pilot."
       },
       {
-        "title": "Provoz a úpravy",
-        "body": "Když se změní výrobek nebo linka, upravíme kontrolní listy a limity. Hlídáme, jestli všechno běží, a když něco selže, řešíme to."
+        "title": "AI přečte štítek špatně",
+        "body": "Přečtené hodnoty vidí pracovník vedle fotky a před uložením je opraví. Co AI nepřečte jistě, nechá prázdné."
       }
     ]
   },
   "faq": [
     {
-      "q": "Jak začít s digitalizací kontroly kvality ve výrobě?",
-      "a": "Jednou linkou nebo jedním typem kontroly, ne celým systémem najednou. Vyberte kontrolu, která se dnes nejčastěji dopisuje zpětně nebo kde vám nejvíc chybí data u reklamací. Až se formulář na dílně ujme, přidávají se neshody, šarže a přehledy. Širší postup popisuje článek [Digitalizace výroby: kde začít](/blog/digitalizace-vyroby-kde-zacit/)."
+      "q": "Jak začít s digitalizací kontroly kvality?",
+      "a": "Vyberte list, který se nejčastěji dopisuje zpětně, nebo ten, ze kterého vám nejvíc chybí data u reklamací. Neshody, šarže a přehledy přijdou na řadu, až se zápis v telefonu na dílně ujme. Širší postup najdete v článku [Digitalizace výroby: kde začít](/blog/digitalizace-vyroby-kde-zacit/)."
     },
     {
-      "q": "Potřebujeme kvůli tomu nový software pro řízení kvality?",
-      "a": "Většinou ne. Stavíme nad účetním programem nebo [ERP](/erp/), které máte, a doplníme zápis u linky, neshody a hlídání termínů. Když už máte systém kvality, který svoji práci dělá, druhý nestavíme a doplníme jen to, co mu chybí."
+      "q": "Musíme kvůli tomu kupovat nový software pro řízení kvality?",
+      "a": "Nemusíte. Kontroly, neshody a šarže napojíme na účetní program nebo [ERP](/erp/), ve kterém už pracujete. Když systém kvality máte a lidé ho používají, druhý vedle něj nestavíme. Přidáme k němu zápis u linky."
     },
     {
-      "q": "Co po nás chce zákon ke sledovatelnosti šarží?",
-      "a": "U potravin ukládá [čl. 18 nařízení (ES) č. 178/2002](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32002R0178) vědět, od koho jste surovinu dostali a kterým firmám jste výrobek dodali, a tyto informace na požádání předat úřadům. Pro obaly a další materiály určené pro styk s potravinami platí obdobná povinnost podle [čl. 17 nařízení (ES) č. 1935/2004](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32004R1935). Co přesně musíte evidovat právě vy, posoudí odborník na potravinové právo nebo váš auditor. My podle toho postavíme zápis a dohledání. Víc v článku o [sledovatelnosti potravin](/blog/sledovatelnost-potravin-sarze/)."
+      "q": "Co po nás zákon chce ke sledovatelnosti šarží?",
+      "a": "U potravin ukládá [čl. 18 nařízení (ES) č. 178/2002](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32002R0178) umět doložit dodavatele každé suroviny i firmy, kterým jste výrobek prodali, a tyto údaje na požádání předat úřadům. Obaly a jiné materiály pro styk s potravinami řeší obdobně [čl. 17 nařízení (ES) č. 1935/2004](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32004R1935). Co přesně evidovat vy, posoudí odborník na potravinové právo nebo váš auditor, my podle toho postavíme zápis a dohledání. Víc v článku o [sledovatelnosti potravin](/blog/sledovatelnost-potravin-sarze/)."
     },
     {
-      "q": "Platí elektronické záznamy HACCP stejně jako papírové?",
-      "a": "[Nařízení (ES) č. 852/2004](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32004R0852) v čl. 5 požaduje postupy založené na zásadách HACCP, aktuální dokumenty a uchovávání záznamů po přiměřenou dobu. Formu záznamu tam nepředepisuje. Jestli vašemu kontrolnímu orgánu nebo auditorovi elektronická podoba stačí a co v ní musí být, si ověřte u nich, to za vás posoudit nemůžeme."
+      "q": "Uzná kontrola elektronické záznamy HACCP?",
+      "a": "[Nařízení (ES) č. 852/2004](https://eur-lex.europa.eu/legal-content/CS/TXT/?uri=CELEX:32004R0852) v čl. 5 chce postupy podle zásad HACCP, aktuální dokumenty a záznamy uchované po přiměřenou dobu. Papír ani konkrétní formu nepředepisuje. Jestli elektronická podoba stačí vašemu kontrolnímu orgánu nebo auditorovi odběratele, ověřte přímo u nich."
     },
     {
-      "q": "Funguje to u linky bez Wi-Fi?",
-      "a": "Dá se to postavit tak, že telefon záznam uloží a odešle, až bude signál. Na pilotu to ověříme přímo u vaší linky, ne od stolu."
-    },
-    {
-      "q": "Jak spolehlivá je kontrola etiket pomocí AI?",
-      "a": "Záleží na světle, na tom, jak výrobek leží, a na tom, co se kontroluje. Proto začínáme zkouškou na vašich fotkách a výsledek i falešné poplachy vám ukážeme dřív, než se rozhodnete. Čísla o spolehlivosti předem neslibujeme."
-    },
-    {
-      "q": "Kolik stojí kontrola kvality na míru a jak dlouho trvá?",
-      "a": "Ceník na webu nemáme, protože se liší systémy, počet linek i to, co dnes máte na papíře. Po úvodním hovoru a mapě kontrol dostanete písemně návrh první etapy s cenou a termínem. Termín záleží hlavně na tom, kolik kontrol a linek je v první etapě, proto začínáme jednou. Stavíme po etapách, takže první kontrolní list používáte dřív, než je hotové všechno ostatní. Z čeho se cena takového projektu skládá, rozebíráme v článku [Kolik stojí automatizace](/blog/kolik-stoji-automatizace/)."
+      "q": "Kolik stojí digitalizace kontroly kvality?",
+      "a": "Nejvíc záleží na tom, kolik typů kontrol zapisujete a jestli se záznamy napojují na ERP. Jeden kontrolní list s upozorněním mistrovi vyjde na zlomek toho, co neshody, reklamace a rodokmen šarží dohromady. Částku za pilot znáte, než začne. Položky, které cenu tvoří, probírá článek [Kolik stojí automatizace](/blog/kolik-stoji-automatizace/)."
     }
   ],
   "related": {
@@ -389,8 +307,12 @@
     ]
   },
   "cta": {
-    "title": "Ukažte nám, jak dnes vedete kontrolu kvality",
-    "body": "Vyfoťte jeden kontrolní list a jeden záznam o neshodě tak, jak je dnes vedete, a pošlete nám je, nebo rovnou zavolejte. Řekneme vám, kde začít a jestli stačí využít to, co už máte. **Bez obchodní prezentace a bez závazku.**",
-    "button": "Probrat naši kontrolu kvality"
+    "title": "Pilot na jedné lince si domluvíte jedním hovorem",
+    "body": "Zavolejte nebo napište, kolik máte linek, které kontroly vedete a v jakém programu máte výrobu. Navrhneme pilot na jedné lince, a když vám poslouží hotová aplikace, doporučíme ji.",
+    "button": "Domluvit pilot na jedné lince",
+    "heroLink": {
+      "text": "Kontroly v PackLabsApp",
+      "href": "#reference"
+    }
   }
 }
