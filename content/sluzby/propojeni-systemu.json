@@ -1,6 +1,6 @@
 {
   "slug": "propojeni-systemu",
-  "draft": true,
+  "draft": false,
   "navTitle": "Propojení systémů",
   "title": "Propojení systémů: e-shop, CRM a účetnictví",
   "description": "Propojení systémů: e-shop, CRM, účetnictví a sklad si předávají objednávky, faktury a úhrady samy. Za 30 minut řekneme, co u vás jde propojit.",
@@ -32,15 +32,30 @@
       "**Doporučuji:** 41 zapsat, 3 zákazníky sloučit podle IČO a sklad dát přepočítat."
     ],
     "sources": [
-      ["Shoptet · před 10 min", "Objednávky od 0:00, 46 dokladů"],
-      ["POHODA · dnes 7:00", "Adresář a stav zásob"],
-      ["ARES · dnes 7:05", "IČO u 3 zákazníků ověřeno"]
+      [
+        "Shoptet · před 10 min",
+        "Objednávky od 0:00, 46 dokladů"
+      ],
+      [
+        "POHODA · dnes 7:00",
+        "Adresář a stav zásob"
+      ],
+      [
+        "ARES · dnes 7:05",
+        "IČO u 3 zákazníků ověřeno"
+      ]
     ],
     "approval": {
       "title": "Zapsat 41 objednávek a sloučit 3 zákazníky?",
       "rows": [
-        ["Objednávky", "41 dokladů, 187 340 Kč (koncept v POHODĚ)"],
-        ["Adresář", "Sloučení 3 duplicitních zákazníků podle IČO (koncept)"]
+        [
+          "Objednávky",
+          "41 dokladů, 187 340 Kč (koncept v POHODĚ)"
+        ],
+        [
+          "Adresář",
+          "Sloučení 3 duplicitních zákazníků podle IČO (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -80,9 +95,33 @@
     "title": "Kolik vás dnes stojí přepisování mezi systémy?",
     "intro": "Posuňte jezdce podle toho, jak to máte vy: objednávky do účetnictví, zákazníci do CRM, úhrady do přehledů. Počítáme 21 pracovních dní v měsíci.",
     "inputs": [
-      { "id": "people", "label": "Kolik lidí přepisuje data mezi systémy", "unit": "os.", "min": 1, "max": 15, "step": 1, "value": 2 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 400 }
+      {
+        "id": "people",
+        "label": "Kolik lidí přepisuje data mezi systémy",
+        "unit": "os.",
+        "min": 1,
+        "max": 15,
+        "step": 1,
+        "value": 2
+      },
+      {
+        "id": "minutesPerDay",
+        "label": "Kolik minut denně na tom každý stráví",
+        "unit": "min",
+        "min": 10,
+        "max": 480,
+        "step": 10,
+        "value": 60
+      },
+      {
+        "id": "hourlyCost",
+        "label": "Hodinové náklady na člověka",
+        "unit": "Kč/h",
+        "min": 200,
+        "max": 1500,
+        "step": 50,
+        "value": 400
+      }
     ],
     "formula": "hoursMonth",
     "resultLabel": "Ruční přepisování vás stojí",
@@ -151,24 +190,76 @@
     "title": "Co si systémy předaly, zatímco jste dělali jinou práci",
     "intro": "Propojení předává data podle pravidel, která jste odsouhlasili. Agenti hlídají rozdíly, a co nesedí, zapíšou **jen po schválení**.",
     "agents": [
-      { "name": "Předávání objednávek", "owner": "vedoucí e-shopu", "level": "L2" },
-      { "name": "Párování úhrad", "owner": "hlavní účetní", "level": "L2" },
-      { "name": "Hlídání rozdílů", "owner": "provozní ředitel", "level": "L1" }
+      {
+        "name": "Předávání objednávek",
+        "owner": "vedoucí e-shopu",
+        "level": "L2"
+      },
+      {
+        "name": "Párování úhrad",
+        "owner": "hlavní účetní",
+        "level": "L2"
+      },
+      {
+        "name": "Hlídání rozdílů",
+        "owner": "provozní ředitel",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Předávání objednávek", "text": "46 objednávek ze Shoptetu převzato, 41 zapsáno do POHODY po schválení", "tone": "ok" },
-      { "who": "Hlídání rozdílů", "text": "3 zákazníci jsou v POHODĚ dvakrát, návrh sloučení čeká na schválení", "tone": "warn" },
-      { "who": "Párování úhrad", "text": "27 plateb spárováno s fakturou, po schválení propsáno do POHODY a Raynetu", "tone": "ok" },
-      { "who": "Párování úhrad", "text": "2 platby bez variabilního symbolu předány účetní k dořešení", "tone": "warn" },
-      { "who": "Hlídání rozdílů", "text": "U 2 položek chybí v POHODĚ 6 ks proti e-shopu, úkol poslán skladníkovi", "tone": "info" },
-      { "who": "Propojení", "text": "Shoptet 20 minut nedostupný, zameškané objednávky dohnány bez duplicit", "tone": "ok" },
-      { "who": "Předávání objednávek", "text": "Vyhraný obchod v Raynetu připraven jako podklad faktury (koncept)", "tone": "info" }
+      {
+        "who": "Předávání objednávek",
+        "text": "46 objednávek ze Shoptetu převzato, 41 zapsáno do POHODY po schválení",
+        "tone": "ok"
+      },
+      {
+        "who": "Hlídání rozdílů",
+        "text": "3 zákazníci jsou v POHODĚ dvakrát, návrh sloučení čeká na schválení",
+        "tone": "warn"
+      },
+      {
+        "who": "Párování úhrad",
+        "text": "27 plateb spárováno s fakturou, po schválení propsáno do POHODY a Raynetu",
+        "tone": "ok"
+      },
+      {
+        "who": "Párování úhrad",
+        "text": "2 platby bez variabilního symbolu předány účetní k dořešení",
+        "tone": "warn"
+      },
+      {
+        "who": "Hlídání rozdílů",
+        "text": "U 2 položek chybí v POHODĚ 6 ks proti e-shopu, úkol poslán skladníkovi",
+        "tone": "info"
+      },
+      {
+        "who": "Propojení",
+        "text": "Shoptet 20 minut nedostupný, zameškané objednávky dohnány bez duplicit",
+        "tone": "ok"
+      },
+      {
+        "who": "Předávání objednávek",
+        "text": "Vyhraný obchod v Raynetu připraven jako podklad faktury (koncept)",
+        "tone": "info"
+      }
     ],
     "kpis": [
-      { "value": "46", "label": "objednávek předáno" },
-      { "value": "27", "label": "úhrad spárováno" },
-      { "value": "3", "label": "čekají na rozhodnutí" },
-      { "value": "0", "label": "dokladů přepsaných ručně" }
+      {
+        "value": "46",
+        "label": "objednávek předáno"
+      },
+      {
+        "value": "27",
+        "label": "úhrad spárováno"
+      },
+      {
+        "value": "3",
+        "label": "čekají na rozhodnutí"
+      },
+      {
+        "value": "0",
+        "label": "dokladů přepsaných ručně"
+      }
     ]
   },
   "features": {

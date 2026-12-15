@@ -1,6 +1,6 @@
 {
   "slug": "crm",
-  "draft": true,
+  "draft": false,
   "navTitle": "CRM na míru",
   "title": "CRM na míru bez licencí za uživatele",
   "description": "CRM na míru podle toho, jak prodáváte. Naváže na montáže, servis i fakturaci, bez licencí za uživatele. Za 30 minut řekneme, jestli se vám vyplatí.",
@@ -32,16 +32,34 @@
       "**Doporučuji:** třem zakázkám s uhrazenou zálohou nabídnout termíny 12.–14. 1."
     ],
     "sources": [
-      ["CRM · dnes 7:00", "Obchodní případy ve fázi Podepsáno, listopad 2026"],
-      ["Kalendář montáží · před 10 min", "Volné termíny montážních čet, leden 2027"],
-      ["POHODA · dnes 6:00", "Zálohové faktury a úhrady za listopad"],
-      ["Obchodní schránka · 9. 12.", "Klient Beta, žádost o posun montáže"]
+      [
+        "CRM · dnes 7:00",
+        "Obchodní případy ve fázi Podepsáno, listopad 2026"
+      ],
+      [
+        "Kalendář montáží · před 10 min",
+        "Volné termíny montážních čet, leden 2027"
+      ],
+      [
+        "POHODA · dnes 6:00",
+        "Zálohové faktury a úhrady za listopad"
+      ],
+      [
+        "Obchodní schránka · 9. 12.",
+        "Klient Beta, žádost o posun montáže"
+      ]
     ],
     "approval": {
       "title": "Rezervovat termíny a poslat je třem klientům?",
       "rows": [
-        ["Rezervace", "3 termíny v kalendáři montáží, 12.–14. 1. (koncept)"],
-        ["E-maily", "3 návrhy termínu klientům od obchodníka (koncept)"]
+        [
+          "Rezervace",
+          "3 termíny v kalendáři montáží, 12.–14. 1. (koncept)"
+        ],
+        [
+          "E-maily",
+          "3 návrhy termínu klientům od obchodníka (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -81,9 +99,33 @@
     "title": "Kolik vás stojí práce, která běží mimo CRM?",
     "intro": "Započítejte přepisování poptávek, skládání nabídek ve Wordu, dohledávání stavu zakázek a ruční přehledy pro vedení. Počítáme 21 pracovních dní v měsíci.",
     "inputs": [
-      { "id": "people", "label": "Kolik lidí v obchodu a realizaci tuhle práci dělá", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 4 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 240, "step": 5, "value": 45 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 500 }
+      {
+        "id": "people",
+        "label": "Kolik lidí v obchodu a realizaci tuhle práci dělá",
+        "unit": "os.",
+        "min": 1,
+        "max": 30,
+        "step": 1,
+        "value": 4
+      },
+      {
+        "id": "minutesPerDay",
+        "label": "Kolik minut denně na tom každý stráví",
+        "unit": "min",
+        "min": 10,
+        "max": 240,
+        "step": 5,
+        "value": 45
+      },
+      {
+        "id": "hourlyCost",
+        "label": "Hodinové náklady na člověka",
+        "unit": "Kč/h",
+        "min": 200,
+        "max": 1500,
+        "step": 50,
+        "value": 500
+      }
     ],
     "formula": "hoursMonth",
     "resultLabel": "Práce mimo CRM vás stojí",
@@ -97,19 +139,28 @@
         "label": "Jak je na tom zakázka",
         "before": "Obchodní případ je v CRM, termín montáže v Excelu, zaměření v e-mailu a faktura v účetnictví. Kdo chce znát stav zakázky, obvolá tři lidi.",
         "after": "Zakázka je od poptávky po fakturu v jednom systému. Fázi, termín montáže i úhradu vidí obchod, realizace i vedení **na jednom místě**.",
-        "ai": ["Na dotaz „Jak je na tom zakázka?“ odpoví i s odkazem na případ", "Upozorní na podepsané zakázky, které nemají termín montáže"]
+        "ai": [
+          "Na dotaz „Jak je na tom zakázka?“ odpoví i s odkazem na případ",
+          "Upozorní na podepsané zakázky, které nemají termín montáže"
+        ]
       },
       {
         "label": "Nabídka ve Wordu",
         "before": "Údaje o klientovi i položky v CRM jsou, ale nabídka vzniká kopírováním do Wordu. Chybu v IČO nebo v ceně pak najde klient.",
         "after": "Nabídka se vyplní daty z případu podle vaší šablony a verze se uloží k případu. Obchodník ji zkontroluje a odešle, smlouva jde **k elektronickému podpisu**.",
-        "ai": ["Připraví návrh průvodního e-mailu, odeslat ho musí obchodník", "Po odeslané nabídce navrhne termín follow-upu"]
+        "ai": [
+          "Připraví návrh průvodního e-mailu, odeslat ho musí obchodník",
+          "Po odeslané nabídce navrhne termín follow-upu"
+        ]
       },
       {
         "label": "Otázka od vedení",
         "before": "Kolik je rozjednáno, co se fakturuje příští měsíc, které zakázky se zasekly. Odpověď někdo skládá den z exportů do Excelu.",
         "after": "Rozjednané obchody podle fází, výhled fakturace a zaseknuté případy jsou v přehledu **aktuální každé ráno**.",
-        "ai": ["Odpoví na otázku položenou běžnou řečí i s případy, ze kterých vychází", "Označí případy, které se dva týdny nehnuly"]
+        "ai": [
+          "Odpoví na otázku položenou běžnou řečí i s případy, ze kterých vychází",
+          "Označí případy, které se dva týdny nehnuly"
+        ]
       }
     ]
   },
@@ -143,25 +194,81 @@
     "title": "Co se v obchodu děje, zatímco jste u klienta",
     "intro": "Asistenti připraví zápis, hlídají případy a nahlásí, co vázne. Do CRM zapisují **jen po schválení** a každý zápis je dohledatelný.",
     "agents": [
-      { "name": "Poptávky z webu", "owner": "asistentka obchodu", "level": "L2" },
-      { "name": "Zápisy ze schůzek", "owner": "obchodník", "level": "L2" },
-      { "name": "Hlídání případů", "owner": "vedoucí obchodu", "level": "L1" },
-      { "name": "Úhrady", "owner": "účtárna", "level": "L1" }
+      {
+        "name": "Poptávky z webu",
+        "owner": "asistentka obchodu",
+        "level": "L2"
+      },
+      {
+        "name": "Zápisy ze schůzek",
+        "owner": "obchodník",
+        "level": "L2"
+      },
+      {
+        "name": "Hlídání případů",
+        "owner": "vedoucí obchodu",
+        "level": "L1"
+      },
+      {
+        "name": "Úhrady",
+        "owner": "účtárna",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Poptávky z webu", "text": "Nová poptávka z formuláře, firma už v CRM je, přiřazení čeká na obchodníka", "tone": "info" },
-      { "who": "Zápisy ze schůzek", "text": "Zápis ze schůzky u klienta Gama připraven, 2 úkoly čekají na potvrzení", "tone": "warn" },
-      { "who": "Hlídání případů", "text": "4 případy ve fázi Nabídka bez aktivity déle než 14 dní", "tone": "warn" },
-      { "who": "Úhrady", "text": "Klient Delta uhradil zálohu 86 400 Kč, zakázka může do realizace", "tone": "ok" },
-      { "who": "Zápisy ze schůzek", "text": "Zápis a 2 úkoly uloženy k případu po potvrzení obchodníka", "tone": "ok" },
-      { "who": "Poptávky z webu", "text": "Duplicitní firma z formuláře zachycena, sloučení čeká na schválení", "tone": "warn" },
-      { "who": "Hlídání případů", "text": "Podepsaná zakázka Beta předána montáži po potvrzení obchodníka", "tone": "ok" }
+      {
+        "who": "Poptávky z webu",
+        "text": "Nová poptávka z formuláře, firma už v CRM je, přiřazení čeká na obchodníka",
+        "tone": "info"
+      },
+      {
+        "who": "Zápisy ze schůzek",
+        "text": "Zápis ze schůzky u klienta Gama připraven, 2 úkoly čekají na potvrzení",
+        "tone": "warn"
+      },
+      {
+        "who": "Hlídání případů",
+        "text": "4 případy ve fázi Nabídka bez aktivity déle než 14 dní",
+        "tone": "warn"
+      },
+      {
+        "who": "Úhrady",
+        "text": "Klient Delta uhradil zálohu 86 400 Kč, zakázka může do realizace",
+        "tone": "ok"
+      },
+      {
+        "who": "Zápisy ze schůzek",
+        "text": "Zápis a 2 úkoly uloženy k případu po potvrzení obchodníka",
+        "tone": "ok"
+      },
+      {
+        "who": "Poptávky z webu",
+        "text": "Duplicitní firma z formuláře zachycena, sloučení čeká na schválení",
+        "tone": "warn"
+      },
+      {
+        "who": "Hlídání případů",
+        "text": "Podepsaná zakázka Beta předána montáži po potvrzení obchodníka",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "7", "label": "nových poptávek dnes" },
-      { "value": "3", "label": "čekají na schválení" },
-      { "value": "4", "label": "případy bez aktivity 14+ dní" },
-      { "value": "1,9 mil. Kč", "label": "výhled fakturace na leden" }
+      {
+        "value": "7",
+        "label": "nových poptávek dnes"
+      },
+      {
+        "value": "3",
+        "label": "čekají na schválení"
+      },
+      {
+        "value": "4",
+        "label": "případy bez aktivity 14+ dní"
+      },
+      {
+        "value": "1,9 mil. Kč",
+        "label": "výhled fakturace na leden"
+      }
     ]
   },
   "features": {

@@ -1,6 +1,6 @@
 {
   "slug": "weby-pro-instituce",
-  "draft": true,
+  "draft": false,
   "navTitle": "Weby pro instituce",
   "title": "Weby pro školy, školky, ordinace a instituce",
   "description": "Web pro školu, školku nebo ordinaci, který zvládne aktualizovat kdokoli z vašich lidí. Obsah převedeme ze starého webu a ukázku na něm uvidíte předem.",
@@ -31,15 +31,30 @@
       "**Doporučuji:** aktualitu zveřejnit a do pátku připnout nahoru, starou pozvánku stáhnout."
     ],
     "sources": [
-      ["Web · dnes 7:40", "Úvodní stránka, poslední aktualita z 12. 11."],
-      ["Kalendář akcí · prosinec", "Pátek 18. 12.: besídka třídy Berušky"],
-      ["Kontakty", "Kancelář školky, telefon a úřední hodiny"]
+      [
+        "Web · dnes 7:40",
+        "Úvodní stránka, poslední aktualita z 12. 11."
+      ],
+      [
+        "Kalendář akcí · prosinec",
+        "Pátek 18. 12.: besídka třídy Berušky"
+      ],
+      [
+        "Kontakty",
+        "Kancelář školky, telefon a úřední hodiny"
+      ]
     ],
     "approval": {
       "title": "Zveřejnit aktualitu na webu?",
       "rows": [
-        ["Aktualita", "Pátek 18. 12. zavřeno, připnutá nahoře do pátku (koncept)"],
-        ["Úvodní stránka", "Stáhnout pozvánku na akci z 14. 11. (koncept)"]
+        [
+          "Aktualita",
+          "Pátek 18. 12. zavřeno, připnutá nahoře do pátku (koncept)"
+        ],
+        [
+          "Úvodní stránka",
+          "Stáhnout pozvánku na akci z 14. 11. (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -83,19 +98,28 @@
         "label": "Loňská pozvánka nahoře",
         "before": "Na úvodní stránce svítí besídka z června, protože web umí upravit jen jedna kolegyně a ta je nemocná. Rodiče volají do kanceláře, jestli v pátek odpadá odpoledka.",
         "after": "Aktualitu přidá **kdokoli z vás**: nadpis, pár vět, případně fotka. Web nestojí na jednom člověku a starou pozvánku nahradí kolega hned, ne až po návratu kolegyně.",
-        "ai": ["Ze dvou vět připraví návrh aktuality, na web jde až po schválení", "Upozorní, když na úvodní stránce visí akce, která už proběhla"]
+        "ai": [
+          "Ze dvou vět připraví návrh aktuality, na web jde až po schválení",
+          "Upozorní, když na úvodní stránce visí akce, která už proběhla"
+        ]
       },
       {
         "label": "Dovolená v ordinaci",
         "before": "Ordinace má v srpnu dovolenou a zástup, na webu o tom nic není. Sestra to celé dopoledne vysvětluje do telefonu místo pacientům v čekárně.",
         "after": "Hodiny, kontakty a mapa jsou **na jedné stránce**. Dovolenou se zástupem oznámíte aktualitou a pacient ji najde i v telefonu na zastávce.",
-        "ai": ["Z krátké poznámky sestry připraví oznámení o dovolené a zástupu", "Zkontroluje, že oznámení nekoliduje s hodinami uvedenými na webu"]
+        "ai": [
+          "Z krátké poznámky sestry připraví oznámení o dovolené a zástupu",
+          "Zkontroluje, že oznámení nekoliduje s hodinami uvedenými na webu"
+        ]
       },
       {
         "label": "Školní řád jako sken",
         "before": "Školní řád je naskenovaný do PDF. Nejde v něm hledat, v mobilu se čte špatně a nevidomý rodič se čtečkou obrazovky z něj nepřečte ani slovo.",
         "after": "Dokumenty jsou **čitelný text** nebo přehledný soubor. Dá se v nich hledat, přečte je čtečka obrazovky a v telefonu se nemusí zvětšovat prsty.",
-        "ai": ["Při převodu starého webu označí dokumenty, které jsou jen sken", "Připraví z nich čitelný text, člověk ho zkontroluje proti originálu"]
+        "ai": [
+          "Při převodu starého webu označí dokumenty, které jsou jen sken",
+          "Připraví z nich čitelný text, člověk ho zkontroluje proti originálu"
+        ]
       }
     ]
   },
@@ -129,24 +153,76 @@
     "title": "Co se s webem děje během jednoho běžného dne",
     "intro": "Asistent hlídá obsah a připravuje návrhy. Na web jde **jen to, co schválí odpovědná osoba**, a každá změna je dohledatelná.",
     "agents": [
-      { "name": "Aktuality", "owner": "vedení školy", "level": "L1" },
-      { "name": "Kontrola obsahu", "owner": "správce webu za instituci", "level": "L1" },
-      { "name": "Provoz webu", "owner": "PeakFlow, provoz a zálohy", "level": "L3" }
+      {
+        "name": "Aktuality",
+        "owner": "vedení školy",
+        "level": "L1"
+      },
+      {
+        "name": "Kontrola obsahu",
+        "owner": "správce webu za instituci",
+        "level": "L1"
+      },
+      {
+        "name": "Provoz webu",
+        "owner": "PeakFlow, provoz a zálohy",
+        "level": "L3"
+      }
     ],
     "events": [
-      { "who": "Provoz webu", "text": "Noční záloha webu proběhla v pořádku", "tone": "ok" },
-      { "who": "Kontrola obsahu", "text": "Na úvodní stránce visí pozvánka na akci, která proběhla 14. 11.", "tone": "warn" },
-      { "who": "Aktuality", "text": "Návrh aktuality „V pátek zavřeno“ čeká na schválení vedení", "tone": "warn" },
-      { "who": "Kontrola obsahu", "text": "Jídelníček na tento týden je na webu, všech 5 dní vyplněno", "tone": "ok" },
-      { "who": "Kontrola obsahu", "text": "Školní řád je jen sken, navržen k nahrazení čitelnou verzí", "tone": "info" },
-      { "who": "Aktuality", "text": "Aktualita zveřejněna po schválení, napsala ji učitelka třídy Berušky", "tone": "ok" },
-      { "who": "Provoz webu", "text": "Kontrola přístupnosti: 2 nové fotky bez popisku, seznam odeslán autorce", "tone": "info" }
+      {
+        "who": "Provoz webu",
+        "text": "Noční záloha webu proběhla v pořádku",
+        "tone": "ok"
+      },
+      {
+        "who": "Kontrola obsahu",
+        "text": "Na úvodní stránce visí pozvánka na akci, která proběhla 14. 11.",
+        "tone": "warn"
+      },
+      {
+        "who": "Aktuality",
+        "text": "Návrh aktuality „V pátek zavřeno“ čeká na schválení vedení",
+        "tone": "warn"
+      },
+      {
+        "who": "Kontrola obsahu",
+        "text": "Jídelníček na tento týden je na webu, všech 5 dní vyplněno",
+        "tone": "ok"
+      },
+      {
+        "who": "Kontrola obsahu",
+        "text": "Školní řád je jen sken, navržen k nahrazení čitelnou verzí",
+        "tone": "info"
+      },
+      {
+        "who": "Aktuality",
+        "text": "Aktualita zveřejněna po schválení, napsala ji učitelka třídy Berušky",
+        "tone": "ok"
+      },
+      {
+        "who": "Provoz webu",
+        "text": "Kontrola přístupnosti: 2 nové fotky bez popisku, seznam odeslán autorce",
+        "tone": "info"
+      }
     ],
     "kpis": [
-      { "value": "3", "label": "aktuality tento týden" },
-      { "value": "1", "label": "čeká na schválení" },
-      { "value": "2", "label": "dokumenty ke kontrole" },
-      { "value": "4", "label": "lidé umí přidat aktualitu" }
+      {
+        "value": "3",
+        "label": "aktuality tento týden"
+      },
+      {
+        "value": "1",
+        "label": "čeká na schválení"
+      },
+      {
+        "value": "2",
+        "label": "dokumenty ke kontrole"
+      },
+      {
+        "value": "4",
+        "label": "lidé umí přidat aktualitu"
+      }
     ]
   },
   "features": {
@@ -189,7 +265,11 @@
   },
   "table": {
     "title": "Přístupnost a povinné informace: co se koho týká",
-    "head": ["Instituce", "Zákon o přístupnosti (č. 99/2019 Sb.)", "Co dál patří na web"],
+    "head": [
+      "Instituce",
+      "Zákon o přístupnosti (č. 99/2019 Sb.)",
+      "Co dál patří na web"
+    ],
     "rows": [
       [
         "Škola a školské zařízení",
@@ -317,8 +397,16 @@
     }
   ],
   "related": {
-    "landings": ["tvorba-webu", "sprava-webu-a-hostingu", "google-workspace"],
-    "articles": ["web-skoly-povinne-informace", "kolik-stoji-web", "sprava-webu-co-obnasi"]
+    "landings": [
+      "tvorba-webu",
+      "sprava-webu-a-hostingu",
+      "google-workspace"
+    ],
+    "articles": [
+      "web-skoly-povinne-informace",
+      "kolik-stoji-web",
+      "sprava-webu-co-obnasi"
+    ]
   },
   "cta": {
     "title": "Chcete vidět, jak by mohl vypadat nový web vaší instituce?",

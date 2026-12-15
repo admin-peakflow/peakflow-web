@@ -1,6 +1,6 @@
 {
   "slug": "ai-asistenti",
-  "draft": true,
+  "draft": false,
   "navTitle": "AI asistenti",
   "title": "AI asistent pro firmy a chatbot na web z vašich podkladů",
   "description": "AI asistent pro firmy odpovídá zákazníkům i kolegům z vašich dokumentů a ceníků, poptávku z webu založí v CRM. Za 30 minut řekneme, jestli se vám vyplatí.",
@@ -32,15 +32,30 @@
       "**Doporučuji:** 4 poptávky založit v Raynetu a doplnit odpověď k dopravě."
     ],
     "sources": [
-      ["Chat na webu · pá–ne", "27 rozhovorů, 4 s kontaktem"],
-      ["Raynet · dnes 7:00", "2 firmy už v CRM jsou, 2 nové"],
-      ["Ceník 2026", "Dodací lhůty a doprava, str. 3"]
+      [
+        "Chat na webu · pá–ne",
+        "27 rozhovorů, 4 s kontaktem"
+      ],
+      [
+        "Raynet · dnes 7:00",
+        "2 firmy už v CRM jsou, 2 nové"
+      ],
+      [
+        "Ceník 2026",
+        "Dodací lhůty a doprava, str. 3"
+      ]
     ],
     "approval": {
       "title": "Založit 4 poptávky a navrhnout novou odpověď?",
       "rows": [
-        ["Poptávky", "4 záznamy v Raynetu i s rozhovorem, přiřazené obchodníkům (koncept)"],
-        ["Nová znalost", "Odpověď k dopravě na Slovensko, schválí vedoucí expedice (koncept)"]
+        [
+          "Poptávky",
+          "4 záznamy v Raynetu i s rozhovorem, přiřazené obchodníkům (koncept)"
+        ],
+        [
+          "Nová znalost",
+          "Odpověď k dopravě na Slovensko, schválí vedoucí expedice (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -80,9 +95,33 @@
     "title": "Kolik vás dnes stojí odpovídání na stejné otázky?",
     "intro": "Sečtěte čas lidí, kteří odpovídají zákazníkům na webu, v e-mailu a po telefonu, a kolegů, které vyrušují dotazy nováčků. Počítáme 21 pracovních dní v měsíci.",
     "inputs": [
-      { "id": "people", "label": "Kolik lidí odpovídá na opakované dotazy", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 3 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 240, "step": 5, "value": 40 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 450 }
+      {
+        "id": "people",
+        "label": "Kolik lidí odpovídá na opakované dotazy",
+        "unit": "os.",
+        "min": 1,
+        "max": 30,
+        "step": 1,
+        "value": 3
+      },
+      {
+        "id": "minutesPerDay",
+        "label": "Kolik minut denně na tom každý stráví",
+        "unit": "min",
+        "min": 10,
+        "max": 240,
+        "step": 5,
+        "value": 40
+      },
+      {
+        "id": "hourlyCost",
+        "label": "Hodinové náklady na člověka",
+        "unit": "Kč/h",
+        "min": 200,
+        "max": 1500,
+        "step": 50,
+        "value": 450
+      }
     ],
     "formula": "hoursMonth",
     "resultLabel": "Opakované odpovědi vás stojí",
@@ -96,19 +135,28 @@
         "label": "Poptávka v pátek večer",
         "before": "Zákazník na webu nenašel odpověď, nechal e-mail a odešel. V pondělí mu obchodník volá a zjistí, že už nakoupil jinde.",
         "after": "Zákazník dostane odpověď hned z platného ceníku. Když chce cenu na míru, asistent sebere zadání a v pondělí ráno **čeká poptávka i s celým rozhovorem**.",
-        "ai": ["Připraví záznam poptávky v Raynetu, obchodník ho jedním potvrzením uloží", "Pozná, že firma už v CRM je, a nezaloží ji podruhé"]
+        "ai": [
+          "Připraví záznam poptávky v Raynetu, obchodník ho jedním potvrzením uloží",
+          "Pozná, že firma už v CRM je, a nezaloží ji podruhé"
+        ]
       },
       {
         "label": "Nováček v týmu",
         "before": "Kde je aktuální ceník, jak se zakládá zakázka, komu volat kvůli reklamaci. Nováček se ptá nejvytíženějších kolegů a ti odbíhají od práce.",
         "after": "Nováček se zeptá asistenta ve firemním chatu. Dostane odpověď z postupu a **odkaz na dokument**, kde si ji ověří.",
-        "ai": ["Odpovídá jen z toho, k čemu má tazatel přístup", "Co neví, předá správnému kolegovi i s otázkou"]
+        "ai": [
+          "Odpovídá jen z toho, k čemu má tazatel přístup",
+          "Co neví, předá správnému kolegovi i s otázkou"
+        ]
       },
       {
         "label": "Dvě různé ceny",
         "before": "Na disku je pět verzí ceníku a každý odpovídá z jiné. Zákazník dostane od dvou lidí dvě ceny a pak se řeší, která platí.",
         "after": "Asistent odpovídá **jen z platného ceníku** a u odpovědi ukáže, ze kterého. Slevu ani cenu na míru neslíbí.",
-        "ai": ["Upozorní, když se dotazy opakovaně týkají položky, která v ceníku chybí", "Opravenou odpověď navrhne jako novou znalost, do paměti ji pustí vlastník ceníku"]
+        "ai": [
+          "Upozorní, když se dotazy opakovaně týkají položky, která v ceníku chybí",
+          "Opravenou odpověď navrhne jako novou znalost, do paměti ji pustí vlastník ceníku"
+        ]
       }
     ]
   },
@@ -142,24 +190,76 @@
     "title": "Co asistent za den vyřídí a co předá lidem",
     "intro": "Odpovídá z vašich podkladů, co neví, předá člověku. Do CRM a do znalostí firmy zapisuje **jen po schválení**.",
     "agents": [
-      { "name": "Chatbot na webu", "owner": "vedoucí obchodu", "level": "L2" },
-      { "name": "Interní asistent", "owner": "vedoucí provozu", "level": "L1" },
-      { "name": "Správa znalostí", "owner": "vlastník podkladů", "level": "L1" }
+      {
+        "name": "Chatbot na webu",
+        "owner": "vedoucí obchodu",
+        "level": "L2"
+      },
+      {
+        "name": "Interní asistent",
+        "owner": "vedoucí provozu",
+        "level": "L1"
+      },
+      {
+        "name": "Správa znalostí",
+        "owner": "vlastník podkladů",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Chatbot na webu", "text": "14 dotazů na dodání a reklamace zodpovězeno, u každého zdroj", "tone": "ok" },
-      { "who": "Interní asistent", "text": "Nováček v expedici: 6 otázek k reklamacím, odpovědi z postupu", "tone": "ok" },
-      { "who": "Chatbot na webu", "text": "Poptávka na 120 ks, koncept záznamu v Raynetu čeká na obchodníka", "tone": "warn" },
-      { "who": "Chatbot na webu", "text": "Dotaz na slevu předán obchodníkovi i s celým rozhovorem", "tone": "info" },
-      { "who": "Správa znalostí", "text": "Doprava na Slovensko nad 30 kg: odpověď chybí, přidáno do seznamu", "tone": "warn" },
-      { "who": "Správa znalostí", "text": "Návrh nové odpovědi k dopravě čeká na schválení vedoucího expedice", "tone": "info" },
-      { "who": "Raynet", "text": "Poptávka založena po schválení obchodníkem", "tone": "ok" }
+      {
+        "who": "Chatbot na webu",
+        "text": "14 dotazů na dodání a reklamace zodpovězeno, u každého zdroj",
+        "tone": "ok"
+      },
+      {
+        "who": "Interní asistent",
+        "text": "Nováček v expedici: 6 otázek k reklamacím, odpovědi z postupu",
+        "tone": "ok"
+      },
+      {
+        "who": "Chatbot na webu",
+        "text": "Poptávka na 120 ks, koncept záznamu v Raynetu čeká na obchodníka",
+        "tone": "warn"
+      },
+      {
+        "who": "Chatbot na webu",
+        "text": "Dotaz na slevu předán obchodníkovi i s celým rozhovorem",
+        "tone": "info"
+      },
+      {
+        "who": "Správa znalostí",
+        "text": "Doprava na Slovensko nad 30 kg: odpověď chybí, přidáno do seznamu",
+        "tone": "warn"
+      },
+      {
+        "who": "Správa znalostí",
+        "text": "Návrh nové odpovědi k dopravě čeká na schválení vedoucího expedice",
+        "tone": "info"
+      },
+      {
+        "who": "Raynet",
+        "text": "Poptávka založena po schválení obchodníkem",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "38", "label": "dotazů dnes zodpovězeno" },
-      { "value": "3", "label": "poptávky v Raynetu" },
-      { "value": "4", "label": "předáno lidem" },
-      { "value": "1", "label": "otázka bez odpovědi" }
+      {
+        "value": "38",
+        "label": "dotazů dnes zodpovězeno"
+      },
+      {
+        "value": "3",
+        "label": "poptávky v Raynetu"
+      },
+      {
+        "value": "4",
+        "label": "předáno lidem"
+      },
+      {
+        "value": "1",
+        "label": "otázka bez odpovědi"
+      }
     ]
   },
   "features": {
@@ -240,15 +340,47 @@
   },
   "table": {
     "title": "Co asistent udělá sám a co nechává lidem",
-    "head": ["Situace", "Co udělá asistent", "Co zůstává na člověku"],
+    "head": [
+      "Situace",
+      "Co udělá asistent",
+      "Co zůstává na člověku"
+    ],
     "rows": [
-      ["Zákazník se ptá na dodání, rozměry nebo reklamaci", "Odpoví z podkladů a ukáže zdroj", "Hlídá, aby podklady platily"],
-      ["Zákazník chce cenu na míru nebo slevu", "Sebere zadání a založí poptávku v CRM", "Obchodník spočítá a pošle nabídku"],
-      ["Zákazník chce termín dodání nebo montáže", "Řekne termín, jen když ho má v podkladech", "Termín, který v podkladech není, potvrdí obchodník"],
-      ["Kolega se ptá na postup", "Odpoví z postupu a odkáže na dokument", "Vlastník postupu ho drží aktuální"],
-      ["Odpověď v podkladech není", "Řekne, že neví, a dotaz předá", "Odpoví a rozhodne, jestli se odpověď uloží"],
-      ["Někdo opraví špatnou odpověď", "Navrhne novou znalost", "Schválí ji, teprve pak ji asistent používá"],
-      ["Stížnost nebo citlivá věc", "Předá ji hned člověku", "Řeší ji od začátku do konce"]
+      [
+        "Zákazník se ptá na dodání, rozměry nebo reklamaci",
+        "Odpoví z podkladů a ukáže zdroj",
+        "Hlídá, aby podklady platily"
+      ],
+      [
+        "Zákazník chce cenu na míru nebo slevu",
+        "Sebere zadání a založí poptávku v CRM",
+        "Obchodník spočítá a pošle nabídku"
+      ],
+      [
+        "Zákazník chce termín dodání nebo montáže",
+        "Řekne termín, jen když ho má v podkladech",
+        "Termín, který v podkladech není, potvrdí obchodník"
+      ],
+      [
+        "Kolega se ptá na postup",
+        "Odpoví z postupu a odkáže na dokument",
+        "Vlastník postupu ho drží aktuální"
+      ],
+      [
+        "Odpověď v podkladech není",
+        "Řekne, že neví, a dotaz předá",
+        "Odpoví a rozhodne, jestli se odpověď uloží"
+      ],
+      [
+        "Někdo opraví špatnou odpověď",
+        "Navrhne novou znalost",
+        "Schválí ji, teprve pak ji asistent používá"
+      ],
+      [
+        "Stížnost nebo citlivá věc",
+        "Předá ji hned člověku",
+        "Řeší ji od začátku do konce"
+      ]
     ]
   },
   "proof": {
@@ -323,7 +455,12 @@
     }
   ],
   "related": {
-    "landings": ["second-brain", "automatizace", "tvorba-webu", "raynet"],
+    "landings": [
+      "second-brain",
+      "automatizace",
+      "tvorba-webu",
+      "raynet"
+    ],
     "articles": [
       "servery-mimo-eu-gdpr",
       "ai-chatbot-na-web",
