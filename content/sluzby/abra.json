@@ -2,416 +2,296 @@
   "slug": "abra",
   "draft": true,
   "navTitle": "Napojení na ABRU",
-  "title": "Napojení na ABRA Flexi a Gen: e-shop a CRM bez přepisování",
-  "description": "Napojení na ABRA Flexi a Gen: objednávky z e-shopu a faktury z CRM vznikají v ABŘE samy, účetní řeší jen výjimky. Shoptet i Raynet. 30 minut nezávazně.",
-  "kicker": "ABRA Flexi · ABRA Gen · napojení a automatizace",
-  "h1": "Napojení na ABRA Flexi a ABRA Gen: objednávky, faktury a sklad bez přepisování",
-  "lead": "Napojíme ABRU na e-shop, CRM, sklad a schránku, kam chodí faktury. Objednávky, doklady a skladové pohyby se mezi systémy předávají samy a obchod vidí, co je zaplacené. Co nesedí, dostane k rozhodnutí člověk.",
-  "hero": {
-    "points": [
-      "Objednávky ze Shoptetu a vyhrané obchody z Raynetu vzniknou v ABŘE jako doklady, bez opisování",
-      "Stav úhrady a zásob se vrací do e-shopu i k obchodníkovi",
-      "Faktury dodavatelů z e-mailu připravené k zaúčtování",
-      "Do ABRY se zapisuje **jen to, co projde kontrolou**, výjimky jdou člověku"
-    ]
+  "title": "Napojení na ABRU: e-shop, sklad a kontrola účetnictví",
+  "description": "Napojení ABRY na Shoptet, sklad a vlastní aplikace. U Dreamy sedí zásoby 7 029 variant se skladem a vedení má každé ráno seznam toho, co v účetnictví řešit.",
+  "pageType": "integrace",
+  "accent": "blue",
+  "kicker": "ABRA · Shoptet · sklad a přehledy",
+  "h1": "Napojení na ABRU: e-shop, sklad a ranní seznam toho, co v účetnictví řešit",
+  "lead": "Pro firmy, které vedou doklady a zásoby v ABŘE a prodávají přes e-shop. Dreamy se čtyřmi prodejnami má na ABRU a Shoptet napojenou vlastní aplikaci: zásoby 7 029 variant sedí se skladem a vedení každé ráno dostane seznam „Dnes řešit“.",
+  "heroVisual": {
+    "kind": "flow",
+    "nodes": [
+      {
+        "name": "Shoptet",
+        "note": "objednávky, faktury z e-shopu a zásoby, které vidí zákazník",
+        "proven": true
+      },
+      {
+        "name": "ABRA",
+        "note": "zdroj pravdy o dokladech, skladu a penězích, napojení z ní čte",
+        "proven": true
+      },
+      {
+        "name": "Aplikace a přehledy",
+        "note": "sklad, prodejny a čísla pro vedení z dat ABRY",
+        "proven": true
+      },
+      {
+        "name": "Ranní seznam „Dnes řešit“",
+        "note": "nic nezapisuje, jen upozorní účetní a vedení",
+        "proven": true
+      }
+    ],
+    "caption": "Takhle tečou data u Dreamy. Hlídač i přehledy z ABRY jen čtou, opravy v účetnictví dělá člověk."
   },
-  "demo": {
-    "label": "Second Brain · ABRA",
-    "ask": "Co z objednávek od včerejška se nedostalo do ABRY a proč?",
-    "tools": [
-      "**Shoptet** · 46 objednávek od včera",
-      "**Raynet** · 3 vyhrané obchody",
-      "**ABRA Flexi** · přijaté objednávky, adresář a zásoby",
-      "**ARES** · ověření odběratelů"
-    ],
-    "answer": [
-      "**Od včera 49 objednávek, 45 je v ABŘE jako doklady**",
-      "- 2 ze Shoptetu: e-shop ukazoval 6 kusů, ABRA má 0. Čekají na sklad.",
-      "- 1 z Shoptetu má jinou sazbu DPH než ceník, čeká na účetní.",
-      "- 1 obchod z Raynetu: odběratel Gama chybí v adresáři ABRY, v ARES je dohledaný.",
-      "**Doporučuji:** odběratele Gama založit podle ARES a fakturu připravit jako koncept."
-    ],
-    "sources": [
-      [
-        "Shoptet · dnes 7:10",
-        "46 objednávek od včerejších 7:00"
-      ],
-      [
-        "Raynet · dnes 7:05",
-        "3 obchodní případy ve stavu vyhráno"
-      ],
-      [
-        "ABRA Flexi · dnes 7:10",
-        "Přijaté objednávky, adresář firem, stav zásob"
-      ],
-      [
-        "ARES · dnes 7:11",
-        "Odběratel Gama, IČO a sídlo ověřeny"
-      ]
-    ],
-    "approval": {
-      "title": "Založit odběratele Gama a připravit fakturu?",
-      "rows": [
-        [
-          "Adresář ABRY",
-          "Odběratel Gama podle ARES (koncept)"
-        ],
-        [
-          "Faktura",
-          "Z obchodu v Raynetu, 86 900 Kč bez DPH (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Zapsáno do ABRY po vašem schválení · uloženo v auditním záznamu"
-    }
+  "proofBar": {
+    "items": [
+      "dreamy-data.max5",
+      "dreamy-data.varianty",
+      "dreamy-app.kontroly"
+    ]
   },
   "pains": {
-    "title": "Poznáváte se?",
+    "kicker": "Co řešíme",
+    "title": "ABRA a e-shop si každý vedou svou pravdu",
     "items": [
       {
-        "title": "Objednávka napsaná dvakrát",
-        "body": "Zákazník objedná v e-shopu a někdo pak tutéž objednávku zakládá v ABŘE. Odběratel, položky, doprava, sleva. Každá objednávka znovu a každý překlep se pak dohledává ve skladu i v účtárně."
+        "title": "Chyba vyleze až při uzávěrce",
+        "body": "Záloha bez dokladu. Faktura z e-shopu, která do ABRY nedorazila. Celý měsíc si toho nikdo nevšimne a pak to účetní dohledává po večerech."
       },
       {
-        "title": "Obchodník neví, kdo zaplatil",
-        "body": "Faktury a úhrady jsou v ABŘE, obchodník pracuje v CRM. Na otázku „zaplatili už?“ odpovídá účtárna, a to jen když zrovna stihne zvednout telefon."
+        "title": "Pět kusů v ABŘE, deset na e-shopu",
+        "body": "Stavy se dorovnávají exportem jednou denně. Když ho někdo vynechá, prodáte zboží, které ve skladu není, a zákazníkovi voláte, že bude zpoždění."
       },
       {
-        "title": "Sklad ukazuje dvě různá čísla",
-        "body": "ABRA říká pět kusů, e-shop deset. Stavy se dorovnávají exportem jednou denně, a když se zapomene, prodáte zboží, které nemáte."
+        "title": "Import, kterému už nikdo nerozumí",
+        "body": "Převod objednávek do ABRY kdysi nastavil externista. Po aktualizaci se zasekl, nikdo neví proč, a obchodní podpora zase opisuje doklady ručně."
       },
       {
-        "title": "Importy, kterým nikdo nerozumí",
-        "body": "Import do ABRY kdysi nastavil kolega nebo externista. Po aktualizaci přestal fungovat a nikdo neví proč. Mezitím se doklady zase opisují ručně."
-      },
-      {
-        "title": "Hotový konektor umí jen půlku",
-        "body": "Objednávky přenese, ale druhý sklad, B2B ceník nebo střediska už ne. Zbytek se dodělává ručně a nikdo si není jistý, co přišlo samo a co ne."
-      },
-      {
-        "title": "Faktury dodavatelů na konci měsíce",
-        "body": "PDF leží v několika schránkách. Účetní je ke konci měsíce dohledává, opisuje do ABRY a ptá se kolegů, kdo co objednal."
-      }
-    ]
-  },
-  "story": {
-    "title": "Tři situace, které kolem ABRY znáte",
-    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po napojení a co k tomu přidá AI.",
-    "tabs": [
-      {
-        "label": "Objednávka napsaná dvakrát",
-        "before": "Zákazník objedná v e-shopu a obchodní podpora tutéž objednávku zakládá v ABŘE. Odběratel, položky, doprava, sleva. Překlep se pak hledá ve skladu i v účtárně.",
-        "after": "Objednávka ze Shoptetu vznikne v ABŘE sama, se zákazníkem, položkami i platbou. Co neprojde kontrolou, **dostane člověk s důvodem**.",
-        "ai": [
-          "Objednávky odběratelů z e-mailu v PDF nebo Excelu připraví jako doklad ke kontrole",
-          "Upozorní, když stejná objednávka přišla dvakrát"
-        ]
-      },
-      {
-        "label": "Zaplatili už?",
-        "before": "Obchodník pracuje v Raynetu, úhrady jsou v ABŘE. Na otázku „zaplatili už?“ odpovídá účtárna, když zrovna stihne zvednout telefon.",
-        "after": "Úhrada z ABRY se propíše k firmě v Raynetu. Obchodník vidí **vystavené faktury a co je po splatnosti** bez telefonu do účtárny.",
-        "ai": [
-          "Navrhne, ke které faktuře patří platba bez variabilního symbolu, a účetní potvrdí",
-          "Ráno upozorní na klienta, kterému chystáte nabídku, a přitom má fakturu po splatnosti"
-        ]
-      },
-      {
-        "label": "Dvě čísla na skladě",
-        "before": "ABRA říká pět kusů, e-shop deset. Stavy se dorovnávají exportem jednou denně, a když se zapomene, prodáte zboží, které nemáte.",
-        "after": "O zásobách rozhoduje ABRA a e-shop je přebírá. Výdejka vznikne z expedované objednávky a rozdíl se ukáže **dřív, než na něj narazí zákazník**.",
-        "ai": [
-          "Upozorní na zboží, které dojde dřív, než dorazí objednávka od dodavatele",
-          "Připraví návrh objednávky dodavateli, odeslání schvaluje nákup"
-        ]
+        "title": "Čísla pro vedení z Excelu",
+        "body": "Marže a pohledávky skládá někdo z exportů ABRY a z e-shopu. Než tabulka vznikne, je týden stará a nikdo neví, která verze platí."
       }
     ]
   },
   "how": {
-    "title": "Jak napojení na ABRU funguje: co do ní teče a co se z ní vrací",
-    "intro": "ABRA zůstává zdrojem pravdy o dokladech, skladu a penězích. Do ní tečou podklady z míst, kde vznikají, ven se vrací to, co potřebuje obchod, sklad a vedení. Obecně o propojování firemních systémů píšeme na stránce [Propojení systémů](/propojeni-systemu/).",
+    "kicker": "Jak to funguje",
+    "title": "Kudy data tečou a kdo smí do ABRY sáhnout",
+    "intro": "O dokladech, zásobách a penězích rozhoduje ABRA. E-shop od ní přebírá stav skladu, aplikace a přehledy z ní čtou. Obecně o propojování firemních systémů píšeme na stránce [Propojení systémů](/propojeni-systemu/).",
     "steps": [
       {
-        "title": "Podklad vznikne tam, kde se pracuje",
-        "body": "Objednávka v Shoptetu, vyhraný obchodní případ v Raynetu, faktura dodavatele v e-mailu. Nikdo nic neexportuje ani nepřepisuje."
+        "title": "Napojení začne čtením",
+        "body": "Z ABRY se načítají doklady, adresář a zásoby, ze Shoptetu objednávky a jejich stav. Do účetnictví se v tuhle chvíli nezapisuje vůbec nic."
       },
       {
-        "title": "Kontrola před zápisem",
-        "body": "Než doklad vznikne, ověří se odběratel, IČO, ceny, sklad a číselná řada. Stejná objednávka nevznikne dvakrát."
+        "title": "Obě strany se porovnají",
+        "body": "Zásoby na e-shopu proti skladu v ABŘE, faktury z e-shopu proti dokladům. Stejně tak platby z banky. Rozdíl se zapíše i s důvodem."
       },
       {
-        "title": "Doklad v ABŘE",
-        "body": "Přijatá objednávka, faktura, záloha, příjemka nebo výdejka se zapíše tam, kam patří, se správným střediskem a řadou."
+        "title": "Ráno seznam pro účetní",
+        "body": "U Dreamy je v něm nejvýš pět věcí na dnešek, zbytek jde do přílohy. Co opravit hned a co poslat obchodu, rozhodne účetní.",
+        "human": true
       },
       {
-        "title": "Výjimky jdou člověku",
-        "body": "Neznámý odběratel, jiná sazba DPH, zboží, které chybí na skladě. Nic z toho se naslepo nezapíše. Účetní nebo sklad dostane přehled, co se zaseklo a proč."
-      },
-      {
-        "title": "Zpátky ven",
-        "body": "Úhrada se propíše k obchodu v CRM i k objednávce v e-shopu, stav zásob z ABRY do e-shopu. Obchodník i zákazník vidí stav bez telefonu."
+        "title": "Zápis až po souběhu",
+        "body": "Když chcete, aby doklady do ABRY vznikaly z e-shopu nebo z aplikace, nejdřív se chystají jen jako koncepty. Naostro se zapisuje, až koncepty souhlasí s tím, co by účetní zapsala ručně."
       }
     ]
   },
-  "feed": {
-    "title": "Co se kolem ABRY děje, zatímco děláte jinou práci",
-    "intro": "Agenti doklady připraví, zkontrolují a nahlásí výjimky. Do ABRY zapisují **jen po schválení** a každý krok je dohledatelný.",
-    "agents": [
-      {
-        "name": "Objednávky do ABRY",
-        "owner": "obchodní podpora",
-        "level": "L2"
-      },
-      {
-        "name": "Úhrady a saldo",
-        "owner": "účetní",
-        "level": "L1"
-      },
-      {
-        "name": "Zásoby",
-        "owner": "vedoucí skladu",
-        "level": "L1"
-      },
-      {
-        "name": "Faktury dodavatelů",
-        "owner": "účetní",
-        "level": "L1"
-      }
-    ],
-    "events": [
-      {
-        "who": "Objednávky do ABRY",
-        "text": "45 objednávek ze Shoptetu a Raynetu zapsáno do ABRY po schválení",
-        "tone": "ok"
-      },
-      {
-        "who": "Zásoby",
-        "text": "U 2 položek e-shop ukazoval 6 kusů, ABRA 0. Objednávky čekají na sklad",
-        "tone": "warn"
-      },
-      {
-        "who": "Úhrady a saldo",
-        "text": "12 úhrad z ABRY spárováno s fakturami, přehled pro obchod připraven",
-        "tone": "ok"
-      },
-      {
-        "who": "Úhrady a saldo",
-        "text": "Platba 18 400 Kč bez variabilního symbolu, návrh párování čeká na účetní",
-        "tone": "warn"
-      },
-      {
-        "who": "Faktury dodavatelů",
-        "text": "9 faktur ze schránky ověřeno v ARES a připraveno k zaúčtování",
-        "tone": "info"
-      },
-      {
-        "who": "Faktury dodavatelů",
-        "text": "Faktura od dodavatele Beta nemá objednávku, poslána nákupu k vyjasnění",
-        "tone": "info"
-      },
-      {
-        "who": "Zásoby",
-        "text": "Zásoby v ABŘE a v e-shopu porovnány, další rozdíl nenalezen",
-        "tone": "ok"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "45/49",
-        "label": "objednávek v ABŘE bez opisování"
-      },
-      {
-        "value": "4",
-        "label": "objednávky čekají na člověka"
-      },
-      {
-        "value": "12",
-        "label": "úhrad spárováno s fakturami"
-      },
-      {
-        "value": "9",
-        "label": "faktur připraveno k zaúčtování"
-      }
-    ]
-  },
-  "features": {
-    "title": "Co na ABRA Flexi a ABRA Gen napojujeme",
-    "intro": "Nemusíte brát všechno najednou. Začneme tam, kde se dnes přepisuje nejvíc, a další propojení přidáme, až první běží.",
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Co Dreamy z napojené ABRY má",
     "items": [
       {
-        "title": "Propojení e-shopu s ABROU (Shoptet)",
-        "body": "Objednávky ze Shoptetu vzniknou v ABŘE se zákazníkem, položkami, dopravou i platbou. Stav úhrady a zásoby se vrací do e-shopu. Má to smysl hlavně tam, kde hotový doplněk nepokryje sety, víc skladů nebo B2B ceníky. Další úpravy e-shopu řešíme na stránce [Shoptet](/shoptet/)."
+        "ref": "dreamy-data.rano",
+        "title": "Banka, lhůty, zálohy bez dokladu a faktury z e-shopu v jednom ranním e-mailu."
       },
       {
-        "title": "Propojení Raynetu a ABRY",
-        "body": "Vyhraný obchodní případ v Raynetu založí v ABŘE fakturu nebo zálohu. U firmy v Raynetu pak obchodník vidí vystavené faktury a co je po splatnosti. Raynet zavádíme a rozšiřujeme, s výběrem tarifu a licencí pomůžeme, víc na stránce [Raynet CRM](/raynet/)."
+        "ref": "dreamy-data.varianty",
+        "title": "Zákazník na e-shopu vidí stejný stav zásob jako sklad v ABŘE."
       },
       {
-        "title": "Přijaté faktury z e-mailu",
-        "body": "Faktury dodavatelů ze schránky se vytěží, zkontrolují proti ARES a objednávce a připraví k zaúčtování v ABŘE. Účetní je projde a potvrdí. Samotné [vytěžování faktur](/vytezovani-faktur/) děláme i bez dalších napojení."
+        "ref": "dreamy-data.prehledy",
+        "title": "Marže, pohledávky a nadzásoba z dat ABRY, bez exportů do Excelu."
       },
       {
-        "title": "Sklad a expedice",
-        "body": "O zásobách rozhoduje ABRA a e-shop je přebírá. Výdejka vznikne z expedované objednávky, číslo zásilky se vrátí zákazníkovi. Rozdíl mezi systémy se ukáže dřív, než na něj narazí zákazník."
-      },
-      {
-        "title": "B2B objednávky z e-mailu",
-        "body": "Objednávky odběratelů v PDF nebo v Excelu se načtou do ABRY jako přijaté objednávky. Obchodní podpora je kontroluje, místo aby je opisovala."
-      },
-      {
-        "title": "Přehledy pro vedení",
-        "body": "Tržby, marže, saldo a zásoby z ABRY spojené s daty z e-shopu a CRM. Pondělní přehled se poskládá sám, komentář k němu dál píše člověk. Víc na stránce [Reporting](/reporting/)."
-      },
-      {
-        "title": "Převzetí starých importů",
-        "body": "Máte importy nebo skripty po někom, kdo už ve firmě není? Sepíšeme, co dnes do ABRY teče a odkud, a rozhodneme s vámi, co nechat a co nahradit. Když ABRA přestává stačit celá, probereme i [ERP na míru](/erp/)."
-      },
-      {
-        "title": "Hlídané napojení",
-        "body": "O každém dokladu víte, jestli do ABRY dorazil. Když ABRA zrovna neběží, nic se neztratí a doklady se doplní, jakmile je zpátky. O výpadku víte dřív než zákazník."
+        "title": "Hlídač do účetnictví nesahá.",
+        "body": "Jen upozorní. Opravu v ABŘE dělá účetní, takže za každým zápisem stojí konkrétní člověk."
       }
     ]
   },
+  "references": {
+    "kicker": "Reference",
+    "title": "Dreamy: čtyři prodejny, e-shop a ABRA uprostřed",
+    "intro": "Obě karty jsou z jedné firmy, každá ukazuje jinou vrstvu nad ABROU. Napojení na [Shoptet](/shoptet/) a samotný e-shop popisujeme zvlášť.",
+    "items": [
+      {
+        "key": "dreamy-app",
+        "angle": "Interní aplikace pro sklad, prodejny, logistiku a obchod je napojená na ABRU a Shoptet. Čísla o dokladech a zásobách si bere z ABRY, do tabulek se neopisují.",
+        "numbers": [
+          "dreamy-app.kontroly"
+        ],
+        "image": "/aplikace/dreamyapp-prehled.webp"
+      },
+      {
+        "key": "dreamy-data",
+        "angle": "Hlídač účetnictví a kontrola zásob běží nad daty z ABRY a e-shopu. Ukážou, kde se e-shop a ABRA rozešly, a ráno to pošlou vedení.",
+        "numbers": [
+          "dreamy-data.max5",
+          "dreamy-data.varianty"
+        ],
+        "image": "/ukazky/dreamyapp-eshop-sklad.webp"
+      }
+    ]
+  },
+  "midCta": {
+    "text": "Nevíte, co z ABRY vytáhnout jako první? V katalogu 15 automatizací, který vám pošleme e-mailem, najdete u každé, co k ní potřebujete.",
+    "button": "Poslat katalog",
+    "href": "/katalog/"
+  },
   "table": {
-    "title": "ABRA Flexi a ABRA Gen: v čem se pro napojení liší (podle výrobce, stav k 14. 12. 2026)",
+    "kicker": "Doplněk, nebo napojení",
+    "title": "Na co hotový doplněk pro ABRU stačí a na co už ne",
+    "intro": "Pro Shoptet existuje v katalogu doplňků několik napojení na ABRA Flexi i doplněk pro ABRA Gen ([doplňky Shoptetu, Účetnictví](https://doplnky.shoptet.cz/category/ucetnictvi), stav k 15. 12. 2026). Na běžný e-shop s jedním skladem často stačí.",
     "head": [
-      "Oblast",
-      "ABRA Flexi",
-      "ABRA Gen"
+      "Co potřebujete",
+      "Hotový doplněk",
+      "Napojení od nás"
     ],
     "rows": [
       [
-        "Rozhraní pro jiné systémy",
-        "Flexi má rozhraní, přes které jde data číst i zapisovat ([dokumentace výrobce](https://podpora.flexibee.eu/en/collections/2592813-rest-api-documentation)).",
-        "ABRA Gen má rozhraní pro čtení i zápis dat. Výrobce ho uvádí mimo jiné pro napojení e-shopů a CRM ([API v ABRA Gen](https://www.abra.eu/api-abra-gen/))."
+        "Objednávky z e-shopu do ABRY",
+        "Jeden sklad, jeden ceník, standardní doklady",
+        "Víc skladů, sety, B2B ceníky, střediska nebo vlastní číselné řady"
       ],
       [
-        "Licence k rozhraní",
-        "Přístup přes API je placený doplněk API Access. Stojí stejně jako jeden standardní přístup vašeho tarifu a API uživatelů pak můžete mít neomezeně. Licence bez API Access rozhraní od 1. 1. 2025 nepoužijí ([licencování API Access](https://podpora.flexibee.eu/en/articles/10097467-api-access-licensing)).",
-        "Cena ABRA Gen se stanovuje individuálně podle modulů a počtu uživatelů, jednoduchý ceník výrobce nemá ([ceny ABRA Gen](https://www.abra.eu/en/erp-system-abra-gen/system-pricing/)). Co máte v licenci, ověříme s vámi a s vaším dodavatelem ABRY."
+        "Stav zásob",
+        "Přenos čísla z ABRY na e-shop",
+        "Kontrola obou stran a seznam variant, u kterých se čísla rozešla"
       ],
       [
-        "Denní limit požadavků",
-        "Při provozu v cloudu ABRY: Basic 5 000 (navýšit nejde), Business 10 000 (až 100 000), Premium 20 000 (až 200 000) požadavků denně. Na vlastním serveru se limity neuplatní ([licencování API Access](https://podpora.flexibee.eu/en/articles/10097467-api-access-licensing)). U většího e-shopu v cloudu se vyplatí spočítat spotřebu předem.",
-        "Kolik požadavků napojení spotřebuje a jak zatíží server ABRY, probereme předem s tím, kdo vaši ABRU spravuje."
+        "Kontrola účetnictví",
+        "Běžně ji neobsahuje",
+        "Ranní seznam toho, co v ABŘE nesedí, pro účetní a vedení"
       ],
       [
-        "Hotová napojení na Shoptet",
-        "V katalogu doplňků Shoptetu je několik napojení na ABRA Flexi ([doplňky Shoptetu, Účetnictví](https://doplnky.shoptet.cz/category/ucetnictvi)).",
-        "V témže katalogu je i doplněk pro ABRA Gen ([doplňky Shoptetu, Účetnictví](https://doplnky.shoptet.cz/category/ucetnictvi))."
+        "Přehledy pro vedení",
+        "Sestavy v ABŘE a export do tabulky",
+        "Marže, pohledávky a nadzásoba z ABRY a e-shopu, obnovené přes noc"
+      ],
+      [
+        "Aplikace pro sklad a prodejny",
+        "Mimo rozsah doplňku",
+        "Vlastní aplikace, která z ABRY čte a s ní počítá"
       ]
     ]
   },
-  "ai": {
-    "title": "AI a Second Brain nad ABROU",
-    "body": "Pro [Second Brain](/second-brain/) je ABRA zdroj pravdy o dokladech a skladu: co se prodalo, co je na skladě, kdo kolik dluží. AI nad těmito daty připravuje párování a upozornění. Do ABRY se nezapíše nic, co člověk neschválí, a data zpracováváme v EU.",
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "ABRA zůstává, kolem ní stavíme vrstvu, kterou vlastníte",
+    "principles": [
+      "jenCteni",
+      "soubeh",
+      "testy",
+      "vlastnictvi"
+    ],
     "items": [
       {
-        "title": "Platby a faktury, které nejdou spárovat samy",
-        "body": "Platba bez variabilního symbolu nebo faktura dodavatele bez objednávky. AI navrhne, kam patří, a ukáže proč. Účetní potvrdí, nebo opraví."
+        "name": "ABRA",
+        "body": "Účetnictví a sklad zůstávají v ní, s licencemi i s vaším implementačním partnerem. My stavíme to, co je okolo.",
+        "provenBy": "dreamy-app"
       },
       {
-        "title": "Upozornění na výjimky",
-        "body": "Zboží, které dojde dřív, než dorazí objednávka od dodavatele. Klient, kterému chystáte další nabídku, a přitom má fakturu měsíc po splatnosti. Ráno to máte v přehledu, ne až při uzávěrce."
+        "name": "Shoptet",
+        "body": "Odsud přicházejí objednávky. Stav zásob na e-shopu se kontroluje proti skladu, aby e-shop nenabízel zboží, které chybí.",
+        "provenBy": "dreamy-app"
       },
       {
-        "title": "Otázky přes celou firmu",
-        "body": "„Kteří zákazníci z e-shopu nakoupili letos víc než loni a mají fakturu po splatnosti?“ Odpověď se poskládá z ABRY, e-shopu i CRM a u každého čísla vidíte, odkud je."
+        "name": "Rozhraní ABRA Flexi a ABRA Gen",
+        "body": "API je cesta, kudy jiný program s ABROU mluví. Obě edice ho mají pro čtení i zápis, u Flexi je k němu potřeba placený doplněk API Access."
       },
       {
-        "title": "Návrhy dokladů ke schválení",
-        "body": "Z e-mailové objednávky nebo faktury dodavatele AI připraví doklad do ABRY, vy ho jen zkontrolujete."
+        "name": "SQLite",
+        "body": "Malá databáze aplikace pro data, která do účetnictví nepatří, třeba plán závozů nebo reklamace.",
+        "provenBy": "dreamy-app"
+      },
+      {
+        "name": "Konektor pro Clauda (MCP)",
+        "body": "Přes něj AI asistent čte data z aplikace. Když má něco změnit, čeká na potvrzení člověka.",
+        "provenBy": "dreamy-app"
       }
     ]
   },
-  "systems": {
-    "title": "Systémy, se kterými ABRU propojujeme",
-    "items": [
-      "[Shoptet](/shoptet/)",
-      "[Raynet CRM](/raynet/)",
-      "Sklad, expedice a dopravci",
-      "E-mailová schránka na faktury",
-      "ARES",
-      "Excel a sdílené tabulky",
-      "[Reporting](/reporting/)",
-      "[Second Brain](/second-brain/)"
-    ]
-  },
-  "proof": {
-    "title": "Co už běží",
-    "body": "Klientskou referenci na napojení ABRY zatím nemáme a nebudeme tvrdit opak. U ABRY proto vždy začínáme čtením a doklady nanečisto na vašich datech a naostro zapisujeme, až když čísla sedí vaší účetní. Víc v [referencích](/reference/)."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
-    "items": [
-      "Pro vaši dvojici systémů existuje hotový konektor od výrobce nebo třetí strany a pokryje vaše sklady, ceníky i střediska. Pak vám ho doporučíme a nic na míru stavět nebudeme.",
-      "Změnu, kterou potřebujete, zvládne váš implementační partner ABRY v rámci podpory. Typicky nový import, sestava nebo úprava číselné řady. Zeptejte se nejdřív jeho.",
-      "Dokladů vzniká pár měsíčně. Ručně je zapíšete za chvíli a napojení by se vám nevyplatilo. Řekneme vám to na rovinu.",
-      "Teprve vybíráte účetní program nebo ERP. Pak začněte výběrem, ne propojením. Máte místo ABRY POHODU? Stejné napojení popisuje stránka [POHODA](/pohoda/)."
-    ]
-  },
-  "process": {
-    "title": "Jak spolupráce probíhá",
-    "steps": [
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "Co by asistent dělal nad daty z ABRY",
+    "body": "Asistent dnes nejčastěji stojí na Claudovi, model jde vyměnit. U Dreamy může obchodník zadat práci Claudovi přes konektor do aplikace a zápis proběhne až po jeho potvrzení. Nad daty z ABRY nabízíme tohle:",
+    "can": [
       {
-        "title": "30 minut nad vaší ABROU",
-        "body": "Ukážete nám, co do ABRY přepisujete a odkud. Řekneme, co jde napojit, jestli nestačí hotový konektor nebo funkce, kterou už máte, a čím začít."
+        "title": "Odpověď s odkazem na doklad",
+        "body": "„Kdo z odběratelů má fakturu po splatnosti a letos nakoupil víc než loni?“ Ke každému řádku odpovědi vidíte číslo dokladu v ABŘE."
       },
       {
-        "title": "Návrh s účetní a dodavatelem ABRY",
-        "body": "S účetní dohodneme, které doklady se zapisují samy a co chce schvalovat. S vaším implementačním partnerem ABRY ověříme licence a přístupy. Rozsah, cenu a termín dostanete předem a písemně."
+        "title": "Návrh párování a upomínek",
+        "body": "Platbu bez variabilního symbolu přiřadí k pravděpodobné faktuře a k dlužníkům připraví text upomínky. Obojí čeká na účetní."
       },
       {
-        "title": "Nejdřív jen čtení",
-        "body": "Napojení nejdřív z ABRY jen čte a doklady připravuje nanečisto. Účetní je zkontroluje a teprve po jejím souhlasu se začne zapisovat naostro."
-      },
-      {
-        "title": "Kontrola a předání",
-        "body": "Co má fungovat, sepíšeme na začátku. Hotovo je, až to projde kontrolou na vašich datech. Bez toho nepředáváme. Přístupy i data zůstávají vám."
-      },
-      {
-        "title": "Provoz a další kroky",
-        "body": "Hlídáme, že napojení běží i po aktualizacích ABRY. Pak můžeme přidat další systém, přehledy nebo AI nad celkem."
+        "title": "Vysvětlení ranního seznamu",
+        "body": "U každé položky z „Dnes řešit“ řekne, odkud se vzala a co s ní obvykle děláte."
       }
+    ],
+    "needsApproval": [
+      "Zápis čehokoli do ABRY, odeslání upomínky a spárování platby. Bez kliknutí účetní se nic z toho nestane."
+    ],
+    "labels": {
+      "can": "Co asistent připraví",
+      "needsApproval": "Co potvrzuje účetní",
+      "log": "Co se zapisuje",
+      "data": "Účetní data"
+    },
+    "log": "Každý dotaz, návrh i potvrzení má záznam: kdo, kdy a nad kterým dokladem.",
+    "data": "Účetní data zůstávají ve vaší ABŘE. Kde poběží asistent a jeho kopie dat, rozhodnete vy: váš server, nebo provoz v EU.",
+    "status": "nabizime"
+  },
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Napojení na míru není pro každou firmu s ABROU",
+    "forLabel": "Napojení ano, když",
+    "notForLabel": "Napojení ne, když",
+    "for": [
+      "Prodáváte přes e-shop i kamenné prodejny a zásoby se počítají ve stovkách nebo tisících variant.",
+      "Doklady vám denně tečou z e-shopu, z banky i z prodejen a ABRA je má mít všechny.",
+      "Vedení chce marže a pohledávky vidět denně, ne až z uzávěrky.",
+      "Nad ABROU vám chybí aplikace pro sklad nebo prodejny a dnes to drží tabulky."
+    ],
+    "notFor": [
+      "Máte jeden sklad a obyčejný e-shop. Hotový doplněk z katalogu Shoptetu vám poslouží levněji a doporučíme ho.",
+      "Potřebujete novou sestavu nebo import a zvládne to váš partner ABRY v rámci podpory. Zeptejte se nejdřív jeho.",
+      "Místo ABRY používáte POHODU. Postup napojení a souběhu popisuje stránka [POHODA](/pohoda/)."
     ]
   },
   "faq": [
     {
-      "q": "Jak propojit e-shop s ABRA Flexi?",
-      "a": "Pro Shoptet existuje v katalogu doplňků několik hotových napojení na ABRA Flexi a pro běžný e-shop často stačí. Na míru dává propojení smysl, když máte víc skladů, sety, B2B ceníky nebo do toho chcete zapojit CRM. Který případ je váš, poznáme za 30 minut nad vaší ABROU."
-    },
-    {
       "q": "Má ABRA Flexi API a co k němu potřebujeme?",
-      "a": "Ano, Flexi má rozhraní pro čtení i zápis dat. Od 1. 1. 2025 k němu potřebujete placený doplněk API Access, který stojí stejně jako jeden standardní přístup vašeho tarifu ([ABRA Flexi](https://podpora.flexibee.eu/en/articles/10097467-api-access-licensing), stav k 14. 12. 2026). Pokud ABRA Flexi běží v cloudu výrobce, je počet požadavků denně omezený podle tarifu, proto spotřebu spočítáme dřív, než začneme."
+      "a": "Má, rozhraní umí data číst i zapisovat. Od 1. 1. 2025 k němu ale potřebujete placený doplněk API Access, který stojí stejně jako jeden standardní přístup vašeho tarifu ([licencování API Access](https://podpora.flexibee.eu/en/articles/10097467-api-access-licensing), stav k 15. 12. 2026). V cloudu ABRY má navíc každý tarif denní limit požadavků, takže u většího e-shopu spotřebu spočítáme dopředu."
     },
     {
-      "q": "Jde napojit ABRA Gen na e-shop nebo CRM?",
-      "a": "Ano. ABRA Gen má API pro čtení i zápis a výrobce ho přímo uvádí pro napojení e-shopů a CRM ([API v ABRA Gen](https://www.abra.eu/api-abra-gen/)). Co z toho máte v licenci a kde ABRA běží, ověříme na úvodním hovoru s vámi a případně s vaším dodavatelem ABRY."
+      "q": "Jde napojit i ABRA Gen?",
+      "a": "Ano. Výrobce uvádí rozhraní ABRA Gen pro čtení i zápis a přímo zmiňuje napojení e-shopů a CRM ([API v ABRA Gen](https://www.abra.eu/api-abra-gen/)). Co máte ve své licenci k dispozici, ověříme s vámi a s vaším dodavatelem ABRY."
     },
     {
-      "q": "Jde propojit Raynet a ABRU?",
-      "a": "Ano. Vyhraný obchod v Raynetu může v ABŘE založit fakturu nebo zálohu a stav úhrady se vrátí k firmě v Raynetu. Obchodník tak vidí, kdo nezaplatil, bez dotazu do účtárny. S výběrem a zavedením Raynetu pomůžeme, víc na stránce [Raynet CRM](/raynet/)."
+      "q": "Nezapíše nám napojení do účetnictví chybu?",
+      "a": "Na začátku do ABRY nezapisuje vůbec, jen čte a porovnává. Když později chcete, aby doklady vznikaly samy, chystají se nejdřív jako koncepty a ostrý zápis se zapne, až souběh sedí vaší účetní. Za účetnictví dál odpovídá ona."
     },
     {
-      "q": "Musíme kvůli napojení měnit ABRU nebo implementačního partnera?",
-      "a": "Ne. ABRA i váš partner zůstávají a my napojujeme to, co je kolem. Licence ABRY řešíte dál s výrobcem nebo s partnerem. Když něco zvládne partner v rámci podpory, řekneme vám to."
+      "q": "Co se stane, když ABRA nebo e-shop vypadne?",
+      "a": "Nic se neztratí. Požadavky počkají ve frontě a doplní se, jakmile systém zase běží. O výpadku se dozvíte e-mailem, ne od zákazníka. Než cokoli v napojení změníme, projde celé automatickými kontrolami."
     },
     {
-      "q": "Nezapíše nám napojení do účetnictví chyby?",
-      "a": "Každý doklad projde před zápisem kontrolou a co nesedí, se nezapíše, ale jde k účetní. Napojení nejdřív jen čte a připravuje doklady nanečisto, ostré účetnictví se mění až po souhlasu účetní. Za účetnictví dál odpovídá vaše účetní."
+      "q": "Musíme kvůli tomu měnit implementačního partnera ABRY?",
+      "a": "Ne. Partner dál spravuje ABRU a licence, my stavíme napojení a aplikace kolem ní. S partnerem se domluvíme na přístupech a když nějakou změnu zvládne on sám, řekneme vám to."
     },
     {
-      "q": "Kolik stojí napojení na ABRU?",
-      "a": "Záleží na počtu napojených systémů, objemu dokladů a počtu výjimek. Ceník na webu nemáme, cenu za konkrétní rozsah dostanete po úvodním hovoru, předem a písemně. Licence ABRY a případné doplňky platíte přímo výrobci nebo jeho partnerovi."
+      "q": "Kolik napojení na ABRU stojí?",
+      "a": "Podle toho, kolik systémů napojujeme, kolik dokladů denně teče a jestli do ABRY má něco zapisovat. Cenu a termín první části dostanete po úvodním hovoru, ještě než cokoli podepíšete. Licence ABRY a případný API Access platíte výrobci nebo partnerovi."
     }
   ],
   "related": {
     "landings": [
-      "propojeni-systemu",
+      "pohoda",
       "shoptet",
-      "vytezovani-faktur",
-      "erp"
+      "reporting",
+      "propojeni-systemu"
     ],
     "articles": [
       "pohoda-money-abra-srovnani",
@@ -421,8 +301,12 @@
     ]
   },
   "cta": {
-    "title": "Kolik dokladů do ABRY dnes přepisujete?",
-    "body": "[Pošlete poptávku](/kontakt/) nebo zavolejte. Za 30 minut projdeme, odkud doklady do ABRY přicházejí, co se z ní má vracet obchodu a skladu a jestli vám nestačí hotový konektor. Klidně přizvěte účetní nebo svého partnera ABRY. **Bez prezentace a bez závazku.**",
-    "button": "Probrat napojení na naši ABRU"
+    "title": "Co vám mezi ABROU a e-shopem nesedí?",
+    "body": "[Napište nám](/kontakt/) nebo zavolejte. Projdeme, co do ABRY teče a co z ní potřebuje sklad, prodejny a vedení, a jestli by vám nestačil hotový doplněk. Nejvíc se dozvíme, když u hovoru bude vaše účetní.",
+    "button": "Projít napojení ABRY po telefonu",
+    "heroLink": {
+      "text": "Napojení u Dreamy na dvou kartách",
+      "href": "#reference"
+    }
   }
 }
