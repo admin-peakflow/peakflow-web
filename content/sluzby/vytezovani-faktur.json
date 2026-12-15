@@ -32,15 +32,30 @@
       "**Navrhuji:** 19 předat k zaúčtování, duplicity vyřadit, Gamu ověřit telefonem."
     ],
     "sources": [
-      ["Schránka · dnes 7:10", "faktury@firma.cz, 23 příloh PDF a ISDOC"],
-      ["POHODA · dnes 6:00", "Objednávky a přijaté faktury za posledních 90 dní"],
-      ["ARES a registr DPH · dnes 7:12", "Kontrola 9 dodavatelů a zveřejněných bankovních účtů"]
+      [
+        "Schránka · dnes 7:10",
+        "faktury@firma.cz, 23 příloh PDF a ISDOC"
+      ],
+      [
+        "POHODA · dnes 6:00",
+        "Objednávky a přijaté faktury za posledních 90 dní"
+      ],
+      [
+        "ARES a registr DPH · dnes 7:12",
+        "Kontrola 9 dodavatelů a zveřejněných bankovních účtů"
+      ]
     ],
     "approval": {
       "title": "Předat 19 faktur k zaúčtování a vyřadit 2 duplicity?",
       "rows": [
-        ["Zaúčtování", "19 faktur, 412 380 Kč, připraveno v POHODĚ (koncept)"],
-        ["Duplicity", "2 faktury od Bety vyřazeny s odkazem na originál (koncept)"]
+        [
+          "Zaúčtování",
+          "19 faktur, 412 380 Kč, připraveno v POHODĚ (koncept)"
+        ],
+        [
+          "Duplicity",
+          "2 faktury od Bety vyřazeny s odkazem na originál (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -76,18 +91,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí ruční zpracování přijatých faktur?",
-    "intro": "Posuňte jezdce podle toho, jak to máte vy. Započítejte opisování, dohledávání objednávek i obíhání kvůli schválení. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí se přijatým fakturám věnuje", "unit": "os.", "min": 1, "max": 15, "step": 1, "value": 2 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka včetně odvodů", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 500 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční zpracování faktur vás stojí",
-    "note": "Orientační výpočet z čísel, která jste zadali, ne odhad úspory. Kontrola výjimek zůstává na člověku a kolik práce skutečně odpadne, ukáže až souběh na vašich fakturách. Nezahrnuje dvakrát zaplacené faktury, propadlá skonta ani úroky z prodlení."
-  },
   "story": {
     "title": "Tři situace z účtárny, které vytěžování řeší",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
@@ -96,19 +99,28 @@
         "label": "Faktura podruhé",
         "before": "Dodavatel pošle fakturu e‑mailem a za týden znovu jako upomínku. Obě se zapíšou a obě odejdou k úhradě. Přijde se na to při odsouhlasení salda, pokud vůbec.",
         "after": "Druhá faktura se pozná jako duplicita a do účetnictví nejde. Účetní vidí **obě a odkud přišly**.",
-        "ai": ["Pozná duplicitu i s jiným názvem souboru nebo od jiného kolegy", "Připraví dodavateli odpověď, že faktura už je v evidenci. Odešle ji člověk"]
+        "ai": [
+          "Pozná duplicitu i s jiným názvem souboru nebo od jiného kolegy",
+          "Připraví dodavateli odpověď, že faktura už je v evidenci. Odešle ji člověk"
+        ]
       },
       {
         "label": "Cena nesedí",
         "before": "Faktura je v účetnictví, ale nikdo neví, ke které objednávce patří a jestli cena sedí. Účetní píše e‑maily a čeká na odpověď.",
         "after": "Faktura se porovná s objednávkou **řádek proti řádku**. Rozdíl v ceně nebo množství jde rovnou tomu, kdo objednával.",
-        "ai": ["Vysvětlí rozdíl běžnou řečí, třeba „o 6 % dráž, smlouva navýšení nepovoluje“", "Připraví podklad k reklamaci ke schválení"]
+        "ai": [
+          "Vysvětlí rozdíl běžnou řečí, třeba „o 6 % dráž, smlouva navýšení nepovoluje“",
+          "Připraví podklad k reklamaci ke schválení"
+        ]
       },
       {
         "label": "Schvalovatel je pryč",
         "before": "Vytištěná faktura leží na stole vedoucího, který je týden na služební cestě. Splatnost mezitím uplyne a dodavatel volá.",
         "after": "Faktura přijde vedoucímu do e‑mailu nebo do firemního chatu a schválí ji **jedním kliknutím i z mobilu**. Kdo a kdy schválil, zůstane dohledatelné.",
-        "ai": ["Upozorní, které faktury čekají na schválení a blíží se jejich splatnost", "Ohlídá, aby se nepropásla lhůta pro skonto"]
+        "ai": [
+          "Upozorní, které faktury čekají na schválení a blíží se jejich splatnost",
+          "Ohlídá, aby se nepropásla lhůta pro skonto"
+        ]
       }
     ]
   },
@@ -142,25 +154,81 @@
     "title": "Jeden den přijatých faktur, bez opisování",
     "intro": "Agenti faktury přečtou, porovnají a nahlásí, co nesedí. Do účetnictví jde **jen to, co člověk schválí**, a každý krok je dohledatelný.",
     "agents": [
-      { "name": "Příjem faktur", "owner": "vedoucí účtárny", "level": "L2" },
-      { "name": "Párování", "owner": "nákup", "level": "L1" },
-      { "name": "Kontrola dodavatele", "owner": "finanční ředitel", "level": "L1" },
-      { "name": "Splatnosti", "owner": "účetní", "level": "L1" }
+      {
+        "name": "Příjem faktur",
+        "owner": "vedoucí účtárny",
+        "level": "L2"
+      },
+      {
+        "name": "Párování",
+        "owner": "nákup",
+        "level": "L1"
+      },
+      {
+        "name": "Kontrola dodavatele",
+        "owner": "finanční ředitel",
+        "level": "L1"
+      },
+      {
+        "name": "Splatnosti",
+        "owner": "účetní",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Příjem faktur", "text": "23 nových dokladů ze schránky přečteno, z toho 4 skeny", "tone": "ok" },
-      { "who": "Párování", "text": "19 faktur sedí s objednávkou nebo smlouvou", "tone": "ok" },
-      { "who": "Příjem faktur", "text": "2 faktury od dodavatele Beta jsou duplicity, vyřazení čeká na schválení", "tone": "warn" },
-      { "who": "Kontrola dodavatele", "text": "Gama uvádí jiný bankovní účet než minule, předáno k ověření", "tone": "warn" },
-      { "who": "Párování", "text": "Delta účtuje o 6 % víc než objednávka, posláno vedoucímu nákupu", "tone": "info" },
-      { "who": "Splatnosti", "text": "Do pátku splatných 7 faktur, 188 600 Kč, u 1 lze využít skonto", "tone": "info" },
-      { "who": "Příjem faktur", "text": "19 faktur připraveno k zaúčtování v POHODĚ po schválení účetní", "tone": "ok" }
+      {
+        "who": "Příjem faktur",
+        "text": "23 nových dokladů ze schránky přečteno, z toho 4 skeny",
+        "tone": "ok"
+      },
+      {
+        "who": "Párování",
+        "text": "19 faktur sedí s objednávkou nebo smlouvou",
+        "tone": "ok"
+      },
+      {
+        "who": "Příjem faktur",
+        "text": "2 faktury od dodavatele Beta jsou duplicity, vyřazení čeká na schválení",
+        "tone": "warn"
+      },
+      {
+        "who": "Kontrola dodavatele",
+        "text": "Gama uvádí jiný bankovní účet než minule, předáno k ověření",
+        "tone": "warn"
+      },
+      {
+        "who": "Párování",
+        "text": "Delta účtuje o 6 % víc než objednávka, posláno vedoucímu nákupu",
+        "tone": "info"
+      },
+      {
+        "who": "Splatnosti",
+        "text": "Do pátku splatných 7 faktur, 188 600 Kč, u 1 lze využít skonto",
+        "tone": "info"
+      },
+      {
+        "who": "Příjem faktur",
+        "text": "19 faktur připraveno k zaúčtování v POHODĚ po schválení účetní",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "23", "label": "faktur dnes přečteno" },
-      { "value": "19", "label": "připraveno k zaúčtování" },
-      { "value": "4", "label": "čekají na člověka" },
-      { "value": "0", "label": "po splatnosti" }
+      {
+        "value": "23",
+        "label": "faktur dnes přečteno"
+      },
+      {
+        "value": "19",
+        "label": "připraveno k zaúčtování"
+      },
+      {
+        "value": "4",
+        "label": "čekají na člověka"
+      },
+      {
+        "value": "0",
+        "label": "po splatnosti"
+      }
     ]
   },
   "features": {

@@ -90,42 +90,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí přepisování a dohledávání zakázek?",
-    "intro": "Sečtěte čas, který lidé v kanceláři a dispečinku stráví přepisováním protokolů, úpravami plánu a telefonáty kvůli změnám. Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      {
-        "id": "people",
-        "label": "Kolik lidí zakázky přepisuje, plánuje a dohledává",
-        "unit": "os.",
-        "min": 1,
-        "max": 20,
-        "step": 1,
-        "value": 3
-      },
-      {
-        "id": "minutesPerDay",
-        "label": "Kolik minut denně na tom každý stráví",
-        "unit": "min",
-        "min": 10,
-        "max": 480,
-        "step": 10,
-        "value": 60
-      },
-      {
-        "id": "hourlyCost",
-        "label": "Hodinové náklady na člověka",
-        "unit": "Kč/h",
-        "min": 200,
-        "max": 1500,
-        "step": 50,
-        "value": 450
-      }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční práce vás stojí",
-    "note": "Orientační výpočet z vašich čísel: mzda včetně odvodů a režie. Nezahrnuje pozdě vystavené faktury, ztracené protokoly ani čas techniků na telefonu."
-  },
   "story": {
     "title": "Tři situace, které znáte z provozu",
     "intro": "Vyberte si situaci. Ukážeme, jak probíhá dnes, jak v ERP na míru a co k tomu přidá AI.",

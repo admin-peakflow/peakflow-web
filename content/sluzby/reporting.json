@@ -91,42 +91,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí ruční skládání reportů?",
-    "intro": "Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      {
-        "id": "people",
-        "label": "Kolik lidí exportuje, opisuje a skládá čísla do přehledů",
-        "unit": "os.",
-        "min": 1,
-        "max": 10,
-        "step": 1,
-        "value": 2
-      },
-      {
-        "id": "minutesPerDay",
-        "label": "Kolik minut denně na tom každý v průměru stráví",
-        "unit": "min",
-        "min": 10,
-        "max": 240,
-        "step": 10,
-        "value": 50
-      },
-      {
-        "id": "hourlyCost",
-        "label": "Hodinové náklady na člověka",
-        "unit": "Kč/h",
-        "min": 200,
-        "max": 1500,
-        "step": 50,
-        "value": 550
-      }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční skládání reportů vás stojí",
-    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie, 21 pracovních dní v měsíci. Nezahrnuje rozhodnutí udělaná pozdě nebo nad špatným číslem."
-  },
   "story": {
     "title": "Tři situace, které znáte z porad",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",

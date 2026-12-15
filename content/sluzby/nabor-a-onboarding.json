@@ -32,16 +32,34 @@
       "**Doporučuji:** odeslat 3 smlouvy k podpisu a připravit účty na pondělí 7:00."
     ],
     "sources": [
-      ["Fronta nástupů · dnes 8:10", "4 nástupy k 21. 12., stav u každého"],
-      ["Dotazníky · před 20 min", "3 kompletní, 1 bez čísla účtu"],
-      ["Vzory smluv", "HPP sklad, DPP brigáda (vzor od vašeho advokáta)"],
-      ["Kalendář provozu", "BOZP pondělí 7:30, zasedačka"]
+      [
+        "Fronta nástupů · dnes 8:10",
+        "4 nástupy k 21. 12., stav u každého"
+      ],
+      [
+        "Dotazníky · před 20 min",
+        "3 kompletní, 1 bez čísla účtu"
+      ],
+      [
+        "Vzory smluv",
+        "HPP sklad, DPP brigáda (vzor od vašeho advokáta)"
+      ],
+      [
+        "Kalendář provozu",
+        "BOZP pondělí 7:30, zasedačka"
+      ]
     ],
     "approval": {
       "title": "Poslat 3 smlouvy k podpisu a připravit účty?",
       "rows": [
-        ["Smlouvy", "2× HPP, 1× DPP k elektronickému podpisu (koncept)"],
-        ["Účty", "3 firemní e-maily a složky podle pozice, aktivní od pondělí 7:00 (koncept)"]
+        [
+          "Smlouvy",
+          "2× HPP, 1× DPP k elektronickému podpisu (koncept)"
+        ],
+        [
+          "Účty",
+          "3 firemní e-maily a složky podle pozice, aktivní od pondělí 7:00 (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -77,18 +95,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí ruční nábor a nástupy?",
-    "intro": "Posuňte jezdce podle toho, jak to máte vy: odpovídání uchazečům, domlouvání pohovorů, přepisování údajů do smluv, e-maily účetní a zakládání účtů. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí se náboru a nástupům věnuje", "unit": "os.", "min": 1, "max": 15, "step": 1, "value": 2 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 450 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční práce vás stojí",
-    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie. Nezahrnuje kandidáty, kteří mezitím nastoupili jinde, opravy smluv ani čas vedoucích při prvním dni nováčka."
-  },
   "story": {
     "title": "Tři situace, které znáte z nástupů",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
@@ -97,19 +103,28 @@
         "label": "Vlna přihlášek",
         "before": "Inzerát vyšel v pondělí a ve středu je v e-mailu šedesát životopisů. Polovině lidí se nikdo neozval a termín pohovoru se s dobrým kandidátem domlouvá přes pět e-mailů.",
         "after": "Přihlášky z portálů, webu i e-mailu jsou v **jedné frontě** bez duplicit. Každý dostane potvrzení a termín pohovoru si vybere sám z volných časů v kalendáři.",
-        "ai": ["Shrne životopisy podle kritérií pozice a navrhne pořadí s vysvětlením", "Nikoho sama nevyřadí, o pozvání a přijetí rozhodujete vy"]
+        "ai": [
+          "Shrne životopisy podle kritérií pozice a navrhne pořadí s vysvětlením",
+          "Nikoho sama nevyřadí, o pozvání a přijetí rozhodujete vy"
+        ]
       },
       {
         "label": "Smlouva do pondělí",
         "before": "Nový brigádník stojí v pondělí na vrátnici. Údaje poslal e-mailem, smlouvu nikdo nepřepsal a účetní se o nástupu dozví až z docházky.",
         "after": "Údaje z online dotazníku se doplní do **vašeho vzoru** smlouvy nebo DPP. Vy ji zkontrolujete a podepíšete, účetní má podklady s předstihem.",
-        "ai": ["Upozorní, komu chybí povinný údaj nebo podpis", "Připomene účetní termín přihlášky na ČSSZ před nástupem"]
+        "ai": [
+          "Upozorní, komu chybí povinný údaj nebo podpis",
+          "Připomene účetní termín přihlášky na ČSSZ před nástupem"
+        ]
       },
       {
         "label": "Odchod kolegy",
         "before": "Kolega odešel před půl rokem a pořád má přístup na sdílený disk i do e-mailu. Nikdo neví, kam všude ho kdy pustil.",
         "after": "Při odchodu přijde **seznam kroků** podle toho, co člověk dostal při nástupu. Účty se pozastaví po potvrzení vedoucího.",
-        "ai": ["Najde bývalé zaměstnance, kterým zůstal přístup", "Ráno pošle odpovědnému člověku, co u odchodů visí"]
+        "ai": [
+          "Najde bývalé zaměstnance, kterým zůstal přístup",
+          "Ráno pošle odpovědnému člověku, co u odchodů visí"
+        ]
       }
     ]
   },
@@ -147,25 +162,81 @@
     "title": "Co se v náboru děje, zatímco řešíte provoz",
     "intro": "Agenti připraví, zkontrolují a připomenou. O lidech rozhodujete vy a do systémů se zapisuje **jen po schválení**.",
     "agents": [
-      { "name": "Příjem přihlášek", "owner": "vedoucí provozu", "level": "L1" },
-      { "name": "Smlouvy a dotazníky", "owner": "personální oddělení", "level": "L2" },
-      { "name": "Účty a přístupy", "owner": "správce IT", "level": "L2" },
-      { "name": "Podklady pro mzdy", "owner": "mzdová účetní", "level": "L1" }
+      {
+        "name": "Příjem přihlášek",
+        "owner": "vedoucí provozu",
+        "level": "L1"
+      },
+      {
+        "name": "Smlouvy a dotazníky",
+        "owner": "personální oddělení",
+        "level": "L2"
+      },
+      {
+        "name": "Účty a přístupy",
+        "owner": "správce IT",
+        "level": "L2"
+      },
+      {
+        "name": "Podklady pro mzdy",
+        "owner": "mzdová účetní",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Příjem přihlášek", "text": "23 nových reakcí z portálů a webu, všichni dostali potvrzení", "tone": "ok" },
-      { "who": "Příjem přihlášek", "text": "Shrnutí 23 životopisů podle kritérií pozice čeká na vedoucího", "tone": "info" },
-      { "who": "Kalendář", "text": "5 uchazečů si vybralo termín pohovoru na čtvrtek", "tone": "ok" },
-      { "who": "Smlouvy a dotazníky", "text": "Brigádníkovi chybí číslo účtu, smlouva se vrátila k doplnění", "tone": "warn" },
-      { "who": "Podklady pro mzdy", "text": "Údaje o 3 pondělních nástupech předány účetní", "tone": "ok" },
-      { "who": "Účty a přístupy", "text": "3 firemní účty připravené na pondělí po schválení", "tone": "ok" },
-      { "who": "Účty a přístupy", "text": "Bývalý řidič má stále přístup na sdílený disk, čeká na potvrzení", "tone": "warn" }
+      {
+        "who": "Příjem přihlášek",
+        "text": "23 nových reakcí z portálů a webu, všichni dostali potvrzení",
+        "tone": "ok"
+      },
+      {
+        "who": "Příjem přihlášek",
+        "text": "Shrnutí 23 životopisů podle kritérií pozice čeká na vedoucího",
+        "tone": "info"
+      },
+      {
+        "who": "Kalendář",
+        "text": "5 uchazečů si vybralo termín pohovoru na čtvrtek",
+        "tone": "ok"
+      },
+      {
+        "who": "Smlouvy a dotazníky",
+        "text": "Brigádníkovi chybí číslo účtu, smlouva se vrátila k doplnění",
+        "tone": "warn"
+      },
+      {
+        "who": "Podklady pro mzdy",
+        "text": "Údaje o 3 pondělních nástupech předány účetní",
+        "tone": "ok"
+      },
+      {
+        "who": "Účty a přístupy",
+        "text": "3 firemní účty připravené na pondělí po schválení",
+        "tone": "ok"
+      },
+      {
+        "who": "Účty a přístupy",
+        "text": "Bývalý řidič má stále přístup na sdílený disk, čeká na potvrzení",
+        "tone": "warn"
+      }
     ],
     "kpis": [
-      { "value": "23", "label": "přihlášek dnes" },
-      { "value": "0", "label": "uchazečů bez odpovědi" },
-      { "value": "3/4", "label": "nástupů připraveno" },
-      { "value": "1", "label": "přístup ke zrušení" }
+      {
+        "value": "23",
+        "label": "přihlášek dnes"
+      },
+      {
+        "value": "0",
+        "label": "uchazečů bez odpovědi"
+      },
+      {
+        "value": "3/4",
+        "label": "nástupů připraveno"
+      },
+      {
+        "value": "1",
+        "label": "přístup ke zrušení"
+      }
     ]
   },
   "features": {

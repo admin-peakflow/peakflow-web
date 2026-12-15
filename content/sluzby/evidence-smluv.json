@@ -32,16 +32,34 @@
       "**Doporučuji:** připravit výpověď servisu Beta a oznámení o navýšení pro Gamu."
     ],
     "sources": [
-      ["Evidence smluv · dnes 6:00", "148 smluv, termíny přepočítané po posledních dodatcích"],
-      ["Smlouva Beta, čl. 9", "Výpovědní lhůta 3 měsíce před koncem období"],
-      ["Rámcová smlouva Gama, dodatek 2", "Inflační doložka, uplatnit písemně do 15. 2."],
-      ["POHODA · přijaté faktury", "Servis tiskáren Beta, leden až listopad 2026"]
+      [
+        "Evidence smluv · dnes 6:00",
+        "148 smluv, termíny přepočítané po posledních dodatcích"
+      ],
+      [
+        "Smlouva Beta, čl. 9",
+        "Výpovědní lhůta 3 měsíce před koncem období"
+      ],
+      [
+        "Rámcová smlouva Gama, dodatek 2",
+        "Inflační doložka, uplatnit písemně do 15. 2."
+      ],
+      [
+        "POHODA · přijaté faktury",
+        "Servis tiskáren Beta, leden až listopad 2026"
+      ]
     ],
     "approval": {
       "title": "Připravit výpověď a oznámení o navýšení k podpisu?",
       "rows": [
-        ["Výpověď", "Servis tiskáren Beta, k podpisu jednateli (koncept)"],
-        ["Navýšení ceny", "Oznámení odběrateli Gama, +2,8 % od 1. 3. (koncept)"]
+        [
+          "Výpověď",
+          "Servis tiskáren Beta, k podpisu jednateli (koncept)"
+        ],
+        [
+          "Navýšení ceny",
+          "Oznámení odběrateli Gama, +2,8 % od 1. 3. (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -72,18 +90,6 @@
         "body": "Banka, auditor nebo kupec firmy chce seznam smluv s dodavateli nad určitou částku. Týden se listuje šanony a prohledávají e-maily, a stejně si nejste jistí, že je to celé."
       }
     ]
-  },
-  "calculator": {
-    "title": "Kolik času dnes stojí hlídání a dohledávání smluv?",
-    "intro": "Započítejte hledání smluv a dodatků, hlídání termínů v tabulce a opisování údajů do nových smluv. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí se smlouvami pracuje", "unit": "os.", "min": 1, "max": 10, "step": 1, "value": 2 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 240, "step": 10, "value": 30 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 500 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční správa smluv vás stojí",
-    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie. Nezahrnuje platby za smlouvy, které se prodloužily, ani navýšení ceny, které jste nestihli uplatnit."
   },
   "story": {
     "title": "Tři situace, které znáte ze šanonů se smlouvami",
@@ -148,25 +154,81 @@
     "title": "Co se ve smlouvách děje, zatímco řešíte provoz",
     "intro": "Agenti hlídají termíny, navrhují údaje a připravují dokumenty. Zapisují a odesílají **jen po schválení** a u každého kroku je vidět kdo.",
     "agents": [
-      { "name": "Hlídání termínů", "owner": "office manažerka", "level": "L1" },
-      { "name": "Převod smluv", "owner": "asistentka vedení", "level": "L2" },
-      { "name": "Smlouvy ze vzoru", "owner": "vedoucí obchodu", "level": "L2" },
-      { "name": "Kontrola faktur", "owner": "účetní", "level": "L1" }
+      {
+        "name": "Hlídání termínů",
+        "owner": "office manažerka",
+        "level": "L1"
+      },
+      {
+        "name": "Převod smluv",
+        "owner": "asistentka vedení",
+        "level": "L2"
+      },
+      {
+        "name": "Smlouvy ze vzoru",
+        "owner": "vedoucí obchodu",
+        "level": "L2"
+      },
+      {
+        "name": "Kontrola faktur",
+        "owner": "účetní",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Hlídání termínů", "text": "Servis tiskáren Beta: 45 dní do posledního dne pro výpověď, upozornění odesláno", "tone": "info" },
-      { "who": "Převod smluv", "text": "Z 24 naskenovaných smluv navrženy údaje, čekají na potvrzení", "tone": "warn" },
-      { "who": "Kontrola faktur", "text": "Faktura za úklid o 1 200 Kč vyšší než cena ve smlouvě", "tone": "warn" },
-      { "who": "Smlouvy ze vzoru", "text": "Smlouva pro nového odběratele připravena ze vzoru, čeká na kontrolu", "tone": "info" },
-      { "who": "Převod smluv", "text": "18 smluv potvrzeno a zařazeno do evidence, termíny spočítány", "tone": "ok" },
-      { "who": "Hlídání termínů", "text": "Upozornění 7 dní bez reakce, předáno zástupci", "tone": "warn" },
-      { "who": "Smlouvy ze vzoru", "text": "Podepsaná smlouva založena do evidence i s termíny", "tone": "ok" }
+      {
+        "who": "Hlídání termínů",
+        "text": "Servis tiskáren Beta: 45 dní do posledního dne pro výpověď, upozornění odesláno",
+        "tone": "info"
+      },
+      {
+        "who": "Převod smluv",
+        "text": "Z 24 naskenovaných smluv navrženy údaje, čekají na potvrzení",
+        "tone": "warn"
+      },
+      {
+        "who": "Kontrola faktur",
+        "text": "Faktura za úklid o 1 200 Kč vyšší než cena ve smlouvě",
+        "tone": "warn"
+      },
+      {
+        "who": "Smlouvy ze vzoru",
+        "text": "Smlouva pro nového odběratele připravena ze vzoru, čeká na kontrolu",
+        "tone": "info"
+      },
+      {
+        "who": "Převod smluv",
+        "text": "18 smluv potvrzeno a zařazeno do evidence, termíny spočítány",
+        "tone": "ok"
+      },
+      {
+        "who": "Hlídání termínů",
+        "text": "Upozornění 7 dní bez reakce, předáno zástupci",
+        "tone": "warn"
+      },
+      {
+        "who": "Smlouvy ze vzoru",
+        "text": "Podepsaná smlouva založena do evidence i s termíny",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "148", "label": "smluv v evidenci" },
-      { "value": "3", "label": "rozhodnutí do konce února" },
-      { "value": "6", "label": "návrhů čeká na potvrzení" },
-      { "value": "0", "label": "zmeškaných výpovědí" }
+      {
+        "value": "148",
+        "label": "smluv v evidenci"
+      },
+      {
+        "value": "3",
+        "label": "rozhodnutí do konce února"
+      },
+      {
+        "value": "6",
+        "label": "návrhů čeká na potvrzení"
+      },
+      {
+        "value": "0",
+        "label": "zmeškaných výpovědí"
+      }
     ]
   },
   "features": {

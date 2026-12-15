@@ -32,16 +32,34 @@
       "**Doporučuji:** odběratele Gama založit podle ARES a fakturu připravit jako koncept."
     ],
     "sources": [
-      ["Shoptet · dnes 7:10", "46 objednávek od včerejších 7:00"],
-      ["Raynet · dnes 7:05", "3 obchodní případy ve stavu vyhráno"],
-      ["ABRA Flexi · dnes 7:10", "Přijaté objednávky, adresář firem, stav zásob"],
-      ["ARES · dnes 7:11", "Odběratel Gama, IČO a sídlo ověřeny"]
+      [
+        "Shoptet · dnes 7:10",
+        "46 objednávek od včerejších 7:00"
+      ],
+      [
+        "Raynet · dnes 7:05",
+        "3 obchodní případy ve stavu vyhráno"
+      ],
+      [
+        "ABRA Flexi · dnes 7:10",
+        "Přijaté objednávky, adresář firem, stav zásob"
+      ],
+      [
+        "ARES · dnes 7:11",
+        "Odběratel Gama, IČO a sídlo ověřeny"
+      ]
     ],
     "approval": {
       "title": "Založit odběratele Gama a připravit fakturu?",
       "rows": [
-        ["Adresář ABRY", "Odběratel Gama podle ARES (koncept)"],
-        ["Faktura", "Z obchodu v Raynetu, 86 900 Kč bez DPH (koncept)"]
+        [
+          "Adresář ABRY",
+          "Odběratel Gama podle ARES (koncept)"
+        ],
+        [
+          "Faktura",
+          "Z obchodu v Raynetu, 86 900 Kč bez DPH (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -77,18 +95,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí přepisování dokladů do ABRY?",
-    "intro": "Nastavte jezdce podle sebe: kolik lidí opisuje objednávky, faktury a stavy skladu mezi ABROU a dalšími systémy a kolik času jim to denně zabere. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí doklady do ABRY přepisuje nebo dorovnává", "unit": "os.", "min": 1, "max": 15, "step": 1, "value": 2 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 450 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční přepisování vás stojí",
-    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie. Nezahrnuje dohledávání překlepů, prodané zboží, které nebylo skladem, ani přesčasy při uzávěrce."
-  },
   "story": {
     "title": "Tři situace, které kolem ABRY znáte",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po napojení a co k tomu přidá AI.",
@@ -97,19 +103,28 @@
         "label": "Objednávka napsaná dvakrát",
         "before": "Zákazník objedná v e-shopu a obchodní podpora tutéž objednávku zakládá v ABŘE. Odběratel, položky, doprava, sleva. Překlep se pak hledá ve skladu i v účtárně.",
         "after": "Objednávka ze Shoptetu vznikne v ABŘE sama, se zákazníkem, položkami i platbou. Co neprojde kontrolou, **dostane člověk s důvodem**.",
-        "ai": ["Objednávky odběratelů z e-mailu v PDF nebo Excelu připraví jako doklad ke kontrole", "Upozorní, když stejná objednávka přišla dvakrát"]
+        "ai": [
+          "Objednávky odběratelů z e-mailu v PDF nebo Excelu připraví jako doklad ke kontrole",
+          "Upozorní, když stejná objednávka přišla dvakrát"
+        ]
       },
       {
         "label": "Zaplatili už?",
         "before": "Obchodník pracuje v Raynetu, úhrady jsou v ABŘE. Na otázku „zaplatili už?“ odpovídá účtárna, když zrovna stihne zvednout telefon.",
         "after": "Úhrada z ABRY se propíše k firmě v Raynetu. Obchodník vidí **vystavené faktury a co je po splatnosti** bez telefonu do účtárny.",
-        "ai": ["Navrhne, ke které faktuře patří platba bez variabilního symbolu, a účetní potvrdí", "Ráno upozorní na klienta, kterému chystáte nabídku, a přitom má fakturu po splatnosti"]
+        "ai": [
+          "Navrhne, ke které faktuře patří platba bez variabilního symbolu, a účetní potvrdí",
+          "Ráno upozorní na klienta, kterému chystáte nabídku, a přitom má fakturu po splatnosti"
+        ]
       },
       {
         "label": "Dvě čísla na skladě",
         "before": "ABRA říká pět kusů, e-shop deset. Stavy se dorovnávají exportem jednou denně, a když se zapomene, prodáte zboží, které nemáte.",
         "after": "O zásobách rozhoduje ABRA a e-shop je přebírá. Výdejka vznikne z expedované objednávky a rozdíl se ukáže **dřív, než na něj narazí zákazník**.",
-        "ai": ["Upozorní na zboží, které dojde dřív, než dorazí objednávka od dodavatele", "Připraví návrh objednávky dodavateli, odeslání schvaluje nákup"]
+        "ai": [
+          "Upozorní na zboží, které dojde dřív, než dorazí objednávka od dodavatele",
+          "Připraví návrh objednávky dodavateli, odeslání schvaluje nákup"
+        ]
       }
     ]
   },
@@ -143,25 +158,81 @@
     "title": "Co se kolem ABRY děje, zatímco děláte jinou práci",
     "intro": "Agenti doklady připraví, zkontrolují a nahlásí výjimky. Do ABRY zapisují **jen po schválení** a každý krok je dohledatelný.",
     "agents": [
-      { "name": "Objednávky do ABRY", "owner": "obchodní podpora", "level": "L2" },
-      { "name": "Úhrady a saldo", "owner": "účetní", "level": "L1" },
-      { "name": "Zásoby", "owner": "vedoucí skladu", "level": "L1" },
-      { "name": "Faktury dodavatelů", "owner": "účetní", "level": "L1" }
+      {
+        "name": "Objednávky do ABRY",
+        "owner": "obchodní podpora",
+        "level": "L2"
+      },
+      {
+        "name": "Úhrady a saldo",
+        "owner": "účetní",
+        "level": "L1"
+      },
+      {
+        "name": "Zásoby",
+        "owner": "vedoucí skladu",
+        "level": "L1"
+      },
+      {
+        "name": "Faktury dodavatelů",
+        "owner": "účetní",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Objednávky do ABRY", "text": "45 objednávek ze Shoptetu a Raynetu zapsáno do ABRY po schválení", "tone": "ok" },
-      { "who": "Zásoby", "text": "U 2 položek e-shop ukazoval 6 kusů, ABRA 0. Objednávky čekají na sklad", "tone": "warn" },
-      { "who": "Úhrady a saldo", "text": "12 úhrad z ABRY spárováno s fakturami, přehled pro obchod připraven", "tone": "ok" },
-      { "who": "Úhrady a saldo", "text": "Platba 18 400 Kč bez variabilního symbolu, návrh párování čeká na účetní", "tone": "warn" },
-      { "who": "Faktury dodavatelů", "text": "9 faktur ze schránky ověřeno v ARES a připraveno k zaúčtování", "tone": "info" },
-      { "who": "Faktury dodavatelů", "text": "Faktura od dodavatele Beta nemá objednávku, poslána nákupu k vyjasnění", "tone": "info" },
-      { "who": "Zásoby", "text": "Zásoby v ABŘE a v e-shopu porovnány, další rozdíl nenalezen", "tone": "ok" }
+      {
+        "who": "Objednávky do ABRY",
+        "text": "45 objednávek ze Shoptetu a Raynetu zapsáno do ABRY po schválení",
+        "tone": "ok"
+      },
+      {
+        "who": "Zásoby",
+        "text": "U 2 položek e-shop ukazoval 6 kusů, ABRA 0. Objednávky čekají na sklad",
+        "tone": "warn"
+      },
+      {
+        "who": "Úhrady a saldo",
+        "text": "12 úhrad z ABRY spárováno s fakturami, přehled pro obchod připraven",
+        "tone": "ok"
+      },
+      {
+        "who": "Úhrady a saldo",
+        "text": "Platba 18 400 Kč bez variabilního symbolu, návrh párování čeká na účetní",
+        "tone": "warn"
+      },
+      {
+        "who": "Faktury dodavatelů",
+        "text": "9 faktur ze schránky ověřeno v ARES a připraveno k zaúčtování",
+        "tone": "info"
+      },
+      {
+        "who": "Faktury dodavatelů",
+        "text": "Faktura od dodavatele Beta nemá objednávku, poslána nákupu k vyjasnění",
+        "tone": "info"
+      },
+      {
+        "who": "Zásoby",
+        "text": "Zásoby v ABŘE a v e-shopu porovnány, další rozdíl nenalezen",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "45/49", "label": "objednávek v ABŘE bez opisování" },
-      { "value": "4", "label": "objednávky čekají na člověka" },
-      { "value": "12", "label": "úhrad spárováno s fakturami" },
-      { "value": "9", "label": "faktur připraveno k zaúčtování" }
+      {
+        "value": "45/49",
+        "label": "objednávek v ABŘE bez opisování"
+      },
+      {
+        "value": "4",
+        "label": "objednávky čekají na člověka"
+      },
+      {
+        "value": "12",
+        "label": "úhrad spárováno s fakturami"
+      },
+      {
+        "value": "9",
+        "label": "faktur připraveno k zaúčtování"
+      }
     ]
   },
   "features": {

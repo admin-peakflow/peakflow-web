@@ -91,42 +91,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí hledání informací a skládání podkladů?",
-    "intro": "Posuňte jezdce podle toho, jak to máte vy: kolik lidí denně dohledává čísla v systémech, ptá se kolegů nebo skládá exporty do tabulek. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      {
-        "id": "people",
-        "label": "Kolik lidí denně hledá informace a chystá podklady",
-        "unit": "os.",
-        "min": 1,
-        "max": 50,
-        "step": 1,
-        "value": 8
-      },
-      {
-        "id": "minutesPerDay",
-        "label": "Kolik minut denně na tom každý stráví",
-        "unit": "min",
-        "min": 10,
-        "max": 240,
-        "step": 5,
-        "value": 40
-      },
-      {
-        "id": "hourlyCost",
-        "label": "Hodinové náklady na člověka",
-        "unit": "Kč/h",
-        "min": 200,
-        "max": 2000,
-        "step": 50,
-        "value": 550
-      }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Hledání a skládání podkladů vás stojí",
-    "note": "Orientační výpočet z čísel, která zadáte: mzda včetně odvodů a režie. Nezahrnuje čas kolegů, které hledající vyrušuje, ani rozhodnutí udělaná bez podkladů nebo pozdě."
-  },
   "story": {
     "title": "Tři situace, které znáte z vedení firmy",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak to vypadá se Second Brainem a co k tomu přidá AI.",

@@ -32,15 +32,30 @@
       "**Doporučuji:** vystavit 7 faktur, 2 výjimky předat účetní."
     ],
     "sources": [
-      ["Shoptet · dnes 7:00", "Objednávky za včerejšek, 46 kusů"],
-      ["POHODA · dnes 7:05", "Vydané faktury, řada FV2026"],
-      ["ARES · před 2 min", "Ověření 3 nových odběratelů"]
+      [
+        "Shoptet · dnes 7:00",
+        "Objednávky za včerejšek, 46 kusů"
+      ],
+      [
+        "POHODA · dnes 7:05",
+        "Vydané faktury, řada FV2026"
+      ],
+      [
+        "ARES · před 2 min",
+        "Ověření 3 nových odběratelů"
+      ]
     ],
     "approval": {
       "title": "Vystavit 7 faktur v POHODĚ?",
       "rows": [
-        ["Faktury", "7 dokladů, 58 340 Kč vč. DPH (koncept)"],
-        ["Výjimky", "2 objednávky k rozhodnutí účetní (koncept)"]
+        [
+          "Faktury",
+          "7 dokladů, 58 340 Kč vč. DPH (koncept)"
+        ],
+        [
+          "Výjimky",
+          "2 objednávky k rozhodnutí účetní (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -75,18 +90,6 @@
         "body": "Hotový konektor přenese objednávku, ale neumí váš druhý sklad, střediska nebo číselné řady. Zbytek se dodělává ručně a nikdo už neví, co přišlo samo a co ne."
       }
     ]
-  },
-  "calculator": {
-    "title": "Kolik vás dnes stojí přepisování do POHODY?",
-    "intro": "Posuňte jezdce podle toho, jak to máte vy. Počítejte objednávky, faktury dodavatelů, dorovnávání skladu i exporty přes Excel.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí doklady do POHODY přepisuje", "unit": "os.", "min": 1, "max": 15, "step": 1, "value": 2 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 450 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční přepisování vás stojí",
-    "note": "Orientační výpočet jen z čísel, která zadáte: lidé × minuty denně × 21 pracovních dní × hodinové náklady včetně odvodů. Nezahrnuje opravy překlepů ani čas strávený dohledáváním dokladů."
   },
   "story": {
     "title": "Tři situace, které kolem POHODY znáte",
@@ -151,25 +154,81 @@
     "title": "Co se kolem POHODY děje, zatímco účetní dělá jinou práci",
     "intro": "Agenti doklady připraví a nahlásí výjimky. Do POHODY se zapisuje **jen po schválení člověkem**.",
     "agents": [
-      { "name": "Objednávky z e-shopu", "owner": "obchodní podpora", "level": "L2" },
-      { "name": "Přijaté faktury", "owner": "účetní", "level": "L1" },
-      { "name": "Úhrady a splatnosti", "owner": "vedoucí obchodu", "level": "L1" },
-      { "name": "Sklad", "owner": "vedoucí skladu", "level": "L1" }
+      {
+        "name": "Objednávky z e-shopu",
+        "owner": "obchodní podpora",
+        "level": "L2"
+      },
+      {
+        "name": "Přijaté faktury",
+        "owner": "účetní",
+        "level": "L1"
+      },
+      {
+        "name": "Úhrady a splatnosti",
+        "owner": "vedoucí obchodu",
+        "level": "L1"
+      },
+      {
+        "name": "Sklad",
+        "owner": "vedoucí skladu",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Objednávky z e-shopu", "text": "38 objednávek ze Shoptetu připraveno jako faktury, čeká na schválení", "tone": "info" },
-      { "who": "Objednávky z e-shopu", "text": "Objednávka 2026-4418 přišla dvakrát, druhá se nezapíše", "tone": "warn" },
-      { "who": "Přijaté faktury", "text": "12 faktur ze schránky vytěženo, 11 sedí s ARES i objednávkou", "tone": "ok" },
-      { "who": "Přijaté faktury", "text": "Dodavatel Beta Trade uvádí jiné číslo účtu než minule, k posouzení účetní", "tone": "warn" },
-      { "who": "Úhrady a splatnosti", "text": "14 faktur zaplaceno, stav je vidět u firem v Raynetu", "tone": "ok" },
-      { "who": "Úhrady a splatnosti", "text": "3 klienti po splatnosti mají otevřenou nabídku, obchodníci dostali přehled", "tone": "info" },
-      { "who": "Sklad", "text": "U 2 položek se stav v POHODĚ a v e-shopu liší, k prověření", "tone": "warn" }
+      {
+        "who": "Objednávky z e-shopu",
+        "text": "38 objednávek ze Shoptetu připraveno jako faktury, čeká na schválení",
+        "tone": "info"
+      },
+      {
+        "who": "Objednávky z e-shopu",
+        "text": "Objednávka 2026-4418 přišla dvakrát, druhá se nezapíše",
+        "tone": "warn"
+      },
+      {
+        "who": "Přijaté faktury",
+        "text": "12 faktur ze schránky vytěženo, 11 sedí s ARES i objednávkou",
+        "tone": "ok"
+      },
+      {
+        "who": "Přijaté faktury",
+        "text": "Dodavatel Beta Trade uvádí jiné číslo účtu než minule, k posouzení účetní",
+        "tone": "warn"
+      },
+      {
+        "who": "Úhrady a splatnosti",
+        "text": "14 faktur zaplaceno, stav je vidět u firem v Raynetu",
+        "tone": "ok"
+      },
+      {
+        "who": "Úhrady a splatnosti",
+        "text": "3 klienti po splatnosti mají otevřenou nabídku, obchodníci dostali přehled",
+        "tone": "info"
+      },
+      {
+        "who": "Sklad",
+        "text": "U 2 položek se stav v POHODĚ a v e-shopu liší, k prověření",
+        "tone": "warn"
+      }
     ],
     "kpis": [
-      { "value": "38", "label": "objednávek připraveno k fakturaci" },
-      { "value": "12", "label": "faktur dodavatelů vytěženo" },
-      { "value": "3", "label": "výjimky čekají na člověka" },
-      { "value": "0", "label": "dokladů zapsaných bez schválení" }
+      {
+        "value": "38",
+        "label": "objednávek připraveno k fakturaci"
+      },
+      {
+        "value": "12",
+        "label": "faktur dodavatelů vytěženo"
+      },
+      {
+        "value": "3",
+        "label": "výjimky čekají na člověka"
+      },
+      {
+        "value": "0",
+        "label": "dokladů zapsaných bez schválení"
+      }
     ]
   },
   "features": {

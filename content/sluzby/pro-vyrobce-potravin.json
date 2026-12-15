@@ -32,16 +32,34 @@
       "**Doporučuji:** zbylých 180 kartonů dát do karantény, dokud reklamaci neposoudíte."
     ],
     "sources": [
-      ["POHODA · dnes 7:40", "Příjemky 11/2026, šarže M-1187 a V-0932"],
-      ["Výroba · 26. 11.", "Výdej surovin do šarže 2611-04"],
-      ["Kontroly · 26. 11.", "Linka 2, teploty pece a 4 kontroly etikety"],
-      ["Expedice · 26.–28. 11.", "3 dodací listy, 640 kartonů"]
+      [
+        "POHODA · dnes 7:40",
+        "Příjemky 11/2026, šarže M-1187 a V-0932"
+      ],
+      [
+        "Výroba · 26. 11.",
+        "Výdej surovin do šarže 2611-04"
+      ],
+      [
+        "Kontroly · 26. 11.",
+        "Linka 2, teploty pece a 4 kontroly etikety"
+      ],
+      [
+        "Expedice · 26.–28. 11.",
+        "3 dodací listy, 640 kartonů"
+      ]
     ],
     "approval": {
       "title": "Dát zbylých 180 kartonů do karantény?",
       "rows": [
-        ["Karanténa", "Šarže 2611-04, 180 kartonů ve skladu hotových výrobků (koncept)"],
-        ["Seznam dodávek", "3 odběratelé, 640 kartonů, pro vedoucí kvality (koncept)"]
+        [
+          "Karanténa",
+          "Šarže 2611-04, 180 kartonů ve skladu hotových výrobků (koncept)"
+        ],
+        [
+          "Seznam dodávek",
+          "3 odběratelé, 640 kartonů, pro vedoucí kvality (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -72,18 +90,6 @@
         "body": "Řetězec ohlásí audit a týden se hledá v šanonech, v e-mailech a ve třech verzích tabulky. Odpověď na otázku, komu odešla konkrétní šarže, trvá hodiny a nikdo si není jistý, že je úplná."
       }
     ]
-  },
-  "calculator": {
-    "title": "Kolik vás dnes stojí šarže a kontroly na papíře?",
-    "intro": "Počítejte opisování šarží z dodacích listů, dopisování kontrolních listů, přepis do tabulek a hledání podkladů pro audit. Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí šarže a kontroly zapisuje nebo přepisuje", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 4 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 5, "max": 240, "step": 5, "value": 30 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1000, "step": 25, "value": 350 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční zápis a přepis vás stojí",
-    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie. Nezahrnuje propadlou surovinu, chyby na etiketách ani týden před auditem."
   },
   "story": {
     "title": "Tři situace, které znáte z provozu",
@@ -148,25 +154,81 @@
     "title": "Co se v provozu děje, zatímco vyrábíte",
     "intro": "Agenti připraví, zkontrolují a nahlásí. O uvolnění suroviny, karanténě i stažení rozhoduje **člověk** a zapisuje se jen to, co schválí.",
     "agents": [
-      { "name": "Příjem a šarže", "owner": "vedoucí skladu", "level": "L2" },
-      { "name": "Kontroly u linky", "owner": "vedoucí směny", "level": "L1" },
-      { "name": "Expirace", "owner": "nákup", "level": "L1" },
-      { "name": "Dohledání šarží", "owner": "vedoucí kvality", "level": "L2" }
+      {
+        "name": "Příjem a šarže",
+        "owner": "vedoucí skladu",
+        "level": "L2"
+      },
+      {
+        "name": "Kontroly u linky",
+        "owner": "vedoucí směny",
+        "level": "L1"
+      },
+      {
+        "name": "Expirace",
+        "owner": "nákup",
+        "level": "L1"
+      },
+      {
+        "name": "Dohledání šarží",
+        "owner": "vedoucí kvality",
+        "level": "L2"
+      }
     ],
     "events": [
-      { "who": "Příjem a šarže", "text": "Dodací list Alfa přečten: 4 suroviny, šarže a trvanlivost ke kontrole", "tone": "info" },
-      { "who": "Příjem a šarže", "text": "Dodávka koření bez šarže zůstává v karanténě, čeká na skladníka", "tone": "warn" },
-      { "who": "Kontroly u linky", "text": "Linka 2: teploty a sanitace zapsané včas, 14 ze 14", "tone": "ok" },
-      { "who": "Kontroly u linky", "text": "Chladicí box 3 ukázal 7,8 °C, vedoucí směny upozorněn", "tone": "warn" },
-      { "who": "Expirace", "text": "Do 14 dnů propadne 120 kg tvarohu, návrh přednostního výdeje pro výrobu", "tone": "info" },
-      { "who": "Dohledání šarží", "text": "Šarže 2611-04: seznam 3 odběratelů připraven ke schválení", "tone": "info" },
-      { "who": "Příjem a šarže", "text": "Příjemka do POHODY zapsána po potvrzení skladníkem", "tone": "ok" }
+      {
+        "who": "Příjem a šarže",
+        "text": "Dodací list Alfa přečten: 4 suroviny, šarže a trvanlivost ke kontrole",
+        "tone": "info"
+      },
+      {
+        "who": "Příjem a šarže",
+        "text": "Dodávka koření bez šarže zůstává v karanténě, čeká na skladníka",
+        "tone": "warn"
+      },
+      {
+        "who": "Kontroly u linky",
+        "text": "Linka 2: teploty a sanitace zapsané včas, 14 ze 14",
+        "tone": "ok"
+      },
+      {
+        "who": "Kontroly u linky",
+        "text": "Chladicí box 3 ukázal 7,8 °C, vedoucí směny upozorněn",
+        "tone": "warn"
+      },
+      {
+        "who": "Expirace",
+        "text": "Do 14 dnů propadne 120 kg tvarohu, návrh přednostního výdeje pro výrobu",
+        "tone": "info"
+      },
+      {
+        "who": "Dohledání šarží",
+        "text": "Šarže 2611-04: seznam 3 odběratelů připraven ke schválení",
+        "tone": "info"
+      },
+      {
+        "who": "Příjem a šarže",
+        "text": "Příjemka do POHODY zapsána po potvrzení skladníkem",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "38", "label": "kontrol dnes zapsáno" },
-      { "value": "1", "label": "odchylka u vedoucího" },
-      { "value": "2", "label": "dodávky v karanténě" },
-      { "value": "120 kg", "label": "suroviny do 14 dnů" }
+      {
+        "value": "38",
+        "label": "kontrol dnes zapsáno"
+      },
+      {
+        "value": "1",
+        "label": "odchylka u vedoucího"
+      },
+      {
+        "value": "2",
+        "label": "dodávky v karanténě"
+      },
+      {
+        "value": "120 kg",
+        "label": "suroviny do 14 dnů"
+      }
     ]
   },
   "features": {

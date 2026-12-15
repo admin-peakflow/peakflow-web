@@ -32,16 +32,34 @@
       "**Doporučuji:** začít poptávkami. Předpoklady každého odhadu jsou v katalogu."
     ],
     "sources": [
-      ["Zápisy z rozhovorů · včera", "9 rozhovorů, obchod, účtárna, provoz"],
-      ["Raynet · dnes 7:00", "312 poptávek za posledních 90 dní"],
-      ["POHODA · dnes 7:00", "Vydané faktury za říjen a listopad"],
-      ["Sdílený disk · minulý týden", "Report porada.xlsx, 8 listů"]
+      [
+        "Zápisy z rozhovorů · včera",
+        "9 rozhovorů, obchod, účtárna, provoz"
+      ],
+      [
+        "Raynet · dnes 7:00",
+        "312 poptávek za posledních 90 dní"
+      ],
+      [
+        "POHODA · dnes 7:00",
+        "Vydané faktury za říjen a listopad"
+      ],
+      [
+        "Sdílený disk · minulý týden",
+        "Report porada.xlsx, 8 listů"
+      ]
     ],
     "approval": {
       "title": "Přidat 3 procesy do katalogu a pozvat vedení na projití?",
       "rows": [
-        ["Katalog", "3 nové položky s odhadem a předpoklady (koncept)"],
-        ["Pozvánka", "Společné projití s vedením, čtvrtek 10:00 (koncept)"]
+        [
+          "Katalog",
+          "3 nové položky s odhadem a předpoklady (koncept)"
+        ],
+        [
+          "Pozvánka",
+          "Společné projití s vedením, čtvrtek 10:00 (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -73,18 +91,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí přepisování mezi systémy?",
-    "intro": "Sečtěte lidi, kteří něco přepisují z e-mailu, PDF nebo tabulky do jiného systému, a posuňte jezdce. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí ve firmě něco ručně přepisuje", "unit": "os.", "min": 1, "max": 50, "step": 1, "value": 6 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 240, "step": 5, "value": 40 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 450 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční přepisování vás stojí",
-    "note": "Orientační výpočet z vašich čísel: mzda včetně odvodů a režie. Nezahrnuje chyby z přepisu ani čekání mezi lidmi. V katalogu je odhad rozepsaný pro každý proces zvlášť."
-  },
   "story": {
     "title": "Tři situace, se kterými za námi firmy přicházejí",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá bez analýzy, s katalogem a co k tomu přidá AI.",
@@ -93,19 +99,28 @@
         "label": "Každý chce něco jiného",
         "before": "Obchod chce řešit CRM, účetní faktury, provoz plán výjezdů. Porada skončí bez rozhodnutí, protože nikdo neví, co by přineslo nejvíc.",
         "after": "Všechny procesy jsou v jednom katalogu s odhadem hodin týdně a **doporučeným pořadím**. Rozhoduje se nad čísly, ne podle toho, kdo je na poradě nejhlasitější.",
-        "ai": ["Ze zápisů z rozhovorů sestaví seznam procesů, který pak projdeme s vámi", "Upozorní, když dva týmy popisují stejný přepis z opačné strany"]
+        "ai": [
+          "Ze zápisů z rozhovorů sestaví seznam procesů, který pak projdeme s vámi",
+          "Upozorní, když dva týmy popisují stejný přepis z opačné strany"
+        ]
       },
       {
         "label": "Nástroj, který nikdo nepoužívá",
         "before": "Licence se platí dál, lidé jedou po staru v Excelu a v e-mailu. Nikdo předem nesepsal, jaký problém měl nástroj vyřešit.",
         "after": "Analýza ukáže, co systém, který už platíte, umí a ve firmě se nepoužívá. Co **stačí zapnout**, dostanete zvlášť, bez vývoje.",
-        "ai": ["Porovná, co lidé dělají ručně, s tím, co už máte zaplacené", "Připraví seznam funkcí k zapnutí, o kterých rozhodne člověk"]
+        "ai": [
+          "Porovná, co lidé dělají ručně, s tím, co už máte zaplacené",
+          "Připraví seznam funkcí k zapnutí, o kterých rozhodne člověk"
+        ]
       },
       {
         "label": "Přepisuje se, ale kolik?",
         "before": "Poptávky z e-mailu do CRM, čísla z účetnictví do reportu, objednávky z PDF do systému. Každý to dělá jen chvilku a dohromady to nikdo nespočítal.",
         "after": "U každého procesu je napsané, kdo co přepisuje, odkud kam a jak často. Odhad přínosu má **viditelné předpoklady**, takže si ho přepočítáte sami.",
-        "ai": ["Spočítá z vašich systémů, kolik poptávek nebo faktur se ručně přepisuje", "Rozliší, kde stačí pevné pravidlo a kde má AI smysl"]
+        "ai": [
+          "Spočítá z vašich systémů, kolik poptávek nebo faktur se ručně přepisuje",
+          "Rozliší, kde stačí pevné pravidlo a kde má AI smysl"
+        ]
       }
     ]
   },
@@ -139,24 +154,76 @@
     "title": "Jak během analýzy roste katalog",
     "intro": "Zápisy, čísla ze systémů a návrhy položek se skládají na jedno místo. Do katalogu jde **jen to, co schválí člověk**.",
     "agents": [
-      { "name": "Zápisy z rozhovorů", "owner": "provozní ředitel", "level": "L1" },
-      { "name": "Mapa systémů", "owner": "správce IT", "level": "L1" },
-      { "name": "Katalog", "owner": "jednatel", "level": "L1" }
+      {
+        "name": "Zápisy z rozhovorů",
+        "owner": "provozní ředitel",
+        "level": "L1"
+      },
+      {
+        "name": "Mapa systémů",
+        "owner": "správce IT",
+        "level": "L1"
+      },
+      {
+        "name": "Katalog",
+        "owner": "jednatel",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Zápisy z rozhovorů", "text": "Rozhovor s účtárnou zapsán, 4 kroky se dělají ručně", "tone": "ok" },
-      { "who": "Mapa systémů", "text": "Raynet: 312 poptávek za 90 dní, 41 % přepsaných ručně z e-mailu", "tone": "info" },
-      { "who": "Mapa systémů", "text": "Ceník je ve dvou verzích, v Excelu a v Shoptetu, čeká na vlastníka", "tone": "warn" },
-      { "who": "Mapa systémů", "text": "Hromadná fakturace v POHODĚ je zaplacená, ale nepoužívá se", "tone": "info" },
-      { "who": "Katalog", "text": "Návrh položky: párování plateb s fakturami, odhad 3 h týdně", "tone": "info" },
-      { "who": "Katalog", "text": "Pořadí upraveno podle připomínky vedení, čeká na schválení", "tone": "warn" },
-      { "who": "Katalog", "text": "12 položek schváleno, 2 čekají na rozhodnutí vedení", "tone": "ok" }
+      {
+        "who": "Zápisy z rozhovorů",
+        "text": "Rozhovor s účtárnou zapsán, 4 kroky se dělají ručně",
+        "tone": "ok"
+      },
+      {
+        "who": "Mapa systémů",
+        "text": "Raynet: 312 poptávek za 90 dní, 41 % přepsaných ručně z e-mailu",
+        "tone": "info"
+      },
+      {
+        "who": "Mapa systémů",
+        "text": "Ceník je ve dvou verzích, v Excelu a v Shoptetu, čeká na vlastníka",
+        "tone": "warn"
+      },
+      {
+        "who": "Mapa systémů",
+        "text": "Hromadná fakturace v POHODĚ je zaplacená, ale nepoužívá se",
+        "tone": "info"
+      },
+      {
+        "who": "Katalog",
+        "text": "Návrh položky: párování plateb s fakturami, odhad 3 h týdně",
+        "tone": "info"
+      },
+      {
+        "who": "Katalog",
+        "text": "Pořadí upraveno podle připomínky vedení, čeká na schválení",
+        "tone": "warn"
+      },
+      {
+        "who": "Katalog",
+        "text": "12 položek schváleno, 2 čekají na rozhodnutí vedení",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "9/12", "label": "rozhovorů hotovo" },
-      { "value": "14", "label": "procesů v katalogu" },
-      { "value": "≈ 23 h", "label": "přepisování týdně (odhad)" },
-      { "value": "2", "label": "čekají na schválení" }
+      {
+        "value": "9/12",
+        "label": "rozhovorů hotovo"
+      },
+      {
+        "value": "14",
+        "label": "procesů v katalogu"
+      },
+      {
+        "value": "≈ 23 h",
+        "label": "přepisování týdně (odhad)"
+      },
+      {
+        "value": "2",
+        "label": "čekají na schválení"
+      }
     ]
   },
   "features": {

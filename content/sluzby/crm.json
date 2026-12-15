@@ -95,42 +95,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás stojí práce, která běží mimo CRM?",
-    "intro": "Započítejte přepisování poptávek, skládání nabídek ve Wordu, dohledávání stavu zakázek a ruční přehledy pro vedení. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      {
-        "id": "people",
-        "label": "Kolik lidí v obchodu a realizaci tuhle práci dělá",
-        "unit": "os.",
-        "min": 1,
-        "max": 30,
-        "step": 1,
-        "value": 4
-      },
-      {
-        "id": "minutesPerDay",
-        "label": "Kolik minut denně na tom každý stráví",
-        "unit": "min",
-        "min": 10,
-        "max": 240,
-        "step": 5,
-        "value": 45
-      },
-      {
-        "id": "hourlyCost",
-        "label": "Hodinové náklady na člověka",
-        "unit": "Kč/h",
-        "min": 200,
-        "max": 1500,
-        "step": 50,
-        "value": 500
-      }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Práce mimo CRM vás stojí",
-    "note": "Orientační výpočet z čísel, která zadáte vy: hodinové náklady včetně odvodů a režie. Nezahrnuje obchody ztracené kvůli zapomenutému follow-upu, chyby v nabídkách ani licence za uživatele."
-  },
   "story": {
     "title": "Tři situace, které znáte z obchodu",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak v CRM na míru a co k tomu přidá AI asistent.",

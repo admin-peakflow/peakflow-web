@@ -32,15 +32,30 @@
       "**Doporučuji:** u 3 nabídek založit follow-up na dnešek a připravit krátký e-mail."
     ],
     "sources": [
-      ["Raynet · dnes 7:30", "Obchodní případy ve fázi Nabídka odeslána"],
-      ["Obchodní schránka · včera", "Vlákno s firmou Alfa, 4 zprávy"],
-      ["POHODA · dnes 6:00", "Neuhrazené faktury, firma Beta"]
+      [
+        "Raynet · dnes 7:30",
+        "Obchodní případy ve fázi Nabídka odeslána"
+      ],
+      [
+        "Obchodní schránka · včera",
+        "Vlákno s firmou Alfa, 4 zprávy"
+      ],
+      [
+        "POHODA · dnes 6:00",
+        "Neuhrazené faktury, firma Beta"
+      ]
     ],
     "approval": {
       "title": "Založit 3 follow-upy a připravit e-maily?",
       "rows": [
-        ["Raynet", "3 úkoly s termínem dnes k obchodním případům (koncept)"],
-        ["E-maily", "3 koncepty odpovědí klientům, odešlete sami"]
+        [
+          "Raynet",
+          "3 úkoly s termínem dnes k obchodním případům (koncept)"
+        ],
+        [
+          "E-maily",
+          "3 koncepty odpovědí klientům, odešlete sami"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -75,18 +90,6 @@
         "body": "V pondělí ráno někdo exportuje data z Raynetu do Excelu a skládá přehled pro vedení. Každý týden znovu."
       }
     ]
-  },
-  "calculator": {
-    "title": "Kolik času obchodníkům bere přepisování do Raynetu?",
-    "intro": "Zápisy ze schůzek, kopírování e-mailů, dohledávání firem a skládání reportu. Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik obchodníků pracuje v Raynetu", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 5 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně každý stráví přepisováním a dohledáváním", "unit": "min", "min": 10, "max": 240, "step": 5, "value": 40 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na obchodníka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 550 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční práce v CRM vás stojí",
-    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie. Nezahrnuje obchody ztracené kvůli zapomenutému follow-upu ani čas vedení nad reportem."
   },
   "story": {
     "title": "Tři situace, které znáte z obchodu",
@@ -151,25 +154,81 @@
     "title": "Co se v Raynetu děje, zatímco obchodníci prodávají",
     "intro": "Zápis e-mailů běží podle pravidel, která jste předem schválili. Co navrhne AI, jde do Raynetu **až po schválení člověkem**. Každý krok je dohledatelný.",
     "agents": [
-      { "name": "Zápis e-mailů", "owner": "obchodní ředitel", "level": "L3" },
-      { "name": "Follow-upy", "owner": "obchodník", "level": "L2" },
-      { "name": "Poptávky z webu", "owner": "vedoucí obchodu", "level": "L2" },
-      { "name": "Týdenní report", "owner": "obchodní ředitel", "level": "L1" }
+      {
+        "name": "Zápis e-mailů",
+        "owner": "obchodní ředitel",
+        "level": "L3"
+      },
+      {
+        "name": "Follow-upy",
+        "owner": "obchodník",
+        "level": "L2"
+      },
+      {
+        "name": "Poptávky z webu",
+        "owner": "vedoucí obchodu",
+        "level": "L2"
+      },
+      {
+        "name": "Týdenní report",
+        "owner": "obchodní ředitel",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Zápis e-mailů", "text": "46 e-mailů z obchodní schránky zapsáno k 19 obchodním případům", "tone": "ok" },
-      { "who": "Poptávky z webu", "text": "Nová poptávka z formuláře: firma už v Raynetu je, návrh přiřadit k ní", "tone": "info" },
-      { "who": "Follow-upy", "text": "3 nabídky bez odpovědi déle než 10 dní, úkoly čekají na schválení", "tone": "warn" },
-      { "who": "Raynet", "text": "Nalezena duplicitní firma se stejným IČO, sloučení čeká na kontrolu", "tone": "warn" },
-      { "who": "Follow-upy", "text": "Obchodník schválil 3 úkoly, založeny k obchodním případům", "tone": "ok" },
-      { "who": "Zápis e-mailů", "text": "Výpadek schránky 20 minut, zameškané e-maily dohnány", "tone": "info" },
-      { "who": "Týdenní report", "text": "Přehled pro pondělní poradu předvyplněn, komentář čeká na vedení", "tone": "info" }
+      {
+        "who": "Zápis e-mailů",
+        "text": "46 e-mailů z obchodní schránky zapsáno k 19 obchodním případům",
+        "tone": "ok"
+      },
+      {
+        "who": "Poptávky z webu",
+        "text": "Nová poptávka z formuláře: firma už v Raynetu je, návrh přiřadit k ní",
+        "tone": "info"
+      },
+      {
+        "who": "Follow-upy",
+        "text": "3 nabídky bez odpovědi déle než 10 dní, úkoly čekají na schválení",
+        "tone": "warn"
+      },
+      {
+        "who": "Raynet",
+        "text": "Nalezena duplicitní firma se stejným IČO, sloučení čeká na kontrolu",
+        "tone": "warn"
+      },
+      {
+        "who": "Follow-upy",
+        "text": "Obchodník schválil 3 úkoly, založeny k obchodním případům",
+        "tone": "ok"
+      },
+      {
+        "who": "Zápis e-mailů",
+        "text": "Výpadek schránky 20 minut, zameškané e-maily dohnány",
+        "tone": "info"
+      },
+      {
+        "who": "Týdenní report",
+        "text": "Přehled pro pondělní poradu předvyplněn, komentář čeká na vedení",
+        "tone": "info"
+      }
     ],
     "kpis": [
-      { "value": "46", "label": "e-mailů dnes zapsáno" },
-      { "value": "3", "label": "follow-upy čekají na schválení" },
-      { "value": "1", "label": "duplicita ke kontrole" },
-      { "value": "19", "label": "obchodních případů s novou komunikací" }
+      {
+        "value": "46",
+        "label": "e-mailů dnes zapsáno"
+      },
+      {
+        "value": "3",
+        "label": "follow-upy čekají na schválení"
+      },
+      {
+        "value": "1",
+        "label": "duplicita ke kontrole"
+      },
+      {
+        "value": "19",
+        "label": "obchodních případů s novou komunikací"
+      }
     ]
   },
   "features": {

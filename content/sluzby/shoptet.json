@@ -31,15 +31,30 @@
       "**Doporučuji:** vystavit 61 faktur a u 2 produktů převzít stav z POHODY."
     ],
     "sources": [
-      ["Shoptet · dnes 7:30", "Objednávky 2026-4180 až 2026-4243"],
-      ["POHODA · dnes 7:00", "Faktury vydané, číselná řada FV2026"],
-      ["POHODA · dnes 7:00", "Stav skladu, sklad Hlavní"]
+      [
+        "Shoptet · dnes 7:30",
+        "Objednávky 2026-4180 až 2026-4243"
+      ],
+      [
+        "POHODA · dnes 7:00",
+        "Faktury vydané, číselná řada FV2026"
+      ],
+      [
+        "POHODA · dnes 7:00",
+        "Stav skladu, sklad Hlavní"
+      ]
     ],
     "approval": {
       "title": "Vystavit 61 faktur a srovnat sklad u 2 produktů?",
       "rows": [
-        ["Faktury", "61 faktur v POHODĚ, 187 430 Kč (koncept)"],
-        ["Sklad", "2 produkty v Shoptetu na 0 ks podle POHODY (koncept)"]
+        [
+          "Faktury",
+          "61 faktur v POHODĚ, 187 430 Kč (koncept)"
+        ],
+        [
+          "Sklad",
+          "2 produkty v Shoptetu na 0 ks podle POHODY (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -74,18 +89,6 @@
         "body": "U dražšího zboží se zákazník bojí vybrat špatně. Píše, volá, nebo nakoupí jinde, kde mu s výběrem pomohli."
       }
     ]
-  },
-  "calculator": {
-    "title": "Kolik vás dnes stojí ruční práce kolem objednávek?",
-    "intro": "Přepisování objednávek do účetnictví, dorovnávání skladu, skládání závozů v Excelu. Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí se objednávkám a skladu věnuje", "unit": "os.", "min": 1, "max": 10, "step": 1, "value": 1 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 400 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční práce vás stojí",
-    "note": "Orientační výpočet z čísel, která zadáte: mzda včetně odvodů a režie. Nezahrnuje nespárované platby ani prodané zboží, které nebylo skladem. Když vám vyjde pár hodin měsíčně, napojení se nejspíš nevyplatí."
   },
   "story": {
     "title": "Tři situace, které z e-shopu znáte",
@@ -150,25 +153,81 @@
     "title": "Co se kolem e-shopu děje, zatímco děláte jinou práci",
     "intro": "Agenti hlídají objednávky, sklad a závozy. Zapisují **jen po schválení** a každý krok je dohledatelný.",
     "agents": [
-      { "name": "Objednávky", "owner": "účetní", "level": "L2" },
-      { "name": "Sklad", "owner": "vedoucí skladu", "level": "L1" },
-      { "name": "Závozy", "owner": "vedoucí logistiky", "level": "L1" },
-      { "name": "Poptávky z webu", "owner": "obchod", "level": "L2" }
+      {
+        "name": "Objednávky",
+        "owner": "účetní",
+        "level": "L2"
+      },
+      {
+        "name": "Sklad",
+        "owner": "vedoucí skladu",
+        "level": "L1"
+      },
+      {
+        "name": "Závozy",
+        "owner": "vedoucí logistiky",
+        "level": "L1"
+      },
+      {
+        "name": "Poptávky z webu",
+        "owner": "obchod",
+        "level": "L2"
+      }
     ],
     "events": [
-      { "who": "Objednávky", "text": "38 nových objednávek ze Shoptetu, 37 připraveno jako faktury v POHODĚ", "tone": "ok" },
-      { "who": "Objednávky", "text": "Neznámá sazba DPH u 1 objednávky, předáno účetní", "tone": "warn" },
-      { "who": "Sklad", "text": "Postel Delta 160: e-shop 2 ks, sklad 0 ks, čeká na schválení", "tone": "warn" },
-      { "who": "Závozy", "text": "Čtvrteční závoz: 9 adres seřazeno do trasy, plán poslán ke schválení", "tone": "info" },
-      { "who": "Poptávky z webu", "text": "Dotaz z poradce výběru předán obchodu i s odpověďmi zákazníka", "tone": "info" },
-      { "who": "Sklad", "text": "3 produkty dojdou do 14 dnů, návrh objednávky u dodavatele Alfa", "tone": "info" },
-      { "who": "Objednávky", "text": "37 faktur vystaveno v POHODĚ po schválení", "tone": "ok" }
+      {
+        "who": "Objednávky",
+        "text": "38 nových objednávek ze Shoptetu, 37 připraveno jako faktury v POHODĚ",
+        "tone": "ok"
+      },
+      {
+        "who": "Objednávky",
+        "text": "Neznámá sazba DPH u 1 objednávky, předáno účetní",
+        "tone": "warn"
+      },
+      {
+        "who": "Sklad",
+        "text": "Postel Delta 160: e-shop 2 ks, sklad 0 ks, čeká na schválení",
+        "tone": "warn"
+      },
+      {
+        "who": "Závozy",
+        "text": "Čtvrteční závoz: 9 adres seřazeno do trasy, plán poslán ke schválení",
+        "tone": "info"
+      },
+      {
+        "who": "Poptávky z webu",
+        "text": "Dotaz z poradce výběru předán obchodu i s odpověďmi zákazníka",
+        "tone": "info"
+      },
+      {
+        "who": "Sklad",
+        "text": "3 produkty dojdou do 14 dnů, návrh objednávky u dodavatele Alfa",
+        "tone": "info"
+      },
+      {
+        "who": "Objednávky",
+        "text": "37 faktur vystaveno v POHODĚ po schválení",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "38", "label": "objednávek dnes" },
-      { "value": "2", "label": "čekají na schválení" },
-      { "value": "0", "label": "ručně přepsaných" },
-      { "value": "9", "label": "adres v plánu závozu" }
+      {
+        "value": "38",
+        "label": "objednávek dnes"
+      },
+      {
+        "value": "2",
+        "label": "čekají na schválení"
+      },
+      {
+        "value": "0",
+        "label": "ručně přepsaných"
+      },
+      {
+        "value": "9",
+        "label": "adres v plánu závozu"
+      }
     ]
   },
   "features": {

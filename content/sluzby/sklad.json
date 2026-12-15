@@ -32,15 +32,30 @@
       "**Doporučuji:** objednat u dodavatele Beta 600 krabic a 120 rolí pásky, minimální odběr je splněný."
     ],
     "sources": [
-      ["POHODA · dnes 6:00", "Stavy zásob a minima, hlavní sklad"],
-      ["Shoptet · 8 týdnů", "Expedované objednávky, průměr 60 balíků denně"],
-      ["Objednávka etiket", "Odeslána 9. 12., dodání ve čtvrtek"]
+      [
+        "POHODA · dnes 6:00",
+        "Stavy zásob a minima, hlavní sklad"
+      ],
+      [
+        "Shoptet · 8 týdnů",
+        "Expedované objednávky, průměr 60 balíků denně"
+      ],
+      [
+        "Objednávka etiket",
+        "Odeslána 9. 12., dodání ve čtvrtek"
+      ]
     ],
     "approval": {
       "title": "Objednat krabice a pásku u dodavatele Beta?",
       "rows": [
-        ["Objednávka", "600 krabic 40×30 a 120 rolí pásky, 14 280 Kč bez DPH (koncept v POHODĚ)"],
-        ["E-mail", "Objednávka dodavateli Beta s dodáním do pondělí (koncept)"]
+        [
+          "Objednávka",
+          "600 krabic 40×30 a 120 rolí pásky, 14 280 Kč bez DPH (koncept v POHODĚ)"
+        ],
+        [
+          "E-mail",
+          "Objednávka dodavateli Beta s dodáním do pondělí (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -76,18 +91,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí ruční práce ve skladu?",
-    "intro": "Sečtěte čas, který lidé stráví opisováním dodacích listů, dohledáváním zboží, kontrolou stavů mezi systémy a sepisováním objednávek. Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí ve skladu a v kanceláři tuhle práci dělá", "unit": "os.", "min": 1, "max": 20, "step": 1, "value": 2 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 400 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční práce vás stojí",
-    "note": "Orientační výpočet z vašich čísel: mzda včetně odvodů a režie. Nezahrnuje roční inventuru, odepsané zboží po expiraci ani objednávky, které nešlo vyřídit, protože zboží chybělo."
-  },
   "story": {
     "title": "Tři situace, které znáte ze skladu",
     "intro": "Vyberte si situaci. Ukážeme, jak probíhá dnes, jak se skenem a jedním stavem zásob a co k tomu přidá AI.",
@@ -96,19 +99,28 @@
         "label": "Příjem dodávky",
         "before": "Skladník podepíše papírový dodací list a v kanceláři ho pak někdo přepíše do účetního programu. Řádek po řádku, s překlepy v kódech a množstvích.",
         "after": "Zboží se naskladní skenem z telefonu proti objednávce. Skladník řeší **jen řádky, které nesedí**, a příjemka je v účetním programu hned.",
-        "ai": ["Přečte dodací list z e-mailu a připraví příjemku ke kontrole", "Upozorní, když dodavatel poslal jiné množství, než bylo objednané"]
+        "ai": [
+          "Přečte dodací list z e-mailu a připraví příjemku ke kontrole",
+          "Upozorní, když dodavatel poslal jiné množství, než bylo objednané"
+        ]
       },
       {
         "label": "Došel materiál",
         "before": "Minimum nikdo nehlídá. Že dochází obal nebo díl, se ukáže, až ho dělník nenajde v regálu a výroba stojí.",
         "after": "Každá položka má minimum a maximum. Upozornění přijde **dřív, než zboží dojde**, a návrh objednávky vznikne z prodejů.",
-        "ai": ["Připraví návrh objednávky z prodejů a rozpracovaných zakázek", "Hlídá minimální odběr dodavatele, nákupčí jen schválí"]
+        "ai": [
+          "Připraví návrh objednávky z prodejů a rozpracovaných zakázek",
+          "Hlídá minimální odběr dodavatele, nákupčí jen schválí"
+        ]
       },
       {
         "label": "Inventura",
         "before": "Jednou za rok celý víkend s papírovými soupisy. V pondělí stejně nesedí, rozdíly se odepíšou a stavům v systému pak nikdo nevěří.",
         "after": "Regál se spočítá skenem a množství jde rovnou do účetního programu. Počítat se dá **po částech během roku** a rozdíly nad limit jdou ke schválení.",
-        "ai": ["Navrhne, které regály přepočítat podle počtu rozdílů a pohybů", "U rozdílu dohledá pohyby, ze kterých mohl vzniknout"]
+        "ai": [
+          "Navrhne, které regály přepočítat podle počtu rozdílů a pohybů",
+          "U rozdílu dohledá pohyby, ze kterých mohl vzniknout"
+        ]
       }
     ]
   },
@@ -142,25 +154,81 @@
     "title": "Co se ve skladu děje, zatímco skladníci vychystávají",
     "intro": "Agenti hlídají příjem, zásoby, expirace a stavy mezi systémy. Připraví a nahlásí, zapisují **jen po schválení** a každý krok je dohledatelný.",
     "agents": [
-      { "name": "Příjem", "owner": "vedoucí skladu", "level": "L2" },
-      { "name": "Zásoby a objednávky", "owner": "nákup", "level": "L1" },
-      { "name": "Expirace", "owner": "vedoucí skladu", "level": "L1" },
-      { "name": "Stavy mezi systémy", "owner": "vedoucí e-shopu", "level": "L1" }
+      {
+        "name": "Příjem",
+        "owner": "vedoucí skladu",
+        "level": "L2"
+      },
+      {
+        "name": "Zásoby a objednávky",
+        "owner": "nákup",
+        "level": "L1"
+      },
+      {
+        "name": "Expirace",
+        "owner": "vedoucí skladu",
+        "level": "L1"
+      },
+      {
+        "name": "Stavy mezi systémy",
+        "owner": "vedoucí e-shopu",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Stavy mezi systémy", "text": "Ranní přehled: 2 záporné stavy a 1 výdej bez dokladu poslány vedoucímu skladu", "tone": "warn" },
-      { "who": "Příjem", "text": "Dodací list od dodavatele Alfa přečten, 18 z 19 řádků sedí s objednávkou", "tone": "ok" },
-      { "who": "Příjem", "text": "Chybí 1 karton víček, rozdíl čeká na potvrzení skladníka", "tone": "warn" },
-      { "who": "Zásoby a objednávky", "text": "Krabice 40×30 pod minimem, návrh objednávky čeká na schválení nákupu", "tone": "info" },
-      { "who": "Expirace", "text": "Šarže 2611-04 propadne za 12 dní, 36 ks nabídnuto k výdeji přednostně", "tone": "info" },
-      { "who": "Stavy mezi systémy", "text": "Shoptet a POHODA ukazují u 3 položek jiný stav, rozdíl dohledán k výdejce", "tone": "info" },
-      { "who": "Příjem", "text": "Příjemka na 18 položek zapsána do POHODY po schválení", "tone": "ok" }
+      {
+        "who": "Stavy mezi systémy",
+        "text": "Ranní přehled: 2 záporné stavy a 1 výdej bez dokladu poslány vedoucímu skladu",
+        "tone": "warn"
+      },
+      {
+        "who": "Příjem",
+        "text": "Dodací list od dodavatele Alfa přečten, 18 z 19 řádků sedí s objednávkou",
+        "tone": "ok"
+      },
+      {
+        "who": "Příjem",
+        "text": "Chybí 1 karton víček, rozdíl čeká na potvrzení skladníka",
+        "tone": "warn"
+      },
+      {
+        "who": "Zásoby a objednávky",
+        "text": "Krabice 40×30 pod minimem, návrh objednávky čeká na schválení nákupu",
+        "tone": "info"
+      },
+      {
+        "who": "Expirace",
+        "text": "Šarže 2611-04 propadne za 12 dní, 36 ks nabídnuto k výdeji přednostně",
+        "tone": "info"
+      },
+      {
+        "who": "Stavy mezi systémy",
+        "text": "Shoptet a POHODA ukazují u 3 položek jiný stav, rozdíl dohledán k výdejce",
+        "tone": "info"
+      },
+      {
+        "who": "Příjem",
+        "text": "Příjemka na 18 položek zapsána do POHODY po schválení",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "142", "label": "pohybů dnes zapsáno skenem" },
-      { "value": "2", "label": "návrhy čekají na schválení" },
-      { "value": "3", "label": "šarže expirují do 14 dní" },
-      { "value": "0", "label": "dodacích listů k přepisu" }
+      {
+        "value": "142",
+        "label": "pohybů dnes zapsáno skenem"
+      },
+      {
+        "value": "2",
+        "label": "návrhy čekají na schválení"
+      },
+      {
+        "value": "3",
+        "label": "šarže expirují do 14 dní"
+      },
+      {
+        "value": "0",
+        "label": "dodacích listů k přepisu"
+      }
     ]
   },
   "features": {

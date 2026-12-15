@@ -31,15 +31,30 @@
       "**Doporučuji:** 15 schválit hromadně, u dodavatele Alfa připravit reklamaci rozdílu."
     ],
     "sources": [
-      ["Schránka · před 5 min", "faktury@firma.cz, 18 příloh PDF"],
-      ["Pohoda · dnes 6:00", "Objednávky a příjemky za listopad"],
-      ["Ceník Alfa 2026", "Smlouva, příloha 2"]
+      [
+        "Schránka · před 5 min",
+        "faktury@firma.cz, 18 příloh PDF"
+      ],
+      [
+        "Pohoda · dnes 6:00",
+        "Objednávky a příjemky za listopad"
+      ],
+      [
+        "Ceník Alfa 2026",
+        "Smlouva, příloha 2"
+      ]
     ],
     "approval": {
       "title": "Zaúčtovat 15 faktur a poslat reklamaci?",
       "rows": [
-        ["Zaúčtování", "15 faktur, 284 610 Kč (koncept v Pohodě)"],
-        ["Reklamace", "E‑mail dodavateli Alfa, rozdíl 3 120 Kč (koncept)"]
+        [
+          "Zaúčtování",
+          "15 faktur, 284 610 Kč (koncept v Pohodě)"
+        ],
+        [
+          "Reklamace",
+          "E‑mail dodavateli Alfa, rozdíl 3 120 Kč (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -49,23 +64,23 @@
   "pains": {
     "title": "Kde dnes back‑office ztrácí čas",
     "items": [
-      { "title": "Ruční přepisování", "body": "Účetní přepisuje desítky faktur týdně z PDF do systému. Každá chyba se hledá až při uzávěrce." },
-      { "title": "Faktura bez objednávky", "body": "Nikdo neví, kdo zboží objednal a jestli cena sedí. Faktura leží v e‑mailu a čeká." },
-      { "title": "Zapomenutá splatnost", "body": "Platby se řeší na poslední chvíli, nebo pozdě. Penále a nervy u dodavatelů." },
-      { "title": "Vše v hlavě jednoho člověka", "body": "Když je účetní na dovolené, faktury se hromadí. Postup není nikde sepsaný." }
+      {
+        "title": "Ruční přepisování",
+        "body": "Účetní přepisuje desítky faktur týdně z PDF do systému. Každá chyba se hledá až při uzávěrce."
+      },
+      {
+        "title": "Faktura bez objednávky",
+        "body": "Nikdo neví, kdo zboží objednal a jestli cena sedí. Faktura leží v e‑mailu a čeká."
+      },
+      {
+        "title": "Zapomenutá splatnost",
+        "body": "Platby se řeší na poslední chvíli, nebo pozdě. Penále a nervy u dodavatelů."
+      },
+      {
+        "title": "Vše v hlavě jednoho člověka",
+        "body": "Když je účetní na dovolené, faktury se hromadí. Postup není nikde sepsaný."
+      }
     ]
-  },
-  "calculator": {
-    "title": "Kolik vás dnes stojí ruční zpracování faktur?",
-    "intro": "Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí faktury zpracovává", "unit": "os.", "min": 1, "max": 20, "step": 1, "value": 2 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 90 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 450 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční práce vás stojí",
-    "note": "Hrubý odhad: mzda včetně odvodů a režie. Nezahrnuje chyby, penále za pozdní platby ani přesčasy při uzávěrce."
   },
   "story": {
     "title": "Tři situace, které znáte z účtárny",
@@ -75,19 +90,28 @@
         "label": "Faktura bez objednávky",
         "before": "Faktura leží v e‑mailu. Účetní obvolává oddělení, kdo zboží objednal. Za týden se na ni zapomene a přijde upomínka.",
         "after": "Faktura bez objednávky se hned označí a pošle **správnému vedoucímu** ke schválení. Nikdo nic nedohledává.",
-        "ai": ["Podle dodavatele a položek odhadne, kdo zboží objednal", "Upozorní, když dodavatel fakturuje poprvé"]
+        "ai": [
+          "Podle dodavatele a položek odhadne, kdo zboží objednal",
+          "Upozorní, když dodavatel fakturuje poprvé"
+        ]
       },
       {
         "label": "Rozdíl v ceně",
         "before": "Rozdíl proti ceníku si nikdo nevšimne. Firma zaplatí víc a přijde se na to až při kontrole nákladů.",
         "after": "Každá položka se porovná s objednávkou a ceníkem. Rozdíl je vidět **dřív, než se zaplatí**.",
-        "ai": ["Připraví reklamaci rozdílu ke schválení", "Najde, jestli se rozdíl opakuje i u dalších faktur"]
+        "ai": [
+          "Připraví reklamaci rozdílu ke schválení",
+          "Najde, jestli se rozdíl opakuje i u dalších faktur"
+        ]
       },
       {
         "label": "Splatnost na dovolené",
         "before": "Účetní je na dovolené, faktury se hromadí a platby se řeší na poslední chvíli. Penále a nervy u dodavatelů.",
         "after": "Přehled splatností vidí i zástup. Co je potřeba zaplatit tento týden, je **na jednom místě**.",
-        "ai": ["Každé ráno pošle přehled, co je po splatnosti a proč", "Navrhne pořadí plateb podle splatnosti a důležitosti dodavatele"]
+        "ai": [
+          "Každé ráno pošle přehled, co je po splatnosti a proč",
+          "Navrhne pořadí plateb podle splatnosti a důležitosti dodavatele"
+        ]
       }
     ]
   },
@@ -95,68 +119,184 @@
     "title": "Od e‑mailu po zaúčtování ve čtyřech krocích",
     "intro": "Automatizace běží na pozadí a **nic nezapisuje sama**. Co si není jistá, ukáže člověku.",
     "steps": [
-      { "title": "Faktura dorazí", "body": "Do sdílené schránky jako PDF, sken nebo ISDOC. Nic se nemění na straně dodavatele." },
-      { "title": "AI ji přečte", "body": "Dodavatel, IČO, částky, DPH, splatnost a položky. Funguje i u horších skenů." },
-      { "title": "Systém ji spáruje", "body": "Najde objednávku a příjemku, porovná ceny a množství a označí rozdíly." },
-      { "title": "Člověk schválí", "body": "Jedním klikem. Až potom jde faktura do účetnictví a do příkazu k úhradě." }
+      {
+        "title": "Faktura dorazí",
+        "body": "Do sdílené schránky jako PDF, sken nebo ISDOC. Nic se nemění na straně dodavatele."
+      },
+      {
+        "title": "AI ji přečte",
+        "body": "Dodavatel, IČO, částky, DPH, splatnost a položky. Funguje i u horších skenů."
+      },
+      {
+        "title": "Systém ji spáruje",
+        "body": "Najde objednávku a příjemku, porovná ceny a množství a označí rozdíly."
+      },
+      {
+        "title": "Člověk schválí",
+        "body": "Jedním klikem. Až potom jde faktura do účetnictví a do příkazu k úhradě."
+      }
     ]
   },
   "features": {
     "title": "Co dostanete",
     "intro": "Ukázkové karty funkcí. V ostré stránce sem patří jen to, co umíme doložit.",
     "items": [
-      { "title": "Vytěžení dokladů", "body": "Údaje z PDF, skenů i e‑mailů bez šablon pro každého dodavatele." },
-      { "title": "Párování s objednávkou", "body": "Kontrola ceny, množství a dodacího listu. Rozdíly vidíte hned." },
-      { "title": "Hlídání splatnosti", "body": "Přehled, co je potřeba zaplatit tento týden, a upozornění předem." },
-      { "title": "Schvalování v mobilu", "body": "Vedoucí schválí fakturu z telefonu, i když je zrovna mimo kancelář." },
-      { "title": "Záznam o každém kroku", "body": "Kdo co schválil a kdy. Při kontrole nic nehledáte." },
-      { "title": "Kód a data patří vám", "body": "Žádná licence za uživatele. Běží ve vašem cloudu, v EU." }
+      {
+        "title": "Vytěžení dokladů",
+        "body": "Údaje z PDF, skenů i e‑mailů bez šablon pro každého dodavatele."
+      },
+      {
+        "title": "Párování s objednávkou",
+        "body": "Kontrola ceny, množství a dodacího listu. Rozdíly vidíte hned."
+      },
+      {
+        "title": "Hlídání splatnosti",
+        "body": "Přehled, co je potřeba zaplatit tento týden, a upozornění předem."
+      },
+      {
+        "title": "Schvalování v mobilu",
+        "body": "Vedoucí schválí fakturu z telefonu, i když je zrovna mimo kancelář."
+      },
+      {
+        "title": "Záznam o každém kroku",
+        "body": "Kdo co schválil a kdy. Při kontrole nic nehledáte."
+      },
+      {
+        "title": "Kód a data patří vám",
+        "body": "Žádná licence za uživatele. Běží ve vašem cloudu, v EU."
+      }
     ]
   },
   "feed": {
     "title": "Co se v účtárně děje, zatímco děláte jinou práci",
     "intro": "Agenti připraví, zkontrolují a nahlásí. Zapisují **jen po schválení** a každý krok je dohledatelný.",
     "agents": [
-      { "name": "Příjem faktur", "owner": "vedoucí účtárny", "level": "L2" },
-      { "name": "Párování", "owner": "nákup", "level": "L1" },
-      { "name": "Splatnosti", "owner": "finanční ředitel", "level": "L1" }
+      {
+        "name": "Příjem faktur",
+        "owner": "vedoucí účtárny",
+        "level": "L2"
+      },
+      {
+        "name": "Párování",
+        "owner": "nákup",
+        "level": "L1"
+      },
+      {
+        "name": "Splatnosti",
+        "owner": "finanční ředitel",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Příjem faktur", "text": "18 nových faktur ze schránky vytěženo", "tone": "ok" },
-      { "who": "Párování", "text": "15 faktur sedí s objednávkou i příjemkou", "tone": "ok" },
-      { "who": "Párování", "text": "Dodavatel Alfa účtuje o 4 % víc než ceník, čeká na schválení", "tone": "warn" },
-      { "who": "Příjem faktur", "text": "Faktura bez objednávky poslána vedoucímu výroby", "tone": "info" },
-      { "who": "Splatnosti", "text": "Tento týden splatné 3 faktury, 126 400 Kč, přehled odeslán", "tone": "info" },
-      { "who": "Příjem faktur", "text": "15 faktur zaúčtováno do Pohody po schválení", "tone": "ok" }
+      {
+        "who": "Příjem faktur",
+        "text": "18 nových faktur ze schránky vytěženo",
+        "tone": "ok"
+      },
+      {
+        "who": "Párování",
+        "text": "15 faktur sedí s objednávkou i příjemkou",
+        "tone": "ok"
+      },
+      {
+        "who": "Párování",
+        "text": "Dodavatel Alfa účtuje o 4 % víc než ceník, čeká na schválení",
+        "tone": "warn"
+      },
+      {
+        "who": "Příjem faktur",
+        "text": "Faktura bez objednávky poslána vedoucímu výroby",
+        "tone": "info"
+      },
+      {
+        "who": "Splatnosti",
+        "text": "Tento týden splatné 3 faktury, 126 400 Kč, přehled odeslán",
+        "tone": "info"
+      },
+      {
+        "who": "Příjem faktur",
+        "text": "15 faktur zaúčtováno do Pohody po schválení",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "18", "label": "faktur dnes zpracováno" },
-      { "value": "2", "label": "čekají na schválení" },
-      { "value": "0", "label": "po splatnosti" }
+      {
+        "value": "18",
+        "label": "faktur dnes zpracováno"
+      },
+      {
+        "value": "2",
+        "label": "čekají na schválení"
+      },
+      {
+        "value": "0",
+        "label": "po splatnosti"
+      }
     ]
   },
   "ai": {
     "title": "Faktury jsou jen začátek. Second Brain zná celou firmu.",
     "body": "Stejná AI vrstva, která čte faktury, umí odpovídat na otázky nad ERP, CRM a dokumenty. Agenti hlídají provoz a **zapisují jen po schválení**.",
     "items": [
-      { "title": "Odpovědi z vašich dat", "body": "„Kolik jsme letos zaplatili dodavateli X?“ Odpověď i s odkazem na doklady." },
-      { "title": "Agent na splatnosti", "body": "Každé ráno pošle přehled, co je po splatnosti a proč." },
-      { "title": "Učí se z oprav", "body": "Co účetní opraví, si zapamatuje. Do paměti to pustí až člověk." },
-      { "title": "Model podle úlohy", "body": "Claude, GPT nebo Gemini. Kdykoli vyměnitelné bez přestavby." }
+      {
+        "title": "Odpovědi z vašich dat",
+        "body": "„Kolik jsme letos zaplatili dodavateli X?“ Odpověď i s odkazem na doklady."
+      },
+      {
+        "title": "Agent na splatnosti",
+        "body": "Každé ráno pošle přehled, co je po splatnosti a proč."
+      },
+      {
+        "title": "Učí se z oprav",
+        "body": "Co účetní opraví, si zapamatuje. Do paměti to pustí až člověk."
+      },
+      {
+        "title": "Model podle úlohy",
+        "body": "Claude, GPT nebo Gemini. Kdykoli vyměnitelné bez přestavby."
+      }
     ]
   },
   "systems": {
     "title": "Napojíme se na to, co už máte",
-    "items": ["Pohoda", "Money S3", "ABRA Flexi", "Helios", "Raynet CRM", "Google Workspace", "Microsoft 365", "Vlastní ERP"]
+    "items": [
+      "Pohoda",
+      "Money S3",
+      "ABRA Flexi",
+      "Helios",
+      "Raynet CRM",
+      "Google Workspace",
+      "Microsoft 365",
+      "Vlastní ERP"
+    ]
   },
   "table": {
     "title": "Ručně vs. s automatizací",
-    "head": ["Krok", "Dnes ručně", "S automatizací"],
+    "head": [
+      "Krok",
+      "Dnes ručně",
+      "S automatizací"
+    ],
     "rows": [
-      ["Přepis faktury", "3–5 minut na doklad", "Hotovo do minuty, člověk jen zkontroluje"],
-      ["Párování s objednávkou", "Dohledávání v e‑mailech", "Automaticky, rozdíly **zvýrazněné**"],
-      ["Hlídání splatnosti", "Tabulka nebo paměť", "Přehled a upozornění předem"],
-      ["Schválení", "Papír na stole vedoucího", "Jeden klik v mobilu"]
+      [
+        "Přepis faktury",
+        "3–5 minut na doklad",
+        "Hotovo do minuty, člověk jen zkontroluje"
+      ],
+      [
+        "Párování s objednávkou",
+        "Dohledávání v e‑mailech",
+        "Automaticky, rozdíly **zvýrazněné**"
+      ],
+      [
+        "Hlídání splatnosti",
+        "Tabulka nebo paměť",
+        "Přehled a upozornění předem"
+      ],
+      [
+        "Schválení",
+        "Papír na stole vedoucího",
+        "Jeden klik v mobilu"
+      ]
     ]
   },
   "proof": {
@@ -174,21 +314,51 @@
   "process": {
     "title": "Jak spolupráce probíhá",
     "steps": [
-      { "title": "30 minut nad jedním procesem", "body": "Ukážete nám, jak dnes faktury zpracováváte. Řekneme, jestli se automatizace vyplatí." },
-      { "title": "Návrh a cena", "body": "Do týdne pošleme návrh s cenou a tím, co bude hotové v první etapě." },
-      { "title": "První etapa v provozu", "body": "Typicky do 2–4 týdnů. Běží vedle dnešního postupu, nic se nevypíná." },
-      { "title": "Ladění a předání", "body": "Doladíme výjimky, zaškolíme tým a předáme dokumentaci." }
+      {
+        "title": "30 minut nad jedním procesem",
+        "body": "Ukážete nám, jak dnes faktury zpracováváte. Řekneme, jestli se automatizace vyplatí."
+      },
+      {
+        "title": "Návrh a cena",
+        "body": "Do týdne pošleme návrh s cenou a tím, co bude hotové v první etapě."
+      },
+      {
+        "title": "První etapa v provozu",
+        "body": "Typicky do 2–4 týdnů. Běží vedle dnešního postupu, nic se nevypíná."
+      },
+      {
+        "title": "Ladění a předání",
+        "body": "Doladíme výjimky, zaškolíme tým a předáme dokumentaci."
+      }
     ]
   },
   "faq": [
-    { "q": "Je tohle skutečná služba?", "a": "Ne, je to **ukázka šablony** pro test všech sekcí. Ostré služby najdete [na stránce Služby](/sluzby/)." },
-    { "q": "Zapisuje automatizace do účetnictví sama?", "a": "Ne. Všechno připraví, ale do účetnictví jde faktura až po schválení člověkem." },
-    { "q": "Co když AI fakturu přečte špatně?", "a": "Nejisté údaje označí a ukáže člověku. Co opraví, si zapamatuje pro příště." },
-    { "q": "Kde běží data?", "a": "Ve vašem cloudu v EU. Víc o tom píšeme v článku [o serverech mimo EU a GDPR](/blog/servery-mimo-eu-gdpr/)." }
+    {
+      "q": "Je tohle skutečná služba?",
+      "a": "Ne, je to **ukázka šablony** pro test všech sekcí. Ostré služby najdete [na stránce Služby](/sluzby/)."
+    },
+    {
+      "q": "Zapisuje automatizace do účetnictví sama?",
+      "a": "Ne. Všechno připraví, ale do účetnictví jde faktura až po schválení člověkem."
+    },
+    {
+      "q": "Co když AI fakturu přečte špatně?",
+      "a": "Nejisté údaje označí a ukáže člověku. Co opraví, si zapamatuje pro příště."
+    },
+    {
+      "q": "Kde běží data?",
+      "a": "Ve vašem cloudu v EU. Víc o tom píšeme v článku [o serverech mimo EU a GDPR](/blog/servery-mimo-eu-gdpr/)."
+    }
   ],
   "related": {
-    "landings": ["neexistujici-sluzba"],
-    "articles": ["raynet-crm-automatizace", "servery-mimo-eu-gdpr", "neexistujici-clanek"]
+    "landings": [
+      "neexistujici-sluzba"
+    ],
+    "articles": [
+      "raynet-crm-automatizace",
+      "servery-mimo-eu-gdpr",
+      "neexistujici-clanek"
+    ]
   },
   "cta": {
     "title": "Ukažte nám, jak dnes zpracováváte faktury",

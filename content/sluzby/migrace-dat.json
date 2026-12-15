@@ -32,15 +32,30 @@
       "**Doporučuji:** sloučit 81 jasných dvojic a pustit zkušební převod. Sporné dvojice a rozdíly z registrů projdete vy."
     ],
     "sources": [
-      ["POHODA · export dnes 7:30", "Adresář, 2 184 záznamů, pracovní kopie"],
-      ["ARES · dnes 7:45", "Ověření IČO a sídel"],
-      ["Registr DPH · dnes 7:45", "Nespolehliví plátci a zveřejněné účty"]
+      [
+        "POHODA · export dnes 7:30",
+        "Adresář, 2 184 záznamů, pracovní kopie"
+      ],
+      [
+        "ARES · dnes 7:45",
+        "Ověření IČO a sídel"
+      ],
+      [
+        "Registr DPH · dnes 7:45",
+        "Nespolehliví plátci a zveřejněné účty"
+      ]
     ],
     "approval": {
       "title": "Sloučit 81 dvojic a spustit zkušební převod?",
       "rows": [
-        ["Sloučení", "81 jasných dvojic, 2 184 → 2 103 firem (koncept)"],
-        ["Zkušební převod", "Do testovací firmy ABRA Flexi, ostrý systém beze změny"]
+        [
+          "Sloučení",
+          "81 jasných dvojic, 2 184 → 2 103 firem (koncept)"
+        ],
+        [
+          "Zkušební převod",
+          "Do testovací firmy ABRA Flexi, ostrý systém beze změny"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -76,18 +91,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás stojí dohledávání a opravování špatných dat?",
-    "intro": "Duplicity, chybějící IČO a kontakty v několika tabulkách berou čas každý den, nejen při stěhování. Posuňte jezdce podle toho, jak to máte vy. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí dohledává a opravuje data v adresáři a tabulkách", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 3 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 5, "max": 240, "step": 5, "value": 20 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 450 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Dohledávání a opravy vás stojí",
-    "note": "Orientační výpočet jen z čísel, která zadáte: mzda včetně odvodů a režie. Nezahrnuje faktury odeslané na špatnou adresu, platby na neověřené účty ani jednorázové přepisování dat při přechodu na nový systém."
-  },
   "story": {
     "title": "Tři situace, které při změně systému znáte",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak s námi a co k tomu přidá AI.",
@@ -96,19 +99,28 @@
         "label": "Firma třikrát v adresáři",
         "before": "Stejný zákazník je v adresáři třikrát: s IČO, bez něj a se starou adresou. Do nového systému by se přestěhovaly všechny tři kopie i se starými chybami.",
         "after": "Duplicity najdeme před převodem, i když je firma pokaždé napsaná jinak. Jasné sloučíme, **sporné rozhodujete vy**. IČO a sídlo ověříme v ARES.",
-        "ai": ["Projde tisíce záznamů a navrhne, které patří k sobě", "U každé dvojice ukáže, podle čeho ji spojila"]
+        "ai": [
+          "Projde tisíce záznamů a navrhne, které patří k sobě",
+          "U každé dvojice ukáže, podle čeho ji spojila"
+        ]
       },
       {
         "label": "Kontakty v Excelech",
         "before": "Každý obchodník má svou tabulku. Stejný zákazník je v pěti souborech, pokaždé s jiným telefonem a jinou poznámkou, a do CRM se nic nedostane.",
         "after": "Tabulky spojíme do jednoho adresáře, telefony, PSČ a názvy sjednotíme. Import pustíme **nejdřív nanečisto**, abyste viděli, co kam dopadne.",
-        "ai": ["Přiřadí sloupce z různých tabulek k polím v CRM", "Z poznámek několika obchodníků připraví jednu kartu zákazníka ke kontrole"]
+        "ai": [
+          "Přiřadí sloupce z různých tabulek k polím v CRM",
+          "Z poznámek několika obchodníků připraví jednu kartu zákazníka ke kontrole"
+        ]
       },
       {
         "label": "Sedí saldo po převodu?",
         "before": "Po přepnutí nikdo neví, jestli se převedly všechny neuhrazené faktury a celý sklad. Rozdíl se najde až při uzávěrce.",
         "after": "Starý a nový systém porovnáme: počty záznamů, otevřené saldo, stav skladu. Rozdíly vysvětlíme v **protokolu shody**, který má účetní k uzávěrce.",
-        "ai": ["Najde doklady, které ve starém systému jsou a v novém chybí", "Rozdíl dohledá až ke konkrétní faktuře nebo skladové kartě"]
+        "ai": [
+          "Najde doklady, které ve starém systému jsou a v novém chybí",
+          "Rozdíl dohledá až ke konkrétní faktuře nebo skladové kartě"
+        ]
       }
     ]
   },
@@ -142,25 +154,81 @@
     "title": "Co se při migraci děje, než přepnete",
     "intro": "Agenti pracují na kopii dat, ostrý systém se nemění. Připraví, ověří a nahlásí, zapisují **jen po schválení**.",
     "agents": [
-      { "name": "Úklid adresáře", "owner": "vedoucí účtárny", "level": "L1" },
-      { "name": "Kontrola v registrech", "owner": "účetní", "level": "L1" },
-      { "name": "Zkušební převod", "owner": "vedoucí projektu", "level": "L2" },
-      { "name": "Protokol shody", "owner": "finanční ředitel", "level": "L1" }
+      {
+        "name": "Úklid adresáře",
+        "owner": "vedoucí účtárny",
+        "level": "L1"
+      },
+      {
+        "name": "Kontrola v registrech",
+        "owner": "účetní",
+        "level": "L1"
+      },
+      {
+        "name": "Zkušební převod",
+        "owner": "vedoucí projektu",
+        "level": "L2"
+      },
+      {
+        "name": "Protokol shody",
+        "owner": "finanční ředitel",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Úklid adresáře", "text": "Nalezeno 96 dvojic duplicit, 81 jasných a 15 sporných ke schválení", "tone": "info" },
-      { "who": "Kontrola v registrech", "text": "2 184 IČO ověřeno v ARES, u 37 firem se liší sídlo", "tone": "warn" },
-      { "who": "Kontrola v registrech", "text": "4 dodavatelé mají nezveřejněný účet, seznam poslán účetní", "tone": "warn" },
-      { "who": "Úklid adresáře", "text": "Telefony a PSČ sjednocené u 1 412 záznamů, koncept čeká na schválení", "tone": "info" },
-      { "who": "Zkušební převod", "text": "Po schválení sloučeno 81 dvojic, data nahrána do testovací firmy", "tone": "ok" },
-      { "who": "Protokol shody", "text": "Počty sedí: 2 103 firem v uklizené kopii i v testovací firmě", "tone": "ok" },
-      { "who": "Protokol shody", "text": "Saldo sedí na korunu, u 2 skladových karet rozdíl, posláno k vysvětlení", "tone": "warn" }
+      {
+        "who": "Úklid adresáře",
+        "text": "Nalezeno 96 dvojic duplicit, 81 jasných a 15 sporných ke schválení",
+        "tone": "info"
+      },
+      {
+        "who": "Kontrola v registrech",
+        "text": "2 184 IČO ověřeno v ARES, u 37 firem se liší sídlo",
+        "tone": "warn"
+      },
+      {
+        "who": "Kontrola v registrech",
+        "text": "4 dodavatelé mají nezveřejněný účet, seznam poslán účetní",
+        "tone": "warn"
+      },
+      {
+        "who": "Úklid adresáře",
+        "text": "Telefony a PSČ sjednocené u 1 412 záznamů, koncept čeká na schválení",
+        "tone": "info"
+      },
+      {
+        "who": "Zkušební převod",
+        "text": "Po schválení sloučeno 81 dvojic, data nahrána do testovací firmy",
+        "tone": "ok"
+      },
+      {
+        "who": "Protokol shody",
+        "text": "Počty sedí: 2 103 firem v uklizené kopii i v testovací firmě",
+        "tone": "ok"
+      },
+      {
+        "who": "Protokol shody",
+        "text": "Saldo sedí na korunu, u 2 skladových karet rozdíl, posláno k vysvětlení",
+        "tone": "warn"
+      }
     ],
     "kpis": [
-      { "value": "2 184", "label": "záznamů prověřeno" },
-      { "value": "15", "label": "sporných dvojic čeká na vás" },
-      { "value": "0 Kč", "label": "rozdíl v otevřeném saldu" },
-      { "value": "2", "label": "skladové karty k vysvětlení" }
+      {
+        "value": "2 184",
+        "label": "záznamů prověřeno"
+      },
+      {
+        "value": "15",
+        "label": "sporných dvojic čeká na vás"
+      },
+      {
+        "value": "0 Kč",
+        "label": "rozdíl v otevřeném saldu"
+      },
+      {
+        "value": "2",
+        "label": "skladové karty k vysvětlení"
+      }
     ]
   },
   "features": {

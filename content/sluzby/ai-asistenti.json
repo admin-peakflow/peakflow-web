@@ -91,42 +91,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí odpovídání na stejné otázky?",
-    "intro": "Sečtěte čas lidí, kteří odpovídají zákazníkům na webu, v e-mailu a po telefonu, a kolegů, které vyrušují dotazy nováčků. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      {
-        "id": "people",
-        "label": "Kolik lidí odpovídá na opakované dotazy",
-        "unit": "os.",
-        "min": 1,
-        "max": 30,
-        "step": 1,
-        "value": 3
-      },
-      {
-        "id": "minutesPerDay",
-        "label": "Kolik minut denně na tom každý stráví",
-        "unit": "min",
-        "min": 10,
-        "max": 240,
-        "step": 5,
-        "value": 40
-      },
-      {
-        "id": "hourlyCost",
-        "label": "Hodinové náklady na člověka",
-        "unit": "Kč/h",
-        "min": 200,
-        "max": 1500,
-        "step": 50,
-        "value": 450
-      }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Opakované odpovědi vás stojí",
-    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie. Asistent neodpoví na všechno, část dotazů zůstane lidem. Nezahrnuje poptávky, které odešly jinam, ani vyrušení od rozdělané práce."
-  },
   "story": {
     "title": "Tři situace, které znáte z obchodu i z kanceláře",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení asistenta a co k tomu přidá AI.",

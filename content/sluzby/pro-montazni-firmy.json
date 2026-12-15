@@ -32,16 +32,34 @@
       "**Doporučuji:** přesunout na pátek 12:30 a středeční okno nabídnout čekajícímu servisu."
     ],
     "sources": [
-      ["Plán výjezdů · dnes 7:40", "Týden 51, kapacity čety 1 a 2"],
-      ["Zakázka Z-318", "Nabídka, zaměření, 6 oken"],
-      ["Sklad · výdejka", "Vychystáno 15. 12."],
-      ["Raynet · obchodní případ", "Poznámka obchodníka k termínu"]
+      [
+        "Plán výjezdů · dnes 7:40",
+        "Týden 51, kapacity čety 1 a 2"
+      ],
+      [
+        "Zakázka Z-318",
+        "Nabídka, zaměření, 6 oken"
+      ],
+      [
+        "Sklad · výdejka",
+        "Vychystáno 15. 12."
+      ],
+      [
+        "Raynet · obchodní případ",
+        "Poznámka obchodníka k termínu"
+      ]
     ],
     "approval": {
       "title": "Přesunout montáž na pátek 12:30?",
       "rows": [
-        ["Plán výjezdů", "Z-318 ze středy na pátek, četa 2 (koncept)"],
-        ["Zákazník", "SMS a e-mail s novým termínem (koncept)"]
+        [
+          "Plán výjezdů",
+          "Z-318 ze středy na pátek, četa 2 (koncept)"
+        ],
+        [
+          "Zákazník",
+          "SMS a e-mail s novým termínem (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -73,18 +91,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí přepisování zakázek a obvolávání?",
-    "intro": "Sečtěte čas dispečera, účetní a obchodníků, který padne na přepisování plánu a protokolů a na telefonáty kvůli změnám. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí v kanceláři zakázky přepisuje a obvolává", "unit": "os.", "min": 1, "max": 15, "step": 1, "value": 3 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 450 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční práce vás stojí",
-    "note": "Orientační výpočet z čísel, která zadáte: mzda včetně odvodů a režie. Nezahrnuje čas techniků v terénu, nevyfakturované vícepráce ani zákazníky, na které se zapomnělo se servisem."
-  },
   "story": {
     "title": "Tři situace, které znáte z dispečinku",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
@@ -93,19 +99,28 @@
         "label": "Posunutý termín",
         "before": "Zákazník posune montáž o dva dny. Dispečer volá technikovi, skladu, obchodníkovi a zpátky zákazníkovi. Někdo se to stejně dozví až na místě.",
         "after": "Dispečer termín přesune v plánu **jedním tahem**. Technik změnu vidí v telefonu, sklad ví, kdy materiál vydat, a zákazník dostane nový termín.",
-        "ai": ["Navrhne nový termín podle volných kapacit a trasy čet", "Připraví zprávu zákazníkovi, odešle ji dispečer"]
+        "ai": [
+          "Navrhne nový termín podle volných kapacit a trasy čet",
+          "Připraví zprávu zákazníkovi, odešle ji dispečer"
+        ]
       },
       {
         "label": "Protokol na papíře",
         "before": "Protokoly jezdí týden v autě mezi dodacími listy. V pátek dorazí do kanceláře a polovinu z nich někdo přepisuje, protože se nedá přečíst počet metrů.",
         "after": "Technik vyplní protokol ze šablony a zákazník ho **podepíše na displeji**. Protokol je u zakázky dřív, než technik odjede.",
-        "ai": ["Z nadiktovaného zápisu udělá čistý text, technik ho potvrdí", "Upozorní, když v protokolu chybí materiál nebo fotka"]
+        "ai": [
+          "Z nadiktovaného zápisu udělá čistý text, technik ho potvrdí",
+          "Upozorní, když v protokolu chybí materiál nebo fotka"
+        ]
       },
       {
         "label": "Vícepráce bez faktury",
         "before": "Montáž je hotová, ale účetní neví, kolik materiálu padlo a jestli se dělaly vícepráce. Fakturuje se o dva týdny později, nebo vícepráce vůbec.",
         "after": "Podklad k faktuře se poskládá **z nabídky, protokolu a materiálu** a jde do účetního programu, který používáte.",
-        "ai": ["Porovná protokol s nabídkou a označí vícepráce navíc", "Pohlídá hotové zakázky, které ještě nemají fakturu"]
+        "ai": [
+          "Porovná protokol s nabídkou a označí vícepráce navíc",
+          "Pohlídá hotové zakázky, které ještě nemají fakturu"
+        ]
       }
     ]
   },
@@ -143,25 +158,81 @@
     "title": "Co se na dispečinku děje, zatímco technici montují",
     "intro": "Agenti připraví podklady a nahlásí, co nesedí. Do plánu, zakázky i účetnictví zapisují **jen po schválení** člověkem.",
     "agents": [
-      { "name": "Plán výjezdů", "owner": "dispečer", "level": "L2" },
-      { "name": "Protokoly", "owner": "vedoucí montáží", "level": "L1" },
-      { "name": "Servis a odečty", "owner": "dispečer", "level": "L1" },
-      { "name": "Podklady k fakturaci", "owner": "účetní", "level": "L2" }
+      {
+        "name": "Plán výjezdů",
+        "owner": "dispečer",
+        "level": "L2"
+      },
+      {
+        "name": "Protokoly",
+        "owner": "vedoucí montáží",
+        "level": "L1"
+      },
+      {
+        "name": "Servis a odečty",
+        "owner": "dispečer",
+        "level": "L1"
+      },
+      {
+        "name": "Podklady k fakturaci",
+        "owner": "účetní",
+        "level": "L2"
+      }
     ],
     "events": [
-      { "who": "Protokoly", "text": "Protokol Z-412 podepsán zákazníkem na místě, kopie odešla e-mailem", "tone": "ok" },
-      { "who": "Plán výjezdů", "text": "Zákazník posunul montáž na čtvrtek, návrh nového termínu čeká na dispečera", "tone": "warn" },
-      { "who": "Servis a odečty", "text": "Na leden připraveno 14 ročních prohlídek kotlů, 3 zatím bez technika", "tone": "info" },
-      { "who": "Podklady k fakturaci", "text": "Z-398: vícepráce 2 hodiny navíc proti nabídce, čeká na kontrolu", "tone": "warn" },
-      { "who": "Protokoly", "text": "Technik potvrdil nadiktovaný zápis z výjezdu, uložen k zakázce", "tone": "ok" },
-      { "who": "Podklady k fakturaci", "text": "Podklad k faktuře Z-405 schválen a předán do POHODY", "tone": "ok" },
-      { "who": "Plán výjezdů", "text": "Zítřejší výjezdy odeslány 6 technikům do telefonu", "tone": "info" }
+      {
+        "who": "Protokoly",
+        "text": "Protokol Z-412 podepsán zákazníkem na místě, kopie odešla e-mailem",
+        "tone": "ok"
+      },
+      {
+        "who": "Plán výjezdů",
+        "text": "Zákazník posunul montáž na čtvrtek, návrh nového termínu čeká na dispečera",
+        "tone": "warn"
+      },
+      {
+        "who": "Servis a odečty",
+        "text": "Na leden připraveno 14 ročních prohlídek kotlů, 3 zatím bez technika",
+        "tone": "info"
+      },
+      {
+        "who": "Podklady k fakturaci",
+        "text": "Z-398: vícepráce 2 hodiny navíc proti nabídce, čeká na kontrolu",
+        "tone": "warn"
+      },
+      {
+        "who": "Protokoly",
+        "text": "Technik potvrdil nadiktovaný zápis z výjezdu, uložen k zakázce",
+        "tone": "ok"
+      },
+      {
+        "who": "Podklady k fakturaci",
+        "text": "Podklad k faktuře Z-405 schválen a předán do POHODY",
+        "tone": "ok"
+      },
+      {
+        "who": "Plán výjezdů",
+        "text": "Zítřejší výjezdy odeslány 6 technikům do telefonu",
+        "tone": "info"
+      }
     ],
     "kpis": [
-      { "value": "11", "label": "výjezdů dnes" },
-      { "value": "9/11", "label": "protokolů podepsáno na místě" },
-      { "value": "2", "label": "čekají na schválení" },
-      { "value": "14", "label": "servisních prohlídek na leden v plánu" }
+      {
+        "value": "11",
+        "label": "výjezdů dnes"
+      },
+      {
+        "value": "9/11",
+        "label": "protokolů podepsáno na místě"
+      },
+      {
+        "value": "2",
+        "label": "čekají na schválení"
+      },
+      {
+        "value": "14",
+        "label": "servisních prohlídek na leden v plánu"
+      }
     ]
   },
   "features": {

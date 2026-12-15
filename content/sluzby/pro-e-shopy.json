@@ -32,16 +32,34 @@
       "**Doporučuji:** vystavit 61 faktur a odeslat 17 odpovědí."
     ],
     "sources": [
-      ["Shoptet · před 4 min", "Objednávky od 14. 12. 18:00"],
-      ["POHODA · dnes 6:00", "Přijaté úhrady z banky, řada FV2026"],
-      ["Sklad · dnes 6:30", "Stavy po ranním příjmu"],
-      ["Podpora · před 10 min", "Sdílená schránka podpory, 23 e-mailů"]
+      [
+        "Shoptet · před 4 min",
+        "Objednávky od 14. 12. 18:00"
+      ],
+      [
+        "POHODA · dnes 6:00",
+        "Přijaté úhrady z banky, řada FV2026"
+      ],
+      [
+        "Sklad · dnes 6:30",
+        "Stavy po ranním příjmu"
+      ],
+      [
+        "Podpora · před 10 min",
+        "Sdílená schránka podpory, 23 e-mailů"
+      ]
     ],
     "approval": {
       "title": "Vystavit 61 faktur a odeslat 17 odpovědí?",
       "rows": [
-        ["Faktury", "61 dokladů v POHODĚ, 148 920 Kč (koncept)"],
-        ["Odpovědi", "17 e-mailů se stavem zásilky (koncept)"]
+        [
+          "Faktury",
+          "61 dokladů v POHODĚ, 148 920 Kč (koncept)"
+        ],
+        [
+          "Odpovědi",
+          "17 e-mailů se stavem zásilky (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -73,18 +91,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí přepisování objednávek a odpovědi dokola?",
-    "intro": "Sečtěte čas, který lidé denně stráví opisováním objednávek do účetnictví, dorovnáváním skladu a odpověďmi na stejné dotazy. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí objednávky, sklad a dotazy ručně řeší", "unit": "os.", "min": 1, "max": 20, "step": 1, "value": 3 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 10, "max": 480, "step": 10, "value": 60 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 400 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční práce vás stojí",
-    "note": "Orientační výpočet z čísel, která jste zadali: mzda včetně odvodů a režie. Nezahrnuje nespárované platby, prodané kusy, které nebyly skladem, ani přesčasy před Vánoci."
-  },
   "story": {
     "title": "Tři situace, které z e-shopu znáte",
     "intro": "Vyberte si situaci. Ukážeme, jak probíhá dnes, jak po propojení a co k tomu přidá AI.",
@@ -93,19 +99,28 @@
         "label": "Objednávka do účetnictví",
         "before": "Objednávka je v Shoptetu a fakturu někdo píše znovu v účetním programu. Jeden překlep ve variabilním symbolu a platba se nespáruje.",
         "after": "Faktura vznikne v POHODĚ, ABŘE nebo Money **ve vašich číselných řadách** sama. Co si nesedne, dostane účetní k rozhodnutí.",
-        "ai": ["Ráno ukáže objednávky, ke kterým nepřišla platba", "Upozorní, když se úhrada liší od částky na faktuře"]
+        "ai": [
+          "Ráno ukáže objednávky, ke kterým nepřišla platba",
+          "Upozorní, když se úhrada liší od částky na faktuře"
+        ]
       },
       {
         "label": "Skladem, ale není",
         "before": "E-shop ukazuje skladem, regál je prázdný. Stavy se dorovnávají ručně a zákazník mezitím koupí kus, který už odešel jinou cestou.",
         "after": "Stav platí **v jednom systému** a e-shop ho přebírá. Rozdíl se ukáže dřív, než na něj narazí zákazník.",
-        "ai": ["Upozorní na zboží, které se prodává a za dva týdny dojde", "Připraví návrh objednávky u dodavatele ke schválení"]
+        "ai": [
+          "Upozorní na zboží, které se prodává a za dva týdny dojde",
+          "Připraví návrh objednávky u dodavatele ke schválení"
+        ]
       },
       {
         "label": "Kde je moje zásilka",
         "before": "Stejný dotaz několikrát denně. Odpověď se pokaždé skládá z e-shopu, od dopravce a z obchodních podmínek.",
         "after": "Číslo i stav zásilky jsou **u objednávky**. Podpora je vidí na jednom místě a nic nedohledává.",
-        "ai": ["Dohledá objednávku a zásilku a připraví odpověď, odesílá člověk", "Když odpověď v podkladech nenajde, předá dotaz člověku"]
+        "ai": [
+          "Dohledá objednávku a zásilku a připraví odpověď, odesílá člověk",
+          "Když odpověď v podkladech nenajde, předá dotaz člověku"
+        ]
       }
     ]
   },
@@ -143,25 +158,81 @@
     "title": "Co se v e-shopu děje, zatímco balíte zásilky",
     "intro": "Agenti připraví, zkontrolují a nahlásí. Do systémů zapisují a zákazníkům odesílají **jen po schválení** a každý krok je dohledatelný.",
     "agents": [
-      { "name": "Objednávky a faktury", "owner": "účetní", "level": "L2" },
-      { "name": "Sklad", "owner": "vedoucí skladu", "level": "L1" },
-      { "name": "Podpora", "owner": "vedoucí podpory", "level": "L2" },
-      { "name": "Ranní přehled", "owner": "majitel e-shopu", "level": "L1" }
+      {
+        "name": "Objednávky a faktury",
+        "owner": "účetní",
+        "level": "L2"
+      },
+      {
+        "name": "Sklad",
+        "owner": "vedoucí skladu",
+        "level": "L1"
+      },
+      {
+        "name": "Podpora",
+        "owner": "vedoucí podpory",
+        "level": "L2"
+      },
+      {
+        "name": "Ranní přehled",
+        "owner": "majitel e-shopu",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Objednávky a faktury", "text": "64 nových objednávek ze Shoptetu, 61 připraveno k fakturaci", "tone": "ok" },
-      { "who": "Sklad", "text": "Polštář Beta: e-shop ukazuje 2 ks, sklad 0 ks, rozdíl čeká na kontrolu", "tone": "warn" },
-      { "who": "Podpora", "text": "17 dotazů na stav zásilky, odpovědi připravené ke schválení", "tone": "info" },
-      { "who": "Objednávky a faktury", "text": "Úhrada o 120 Kč nižší než faktura, předáno účetní", "tone": "warn" },
-      { "who": "Ranní přehled", "text": "Včerejší tržby a 4 položky pod minimem odeslány majiteli", "tone": "info" },
-      { "who": "Objednávky a faktury", "text": "61 faktur zapsáno do POHODY po schválení", "tone": "ok" },
-      { "who": "Podpora", "text": "17 odpovědí odesláno po schválení, 2 dotazy předány člověku", "tone": "ok" }
+      {
+        "who": "Objednávky a faktury",
+        "text": "64 nových objednávek ze Shoptetu, 61 připraveno k fakturaci",
+        "tone": "ok"
+      },
+      {
+        "who": "Sklad",
+        "text": "Polštář Beta: e-shop ukazuje 2 ks, sklad 0 ks, rozdíl čeká na kontrolu",
+        "tone": "warn"
+      },
+      {
+        "who": "Podpora",
+        "text": "17 dotazů na stav zásilky, odpovědi připravené ke schválení",
+        "tone": "info"
+      },
+      {
+        "who": "Objednávky a faktury",
+        "text": "Úhrada o 120 Kč nižší než faktura, předáno účetní",
+        "tone": "warn"
+      },
+      {
+        "who": "Ranní přehled",
+        "text": "Včerejší tržby a 4 položky pod minimem odeslány majiteli",
+        "tone": "info"
+      },
+      {
+        "who": "Objednávky a faktury",
+        "text": "61 faktur zapsáno do POHODY po schválení",
+        "tone": "ok"
+      },
+      {
+        "who": "Podpora",
+        "text": "17 odpovědí odesláno po schválení, 2 dotazy předány člověku",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "64", "label": "objednávek od včerejška" },
-      { "value": "0", "label": "přepsaných ručně" },
-      { "value": "4", "label": "položky pod minimem" },
-      { "value": "2", "label": "dotazy předané člověku" }
+      {
+        "value": "64",
+        "label": "objednávek od včerejška"
+      },
+      {
+        "value": "0",
+        "label": "přepsaných ručně"
+      },
+      {
+        "value": "4",
+        "label": "položky pod minimem"
+      },
+      {
+        "value": "2",
+        "label": "dotazy předané člověku"
+      }
     ]
   },
   "features": {

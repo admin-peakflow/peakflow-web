@@ -32,16 +32,34 @@
       "**Doporučuji:** nabídnout volné směny 5 lidem, kteří ty dny můžou."
     ],
     "sources": [
-      ["Plán zakázek · dnes 7:00", "14 zakázek balení na další dva týdny"],
-      ["Dostupnosti · před 20 min", "31 ze 34 lidí, 3 ještě nevyplnili"],
-      ["Docházka · k včerejšku", "Odpracované hodiny u DPP za letošní rok"],
-      ["Pravidla rozpisu", "Typy směn a limity potvrzené mzdovou účetní"]
+      [
+        "Plán zakázek · dnes 7:00",
+        "14 zakázek balení na další dva týdny"
+      ],
+      [
+        "Dostupnosti · před 20 min",
+        "31 ze 34 lidí, 3 ještě nevyplnili"
+      ],
+      [
+        "Docházka · k včerejšku",
+        "Odpracované hodiny u DPP za letošní rok"
+      ],
+      [
+        "Pravidla rozpisu",
+        "Typy směn a limity potvrzené mzdovou účetní"
+      ]
     ],
     "approval": {
       "title": "Uložit návrh a nabídnout 4 volné směny?",
       "rows": [
-        ["Rozpis", "88 směn na další dva týdny, zatím nezveřejněno (koncept)"],
-        ["Nabídka směn", "Zpráva 5 lidem do telefonu: středa odpoledne, sobota ráno (koncept)"]
+        [
+          "Rozpis",
+          "88 směn na další dva týdny, zatím nezveřejněno (koncept)"
+        ],
+        [
+          "Nabídka směn",
+          "Zpráva 5 lidem do telefonu: středa odpoledne, sobota ráno (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -73,18 +91,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí skládání rozpisu a opisování hodin?",
-    "intro": "Započítejte vedoucí směn i mzdovou účetní: sběr dostupností, skládání rozpisu, obvolávání při dírách, výměny směn a opisování docházky. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí rozpis a docházku řeší", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 3 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý průměrně stráví", "unit": "min", "min": 5, "max": 240, "step": 5, "value": 40 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1200, "step": 50, "value": 400 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční práce s rozpisem vás stojí",
-    "note": "Orientační výpočet jen z čísel, která zadáte: mzda včetně odvodů a režie. Nezahrnuje přesčasy kvůli dírám v rozpisu, opravy mezd ani čas lidí, kteří se doptávají, kdy mají jít."
-  },
   "story": {
     "title": "Tři situace, které znáte z rozpisu směn",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po zavedení a co k tomu přidá AI.",
@@ -93,19 +99,28 @@
         "label": "Rozpis fotkou ve skupině",
         "before": "Vedoucí v neděli večer poskládá rozpis z tabulky a z paměti, vyfotí ho a pošle do skupiny. Kdo fotku přehlédl, v pondělí ráno neví, že má jít na ranní.",
         "after": "Rozpis odejde lidem do telefonu nebo do kalendáře a oni ho potvrdí. Vedoucí vidí, **kdo ho ještě neviděl**, a u každé verze, kdy vznikla.",
-        "ai": ["Před zveřejněním upozorní na směnu delší než 12 hodin nebo chybějící odpočinek", "Večer před směnou ukáže vedoucímu, kdo rozpis dosud nepotvrdil"]
+        "ai": [
+          "Před zveřejněním upozorní na směnu delší než 12 hodin nebo chybějící odpočinek",
+          "Večer před směnou ukáže vedoucímu, kdo rozpis dosud nepotvrdil"
+        ]
       },
       {
         "label": "Velká zakázka ve středu",
         "before": "Rozpis se dělá podle minulého týdne. Velká objednávka přijde ve středu a vedoucí obvolává brigádníky. Jindy stojí půl směny u linky, která nemá co balit.",
         "after": "Kolik lidí je potřeba na kterou směnu, vychází z **plánu zakázek**. Když se plán změní, díra v rozpisu je vidět hned.",
-        "ai": ["Odhadne podle podobných zakázek, kolik hodin práce opravdu zaberou", "Navrhne, koho z volných lidí oslovit, aniž by překročil limit hodin. Oslovení schválí vedoucí"]
+        "ai": [
+          "Odhadne podle podobných zakázek, kolik hodin práce opravdu zaberou",
+          "Navrhne, koho z volných lidí oslovit, aniž by překročil limit hodin. Oslovení schválí vedoucí"
+        ]
       },
       {
         "label": "Hodiny do mezd",
         "before": "Docházka je na papíře nebo v jiné tabulce než rozpis. Mzdová účetní dostane podklady pár dní před výplatou, opisuje je a doptává se, kdo byl ve čtvrtek na noční.",
         "after": "Příchody a odchody z telefonu se párují s rozpisem. Na konci měsíce má mzdová účetní hodiny po lidech: **odpracováno, přesčasy, noční, svátky, absence**.",
-        "ai": ["Před uzávěrkou ukáže, kde docházka nesedí s rozpisem", "U DPP hlídá roční strop hodin už při plánování, ne až při výplatě"]
+        "ai": [
+          "Před uzávěrkou ukáže, kde docházka nesedí s rozpisem",
+          "U DPP hlídá roční strop hodin už při plánování, ne až při výplatě"
+        ]
       }
     ]
   },
@@ -139,25 +154,81 @@
     "title": "Co se v rozpisu děje, zatímco vedete provoz",
     "intro": "Systém sbírá, počítá a upozorňuje. Rozpis schvaluje vedoucí a hodiny kontroluje mzdová účetní, **bez jejich schválení se nic nezapíše**.",
     "agents": [
-      { "name": "Návrh rozpisu", "owner": "vedoucí výroby", "level": "L1" },
-      { "name": "Hlídání limitů", "owner": "mzdová účetní", "level": "L1" },
-      { "name": "Výměny směn", "owner": "vedoucí směny", "level": "L2" },
-      { "name": "Podklad pro mzdy", "owner": "mzdová účetní", "level": "L2" }
+      {
+        "name": "Návrh rozpisu",
+        "owner": "vedoucí výroby",
+        "level": "L1"
+      },
+      {
+        "name": "Hlídání limitů",
+        "owner": "mzdová účetní",
+        "level": "L1"
+      },
+      {
+        "name": "Výměny směn",
+        "owner": "vedoucí směny",
+        "level": "L2"
+      },
+      {
+        "name": "Podklad pro mzdy",
+        "owner": "mzdová účetní",
+        "level": "L2"
+      }
     ],
     "events": [
-      { "who": "Docházka", "text": "Ranní směna: 27 z 28 příchodů zapsáno, 1 omluvená absence", "tone": "ok" },
-      { "who": "Návrh rozpisu", "text": "Plán zakázek se změnil, ve středu odpoledne chybí 2 lidé", "tone": "warn" },
-      { "who": "Hlídání limitů", "text": "Brigádníkovi na DPP zbývá 14 hodin do ročního stropu", "tone": "warn" },
-      { "who": "Výměny směn", "text": "Výměna čtvrteční ranní schválena vedoucím, rozpis i docházka upraveny", "tone": "ok" },
-      { "who": "Dostupnosti", "text": "31 ze 34 lidí vyplnilo dostupnosti, 3 dostali připomínku", "tone": "info" },
-      { "who": "Podklad pro mzdy", "text": "Hodiny za listopad připraveny, 2 rozdíly proti rozpisu čekají na kontrolu", "tone": "info" },
-      { "who": "Návrh rozpisu", "text": "Návrh na další dva týdny čeká na schválení vedoucího", "tone": "info" }
+      {
+        "who": "Docházka",
+        "text": "Ranní směna: 27 z 28 příchodů zapsáno, 1 omluvená absence",
+        "tone": "ok"
+      },
+      {
+        "who": "Návrh rozpisu",
+        "text": "Plán zakázek se změnil, ve středu odpoledne chybí 2 lidé",
+        "tone": "warn"
+      },
+      {
+        "who": "Hlídání limitů",
+        "text": "Brigádníkovi na DPP zbývá 14 hodin do ročního stropu",
+        "tone": "warn"
+      },
+      {
+        "who": "Výměny směn",
+        "text": "Výměna čtvrteční ranní schválena vedoucím, rozpis i docházka upraveny",
+        "tone": "ok"
+      },
+      {
+        "who": "Dostupnosti",
+        "text": "31 ze 34 lidí vyplnilo dostupnosti, 3 dostali připomínku",
+        "tone": "info"
+      },
+      {
+        "who": "Podklad pro mzdy",
+        "text": "Hodiny za listopad připraveny, 2 rozdíly proti rozpisu čekají na kontrolu",
+        "tone": "info"
+      },
+      {
+        "who": "Návrh rozpisu",
+        "text": "Návrh na další dva týdny čeká na schválení vedoucího",
+        "tone": "info"
+      }
     ],
     "kpis": [
-      { "value": "27/28", "label": "příchodů na ranní" },
-      { "value": "2", "label": "díry v rozpisu" },
-      { "value": "3", "label": "čekají na schválení" },
-      { "value": "0", "label": "rozporů ve zveřejněném rozpisu" }
+      {
+        "value": "27/28",
+        "label": "příchodů na ranní"
+      },
+      {
+        "value": "2",
+        "label": "díry v rozpisu"
+      },
+      {
+        "value": "3",
+        "label": "čekají na schválení"
+      },
+      {
+        "value": "0",
+        "label": "rozporů ve zveřejněném rozpisu"
+      }
     ]
   },
   "features": {

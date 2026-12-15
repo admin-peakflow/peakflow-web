@@ -31,15 +31,30 @@
       "**Doporučuji:** 39 výkazů převést do podkladů k fakturaci, 2 zakázky probrat s vedoucím servisu."
     ],
     "sources": [
-      ["Výkazy · před 10 min", "46 výkazů s fotkami, týden 51"],
-      ["POHODA · dnes 7:00", "Zakázky a nabídky za prosinec"],
-      ["Výdejky · týden 51", "Materiál vydaný do aut techniků"]
+      [
+        "Výkazy · před 10 min",
+        "46 výkazů s fotkami, týden 51"
+      ],
+      [
+        "POHODA · dnes 7:00",
+        "Zakázky a nabídky za prosinec"
+      ],
+      [
+        "Výdejky · týden 51",
+        "Materiál vydaný do aut techniků"
+      ]
     ],
     "approval": {
       "title": "Převést 39 výkazů do podkladů k fakturaci?",
       "rows": [
-        ["Podklady k fakturaci", "39 výkazů, 24 zakázek, 168 h a materiál (koncept v POHODĚ)"],
-        ["Zakázky nad nabídkou", "2 zakázky, poznámka pro vedoucího servisu (koncept)"]
+        [
+          "Podklady k fakturaci",
+          "39 výkazů, 24 zakázek, 168 h a materiál (koncept v POHODĚ)"
+        ],
+        [
+          "Zakázky nad nabídkou",
+          "2 zakázky, poznámka pro vedoucího servisu (koncept)"
+        ]
       ],
       "no": "Upravit",
       "yes": "Schválit",
@@ -71,18 +86,6 @@
       }
     ]
   },
-  "calculator": {
-    "title": "Kolik vás dnes stojí přepisování papírů a hlídání tabulek?",
-    "intro": "Posuňte jezdce podle toho, jak to máte vy: opisování výkazů, dohledávání v tabulce, shánění podpisů a nářadí. Počítáme 21 pracovních dní v měsíci.",
-    "inputs": [
-      { "id": "people", "label": "Kolik lidí přepisuje, dohledává nebo opravuje záznamy", "unit": "os.", "min": 1, "max": 30, "step": 1, "value": 3 },
-      { "id": "minutesPerDay", "label": "Kolik minut denně na tom každý stráví", "unit": "min", "min": 5, "max": 240, "step": 5, "value": 40 },
-      { "id": "hourlyCost", "label": "Hodinové náklady na člověka", "unit": "Kč/h", "min": 200, "max": 1500, "step": 50, "value": 400 }
-    ],
-    "formula": "hoursMonth",
-    "resultLabel": "Ruční práce vás stojí",
-    "note": "Orientační výpočet z čísel, která zadáte: mzda včetně odvodů a režie, 21 pracovních dní v měsíci. Nezahrnuje chyby v přepisu, pozdě vystavené faktury ani čas strávený hledáním platné verze tabulky."
-  },
   "story": {
     "title": "Tři situace, kde tabulka a papír přestávají stačit",
     "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak s aplikací a co k tomu přidá AI.",
@@ -91,19 +94,28 @@
         "label": "Páteční opisování výkazů",
         "before": "Technici píšou hodiny a materiál na papír. V pátek je někdo v kanceláři přepisuje do Excelu, luští rukopis a obvolává, co znamená „dodělat u zákazníka“.",
         "after": "Technik zapíše práci, materiál a fotky **na místě v telefonu**. Kancelář vidí výkaz hned a podklad k faktuře nečeká na pátek.",
-        "ai": ["Z nadiktovaného zápisu připraví výkaz, technik ho zkontroluje a potvrdí", "Upozorní na výkaz bez materiálu nebo s více hodinami, než bylo v nabídce"]
+        "ai": [
+          "Z nadiktovaného zápisu připraví výkaz, technik ho zkontroluje a potvrdí",
+          "Upozorní na výkaz bez materiálu nebo s více hodinami, než bylo v nabídce"
+        ]
       },
       {
         "label": "Kde je měřicí přístroj",
         "before": "Kdo má vrtačku, notebook nebo měřák, ví jen jeden kolega. Když je na dovolené, nářadí se hledá obvoláváním a inventura se táhne týdny.",
         "after": "Každá věc má **vlastní štítek**. Výdej, vrácení i převod do auta se zapíše telefonem, inventura znamená projít sklad s mobilem.",
-        "ai": ["Odpoví vedení, kdo má co u sebe a od kdy", "Z fotky štítku na stroji vyplní údaje do evidence ke kontrole"]
+        "ai": [
+          "Odpoví vedení, kdo má co u sebe a od kdy",
+          "Z fotky štítku na stroji vyplní údaje do evidence ke kontrole"
+        ]
       },
       {
         "label": "Kontroly odškrtané zpětně",
         "before": "Kontrolní list visí na zdi a vyplní se na konci směny, někdy na konci týdne. Při auditu se dohledává, kdo co skutečně zkontroloval.",
         "after": "Kontrola se zapíše v telefonu **v okamžiku, kdy proběhne**, s časem a jménem. Hodnota mimo limit hned upozorní vedoucího.",
-        "ai": ["Ráno pošle přehled kontrol, které ze včerejška chybí", "Připraví podklady pro audit s odkazem na každý záznam"]
+        "ai": [
+          "Ráno pošle přehled kontrol, které ze včerejška chybí",
+          "Připraví podklady pro audit s odkazem na každý záznam"
+        ]
       }
     ]
   },
@@ -137,24 +149,76 @@
     "title": "Co se v aplikaci děje během jednoho dne",
     "intro": "Agenti nad aplikací připraví, zkontrolují a nahlásí. Zapisují **jen po schválení** a každý krok je dohledatelný.",
     "agents": [
-      { "name": "Výkazy z terénu", "owner": "vedoucí servisu", "level": "L2" },
-      { "name": "Evidence majetku", "owner": "skladník", "level": "L1" },
-      { "name": "Kontroly", "owner": "vedoucí směny", "level": "L1" }
+      {
+        "name": "Výkazy z terénu",
+        "owner": "vedoucí servisu",
+        "level": "L2"
+      },
+      {
+        "name": "Evidence majetku",
+        "owner": "skladník",
+        "level": "L1"
+      },
+      {
+        "name": "Kontroly",
+        "owner": "vedoucí směny",
+        "level": "L1"
+      }
     ],
     "events": [
-      { "who": "Kontroly", "text": "Ranní hygienická kontrola v hale B zapsána v 6:12, vše v limitu", "tone": "ok" },
-      { "who": "Evidence majetku", "text": "Měřicí přístroj č. 14 převeden do auta technika, výdej potvrzen", "tone": "info" },
-      { "who": "Kontroly", "text": "Teplota v chladicím boxu 2 mimo limit, upozornění odesláno vedoucímu", "tone": "warn" },
-      { "who": "Výkazy z terénu", "text": "12 výkazů z dopoledne s fotkami zapsáno, 2 bez materiálu", "tone": "info" },
-      { "who": "Evidence majetku", "text": "Revize 3 elektrických nářadí vyprší do 14 dní, seznam připraven", "tone": "warn" },
-      { "who": "Výkazy z terénu", "text": "Zakázka 2612 má o 3 h víc než nabídka, čeká na vedoucího", "tone": "warn" },
-      { "who": "Výkazy z terénu", "text": "31 výkazů převedeno do podkladů k fakturaci po schválení", "tone": "ok" }
+      {
+        "who": "Kontroly",
+        "text": "Ranní hygienická kontrola v hale B zapsána v 6:12, vše v limitu",
+        "tone": "ok"
+      },
+      {
+        "who": "Evidence majetku",
+        "text": "Měřicí přístroj č. 14 převeden do auta technika, výdej potvrzen",
+        "tone": "info"
+      },
+      {
+        "who": "Kontroly",
+        "text": "Teplota v chladicím boxu 2 mimo limit, upozornění odesláno vedoucímu",
+        "tone": "warn"
+      },
+      {
+        "who": "Výkazy z terénu",
+        "text": "12 výkazů z dopoledne s fotkami zapsáno, 2 bez materiálu",
+        "tone": "info"
+      },
+      {
+        "who": "Evidence majetku",
+        "text": "Revize 3 elektrických nářadí vyprší do 14 dní, seznam připraven",
+        "tone": "warn"
+      },
+      {
+        "who": "Výkazy z terénu",
+        "text": "Zakázka 2612 má o 3 h víc než nabídka, čeká na vedoucího",
+        "tone": "warn"
+      },
+      {
+        "who": "Výkazy z terénu",
+        "text": "31 výkazů převedeno do podkladů k fakturaci po schválení",
+        "tone": "ok"
+      }
     ],
     "kpis": [
-      { "value": "31", "label": "výkazů dnes v podkladech" },
-      { "value": "18/18", "label": "kontrol zapsáno včas" },
-      { "value": "2", "label": "čekají na schválení" },
-      { "value": "0", "label": "věcí bez držitele" }
+      {
+        "value": "31",
+        "label": "výkazů dnes v podkladech"
+      },
+      {
+        "value": "18/18",
+        "label": "kontrol zapsáno včas"
+      },
+      {
+        "value": "2",
+        "label": "čekají na schválení"
+      },
+      {
+        "value": "0",
+        "label": "věcí bez držitele"
+      }
     ]
   },
   "features": {
