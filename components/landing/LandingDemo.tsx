@@ -101,7 +101,7 @@ export function LandingDemo({ demo }: { demo: Demo }) {
           <span className="sb-title">{demo.label ?? "Second Brain"}</span>
           <span className="sb-conn">
             <i aria-hidden="true" />
-            připojeno · EU
+            připojeno
           </span>
         </div>
         <div className="sb-body">

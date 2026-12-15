@@ -46,6 +46,7 @@ export function ReferenceCard({
       <div className={s.refBody}>
         <p className={s.refField}>{r.field}</p>
         <H className={s.refClient}>{displayClient(r)}</H>
+        <p className={s.refTitle}>{r.title}</p>
         <p className={s.refAngle}>
           <Md text={angle ?? r.description} />
         </p>

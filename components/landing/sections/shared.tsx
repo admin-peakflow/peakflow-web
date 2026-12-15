@@ -137,7 +137,8 @@ type ShotLike = { src: string; alt: string; width: number; height: number; frame
  * - jinak celý obrázek (v rámečku prohlížeče nebo bez).
  */
 export function Screen({ shot, eager, className }: { shot: ShotLike; eager?: boolean; className?: string }) {
-  const frame = shot.frame ?? (shot.height / shot.width > 1.6 ? "phone" : "browser");
+  // Bez určeného rámečku: úzký vysoký snímek (≤ 800 px, mobil) = telefon, jinak prohlížeč.
+  const frame = shot.frame ?? (shot.width <= 800 && shot.height / shot.width > 1.6 ? "phone" : "browser");
   const img = (
     <img
       src={shot.src}

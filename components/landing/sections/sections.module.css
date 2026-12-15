@@ -478,7 +478,7 @@
 .outcomeListDark span { color: var(--on-dark); }
 
 /* ---------- Reference ---------- */
-.refGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.refGrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
 .refGridOne { grid-template-columns: minmax(0, 1fr); }
 .refCard {
   display: flex;
@@ -515,6 +515,7 @@
   letter-spacing: -0.02em;
 }
 .refLead .refClient { font-size: 32px; }
+.refTitle { margin: -4px 0 0; font-size: 15px; font-weight: 600; line-height: 1.4; color: var(--text-slate); }
 .refAngle { margin: 0; font-size: 16.5px; line-height: 1.55; color: var(--text-slate); }
 .refNums {
   margin: 10px 0 0;
