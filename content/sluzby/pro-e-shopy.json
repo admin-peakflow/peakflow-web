@@ -2,407 +2,288 @@
   "slug": "pro-e-shopy",
   "draft": false,
   "navTitle": "Pro e-shopy",
-  "title": "Automatizace e-shopu: objednávky, sklad, účetnictví a AI",
-  "description": "Automatizace e-shopu: objednávka projde z košíku přes sklad a dopravce do účetnictví bez přepisování. Podpoře pomáhá AI. Za 30 minut řekneme, čím začít.",
-  "kicker": "Pro e-shopy, kterým objednávky rostou rychleji než tým",
-  "h1": "Automatizace e-shopu: objednávky, sklad a účetnictví bez přepisování, podpora bez psaní dokola",
-  "lead": "Pro e-shopy od jednotek do desítek lidí, typicky na Shoptetu, s účetnictvím v krabicovém programu a logistikou v tabulkách. Zařídíme, aby objednávka prošla od košíku přes sklad a dopravce až do účetnictví bez ručního zásahu. Opakované dotazy zákazníků připraví asistent a vedení ráno uvidí čísla, která dnes někdo skládá z exportů. Začneme tím, co vás zdržuje nejvíc, a e-shop mezitím prodává dál.",
-  "hero": {
-    "points": [
-      "Objednávky se do POHODY, ABRY nebo Money zapíšou samy, bez opisování",
-      "Stav skladu se vede na jednom místě a e-shop ho přebírá",
-      "Odpovědi na opakované dotazy připravené ke schválení, ne psané pořád dokola",
-      "Tržby, marže a co dochází každé ráno v mobilu"
-    ]
+  "title": "Automatizace e-shopu: sklad, účetnictví a reklama",
+  "description": "Automatizace e-shopu po částech: sklad, účetnictví, feed do reklam i ranní seznam „Dnes řešit“. Kontrola zásob u Dreamy: 7 029 variant bez rozdílu.",
+  "pageType": "obor",
+  "accent": "coral",
+  "kicker": "Pro e-shopy s vlastním skladem",
+  "h1": "Automatizace e-shopu: sklad, účetnictví a reklama na jedněch datech",
+  "lead": "Pro e-shopy, kterým objednávky rostou rychleji než tým a mezi Shoptetem, skladem a účetnictvím se pořád něco opisuje. Dreamy, prodejce matrací se čtyřmi prodejnami, má 7 029 variant zboží zkontrolovaných proti skladu bez jediného rozdílu.",
+  "heroVisual": {
+    "kind": "numbers",
+    "items": [
+      "dreamy-data.varianty",
+      "dreamy-feed.kanaly",
+      "grig-web.sk"
+    ],
+    "note": "Kontrola zásob a feed jsou z Dreamy, feed je připravený k přepnutí. Rychlost mobilu je ze slovenského e-shopu Grig."
   },
-  "demo": {
-    "label": "Second Brain · e-shop",
-    "ask": "Co dnes ráno visí v objednávkách a na co se ptají zákazníci?",
-    "tools": [
-      "**Shoptet** · 64 nových objednávek od včerejška",
-      "**POHODA** · faktury a přijaté úhrady",
-      "**Sklad** · stavy a rezervace",
-      "**Schránka podpory** · 23 nových dotazů"
-    ],
-    "answer": [
-      "**Od včerejška 64 objednávek**",
-      "- 61 sedí se skladem i platbou, faktury jsou připravené.",
-      "- 3 čekají na zboží: polštář Beta došel, regál ukazuje 0 ks.",
-      "- 17 dotazů je „kde je moje zásilka“, odpovědi jsou dohledané.",
-      "**Doporučuji:** vystavit 61 faktur a odeslat 17 odpovědí."
-    ],
-    "sources": [
-      [
-        "Shoptet · před 4 min",
-        "Objednávky od 14. 12. 18:00"
-      ],
-      [
-        "POHODA · dnes 6:00",
-        "Přijaté úhrady z banky, řada FV2026"
-      ],
-      [
-        "Sklad · dnes 6:30",
-        "Stavy po ranním příjmu"
-      ],
-      [
-        "Podpora · před 10 min",
-        "Sdílená schránka podpory, 23 e-mailů"
-      ]
-    ],
-    "approval": {
-      "title": "Vystavit 61 faktur a odeslat 17 odpovědí?",
-      "rows": [
-        [
-          "Faktury",
-          "61 dokladů v POHODĚ, 148 920 Kč (koncept)"
-        ],
-        [
-          "Odpovědi",
-          "17 e-mailů se stavem zásilky (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Hotovo po vašem schválení · zapsáno v auditním záznamu"
-    }
-  },
-  "pains": {
-    "title": "Kde e-shopu každý den utíká čas",
+  "sampleLabel": "ukázka s vymyšlenými daty",
+  "references": {
+    "kicker": "Reference",
+    "title": "Dreamy za e-shopem a úklid jednoho velkého katalogu",
+    "intro": "Dvě karty ukazují, co u Dreamy běží za e-shopem, třetí je práce na katalogu e-shopu, který neuvádíme jménem. Úpravy samotných e-shopů Dreamy a Grig rozebírá stránka [Shoptet](/shoptet/).",
     "items": [
       {
-        "title": "Objednávky se přeposílají do účetnictví",
-        "body": "Objednávka je v Shoptetu, faktura se píše znovu v účetním programu. Jméno, IČO, položky, doprava. Jeden překlep ve variabilním symbolu a platba se nespáruje. A před Vánoci se to celé násobí."
+        "key": "dreamy-app",
+        "angle": "Co se s objednávkou děje po zaplacení, řeší u Dreamy vlastní aplikace: závozy, prodej na prodejně, reklamace i docházku. Na Shoptet a účetní systém ABRA je napojená.",
+        "numbers": [
+          "dreamy-app.obrazovky"
+        ],
+        "image": "/aplikace/dreamyapp-plan.webp"
       },
       {
-        "title": "Sklad v e-shopu a v regálu jsou dvě různá čísla",
-        "body": "E-shop ukazuje skladem, regál je prázdný. Stavy někdo dorovnává ručně, a než to stihne, zákazník koupí poslední kus, který ráno odešel jinou cestou."
+        "key": "dreamy-data",
+        "angle": "Zásoby e-shopu se kontrolují proti skladu a vedení má přehledy z dat účetního systému. Ranní seznam „Dnes řešit“ nic nezapisuje, jen ukáže, kde je potřeba zasáhnout.",
+        "numbers": [
+          "dreamy-data.prehledy",
+          "dreamy-data.varianty"
+        ],
+        "image": "/ukazky/dreamyapp-eshop-sklad.webp"
       },
       {
-        "title": "Podpora odpovídá dokola na totéž",
-        "body": "„Kde je moje zásilka?“ „Jak vrátím zboží?“ „Bude to skladem do Vánoc?“ Stejné otázky každý den a odpověď se pokaždé skládá z e-shopu, od dopravce a z obchodních podmínek."
-      },
-      {
-        "title": "Rozvoz se plánuje v tabulce",
-        "body": "Velké zboží vozíte vlastními auty. Adresy z objednávek se kopírují do Excelu, trasu skládá jeden člověk v hlavě a řidič dostane papír. Když ten jeden člověk onemocní, nikdo neví, co se kdy veze."
-      },
-      {
-        "title": "Marže se počítá z exportů",
-        "body": "Tržby jsou v e-shopu, náklady v účetnictví, reklama zvlášť. Kolik vydělal konkrétní produkt nebo kampaň, se dozvíte, až někdo slepí tři exporty do jedné tabulky. Většinou jednou za měsíc."
+        "key": "biolevel",
+        "angle": "E-shop se zdravou výživou a víc než 2 000 produkty. Uklidili jsme katalog: titulky, popisy, nové texty produktů a zařazení do kategorií Heureky.",
+        "numbers": [
+          "biolevel.texty",
+          "biolevel.stranky",
+          "biolevel.heureka"
+        ]
       }
     ]
   },
   "story": {
-    "title": "Tři situace, které z e-shopu znáte",
-    "intro": "Vyberte si situaci. Ukážeme, jak probíhá dnes, jak po propojení a co k tomu přidá AI.",
+    "kicker": "Týden v e-shopu",
+    "title": "Co se v e-shopu od pondělí do pátku dělá ručně",
+    "intro": "Čtyři chvíle z provozu e-shopu s vlastním skladem. Přepínejte mezi nimi.",
+    "labels": {
+      "before": "Dnes",
+      "after": "Po propojení",
+      "ai": "Kde pomůže AI (nabízíme)"
+    },
     "tabs": [
       {
-        "label": "Objednávka do účetnictví",
-        "before": "Objednávka je v Shoptetu a fakturu někdo píše znovu v účetním programu. Jeden překlep ve variabilním symbolu a platba se nespáruje.",
-        "after": "Faktura vznikne v POHODĚ, ABŘE nebo Money **ve vašich číselných řadách** sama. Co si nesedne, dostane účetní k rozhodnutí.",
+        "label": "Zaplaceno, faktura chybí",
+        "before": "V pondělí účetní porovnává výpis z banky s víkendovými objednávkami. Na dvě zaplacené objednávky bez faktury přijde až ve čtvrtek, když se ozve zákazník.",
+        "after": "Ráno čeká v seznamu „Dnes řešit“ pár řádků: zaplacené objednávky bez faktury a vratka bez dobropisu. Účetní začne u nich, ne u výpisu z banky.",
         "ai": [
-          "Ráno ukáže objednávky, ke kterým nepřišla platba",
-          "Upozorní, když se úhrada liší od částky na faktuře"
+          "Ke každé nespárované platbě najde nejpravděpodobnější objednávku",
+          "Vysvětlí, proč částka nesedí, a rozhodnutí nechá účetní"
         ]
       },
       {
-        "label": "Skladem, ale není",
-        "before": "E-shop ukazuje skladem, regál je prázdný. Stavy se dorovnávají ručně a zákazník mezitím koupí kus, který už odešel jinou cestou.",
-        "after": "Stav platí **v jednom systému** a e-shop ho přebírá. Rozdíl se ukáže dřív, než na něj narazí zákazník.",
+        "label": "Poslední kus",
+        "before": "Ve středu prodá prodejna postel, kterou e-shop dál ukazuje skladem. V sobotu ji objedná zákazník z Brna a v pondělí se mu volá s omluvou.",
+        "after": "Kontrola porovná zásoby e-shopu se skladem a postel, která už na prodejně není, vypíše jako rozdíl. Stav se opraví ještě před víkendem.",
         "ai": [
-          "Upozorní na zboží, které se prodává a za dva týdny dojde",
-          "Připraví návrh objednávky u dodavatele ke schválení"
+          "Upozorní na zboží, které se dobře prodává a podle tempa brzy dojde",
+          "Připraví návrh objednávky u dodavatele, odeslání potvrdíte vy"
         ]
       },
       {
-        "label": "Kde je moje zásilka",
-        "before": "Stejný dotaz několikrát denně. Odpověď se pokaždé skládá z e-shopu, od dopravce a z obchodních podmínek.",
-        "after": "Číslo i stav zásilky jsou **u objednávky**. Podpora je vidí na jednom místě a nic nedohledává.",
+        "label": "„Kde je můj balík?“",
+        "before": "Stejný dotaz přijde do schránky podpory desetkrát za den. Kolegyně pokaždé otevře e-shop, web dopravce a obchodní podmínky.",
+        "after": "Číslo zásilky a její stav se vrací k objednávce. Na odpověď stačí jedna obrazovka.",
         "ai": [
-          "Dohledá objednávku a zásilku a připraví odpověď, odesílá člověk",
-          "Když odpověď v podkladech nenajde, předá dotaz člověku"
+          "Přečte dotaz, dohledá objednávku a připraví odpověď podle vašich podmínek",
+          "Co v podkladech nenajde, předá člověku a nic si nedomýšlí"
+        ]
+      },
+      {
+        "label": "Závozy na příští týden",
+        "before": "Velké zboží vozí vlastní auta. V pátek se adresy kopírují do tabulky a trasu skládá jeden člověk zpaměti. Když onemocní, nikdo neví, co se kdy veze.",
+        "after": "Požadavky na přepravu vznikají rovnou u objednávky a z nich týdenní plán závozů. Řidič má v mobilu list s navigací.",
+        "ai": [
+          "Z poznámek k objednávce vytáhne, kdo chce zavolat předem nebo vynést do patra"
         ]
       }
     ]
   },
-  "how": {
-    "title": "Kudy teče objednávka e-shopem a kde se dnes přepisuje",
-    "intro": "Jedna objednávka se v běžném e-shopu dotkne pěti až šesti míst. Kde je to propojené, nikdo na ni nesahá. Kde ne, někdo ji opisuje, kontroluje a dohledává. Nemusíte řešit všechno najednou, každý krok jde propojit zvlášť.",
-    "steps": [
+  "outcomes": {
+    "kicker": "Výsledky",
+    "title": "Čtyři věci, které jdou ukázat na číslech",
+    "items": [
       {
-        "title": "Košík a objednávka",
-        "body": "Dnes: objednávka přijde e-mailem a někdo ji přepošle dál. Nově: objednávka pokračuje do skladu a účetnictví sama a ráno nikdo nekontroluje, jestli některá nechybí."
+        "ref": "dreamy-data.max5",
+        "title": "Ráno přijde krátký seznam místo hledání v exportech.",
+        "body": "U Dreamy ho skládá hlídač z účetnictví a e-shopu. Co se do něj nevešlo, je v příloze."
       },
       {
-        "title": "Doklad v účetnictví",
-        "body": "Dnes: faktura se přepisuje do účetního programu. Nově: faktura vznikne v POHODĚ, ABŘE nebo Money ve vašich číselných řadách. Co si nesedne, dostane účetní k rozhodnutí."
+        "ref": "dreamy-feed.polozky",
+        "title": "Jeden feed pro srovnávače i reklamy.",
+        "body": "Feed Dreamy se skládá z dat e-shopu a skladu, do reklam tak jde jen zboží, které je skladem. Než se na něj přepne, běží vedle placeného nástroje."
       },
       {
-        "title": "Sklad",
-        "body": "Dnes: stavy se dorovnávají ručně podle toho, kdo si všimne. Nově: stav platí v jednom systému a e-shop ho přebírá. Rozdíl se ukáže dřív, než na něj narazí zákazník."
+        "ref": "grig-web.cz",
+        "title": "Homepage grig.cz se zákazníkovi na mobilu načte dřív.",
+        "body": "Nový vzhled je vrstva nad šablonou Shoptetu, do nákupního procesu se nesahalo."
       },
       {
-        "title": "Dopravce nebo vlastní závoz",
-        "body": "Dnes: štítky se tisknou ručně a čísla zásilek se kopírují. Nově: zásilka jde k dopravci, nebo do plánu vlastních závozů, a číslo i stav se vrátí k objednávce."
-      },
-      {
-        "title": "Zákazník a podpora",
-        "body": "Na dotaz „kde je zásilka“ dnes někdo otvírá tři systémy. Asistent objednávku i zásilku dohledá sám a připraví odpověď, kterou člověk jen schválí."
-      },
-      {
-        "title": "Čísla pro vedení",
-        "body": "Exporty z e-shopu, z účetnictví a z reklam dnes někdo lepí v Excelu. Tržby, marže a co dochází můžou místo toho chodit každé ráno samy, i s odkazem na data, ze kterých vycházejí."
-      }
-    ]
-  },
-  "feed": {
-    "title": "Co se v e-shopu děje, zatímco balíte zásilky",
-    "intro": "Agenti připraví, zkontrolují a nahlásí. Do systémů zapisují a zákazníkům odesílají **jen po schválení** a každý krok je dohledatelný.",
-    "agents": [
-      {
-        "name": "Objednávky a faktury",
-        "owner": "účetní",
-        "level": "L2"
-      },
-      {
-        "name": "Sklad",
-        "owner": "vedoucí skladu",
-        "level": "L1"
-      },
-      {
-        "name": "Podpora",
-        "owner": "vedoucí podpory",
-        "level": "L2"
-      },
-      {
-        "name": "Ranní přehled",
-        "owner": "majitel e-shopu",
-        "level": "L1"
-      }
-    ],
-    "events": [
-      {
-        "who": "Objednávky a faktury",
-        "text": "64 nových objednávek ze Shoptetu, 61 připraveno k fakturaci",
-        "tone": "ok"
-      },
-      {
-        "who": "Sklad",
-        "text": "Polštář Beta: e-shop ukazuje 2 ks, sklad 0 ks, rozdíl čeká na kontrolu",
-        "tone": "warn"
-      },
-      {
-        "who": "Podpora",
-        "text": "17 dotazů na stav zásilky, odpovědi připravené ke schválení",
-        "tone": "info"
-      },
-      {
-        "who": "Objednávky a faktury",
-        "text": "Úhrada o 120 Kč nižší než faktura, předáno účetní",
-        "tone": "warn"
-      },
-      {
-        "who": "Ranní přehled",
-        "text": "Včerejší tržby a 4 položky pod minimem odeslány majiteli",
-        "tone": "info"
-      },
-      {
-        "who": "Objednávky a faktury",
-        "text": "61 faktur zapsáno do POHODY po schválení",
-        "tone": "ok"
-      },
-      {
-        "who": "Podpora",
-        "text": "17 odpovědí odesláno po schválení, 2 dotazy předány člověku",
-        "tone": "ok"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "64",
-        "label": "objednávek od včerejška"
-      },
-      {
-        "value": "0",
-        "label": "přepsaných ručně"
-      },
-      {
-        "value": "4",
-        "label": "položky pod minimem"
-      },
-      {
-        "value": "2",
-        "label": "dotazy předané člověku"
+        "ref": "dreamy-web.upravy",
+        "title": "E-shop se předělává po částech, žádný velký přechod přes noc."
       }
     ]
   },
   "features": {
-    "title": "Automatizace e-shopu po částech: co pro e-shopy děláme",
-    "intro": "Každá služba funguje samostatně a dá se přidat později. Většina e-shopů začíná napojením na účetnictví nebo sklad, protože tam se přepisuje nejvíc.",
+    "kicker": "Rozcestník",
+    "title": "Šest míst, kde se dá začít",
+    "intro": "Začít jde jednou a ostatní nechat na později. Co která obnáší, je na odkazované stránce.",
     "items": [
       {
         "title": "Úpravy Shoptetu",
-        "body": "Menu a kategorie podle toho, co zákazník řeší, přehlednější produktový detail, rychlejší mobil. Do košíku a objednávek nesaháme, když nechcete. Víc na stránce [Shoptet na míru](/shoptet/)."
+        "body": "Kategorie, detail produktu, rychlost mobilu a vlastní feed nad šablonou.",
+        "href": "/shoptet/"
       },
       {
-        "title": "Propojení s účetnictvím",
-        "body": "Objednávky, faktury a úhrady mezi e-shopem a POHODOU, ABROU nebo Money bez opisování. Když vám stačí hotový doplněk, řekneme to. Jak propojujeme programy, které už máte, popisuje stránka [propojení systémů](/propojeni-systemu/)."
+        "title": "Napojení na účetnictví",
+        "body": "Objednávky, faktury a úhrady mezi e-shopem a ABROU, POHODOU nebo Money.",
+        "href": "/propojeni-systemu/"
       },
       {
-        "title": "Sklad, který sedí",
-        "body": "Příjem a výdej skenem z telefonu, rezervace pro objednávky, hlídání minima a inventura bez papírových soupisů. Stav sedí s regálem, e-shopem i účetnictvím, viz [skladový systém](/sklad/)."
+        "title": "Sklad",
+        "body": "Příjem a výdej z telefonu, rezervace pro objednávky a stav, který sedí s regálem.",
+        "href": "/sklad/"
       },
       {
-        "title": "AI poradce a asistent podpory",
-        "body": "Poradce, který zákazníka provede výběrem, a asistent, který podpoře připraví odpovědi z vašich podmínek a stavu objednávky. Odesílá člověk. Víc u [AI asistentů](/ai-asistenti/)."
+        "title": "Přehledy pro vedení",
+        "body": "Marže, pohledávky a nadzásoby z účetnictví, obnovené přes noc.",
+        "href": "/reporting/"
       },
       {
-        "title": "Reporting pro vedení",
-        "body": "Tržby, marže po produktech a kategoriích, vratky a co dochází. Čísla jdou přímo ze systémů a nikdo je neskládá z exportů. Podrobnosti na stránce [reporting](/reporting/)."
+        "title": "Logistika a provoz",
+        "body": "Plán závozů, převodky mezi prodejnami a reklamace s hlídáním lhůt v jedné aplikaci.",
+        "href": "/aplikace-na-miru/"
       },
       {
-        "title": "Logistická aplikace na míru",
-        "body": "Požadavky na přepravu, týdenní plán závozů místo Excelu, návrh trasy, přepravní štítky a listy pro řidiče s navigací. Pro e-shopy s vlastním rozvozem, kde hotové řešení nestačí. Víc o [aplikacích na míru](/aplikace-na-miru/)."
-      },
-      {
-        "title": "Objednávky od velkoodběratelů",
-        "body": "Objednávky, které chodí e-mailem, v PDF nebo v Excelu, se samy načtou do e-shopu nebo účetnictví a odběratel dostane potvrzení. Nikdo je ráno neopisuje. Jak to funguje u dokladů, ukazuje [vytěžování faktur](/vytezovani-faktur/), u ostatních vstupů [automatizace](/automatizace/)."
+        "title": "AI poradce a podpora",
+        "body": "Poradce výběru na webu a návrhy odpovědí pro schránku podpory.",
+        "href": "/ai-asistenti/"
       }
     ]
   },
-  "table": {
-    "title": "Kde začít podle velikosti e-shopu: doplněk, nebo řešení na míru?",
-    "head": [
-      "Velikost e-shopu",
-      "Co bývá nejbolavější",
-      "Co obvykle stačí",
-      "Kdy dává smysl řešení na míru"
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "Poradce výběru už u Dreamy radí, asistenta nad čísly nabízíme",
+    "can": [
+      {
+        "title": "Poradce výběru na webu",
+        "body": "Na e-shopu Dreamy odpoví zákazník na pár otázek o spaní a poradce mu ukáže matraci a k ní další možnosti. Osobní údaje neukládá."
+      },
+      {
+        "title": "E-shop čitelný pro AI vyhledávání",
+        "body": "Nabízíme doplnit k produktům strukturovaná data a soubor llms.txt. Z nich si ChatGPT nebo Google AI Mode přečtou, co prodáváte a za kolik."
+      },
+      {
+        "title": "Otázky vedení nad e-shopem a skladem",
+        "body": "„Co se minulý měsíc prodávalo a teď to leží?“ Odpověď z dat e-shopu, skladu a účetnictví a u každého čísla odkaz na zdroj."
+      },
+      {
+        "title": "Návrhy odpovědí pro podporu",
+        "body": "Asistent připraví odpověď z obchodních podmínek a stavu objednávky. U klienta ho zatím v provozu nemáme, nabízíme ho jako další krok."
+      }
     ],
-    "rows": [
-      [
-        "Majitel a pár pomocníků, desítky objednávek měsíčně",
-        "Faktury do účetnictví a odpovědi zákazníkům, všechno v jedné hlavě",
-        "Hotové doplňky z katalogu Shoptetu a dobře nastavená šablona",
-        "Zatím většinou ne. Hotový doplněk vyjde obvykle levněji než stavba na míru"
-      ],
-      [
-        "Jednotky lidí, objednávky každý den",
-        "Sklad, který nesedí, ruční přepisování a podpora, která nestíhá",
-        "Doplněk pro účetnictví, pokud sedí na vaše číselné řady a sklady",
-        "Víc skladů, střediska, velkoodběratelé s vlastními cenami nebo když chcete zapojit CRM a podporu"
-      ],
-      [
-        "Desítky lidí, vlastní sklad, často i rozvoz",
-        "Data rozházená mezi e-shop, sklad, účetnictví a reklamu, plán závozů v tabulce",
-        "Doplňky na dílčí věci, třeba dopravce",
-        "Logistika, reporting a propojení napříč systémy. Tady se tabulky a doplňky začnou navzájem rozcházet"
-      ]
-    ]
+    "needsApproval": [
+      "Odpověď zákazníkovi odešle člověk z podpory.",
+      "Nová cena, text produktu nebo objednávka u dodavatele se propíše až po kliknutí odpovědného člověka."
+    ],
+    "labels": {
+      "can": "Co umí a co nabízíme",
+      "needsApproval": "Bez vás neodejde",
+      "log": "Kdo co schválil",
+      "data": "Data e-shopu"
+    },
+    "log": "U každého návrhu i odeslání zůstane, kdo ho schválil a kdy, a vidí to vedoucí e-shopu.",
+    "data": "Objednávky a zákazníci zůstávají v Shoptetu a v účetnictví. Kde poběží asistent, rozhodnete vy: na vašem serveru, nebo v EU.",
+    "status": "nabizime"
   },
-  "ai": {
-    "title": "AI a Second Brain v e-shopu: od výběru produktu po otázky nad marží",
-    "body": "E-shop má data v platformě, v účetnictví, ve skladu a v reklamních nástrojích. [Second Brain](/second-brain/) je vrstva nad nimi, která je spojí a odpoví na otázky, které dnes někdo skládá z exportů. Na webu AI pomáhá zákazníkovi s výběrem, v podpoře připravuje odpovědi. Marži jde spočítat jen u zboží, u kterého máte nákupní ceny. Do systémů zapisuje a zákazníkům odesílá jen to, co schválí člověk. Data zpracováváme v EU.",
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Shoptet, účetnictví a feedy, které už máte",
+    "principles": [
+      "jenCteni",
+      "soubeh",
+      "testy",
+      "log"
+    ],
     "items": [
       {
-        "title": "Poradce výběru",
-        "body": "Pár otázek a zákazník dostane doporučení jednoho produktu a alternativ s odkazem přímo na správnou variantu. Hodí se u zboží, kde se lidé bojí vybrat špatně. Osobní údaje si poradce neukládá."
+        "name": "Shoptet",
+        "body": "E-shop, na kterém Dreamy i Grig prodávají. Úpravy přidáváme nad šablonu a data z něj čteme pro sklad, feed a přehledy.",
+        "provenBy": "dreamy-web"
       },
       {
-        "title": "Odpovědi podpory z vašich podkladů",
-        "body": "Asistent přečte dotaz ve schránce podpory, dohledá objednávku a zásilku a připraví odpověď podle vašich obchodních podmínek. Člověk ji upraví nebo rovnou odešle. Asistent odpovídá z vašich podkladů. Když odpověď v podkladech nenajde, nemá si ji domýšlet a dotaz předá člověku. Na rovinu: u klienta ho v provozu zatím nemáme, nabízíme ho jako další krok."
+        "name": "ABRA",
+        "body": "Z účetního systému čteme doklady pro ranní hlídač a přehledy. Doklady se připravují, účtuje účetní.",
+        "provenBy": "dreamy-app"
       },
       {
-        "title": "Otázky nad objednávkami a marží",
-        "body": "„Které produkty se prodávají, ale za dva týdny dojdou?“ „Na čem jsme minulý měsíc vydělali nejmíň?“ Odpověď z e-shopu, skladu i účetnictví a u každého čísla vidíte, odkud je."
+        "name": "Feedy pro Google, Meta, Heureku, Zboží.cz a Biano",
+        "body": "Soubor se zbožím, který si čtou srovnávače a reklamní systémy. Skládá se z dat e-shopu a skladu.",
+        "provenBy": "dreamy-feed"
       },
       {
-        "title": "Ranní přehled",
-        "body": "Každé ráno v e-mailu nebo v mobilu: včerejší tržby, objednávky, které visí, zboží pod minimem a nevyřízené dotazy. Nikdo to večer nesčítá."
+        "name": "Konektor pro Clauda (MCP)",
+        "body": "Přes něj čte AI asistent data z aplikace Dreamy. Zapsat do ní může, až když to člověk potvrdí. Dnes je to nejčastěji Claude, model jde vyměnit.",
+        "provenBy": "dreamy-app"
+      },
+      {
+        "name": "POHODA a Money",
+        "logo": "Pohoda",
+        "body": "Účetní programy, které e-shopy mají nejčastěji. Napojit je umíme, e-shop klienta na nich ale zatím nemáme."
       }
     ]
   },
-  "systems": {
-    "title": "Napojíme se na to, co v e-shopu používáte",
-    "items": [
-      "Shoptet",
-      "POHODA",
-      "ABRA",
-      "Money S3",
-      "Sklad a skladové pohyby",
-      "Dopravci a zásilky",
-      "Plán vlastních závozů",
-      "E-mailová schránka podpory",
-      "Reklamní a analytické nástroje",
-      "Raynet CRM",
-      "Excel a sdílené tabulky"
-    ]
-  },
-  "proof": {
-    "title": "Z praxe: e-shop s matracemi a e-shop se specializovaným sortimentem",
-    "body": "**E-shop s matracemi a postelemi** rostl léta po kouscích. Za tři měsíce jsme na něm nasadili přes 30 úprav, postupně a za provozu, a k tomu poradce výběru, který doporučuje z 34 matrací a 21 řad polštářů. Podrobnosti jsou v [case study](/weby/dreamy/). Stejná firma od nás má logistickou aplikaci, která je v ostrém provozu: požadavky na přepravu, týdenní plán závozů místo Excelu, návrh trasy, štítky a listy s navigací pro řidiče. **E-shop s jedlým hmyzem** dostal nový vzhled na obou svých e-shopech bez zásahu do košíku a objednávek. Homepage českého e-shopu se v testu na mobilu načítala za 8,0 s, po úpravě za 4,3 s, u slovenského se čas zkrátil ze 4,9 s na 2,6 s. Podrobnosti najdete v [ukázkách webů](/weby/)."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
-    "items": [
-      "Máte desítky objednávek měsíčně. Vystačíte s doplňky z obchodu platformy, pro POHODU, Money S3 i ABRU jsou hotová propojení v [katalogu doplňků Shoptetu](https://doplnky.shoptet.cz/category/ucetnictvi) (stav k 15. 12. 2026). Napojení na míru by se vám nevyplatilo.",
-      "E-shop stavíte na vlastní platformě mimo Shoptet. Úpravy samotného e-shopu pak neděláme, propojení s účetnictvím, skladem a dopravci a automatizace kolem něj ano.",
-      "Hledáte jen drobnou úpravu vzhledu, třeba barvy nebo banner. To rychleji zvládne kdokoli, kdo šablonu Shoptetu zná."
-    ]
-  },
-  "process": {
-    "title": "Průběh spolupráce: po částech a bez odstávky",
-    "steps": [
-      {
-        "title": "30 minut nad vaším e-shopem",
-        "body": "Ukážete nám, kudy u vás teče objednávka a kde se zasekává. Řekneme rovnou, co vyřeší hotový doplněk, co dává smysl stavět a čím začít."
-      },
-      {
-        "title": "Rozbor a plán po částech",
-        "body": "Projdeme e-shop, napojené systémy a místa, kde se opisuje. Rozsah, cenu a termín dostanete předem a písemně, rozdělené na samostatné části."
-      },
-      {
-        "title": "První část za provozu",
-        "body": "Jedno napojení nebo jedna úprava. E-shop celou dobu prodává, žádný velký přepínací den. Staré tabulky běží souběžně, dokud se nové řešení neosvědčí na skutečných objednávkách."
-      },
-      {
-        "title": "Předání s důkazem",
-        "body": "Co má fungovat, sepíšeme s vámi na začátku. Každá část má automatickou kontrolu a dokud neprojde, nepředáváme. Kód, data i přístupy zůstávají vám."
-      },
-      {
-        "title": "Další části podle toho, co se vyplatí",
-        "body": "Až se první část ujme, přidáme další: sklad, podporu, reporting nebo závozy. Pořadí určuje to, co vám vrátí nejvíc času."
-      }
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "E-shopy, kde to má smysl, a kde stačí doplněk",
+    "forLabel": "Sedí to, když",
+    "notForLabel": "Stačí vám méně, když",
+    "for": [
+      "Objednávky chodí každý den a o fakturách, skladu a reklamě se stará pár lidí, kteří už nestíhají.",
+      "Vedle e-shopu máte prodejnu, velkoodběratele nebo vlastní závoz a stav zboží se rozchází.",
+      "Katalog má stovky až tisíce položek a feed i popisky drží pohromadě jeden člověk.",
+      "Čísla pro vedení dnes někdo skládá z exportů jednou za měsíc."
+    ],
+    "notFor": [
+      "Máte desítky objednávek měsíčně. Hotová propojení pro POHODU, Money S3 i ABRU najdete v [katalogu doplňků Shoptetu](https://doplnky.shoptet.cz/category/ucetnictvi) (stav k 15. 12. 2026) a vystačíte s nimi.",
+      "E-shop máte na jiné platformě než Shoptet a chcete upravit jeho vzhled. Samotný e-shop neupravujeme, propojení se skladem a účetnictvím ano."
     ]
   },
   "faq": [
     {
-      "q": "Co jde na e-shopu zautomatizovat jako první?",
-      "a": "Místo, kde se dnes nejvíc přepisuje. U většiny e-shopů je to zápis objednávek do účetnictví, hned za ním sklad a odpovědi na dotazy „kde je moje zásilka“. Začněte tím, co se u vás přepisuje nejčastěji, a teprve pak přidávejte další."
+      "q": "Co na e-shopu automatizovat jako první?",
+      "a": "To, co se dnes opisuje nejčastěji. U většiny e-shopů je to cesta objednávky do účetnictví, hned potom stav skladu. Odpovědi zákazníkům a přehledy pro vedení přicházejí na řadu, až tyhle dvě věci sedí."
     },
     {
       "q": "Jak propojit e-shop se skladem a dopravci?",
-      "a": "Stav skladu se vede na jednom místě a e-shop ho přebírá, takže neprodáte kus, který už odešel. Zásilka jde k dopravci nebo do plánu vlastních závozů a číslo se vrátí k objednávce i zákazníkovi. Pro jednoho dopravce a jeden sklad většinou stačí doplněk, viz [propojení systémů](/propojeni-systemu/) a článek [jak propojit Shoptet s účetnictvím](/blog/shoptet-propojeni-s-ucetnictvim/)."
+      "a": "Stav zboží musí mít jeden zdroj a e-shop ho přebírá. Číslo zásilky od dopravce se vrací k objednávce, takže ho vidí podpora i zákazník. Pro jeden sklad a jednoho dopravce bývá dost hotový doplněk. Víc na stránkách [Sklad](/sklad/) a [Propojení systémů](/propojeni-systemu/) a v článku [jak propojit Shoptet s účetnictvím](/blog/shoptet-propojeni-s-ucetnictvim/)."
     },
     {
-      "q": "Jak automatizovat zákaznickou podporu e-shopu?",
-      "a": "Většina dotazů se opakuje: stav zásilky, vrácení zboží, dostupnost. Asistent je ve schránce podpory roztřídí, dohledá objednávku a připraví odpověď podle vašich podmínek. Odesílá člověk, aspoň do doby, než si odpovědím věříte. Kdy stačí chatbot na webu a kdy ne, rozebírá článek [AI chatbot na web](/blog/ai-chatbot-na-web/)."
+      "q": "Může AI odpovídat zákazníkům e-shopu bez dohledu?",
+      "a": "Technicky by to šlo, my to tak nenastavujeme. Asistenta nabízíme jako pomocníka podpory: návrh připraví, odeslání je na člověku. Kdy stačí chatbot na webu, rozebírá článek [AI chatbot na web](/blog/ai-chatbot-na-web/)."
     },
     {
-      "q": "Může AI odpovídat zákazníkům e-shopu sama?",
-      "a": "Technicky ano, my to ale nastavujeme tak, aby odpověď schválil člověk. Asistent odpovídá z vašich podkladů, a když odpověď nenajde, předá dotaz dál. Data zpracováváme v EU."
+      "q": "Stačí doplněk ze Shoptetu, nebo potřebujeme vlastní řešení?",
+      "a": "Doplněk stačí, dokud sedí na vaše číselné řady a sklady, klidně i při stovkách objednávek. Vlastní řešení se vyplatí, když se doplňky začnou rozcházet, máte prodejny nebo vlastní závoz, nebo chcete čísla z víc systémů v jednom přehledu."
     },
     {
-      "q": "Stačí doplněk ze Shoptetu, nebo potřebuju řešení na míru?",
-      "a": "Dokud doplněk sedí na vaše číselné řady a sklady, stačí, i když máte objednávky každý den. Řešení na míru dává smysl, když se doplňky začnou navzájem rozcházet, máte vlastní rozvoz nebo potřebujete data z víc systémů na jednom místě. Když vám doplněk stačí, řekneme vám to."
+      "q": "Musíme měnit e-shop nebo účetní program?",
+      "a": "Ne. Shoptet i ABRA, POHODA nebo Money zůstávají a napojíme se na ně. Dreamy má vlastní aplikaci a e-shop pořád na Shoptetu."
     },
     {
-      "q": "Musíme kvůli tomu měnit e-shop nebo účetní program?",
-      "a": "Ne. Shoptet i POHODA, ABRA nebo Money zůstávají, napojíme se na ně. Měnit se vyplatí jen ve chvíli, kdy vám současný systém opravdu nestačí, a to s vámi probereme otevřeně."
-    },
-    {
-      "q": "Kolik stojí automatizace e-shopu?",
-      "a": "Ceník na webu nemáme, protože se liší systémy, počet skladů i to, co už na e-shopu běží. Po úvodním hovoru dostanete písemně cenu a termín za první část. Licence Shoptetu, účetního programu a doplňků platíte přímo jejich prodejcům."
+      "q": "Kolik automatizace e-shopu stojí?",
+      "a": "Nejvíc s cenou hýbe počet skladů, účetní program a to, co už na e-shopu běží. Začíná se jednou částí z rozcestníku výš a její cenu s termínem znáte dřív, než ji objednáte. Shoptet, účetní program a doplňky si dál platíte u jejich dodavatelů."
     }
   ],
+  "cta": {
+    "title": "Vezměte jednu objednávku z minulého týdne",
+    "body": "Popište nám její cestu od košíku po fakturu a kdo na ní co dělal ručně. Na hovoru ji projdeme krok za krokem a ke každému ručnímu kroku dostanete návrh: doplněk, nebo propojení.",
+    "button": "Projít cestu jedné objednávky",
+    "heroLink": {
+      "text": "Podívat se na provoz Dreamy",
+      "href": "#reference"
+    }
+  },
   "related": {
     "landings": [
       "shoptet",
@@ -418,10 +299,5 @@
       "ai-chatbot-na-web",
       "kolik-stoji-ai-chatbot"
     ]
-  },
-  "cta": {
-    "title": "Kde se u vás objednávka zasekává?",
-    "body": "Pošlete poptávku nebo zavolejte. Za 30 minut projdeme, kudy u vás teče objednávka, co jde zautomatizovat, co vyřeší hotový doplněk a co klidně nechat být. **Bez prezentace a bez závazku.**",
-    "button": "Probrat, co jde v našem e-shopu zautomatizovat"
   }
 }
