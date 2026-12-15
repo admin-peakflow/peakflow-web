@@ -1,0 +1,264 @@
+{
+  "slug": "sklad",
+  "draft": true,
+  "navTitle": "Sklad a inventura",
+  "title": "Skladový systém na míru nad vaším účetnictvím",
+  "description": "Skladový systém na míru nad POHODOU, Money nebo ABROU: sken z telefonu, inventura bez papíru, šarže a hlídání minima. Začínáme jedním regálem.",
+  "kicker": "Sklad a skladová evidence",
+  "h1": "Skladový systém na míru nad účetním programem, který už máte",
+  "lead": "Pro výrobní a obchodní firmy a e-shopy s vlastním skladem, kde stav v systému nesedí s regálem. Skladový systém na míru nestavíme od nuly vedle účetnictví. Doplníme ke stávajícímu účetnímu programu nebo ERP to, co chybí: sken v telefonu, štítky, inventuru bez papíru, šarže a hlídání zásob. Příjem, výdej i inventura se zapíšou rovnou tam, kde sklad vedete, a e-shop, prodejna i účetnictví ukazují stejné číslo.",
+  "hero": {
+    "points": [
+      "Příjem, výdej a inventura skenem z telefonu, bez opisování papírů",
+      "Jeden stav zásob pro e-shop, prodejnu i účetnictví",
+      "Rozdíly z inventury a návrhy objednávek schvaluje člověk",
+      "Zůstáváte v systému POHODA, Money, ABRA nebo ve vlastním ERP"
+    ]
+  },
+  "pains": {
+    "title": "Poznáváte svůj sklad?",
+    "items": [
+      {
+        "title": "V systému 40 kusů, v regálu 12",
+        "body": "Kde je zbytek, neví nikdo. Někdo vydal bez výdejky, někdo naskladnil dvakrát. Zjistí se to, až zákazník čeká na zboží, které podle systému máte. Zboží nemá pevné místo a kde co leží, ví jen skladník."
+      },
+      {
+        "title": "Dodací list se opisuje po řádcích",
+        "body": "Dodávka přijde, skladník podepíše papír a v kanceláři ho pak někdo přepíše do účetního programu. Řádek po řádku, s překlepy v kódech a množstvích."
+      },
+      {
+        "title": "Materiál došel a stála výroba",
+        "body": "Minimum nikdo nehlídá, protože na to není čas. Že dochází obal nebo díl, se ukáže ve chvíli, kdy ho dělník nenajde v regálu."
+      },
+      {
+        "title": "Inventura jednou za rok a celý víkend",
+        "body": "Papírové soupisy, počítání do noci a v pondělí stejně nesedí. Rozdíly se odepíšou a zbytek roku stavům v systému nikdo moc nevěří."
+      },
+      {
+        "title": "Tři systémy, tři čísla",
+        "body": "E-shop ukazuje skladem, prodejna má jiné číslo a účetnictví třetí. Zákazník si objedná zboží, které už fyzicky nemáte."
+      },
+      {
+        "title": "Peníze leží v regálu a nikdo neví kolik",
+        "body": "Něčeho máte zásobu na rok, něco chybí každý měsíc. Zboží po expiraci se najde při inventuře a odepíše se. Kolik peněz ve skladu stojí, se dozvíte z uzávěrky."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak to funguje: každý pohyb se zapíše jednou, od příjmu po expedici",
+    "intro": "Na každém kroku odpadne opisování. Rozhodnutí, která stojí peníze, ale dál dělá člověk: co objednat, co odepsat a co udělat se zbožím po expiraci.",
+    "steps": [
+      {
+        "title": "Příjem",
+        "body": "Zboží se naskladní skenem proti objednávce nebo z dodacího listu, který přišel e-mailem. Skladník kontroluje jen to, co nesedí s objednávkou."
+      },
+      {
+        "title": "Umístění",
+        "body": "Regály, palety a krabice dostanou štítky s kódem. Každé zboží má adresu a nikdo si nemusí pamatovat, kde co leží."
+      },
+      {
+        "title": "Zásoba",
+        "body": "Systém hlídá minimum a expirace a z prodejů připraví návrh objednávky. Vedoucí nákupu ho zkontroluje a schválí."
+      },
+      {
+        "title": "Výdej",
+        "body": "Skladník vychystává podle telefonu. Sken potvrdí správné zboží a u šarží nabídne tu s nejbližší expirací."
+      },
+      {
+        "title": "Expedice",
+        "body": "Z dokladu se objedná přeprava a vytisknou štítky, číslo zásilky se vrátí zpátky k dokladu. Zákazník i obchodník vidí, kde zásilka je."
+      }
+    ]
+  },
+  "features": {
+    "title": "Co ke skladu doplníme",
+    "intro": "Nemusíte brát všechno. Začíná se tím, co vás pálí nejvíc, a často je to jen jedna nebo dvě věci. Co ze skladu jde převést do systému a co má zůstat lidem, rozebíráme v článku [Automatizace skladu](/blog/automatizace-skladu/).",
+    "items": [
+      {
+        "title": "Štítky a čárové kódy ve skladu",
+        "body": "Projdeme číselník zásob, aby každá položka šla spolehlivě naskenovat. EAN od výrobce, vlastní kódy pro regály, krabice a palety a alternativní kódy dodavatelů."
+      },
+      {
+        "title": "Mobilní skladník v telefonu",
+        "body": "Příjem, výdej a převodky mezi sklady z telefonu, který lidé už mají v kapse. Průmyslovou čtečku přidáme, až se ukáže, že se skenuje celý den."
+      },
+      {
+        "title": "Inventura čtečkou bez papíru",
+        "body": "Regál se spočítá skenem, spočítaná pozice se označí a množství jde rovnou do účetního programu. Rozdíly nad limit jdou ke schválení a do odpisu se dostanou až potom."
+      },
+      {
+        "title": "Hlídání zásob a objednávky dodavatelům",
+        "body": "Minimum a maximum u každé položky, upozornění dřív, než zboží dojde, a návrh objednávky podle prodejů. Dodavateli odejde až po schválení."
+      },
+      {
+        "title": "Šarže a expirace",
+        "body": "Šarže a datum expirace se zapíšou už při příjmu. Výdej nabídne nejdřív to, co dřív expiruje, a každý týden víte, co brzy propadne. Dohledání šarže o krok zpět i vpřed řeší [kontrola kvality](/kontrola-kvality/)."
+      },
+      {
+        "title": "Expedice a závozy",
+        "body": "Štítky a avíza pro balíkové i paletové dopravce přímo z dokladu. Když rozvážíte vlastními auty, týdenní plán závozů a listy pro řidiče místo tabulky."
+      },
+      {
+        "title": "Jeden stav pro e-shop, prodejnu i účetnictví",
+        "body": "Zapisují se pohyby, ne ručně přepsané stavy, takže všechny systémy počítají ze stejných čísel. Jak se systémy domlouvají mezi sebou, popisujeme na stránce [Propojení systémů](/propojeni-systemu/)."
+      },
+      {
+        "title": "Přehled rozdílů a výjimek",
+        "body": "Každé ráno seznam toho, co nesedí: záporné stavy, příjem bez objednávky, výdej bez dokladu. Vedoucí skladu řeší jen to, co nesedí."
+      }
+    ]
+  },
+  "table": {
+    "title": "Nový skladový systém, nebo lepší využití toho stávajícího?",
+    "head": [
+      "Vaše situace",
+      "Co obvykle dává smysl"
+    ],
+    "rows": [
+      [
+        "Pár set položek, jeden sklad, jeden skladník",
+        "Sklad v účetním programu a disciplína. Ukážeme, co v něm zapnout, nový systém nepotřebujete."
+      ],
+      [
+        "Účetní program šarže, minima nebo inventurní seznamy umí, jen je nikdo nepoužívá",
+        "Funkci zapnout a doplnit sken v telefonu, aby se zapisovala bez práce navíc."
+      ],
+      [
+        "Stavy nesedí mezi e-shopem, prodejnou a účetnictvím",
+        "Propojit systémy tak, aby se zapisovaly pohyby z jednoho místa. Nový sklad kvůli tomu kupovat nemusíte."
+      ],
+      [
+        "Sklad je součást zakázky: materiál pro výrobu nebo montáž, rezervace, spotřeba",
+        "Skladový modul jako součást [ERP na míru](/erp/), napojený na účetnictví."
+      ],
+      [
+        "Vychystávací trasy, stovky pozic a desítky pohybů za hodinu",
+        "Krabicový skladový systém (WMS). Pomůžeme ho vybrat a napojit na zbytek firmy."
+      ]
+    ]
+  },
+  "ai": {
+    "title": "AI a Second Brain nad skladem",
+    "body": "Skladové pohyby říkají, co firma fyzicky má. Pro [Second Brain](/second-brain/), vrstvu nad systémy firmy, jsou proto zdrojem pravdy o zásobách. AI nad nimi navrhuje objednávky, hlídá expirace a rozdíly mezi systémy a odpovídá na dotazy běžnou řečí. Objednávku dodavateli ani odpis sama nezapíše. Obojí schvaluje člověk. Data zpracováváme v EU.",
+    "items": [
+      {
+        "title": "Návrhy objednávek dodavatelům",
+        "body": "Z prodejů, minim a rozpracovaných zakázek připraví návrh objednávky. Nákupčí ho upraví a schválí, teprve pak odejde dodavateli."
+      },
+      {
+        "title": "Hlídání expirací a výjimek",
+        "body": "Upozorní na šarže, které brzy propadnou, na záporné stavy a na rozdíl mezi e-shopem a účetnictvím. Ozve se tomu, kdo to má řešit."
+      },
+      {
+        "title": "Stav zásob běžnou řečí",
+        "body": "Zeptáte se třeba „Kolik máme obalů na příští týden a kdy přijde další dodávka?“ a dostanete odpověď i s odkazem na doklady, ze kterých vychází."
+      },
+      {
+        "title": "Každý zápis dohledatelný",
+        "body": "U každé změny je vidět, co AI navrhla, kdo to schválil a kdy. Při inventuře nebo kontrole se tak dá dohledat každý odpis i objednávka."
+      }
+    ]
+  },
+  "systems": {
+    "title": "Nad čím to stojí",
+    "items": [
+      "POHODA",
+      "Money S3",
+      "ABRA Flexi",
+      "ABRA Gen",
+      "Shoptet",
+      "Pokladní systém",
+      "Dopravci",
+      "ERP na míru",
+      "Telefony a čtečky čárových kódů",
+      "Excel a sdílené tabulky"
+    ]
+  },
+  "proof": {
+    "title": "Z praxe",
+    "body": "Pro e-shop s matracemi a postelemi běží v ostrém provozu logistická aplikace. Požadavky na přepravu se v ní skládají do týdenního plánu závozů místo Excelu a řidiči dostanou přepravní štítky a listy s navigací. Ve vlastní firmě PackLabs od listopadu 2026 zapisujeme hotovou práci a provozní kontroly z telefonu. Skenování a inventuru u každé firmy nejdřív zkoušíme na jednom regálu a teprve podle výsledku rozšiřujeme. Co právě běží, najdete v [referencích](/reference/)."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Do skladu vám sáhne jeden člověk a položek máte pár set. Disciplína v zápisu vyjde levněji než my.",
+      "Šarže, minima nebo inventurní seznamy máte v licenci, jen je nikdo nezapnul. To zvládne váš dodavatel účetního programu nebo jedna naše konzultace.",
+      "Sklad je hlavní činnost firmy: vychystávací trasy, desítky pohybů za hodinu. Tam patří hotový skladový systém (WMS). S výběrem a napojením pomůžeme, na míru ho stavět nebudeme."
+    ]
+  },
+  "process": {
+    "title": "Průběh spolupráce: jeden regál na zkoušku, potom zbytek",
+    "steps": [
+      {
+        "title": "Úvodní hovor",
+        "body": "Řeknete nám, v čem vedete sklad, kolik máte položek a kde stav nesedí. Hned řekneme, jestli stačí zapnout funkci, kterou už máte."
+      },
+      {
+        "title": "Projdeme sklad od příjmu po expedici",
+        "body": "Na místě nebo přes video. Podíváme se na dodací listy, štítky a číselník zásob. Návrh, co doplnit, cenu i termín dostanete písemně."
+      },
+      {
+        "title": "Zkouška na jednom regálu nebo jednom skladu",
+        "body": "Sken v telefonu a zápis do účetního programu nejdřív na zkoušku. Ostrá data se mění až po vašem odsouhlasení a starý postup mezitím běží dál."
+      },
+      {
+        "title": "Rozjetí na celý sklad",
+        "body": "Zaškolení přímo u regálu, krátký návod k telefonu nebo čtečce. Předáváme, až automatická kontrola potvrdí, že pohyby sedí."
+      },
+      {
+        "title": "Provoz a další kroky",
+        "body": "Ranní přehled rozdílů a výjimek a postupné přidávání dalších částí, třeba šarží nebo návrhů objednávek."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Potřebujeme kvůli čtečkám nový skladový systém?",
+      "a": "Většinou ne. Řada účetních programů a ERP skladové funkce má, jen se nevyužívají, a sken v telefonu jde napojit na ně. Nový skladový systém doporučíme, až když řešíte vychystávací trasy, stovky pozic a desítky pohybů za hodinu."
+    },
+    {
+      "q": "Umí šarže, minima a inventuru náš účetní program?",
+      "a": "Často ano. Podle výrobce [Money S3](https://money.cz/vlastnosti/skladove-hospodarstvi-a-objednavky-s3/) eviduje šarže, minimální a maximální zásobu a umí poslat k výdeji zboží s nejbližší expirací. [POHODA](https://www.stormware.cz/podpora/faq/pohoda/268/K-cemu-slouzi-agenda-Inventurni-seznamy/?id=2204) má inventurní seznamy určené pro inventuru se čtečkou, [ABRA Gen](https://www.abra.eu/erp-system-abra-gen/sklad/) šarže, sériová čísla a mobilního skladníka a [ABRA Flexi](https://www.abra.eu/flexi/skladove-zasoby-a-kompletace/) šarže a expirace. Stav podle dokumentace výrobců k 15. 12. 2026. Co z toho máte v licenci vy, projdeme na úvodním hovoru. Napojení popisujeme na stránkách [POHODA](/pohoda/) a [ABRA](/abra/)."
+    },
+    {
+      "q": "Jak funguje inventura čtečkou nebo telefonem?",
+      "a": "Skladník naskenuje kód na regálu nebo zboží a zadá spočítané množství, nic nepíše na papír. Spočítané pozice se označí, aby se nepočítaly dvakrát, a množství jde do účetního programu. Rozdíly nad limit se přepočítají a manko nebo přebytek se zaúčtuje až po schválení."
+    },
+    {
+      "q": "Musíme kupovat drahé terminály?",
+      "a": "Na začátek ne. Zkoušku děláme na telefonech, které lidé mají. Průmyslový terminál dává smysl tam, kde se skenuje celý den, a to ukáže až provoz."
+    },
+    {
+      "q": "Jde sklad propojit se Shoptetem a pokladnou?",
+      "a": "Ano. Cílem je, aby e-shop, prodejna i účetnictví počítaly ze stejných pohybů a ukazovaly stejný stav. Shoptet sám umí podle své [nápovědy](https://podpora.shoptet.cz/stav-skladu/) s doplňkem Skladové hospodářství vyfiltrovat zboží pod minimální zásobou a vyexportovat z něj objednávku pro dodavatele. My doplníme, aby se stav v e-shopu a v účetnictví nerozcházel. Víc na stránce [Shoptet](/shoptet/) a v článku [Shoptet a propojení s účetnictvím](/blog/shoptet-propojeni-s-ucetnictvim/)."
+    },
+    {
+      "q": "Dá se objednávání u dodavatelů úplně zautomatizovat?",
+      "a": "Návrh objednávky ano, odeslání doporučujeme nechat na člověku. Zvlášť u dodavatelů s minimálním odběrem nebo sezónním zbožím rozhoduje nákupčí lépe než pravidlo. Schválení je pak jedno kliknutí."
+    },
+    {
+      "q": "Kolik stojí skladový systém na míru?",
+      "a": "Záleží na tom, kolik systémů se napojuje, kolik máte položek a co z funkcí už máte v licenci. Často stačí doplnit sken a propojení a celý systém se stavět nemusí. Konkrétní návrh s cenou dostanete písemně po úvodním hovoru a prohlídce skladu."
+    }
+  ],
+  "related": {
+    "landings": [
+      "erp",
+      "propojeni-systemu",
+      "kontrola-kvality",
+      "shoptet",
+      "pohoda"
+    ],
+    "articles": [
+      "automatizace-skladu",
+      "shoptet-propojeni-s-ucetnictvim",
+      "pohoda-money-abra-srovnani",
+      "nfc-tagy-ai-firma"
+    ]
+  },
+  "cta": {
+    "title": "Pošlete nám, co ve skladu nesedí",
+    "body": "Řekněte nám, v čem vedete sklad a kde se stav rozchází s regálem. Už v prvním hovoru řekneme, jestli stačí zapnout to, co máte v licenci, nebo co doplnit, a navrhneme zkoušku na jednom regálu. **Bez obchodní prezentace a bez závazku.**",
+    "button": "Probrat, co nesedí v našem skladu"
+  }
+}

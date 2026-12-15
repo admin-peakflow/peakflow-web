@@ -1,0 +1,278 @@
+{
+  "slug": "migrace-dat",
+  "draft": true,
+  "navTitle": "Migrace dat",
+  "title": "Migrace dat do nového systému s úklidem a protokolem shody",
+  "description": "Měníte účetní program, CRM nebo ERP? Data před převodem uklidíme, převod pustíme na zkoušku a protokolem doložíme, že saldo, sklad i počty záznamů sedí.",
+  "kicker": "Migrace dat · úklid, převod a kontrola",
+  "h1": "Migrace dat: nejdřív úklid, potom stěhování, nakonec kontrola",
+  "lead": "Měníte účetní program, CRM nebo ERP, nebo slučujete dvě firmy? Data před stěhováním uklidíme: duplicity sloučíme, formáty sjednotíme a IČO a DIČ ověříme ve veřejných registrech. Převod pustíme nejdřív na zkoušku. Na konci doložíme protokolem, že starý a nový systém sedí.",
+  "hero": {
+    "points": [
+      "Duplicity a chyby uklidíme **před** stěhováním, ne po něm",
+      "IČO a DIČ ověřené v ARES, registru DPH a ve VIES",
+      "Převod nejdřív na zkoušku, ostrý systém zůstává netknutý",
+      "Protokol shody: počty záznamů, saldo, stav skladu"
+    ]
+  },
+  "pains": {
+    "title": "Poznáváte se?",
+    "items": [
+      {
+        "title": "Stejná firma v adresáři třikrát",
+        "body": "Jednou s IČO, jednou bez a jednou se starou adresou. Faktura odejde na špatné sídlo a obrat zákazníka se v přehledu rozpadne do tří řádků."
+      },
+      {
+        "title": "„V novém programu to zadáte znovu“",
+        "body": "Tohle slyšíte od účetní nebo od prodejce, když se ptáte na převod. Adresář, ceník a skladové karty by pak někdo týdny přepisoval ručně. A s ním i staré chyby."
+      },
+      {
+        "title": "Kontakty v Excelu každého obchodníka",
+        "body": "CRM zavádíte už rok, ale každý obchodník má svou tabulku. Stejný zákazník je v pěti souborech, pokaždé s jiným telefonem a jinou poznámkou."
+      },
+      {
+        "title": "Dvě firmy, dva adresáře, dva ceníky",
+        "body": "Po sloučení máte dvě sady kódů zboží a zákazníky, kteří nakupovali u obou. Dokud se to nesjednotí, nikdo neví, která cena a který kód platí."
+      },
+      {
+        "title": "Nevíte, co se cestou ztratí",
+        "body": "Neuhrazené faktury, stav skladu, historie obchodů. Co se převede, co zůstane ve starém programu a jak poznáte, že nic nechybí? Na tohle odpovíme už při prvním telefonátu."
+      },
+      {
+        "title": "Platíte na účet, který nikdo neověřil",
+        "body": "Dodavatel v adresáři má účet, který není zveřejněný v registru DPH, nebo je dnes nespolehlivý plátce. Za jeho neodvedenou DPH pak můžete podle [§ 109 zákona o DPH](https://e-sbirka.gov.cz/sb/2004/235) ručit vy. Ruční kontrolu stovek záznamů nikdo nedělá."
+      }
+    ]
+  },
+  "how": {
+    "title": "Jak migrace probíhá",
+    "intro": "Pět kroků. Ostrý systém se nemění, dokud zkušební převod neodsouhlasíte. Sporné případy rozhodujete vy, **naslepo nic neslučujeme**.",
+    "steps": [
+      {
+        "title": "Diagnostika",
+        "body": "Projdeme export nebo vzorek dat. Uvidíte, kolik je duplicit, chybějících IČO a prázdných povinných polí. Rozhodnete, co se stěhuje a co zůstane v archivu."
+      },
+      {
+        "title": "Úklid",
+        "body": "Duplicity sloučíme, názvy, adresy a telefony sjednotíme a údaje ověříme ve veřejných registrech. U nejasných dvojic se zeptáme, než cokoli sloučíme."
+      },
+      {
+        "title": "Zkušební převod",
+        "body": "Data nahrajeme do testovací firmy nebo kopie, ne do ostrého systému. Vy a vaše účetní zkontrolujete diakritiku, kódy, ceny a počáteční stavy."
+      },
+      {
+        "title": "Přepnutí",
+        "body": "Ostrý převod k domluvenému dni, nejlépe k začátku období nebo měsíce. Do té doby pracujete ve starém systému jako dřív."
+      },
+      {
+        "title": "Protokol",
+        "body": "Starý a nový systém porovnáme: počty záznamů, otevřené saldo, stav skladu. Rozdíly vysvětlíme v předávacím protokolu."
+      }
+    ]
+  },
+  "features": {
+    "title": "Co stěhujeme a co při tom uklidíme",
+    "intro": "Co přesně jde převést, určuje cílový program. Údaje o nástrojích výrobců jsou z jejich dokumentace, stav k 15. 12. 2026.",
+    "items": [
+      {
+        "title": "Účetnictví a ERP",
+        "body": "Při změně účetního programu děláme to, co nástroj výrobce neudělá: adresář, ceník a skladové karty před převodem uklidíme a po převodu s vaší účetní odsouhlasíme saldo a sklad. Samotný převod dokladů nechte na technikovi výrobce, zná svůj program nejlíp. Pracujeme s daty z [POHODY](/pohoda/), Money S3 i [ABRA Flexi](/abra/). Čím se programy liší, ukazuje [srovnání POHODA, Money a ABRA](/blog/pohoda-money-abra-srovnani/)."
+      },
+      {
+        "title": "CRM a kontakty",
+        "body": "Kontakty z Excelů, Outlooku nebo dosavadního CRM do jednoho adresáře pro obchod i účetnictví. Převádíme do Raynetu, který [zavádíme a rozšiřujeme](/raynet/), i do [CRM na míru](/crm/)."
+      },
+      {
+        "title": "Tabulky z Excelu",
+        "body": "Ceníky, skladové karty, seznamy zakázek nebo docházka. Sloupce přiřadíme k polím nového systému a import pustíme nejdřív nanečisto, abyste viděli, co kam dopadne."
+      },
+      {
+        "title": "Pošta, kalendáře a soubory",
+        "body": "E-maily, kalendáře a soubory z Microsoft 365, ze Seznamu nebo ze soukromých účtů na firemní účty. Podrobně to popisuje stránka [přechod na Google Workspace](/google-workspace/)."
+      },
+      {
+        "title": "Duplicity",
+        "body": "Stejnou firmu najdeme, i když je v adresáři pokaždé napsaná jinak, s IČO i bez něj. Jasné případy sloučíme, sporné dostanete ke schválení."
+      },
+      {
+        "title": "Sjednocení formátů",
+        "body": "„s.r.o.“ proti „spol. s r.o.“, PSČ s mezerou a bez, telefony s předvolbou a bez ní. Jednotný formát je podmínka, aby se v novém systému dalo hledat a filtrovat."
+      },
+      {
+        "title": "Ověření ve veřejných registrech",
+        "body": "IČO a sídlo proti [ARES Ministerstva financí](https://ares.gov.cz/), nespolehlivé plátce a zveřejněné účty proti [registru DPH Finanční správy](https://financnisprava.gov.cz/cs/dane/dane-elektronicky/danovy-portal/registr-dph), DIČ firem z jiných států EU proti [systému VIES](https://ec.europa.eu/taxation_customs/vies/) Evropské komise. Adresář sami nepřepíšeme, rozdíly vám pošleme."
+      },
+      {
+        "title": "Co se převést nedá",
+        "body": "Historie dokladů se obvykle nepřevádí celá. Příklady z dokumentace výrobců: průvodce importem POHODY nenačte položky dokladů ani vazby mezi fakturou a úhradou ([Stormware](https://www.stormware.cz/podpora/faq/pohoda/?id=934)), migrační nástroj ABRA Flexi přenese z POHODY jen aktuální období bez mezd, majetku a bankovních výpisů ([ABRA Flexi](https://podpora.flexibee.eu/en/articles/9799594-data-migration-from-pohoda-system)). Počítejte proto s tím, že starší roky zůstanou k nahlédnutí ve starém programu."
+      },
+      {
+        "title": "Archiv starého systému",
+        "body": "Co nepřevedeme, zůstane ve starém programu, nejlépe jen pro čtení a s exportem do čitelného formátu. Účetní doklady a knihy se podle [§ 31 zákona o účetnictví](https://e-sbirka.gov.cz/sb/1991/563) uchovávají pět let a účetní závěrka deset let od konce účetního období. Daňové doklady k DPH vyžaduje [§ 35 zákona o DPH](https://e-sbirka.gov.cz/sb/2004/235) uchovávat deset let. Co přesně platí pro vás, potvrdí účetní. Než zrušíte licenci, ověřte u výrobce, jestli půjdou data dál prohlížet."
+      }
+    ]
+  },
+  "table": {
+    "title": "Kdy stačí nástroj výrobce a kdy se vyplatí pomoc",
+    "head": [
+      "Situace",
+      "Co obvykle stačí",
+      "Kdy dává smysl přizvat nás"
+    ],
+    "rows": [
+      [
+        "Měníte jen účetní program a data máte v pořádku",
+        "Placený převod technikem výrobce ([Stormware](https://www.stormware.cz/podpora/faq/pohoda/?id=934), [Money](https://money.cz/navod/money-s3-prevody-dat/)) nebo migrační nástroj ABRA Flexi",
+        "Když chcete saldo a sklad před přepnutím odsouhlasit v protokolu"
+      ],
+      [
+        "Převádíte pár set kontaktů do CRM",
+        "Import z šablony podle nápovědy výrobce, Raynet má [hromadný import z XLSX](https://support.raynetcrm.com/hc/cs/articles/7246591997969-4-Hromadn%C3%BD-import-klient%C5%AF-a-osob)",
+        "Když jsou kontakty v Excelech několika lidí a plné duplicit"
+      ],
+      [
+        "Na Google Workspace přechází malý tým",
+        "[Nástroj pro import dat](https://knowledge.workspace.google.com/admin/migrate/about-the-data-import-tool) v administraci Googlu",
+        "Když stěhujete i soubory, sdílené disky a práva, nebo z víc zdrojů najednou"
+      ],
+      [
+        "Sloučení dvou firem",
+        "Import zvládne nástroj, ale dva ceníky a dvě sady kódů za vás nesjednotí",
+        "Sjednocení číselníků a jeden adresář zákazníků místo dvou"
+      ],
+      [
+        "Mění se víc systémů najednou",
+        "Každý výrobce řeší jen svůj program",
+        "Plán pořadí, jeden úklid pro všechny systémy a jeden protokol"
+      ]
+    ]
+  },
+  "ai": {
+    "title": "Migrace, AI a Second Brain: čistá data jsou podmínka",
+    "body": "[Second Brain](/second-brain/) je jen tak dobrý jako data pod ním. Když je zákazník v adresáři třikrát, AI sečte jeho obrat špatně a nepozná, která adresa platí. Migrace je chvíle, kdy se dá adresář, ceník a číselníky uklidit jednou pořádně. Proč u práce s AI rozhoduje kontrola výsledku, ukazuje článek [AI přepsala systém, rozhodlo ověření](/blog/ai-prepsala-system-rozhodlo-overeni/).",
+    "items": [
+      {
+        "title": "AI navrhne, člověk rozhodne",
+        "body": "Při úklidu AI projde tisíce záznamů a navrhne, které patří k sobě. Jasné páry jdou do seznamu ke sloučení, sporné případy rozhoduje člověk."
+      },
+      {
+        "title": "Jedna platná verze",
+        "body": "Jeden ceník, jeden kód zboží, jedna karta zákazníka. AI pak odpovídá z toho, co opravdu platí, a ne ze tří kopií, které si odporují."
+      },
+      {
+        "title": "Odpovědi napříč systémy",
+        "body": "Když CRM a účetnictví sdílejí stejný adresář, dá se AI zeptat „kolik nám dluží tenhle zákazník a kdy jsme s ním naposledy mluvili?“ a odpověď se složí z obou systémů."
+      },
+      {
+        "title": "Zápis jen po schválení, data v EU",
+        "body": "Second Brain je vrstva nad systémy, které už máte. Čte z nich, navrhuje a do systémů zapisuje až po schválení člověkem. Data zpracováváme v EU."
+      }
+    ]
+  },
+  "systems": {
+    "title": "Odkud a kam data stěhujeme a kde je ověřujeme",
+    "items": [
+      "POHODA",
+      "Money S3",
+      "ABRA Flexi",
+      "Raynet CRM",
+      "CRM na míru",
+      "Google Workspace",
+      "Microsoft 365",
+      "Excel a tabulky",
+      "Outlook",
+      "ARES",
+      "registr DPH",
+      "VIES"
+    ]
+  },
+  "proof": {
+    "title": "Z naší praxe",
+    "body": "Vlastní firmy PeakFlow i PackLabs pracují na Google Workspace s vlastní doménou. Pro jednoho klienta stavíme systém na míru, který převezme data z dosavadního CRM. Výsledek převodu porovnáváme se zdrojem dřív, než se na nový systém přepne. Migraci mezi účetními programy zatím jako referenci doloženou nemáme, proto u ní začínáme diagnostikou na vašich datech."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Měníte jen účetní program a data máte v pořádku. Stačí technik nebo převodní nástroj výrobce, převod nabízí Stormware, Money i ABRA.",
+      "Převádíte pár set kontaktů do CRM. S šablonou pro import a nápovědou výrobce to zvládnete sami.",
+      "Na Google Workspace přechází malý tým. Stačí nástroj pro import dat přímo v administraci Googlu.",
+      "Hledáte, kdo vám povede účetnictví. To neděláme, převedeme data a s vaší účetní odsouhlasíme stavy."
+    ]
+  },
+  "process": {
+    "title": "Jak spolupráce probíhá a co dělá vaše účetní",
+    "steps": [
+      {
+        "title": "30 minut na telefonu",
+        "body": "Řeknete nám, z čeho a kam přecházíte a co je na starý systém napojené. My řekneme, jestli nás potřebujete, nebo vám stačí nástroj výrobce. Bez závazku."
+      },
+      {
+        "title": "Diagnostika a nabídka",
+        "body": "Projdeme export nebo vzorek dat. Dostanete migrační plán, rozsah, cenu a termín přepnutí, předem a písemně."
+      },
+      {
+        "title": "Úklid a zkušební převod",
+        "body": "Co sloučit a co opravit podle registrů, rozhodujete vy. Zkušební převod projde vaše účetní."
+      },
+      {
+        "title": "Přepnutí a protokol",
+        "body": "Termín volíme s účetní, ideálně k začátku období nebo měsíce. Protokol shody podepisujete vy a účetní ho má k uzávěrce."
+      },
+      {
+        "title": "Předání",
+        "body": "Starý systém zůstane v archivu, pracovní kopie dat smažeme. Když chcete, nový systém pak [propojíme](/propojeni-systemu/) s e-shopem, skladem nebo CRM."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Co všechno se dá převést do nového účetního programu?",
+      "a": "Obvykle adresář, neuhrazené faktury, zásoby a počáteční stavy, podle programu i doklady běžného období. Některé věci nejdou, třeba migrační nástroj ABRA Flexi přenáší z POHODY jen aktuální období a mzdy nepřevádí. Co nepřevedeme, zůstane ve starém programu v archivu."
+    },
+    {
+      "q": "Kdy je nejlepší změnit účetní program?",
+      "a": "K začátku účetního období, u firem s kalendářním rokem k 1. lednu. Přenášejí se pak jen počáteční stavy a nemusíte řešit rozdělený rok. Když to nejde, tak k prvnímu dni měsíce, ne uprostřed. Termín domluvte s účetní a s technikem výrobce s předstihem."
+    },
+    {
+      "q": "Jak se při migraci dat řeší duplicity?",
+      "a": "Stejnou firmu najdeme, i když je v adresáři pokaždé napsaná jinak, s IČO i bez něj. Jasné případy sloučíme, sporné dostanete jako seznam a rozhodnete vy."
+    },
+    {
+      "q": "Jak ověřujete IČO a DIČ v registrech?",
+      "a": "IČO a sídlo proti ARES Ministerstva financí, nespolehlivé plátce a zveřejněné bankovní účty proti registru DPH Finanční správy a DIČ firem z jiných států EU proti systému VIES Evropské komise. Každou změnu dostanete ke schválení, adresář sám nepřepíšeme."
+    },
+    {
+      "q": "Co se stane se starým programem a daty?",
+      "a": "Zůstane v archivu, nejlépe jen pro čtení a s exportem do čitelného formátu. Účetní doklady a knihy se podle zákona o účetnictví uchovávají pět let, účetní závěrka a daňové doklady k DPH deset let. Než zrušíte licenci, ověřte u výrobce, jestli půjdou data dál prohlížet, a lhůty pro váš případ potvrdí účetní."
+    },
+    {
+      "q": "Je migrace dat bezpečná? Co GDPR?",
+      "a": "Při práci s osobními údaji jsme zpracovatel, proto s vámi uzavřeme smlouvu podle [čl. 28 GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=cs). Pracujeme na kopii dat, ne v ostrém systému, a pracovní kopie po předání smažeme. Data i přístupy zůstávají vám."
+    },
+    {
+      "q": "Zvládneme převod dat sami?",
+      "a": "Jednoduché případy ano. Stormware, Money, ABRA, Raynet i Google mají vlastní nástroje a návody na import. Pomoc dává smysl, když data potřebujete před převodem uklidit, měníte víc systémů najednou nebo chcete výsledek odsouhlasený v protokolu."
+    }
+  ],
+  "related": {
+    "landings": [
+      "propojeni-systemu",
+      "google-workspace",
+      "crm",
+      "raynet"
+    ],
+    "articles": [
+      "pohoda-money-abra-srovnani",
+      "jak-zavest-crm-do-firmy",
+      "ai-prepsala-system-rozhodlo-overeni",
+      "kolik-stoji-prechod-na-google-workspace",
+      "kdy-excel-nestaci",
+      "firemni-znalostni-baze-pro-ai"
+    ]
+  },
+  "cta": {
+    "title": "Řekněte nám, odkud a kam data stěhujete",
+    "body": "Zavolejte nebo pošlete poptávku. Za 30 minut po telefonu projdeme, co měníte, v jakém stavu jsou data a jestli vám nestačí nástroj výrobce. Když stačí, řekneme to. **Bez závazku.**",
+    "button": "Probrat, co a kam stěhujeme"
+  }
+}

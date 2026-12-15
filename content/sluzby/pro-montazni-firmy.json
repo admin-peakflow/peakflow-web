@@ -1,0 +1,265 @@
+{
+  "slug": "pro-montazni-firmy",
+  "draft": true,
+  "navTitle": "Pro montážní firmy",
+  "title": "Software pro montážní a servisní firmy: od plánu po fakturu",
+  "description": "Software pro montážní a servisní firmy: plán výjezdů, zakázka v telefonu technika, protokol s podpisem na místě a faktura z toho, co se opravdu udělalo.",
+  "kicker": "Pro montážní a servisní firmy",
+  "h1": "Software pro montážní a servisní firmy: od poptávky po podepsaný protokol a fakturu",
+  "lead": "Pro firmy, které něco prodají a pak to u zákazníka montují, servisují nebo pravidelně odečítají. Stínicí technika, vytápění, technologie budov, měření. Spojíme obchod, plán montáží, techniky v terénu a vyúčtování do jednoho toku. Technik má zakázku v telefonu, zákazník podepíše protokol na místě a faktura vznikne z toho, co se opravdu udělalo.",
+  "hero": {
+    "points": [
+      "Plán výjezdů, který vidí dispečer, technik i obchodník",
+      "Zakázka, adresa a historie místa v telefonu technika",
+      "Protokol podepsaný na displeji, u zakázky ještě ten den",
+      "Pravidelný servis a odečty hlídá systém, ne paměť dispečera"
+    ]
+  },
+  "pains": {
+    "title": "Poznáváte se?",
+    "items": [
+      {
+        "title": "Plán montáží je excelová tabulka",
+        "body": "Upravuje ji jeden člověk, ostatní dostávají její fotku do telefonu. Když dispečer onemocní, ráno se volá, kdo vlastně kam jede."
+      },
+      {
+        "title": "Každá změna znamená obvolat půl firmy",
+        "body": "Zákazník posune termín o dva dny. Následuje telefon technikovi, skladu, obchodníkovi a zpátky zákazníkovi. A stejně se někdo dozví až na místě, že tam nikdo není."
+      },
+      {
+        "title": "Protokoly se vracejí po týdnu na papíře",
+        "body": "Technik je nechává v autě, mezi zaměřovacími náčrty a dodacími listy. Do kanceláře dorazí v pátek, zmačkané, a polovinu z nich musí někdo přepsat, protože se nedá přečíst počet metrů."
+      },
+      {
+        "title": "Faktura čeká na podklady",
+        "body": "Montáž je hotová, ale účetní neví, kolik materiálu se spotřebovalo a jestli se dělaly vícepráce. Fakturuje se o dva týdny později, nebo se vícepráce nevyfakturují vůbec."
+      },
+      {
+        "title": "Servisní termíny hlídá něčí paměť",
+        "body": "Roční prohlídka kotle, kontrola rolet po zimě, odečet na konci období. Seznam je v sešitu nebo v hlavě jednoho technika. Zákazník, na kterého se zapomene, si příště zavolá konkurenci."
+      }
+    ]
+  },
+  "how": {
+    "title": "Kudy teče zakázka montážní firmou",
+    "intro": "Od poptávky po servis se v mnoha montážních firmách stejný údaj zapisuje několikrát: obchodník do CRM, dispečer do tabulky, technik na papír a účetní do faktury. Cílem je, aby vznikl jednou a dál šel sám. Nemusíte to řešit celé najednou.",
+    "steps": [
+      {
+        "title": "Poptávka a nabídka",
+        "body": "Poptávka z webu, e-mailu nebo telefonu se založí u zákazníka i s historií. Nabídka vznikne z ceníku a položek, a když ji zákazník potvrdí, zakázka je připravená k zaměření."
+      },
+      {
+        "title": "Zaměření",
+        "body": "Technik má na zaměření adresu, kontakt a co obchodník slíbil. Rozměry, fotky a poznámky zapíše do telefonu a obchodník z nich rovnou upraví nabídku. Nikdo nepřepisuje náčrt z papíru."
+      },
+      {
+        "title": "Plán montáže",
+        "body": "Dispečer vidí volné kapacity techniků a čet a přiřadí termín. Sklad ví, co připravit, a zákazník dostane oznámení o termínu. Když se termín posune, změna se propíše všem."
+      },
+      {
+        "title": "Montáž a předání",
+        "body": "Technik na místě vyfotí hotovou práci, zapíše materiál a vícepráce a zákazník podepíše předávací protokol na displeji. Protokol je u zakázky dřív, než technik odjede."
+      },
+      {
+        "title": "Faktura",
+        "body": "Podklad k faktuře se poskládá z nabídky, protokolu a spotřebovaného materiálu. Faktura vznikne v účetním programu, který používáte, a úhrada se vrátí k zakázce."
+      },
+      {
+        "title": "Servis a odečty",
+        "body": "Po předání zakázka nekončí. Systém si pamatuje, co se kde namontovalo, a sám založí příští servisní prohlídku nebo odečet do plánu."
+      }
+    ]
+  },
+  "features": {
+    "title": "Co pro montážní firmy děláme",
+    "intro": "Hodíme se firmám, kde obchod, dispečink, technici a účetní mají každý svoje tabulky a stejnou zakázku zapisují několikrát. Každá část funguje samostatně. Začít se dá tím, co nejvíc pálí, typicky plánem výjezdů nebo protokoly. Další části přijdou na řadu, až se první ujme.",
+    "items": [
+      {
+        "title": "Obchod v CRM",
+        "body": "Poptávky, nabídky a obchodní případy u zákazníka, s návazností na zakázku. Když se váš prodej do krabicového CRM nevejde, postavíme [CRM na míru](/crm/) jako součást systému."
+      },
+      {
+        "title": "Raynet, když už ho máte nebo chcete",
+        "body": "Raynet zavádíme a rozšiřujeme. Obchod může dál běžet v něm a realizace se na něj napojí. S výběrem tarifu, licencí a zavedením pomůžeme, víc na stránce [Raynet CRM](/raynet/)."
+      },
+      {
+        "title": "ERP na míru pro realizaci",
+        "body": "Zakázka od potvrzené nabídky po fakturu v jednom systému: zaměření, materiál, montáž, předání, vyúčtování. Stavíme ho po etapách podle toho, jak vaši technici opravdu pracují, víc o [ERP na míru](/erp/)."
+      },
+      {
+        "title": "Plán výjezdů v kalendáři",
+        "body": "Technici a čety v jednom plánu s volnými kapacitami. Přeplánování jedním tahem, změna se propíše technikovi do telefonu a zákazník dostane nový termín bez dalšího telefonátu."
+      },
+      {
+        "title": "Protokol s podpisem zákazníka",
+        "body": "Předávací a servisní protokol ze šablony, vyplněný na místě a podepsaný prstem na telefonu nebo tabletu. Zákazník dostane kopii e-mailem."
+      },
+      {
+        "title": "Pravidelný servis a odečty",
+        "body": "Evidence toho, co je u kterého zákazníka namontované, a termíny servisních prohlídek, revizí nebo odečtů, které se samy objeví v plánu. U odečtů registr měřidel a hodnoty zapsané z terénu, připravené pro vyúčtování."
+      },
+      {
+        "title": "Napojení na účetnictví",
+        "body": "Faktury a podklady jdou do účetního programu, který používáte (např. [POHODA](/pohoda/), [ABRA](/abra/) nebo Money), bez opisování. Co přesně jde napojit, ověříme u vašeho programu na začátku. Účetní dál pracuje ve svém programu. Co všechno se dá propojit, popisujeme na stránce [propojení systémů](/propojeni-systemu/)."
+      }
+    ]
+  },
+  "table": {
+    "title": "Technik v terénu: co má v telefonu a co už nemusí vozit na papíře",
+    "head": [
+      "Dnes",
+      "V telefonu technika"
+    ],
+    "rows": [
+      [
+        "Vytištěný rozpis na týden, který ve středu přestane platit",
+        "Dnešní a zítřejší výjezdy v pořadí, s adresou a kontaktem. Změnu od dispečera vidí hned"
+      ],
+      [
+        "Telefon do kanceláře, co se u zákazníka dělalo minule",
+        "Historie místa: co se namontovalo, kdy byl poslední servis, fotky a poznámky předchozího technika"
+      ],
+      [
+        "Náčrt ze zaměření na papíře",
+        "Rozměry, fotky a poznámky přímo u zakázky, obchodník je vidí ještě ten den"
+      ],
+      [
+        "Blok s předávacími protokoly a propiska",
+        "Protokol ze šablony, podpis zákazníka na displeji a kopie mu odejde e-mailem"
+      ],
+      [
+        "Lísteček se spotřebovaným materiálem a víceprácemi",
+        "Materiál a vícepráce zapsané k zakázce, rovnou do podkladu k faktuře"
+      ],
+      [
+        "Sešit s termíny servisů a odečtů",
+        "Servisní prohlídky a odečty v plánu, odečtené hodnoty zapsané na místě"
+      ]
+    ]
+  },
+  "ai": {
+    "title": "AI a Second Brain: co se u zákazníka dělalo naposledy, ví systém",
+    "body": "V montážní firmě má každý kus znalosti jinde. Obchodník ví, co zákazníkovi slíbil, dispečer, kdy tam kdo byl, a technik, co na místě viděl. [Second Brain](/second-brain/) je vrstva nad společnými daty, která tyhle kousky spojí. Zeptáte se běžnou řečí a dostanete odpověď i s odkazem na zakázku nebo protokol. Do systému zapisuje jen to, co potvrdí člověk, a data zpracováváme v EU. Plán výjezdů a protokoly fungují i bez této vrstvy. Přidat se dá později, až budou data pohromadě.",
+    "items": [
+      {
+        "title": "Zápis z výjezdu hlasem",
+        "body": "Technik po montáži v autě nadiktuje, co udělal, co chybělo a co doporučuje zákazníkovi. Z toho vznikne čistý zápis u zakázky. Technik ho přečte a potvrdí, teprve pak se uloží. Jak diktování funguje v běžné práci, popisujeme v článku [diktování hlasem ve firmě](/blog/diktovani-hlasem-ve-firme/)."
+      },
+      {
+        "title": "Podklady před výjezdem a jednáním",
+        "body": "Před servisem nebo schůzkou se zákazníkem dostanete shrnutí: co se u něj montovalo, kdy byl poslední servis, jaké byly reklamace a co obchodník slíbil. Nikdo nemusí procházet tři systémy a volat kolegovi."
+      },
+      {
+        "title": "Zakázky bez dalšího kroku",
+        "body": "Nabídka bez odpovědi, zaměření bez nabídky, montáž hotová, ale nevyfakturovaná. Systém upozorní toho, kdo to má řešit, dřív než se ozve zákazník nebo účetní."
+      },
+      {
+        "title": "Návrh připraví AI, odešle člověk",
+        "body": "E-mail zákazníkovi o posunu termínu nebo podklad k faktuře připraví AI hotový. Člověk ho zkontroluje, opraví a odešle. U každého zápisu je vidět, kdo ho schválil."
+      }
+    ]
+  },
+  "systems": {
+    "title": "Napojíme se na to, co používáte",
+    "items": [
+      "Raynet CRM",
+      "CRM na míru",
+      "ERP na míru",
+      "POHODA",
+      "ABRA",
+      "Money",
+      "sdílený kalendář",
+      "telefony a tablety techniků",
+      "Excel a sdílené tabulky",
+      "e-mail a poptávkové formuláře na webu"
+    ]
+  },
+  "proof": {
+    "title": "Z praxe: systém pro firmu s montážemi a odečty",
+    "body": "Pro montážní firmu stavíme po etapách systém, který má obchod, montáže, odečty a správu držet pohromadě místo v tabulkách. První část, obchod, je připravená k nasazení, montáže a odečty na ni navazují. V ostrém provozu u klienta zatím neběží. Aktuální stav projektu najdete na stránce [referencí](/reference/). Podpis na displeji používáme ve vlastní firmě PackLabs, kde jím lidé v provozu v telefonu stvrzují absolvovaná školení."
+  },
+  "notFor": {
+    "title": "Kdy nás nepotřebujete",
+    "items": [
+      "Máte dva techniky a plán se vejde do sdíleného kalendáře. Nic se nepřepisuje a o každé zakázce víte. Systém by vám jen přidal práci.",
+      "Sedí vám hotová aplikace pro servisní výjezdy a nepotřebujete ji napojit na obchod a fakturaci. Pak ji používejte dál, nový systém vedle ní nedává smysl.",
+      "Váš proces je standardní a stačí dobře nastavené krabicové CRM. To vám rádi zavedeme, ale nic na míru nestavíme."
+    ]
+  },
+  "process": {
+    "title": "Průběh spolupráce: po etapách, první část v provozu dřív než celek",
+    "steps": [
+      {
+        "title": "Úvodní hovor",
+        "body": "Na [úvodním hovoru](/kontakt/) nám popíšete, jak u vás zakázka putuje od poptávky po fakturu a kde se zasekává. Řekneme rovnou, jestli dává smysl něco stavět, nebo stačí lépe nastavit to, co máte."
+      },
+      {
+        "title": "Den s dispečinkem a technikem",
+        "body": "Projdeme plán, protokoly, tabulky a papíry, se kterými se dnes pracuje, na místě nebo přes video. Návrh první etapy s cenou a termínem dostanete písemně dřív, než začneme."
+      },
+      {
+        "title": "První etapa do provozu",
+        "body": "Obvykle plán výjezdů nebo protokoly v telefonu. Ladíme je přímo s techniky, dokud nejsou rychlejší než papír. Stará tabulka mezitím běží dál, firma se nezastaví."
+      },
+      {
+        "title": "Předání s důkazem",
+        "body": "Co má fungovat, sepíšeme s vámi předem. Každá etapa má automatickou kontrolu a dokud neprojde, nepředáváme. Kód, data i přístupy zůstávají vám."
+      },
+      {
+        "title": "Další etapy podle toho, co se vyplatí",
+        "body": "Napojení na účetnictví, servisní termíny, odečty nebo přehledy pro vedení. Pořadí určuje to, co vám vrátí nejvíc času."
+      }
+    ]
+  },
+  "faq": [
+    {
+      "q": "Jaký software je vhodný pro montážní firmu?",
+      "a": "Takový, který spojí obchod, plán montáží, techniky v terénu a fakturaci, aby se zakázka nepřepisovala na každém kroku. Když vám stačí samostatný plán výjezdů, doporučíme hotovou aplikaci. Když potřebujete návaznost na nabídku, materiál a účetnictví, stavíme systém na míru po etapách."
+    },
+    {
+      "q": "Jak naplánovat montáže a výjezdy techniků bez Excelu?",
+      "a": "Ve sdíleném plánu, který vidí dispečer, technici i obchod, s volnými kapacitami a změnou termínu jedním tahem. Technik změnu uvidí v telefonu a zákazník dostane oznámení. Kdy přestává stačit tabulka, rozebíráme v článku [kdy Excel nestačí](/blog/kdy-excel-nestaci/)."
+    },
+    {
+      "q": "Může zákazník podepsat předávací protokol přímo na místě?",
+      "a": "Ano. Technik vyplní protokol ze šablony v telefonu nebo tabletu, zákazník podepíše prstem na displeji a protokol se uloží k zakázce. Zákazníkovi přijde kopie e-mailem."
+    },
+    {
+      "q": "Jak hlídat termíny pravidelného servisu a odečtů?",
+      "a": "Systém si u každého zákazníka pamatuje, co je namontované a kdy proběhl poslední servis nebo odečet. Další termín sám založí do plánu a upozorní dispečera, když se blíží a není přidělený technik. Sešit ani paměť jednoho člověka nejsou potřeba."
+    },
+    {
+      "q": "Můžeme dál používat Raynet a náš účetní program?",
+      "a": "Ano. Obchod může zůstat v Raynetu a účetnictví ve vašem programu, třeba v POHODĚ, ABŘE nebo Money. Realizaci a plán výjezdů na ně napojíme, aby se zákazník, zakázka ani faktura nepsaly dvakrát. Co přesně jde u vašeho účetního programu napojit, ověříme na začátku."
+    },
+    {
+      "q": "Kolik stojí systém pro montážní a servisní firmu?",
+      "a": "Ceník na webu nemáme, protože se liší počet techniků, napojených systémů i stav dat. Po úvodním hovoru dostanete písemně návrh první etapy s cenou a termínem. Staví se po etapách, takže první část používáte dřív, než je hotový celek. Z čeho se cena skládá, rozebíráme v článku [Kolik stojí ERP na míru](/blog/kolik-stoji-erp-na-miru/)."
+    },
+    {
+      "q": "Co když technici nebudou chtít nic vyplňovat v telefonu?",
+      "a": "Zápis musí být rychlejší než papír, jinak ho nikdo dělat nebude. Proto ladíme formuláře přímo s techniky a co jde doplnit samo, jako adresa, čas nebo jméno, nikdo nevyplňuje. Zápis z výjezdu jde i nadiktovat."
+    }
+  ],
+  "related": {
+    "landings": [
+      "erp",
+      "crm",
+      "raynet",
+      "elektronicky-podpis"
+    ],
+    "articles": [
+      "diktovani-hlasem-ve-firme",
+      "erp-pro-malou-firmu",
+      "raynet-nebo-crm-na-miru",
+      "kolik-stoji-erp-na-miru",
+      "nfc-tagy-ai-firma",
+      "kdy-excel-nestaci"
+    ]
+  },
+  "cta": {
+    "title": "Ukažte nám, kde se u vás zakázka zasekává",
+    "body": "Zavolejte nebo pošlete poptávku. Stačí popsat, jak dnes vzniká plán montáží a kam putují protokoly. Ukážeme vám, jak by zakázka od poptávky po fakturu běžela u vás, a řekneme i to, když vám bude stačit něco jednoduššího. **Bez obchodní prezentace a bez závazku.**",
+    "button": "Chci vidět, jak by zakázka běžela u nás"
+  }
+}
