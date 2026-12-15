@@ -2,406 +2,278 @@
   "slug": "google-workspace",
   "draft": false,
   "navTitle": "Google Workspace",
-  "title": "Přechod na Google Workspace a migrace pošty",
-  "description": "Přechod na Google Workspace bez ztráty pošty. Přestěhujeme e-maily, kalendáře a soubory z Microsoft 365 i Seznamu a výsledek porovnáme se zdrojem.",
-  "kicker": "Google Workspace · zavedení a migrace",
-  "h1": "Přechod na Google Workspace: pošta, kalendáře a soubory na firemních účtech",
-  "lead": "Přestěhujeme e-maily, kalendáře, kontakty a soubory z Microsoft 365, ze Seznamu, z hostingu nebo ze soukromých Gmailů na firemní účty s vaší doménou. Předem navrhneme sdílené disky a kdo kam smí. Na konci porovnáme výsledek se zdrojem a rozdíly vysvětlíme v předávacím protokolu.",
-  "hero": {
-    "points": [
-      "Pošta, kalendáře, kontakty i soubory na jednom místě, na vaší doméně",
-      "Tým pracuje ve staré schránce až do dne přepnutí",
-      "Sdílené disky a práva navržené **před** migrací, ne po ní",
-      "Na konci kontrola proti zdroji u každého uživatele"
-    ]
-  },
-  "demo": {
-    "label": "Second Brain · Google Workspace",
-    "ask": "Kolega z obchodu k 31. 12. končí, co musíme udělat s jeho účtem a daty?",
-    "tools": [
-      "**Google Workspace** · účet obchod3@ a 2 aliasy",
-      "**Gmail** · 4 812 zpráv, 37 konverzací s klienty",
-      "**Disk** · 126 souborů v jeho Mém disku",
-      "**Kalendář** · 9 schůzek v lednu"
-    ],
-    "answer": [
-      "**Účet obchod3@ k 31. 12.**",
-      "- 126 souborů leží v jeho Mém disku, 41 z nich sdílí s klienty.",
-      "- 37 rozjednaných konverzací s klienty a 9 schůzek v lednu.",
-      "- Je vlastníkem formuláře poptávek z webu.",
-      "**Doporučuji:** soubory a formulář přesunout na sdílený disk Obchod, poštu přesměrovat na obchod@ a schůzky předat vedoucí obchodu."
-    ],
-    "sources": [
-      [
-        "Administrace · dnes 8:10",
-        "Účet obchod3@firma.cz, aliasy nabidky@ a servis@"
-      ],
-      [
-        "Disk · dnes 8:10",
-        "Vlastník 126 souborů, 41 sdíleno mimo firmu"
-      ],
-      [
-        "Formuláře · dnes 8:11",
-        "Poptávka z webu, vlastník obchod3@firma.cz"
+  "title": "Přechod na Google Workspace s kontrolou proti zdroji",
+  "description": "Přechod na Google Workspace z Microsoft 365, Seznamu, hostingu i soukromých Gmailů. Pošta chodí i během stěhování a na konci dostanete předávací protokol.",
+  "pageType": "sluzba",
+  "accent": "blue",
+  "kicker": "Google Workspace · přechod a migrace pošty",
+  "h1": "Přechod na Google Workspace: firemní pošta na vaší doméně a protokol, že se nic neztratilo",
+  "lead": "Pro firmy, které mají poštu a soubory rozházené mezi Seznam, hosting, Microsoft 365 a soukromé Gmaily. Přestěhujeme je na firemní účty s vaší doménou, tým mezitím pracuje ve starých schránkách. Výsledek porovnáme se zdrojem schránku po schránce.",
+  "heroVisual": {
+    "kind": "compare",
+    "before": {
+      "label": "Před přechodem",
+      "items": [
+        "Jednatel píše ze Seznamu, obchod ze schránky u hostingu, účetní ze soukromého Gmailu",
+        "Smlouvy a ceníky na osobních discích a v přílohách",
+        "Kdo kam smí, ví jen ten, kdo soubor kdysi nasdílel"
       ]
-    ],
-    "approval": {
-      "title": "Připravit předání účtu k 31. 12.?",
-      "rows": [
-        [
-          "Soubory",
-          "126 souborů a formulář na sdílený disk Obchod (koncept)"
-        ],
-        [
-          "Pošta a schůzky",
-          "Přesměrování na obchod@, 9 schůzek vedoucí obchodu (koncept)"
-        ]
-      ],
-      "no": "Upravit",
-      "yes": "Schválit",
-      "ok": "✓ Naplánováno po vašem schválení · zapsáno v auditním záznamu"
+    },
+    "after": {
+      "label": "Po přechodu",
+      "items": [
+        "Každý má adresu jmeno@vasefirma.cz, na info@ se dívá celý tým",
+        "Sdílené disky podle oddělení s právy, která jste schválili",
+        "Předávací protokol: kolik zpráv bylo ve zdroji a kolik jich je v cíli"
+      ]
     }
   },
-  "pains": {
-    "title": "Poznáváte se?",
-    "items": [
-      {
-        "title": "Pošta na třech místech",
-        "body": "Jednatel má adresu na Seznamu, obchod schránku u hostingu, účetní soukromý Gmail. Zákazníci píšou na adresy, které firma nespravuje, a nikdo neví, kolik schránek vlastně platíte."
-      },
-      {
-        "title": "Odejde člověk, odejdou i jeho e-maily",
-        "body": "Obchodník skončí a s ním zmizí roky komunikace s klienty. Heslo k soukromému účtu firma nemá. Nabídky a dohody se pak dohledávají u zákazníka."
-      },
-      {
-        "title": "Formuláře na soukromém účtu",
-        "body": "Poptávkový formulář z webu, objednávková tabulka nebo docházka běží pod osobním Gmailem kolegy, který to kdysi rychle založil. Když odejde nebo si změní heslo, přestane to fungovat a nikdo neví proč."
-      },
-      {
-        "title": "Která verze souboru platí?",
-        "body": "Smlouvy na OneDrivu jednoho člověka, ceník v příloze e-mailu, starší ceník na serveru. Kdo má poslední verzi, ví jen autor. A ten je zrovna na dovolené."
-      },
-      {
-        "title": "Strach ze stěhování",
-        "body": "Po minulém přechodu chyběla půlka složek a sdílený kalendář se nepřenesl vůbec. Teď se nikomu nechce riskovat znovu, a tak se přechod odkládá další rok."
-      }
-    ]
+  "proofBar": {
+    "note": "Na Google Workspace s firemní doménou jsme převedli vlastní firmu PackLabs. Dřív měl každý z nás samostatný Gmail."
   },
-  "story": {
-    "title": "Tři situace, které po přechodu přestanete řešit",
-    "intro": "Vyberte si situaci. Ukážeme, jak to probíhá dnes, jak po přechodu na firemní účty a co k tomu přidá AI.",
-    "tabs": [
-      {
-        "label": "Odchod obchodníka",
-        "before": "Obchodník skončí a jeho pošta zůstane na soukromém účtu. Nabídky a dohody s klienty se pak dohledávají u zákazníka.",
-        "after": "Schránka i soubory patří firmě. Poštu přesměrujete na obchod@ a soubory **zůstanou na sdíleném disku** obchodu.",
-        "ai": [
-          "Před odchodem sepíše, co člověk vlastní a s kým to sdílí",
-          "Navrhne, komu předat rozjednané klienty a schůzky"
-        ]
-      },
-      {
-        "label": "Formulář na soukromém účtu",
-        "before": "Poptávkový formulář z webu běží pod osobním Gmailem kolegy. Ten si změní heslo a poptávky přestanou chodit. Nikdo neví proč.",
-        "after": "Formuláře, tabulky a automatizace běží **na firemním účtu**. Nezávisí na jednom člověku ani na jeho hesle.",
-        "ai": [
-          "Najde formuláře a tabulky, které vlastní jednotlivci místo firmy",
-          "Upozorní, když poptávky z webu přestanou přicházet"
-        ]
-      },
-      {
-        "label": "Která verze ceníku",
-        "before": "Ceník je v příloze e-mailu, starší verze na serveru a další na OneDrivu jednoho člověka. Platnou zná jen autor a ten je na dovolené.",
-        "after": "Ceník leží na sdíleném disku obchodu v **jedné platné verzi**. Kdo má právo, najde ho, i když autor zrovna není v práci.",
-        "ai": [
-          "Odpoví na dotaz z platné verze a ukáže, odkud čerpá",
-          "Každému ukáže jen to, k čemu má oprávnění"
-        ]
-      }
-    ]
-  },
-  "how": {
-    "title": "Jak přechod probíhá",
-    "intro": "Samotný přenos dat dělají migrační nástroje Googlu. My připravíme plán a strukturu účtů a přenos hlídáme.",
-    "steps": [
-      {
-        "title": "Soupis",
-        "body": "Sepíšeme schránky, aliasy, kalendáře, kontakty a místa, kde leží soubory. Co je v Microsoft 365, co na Seznamu, co na soukromých účtech. Vy rozhodnete, co se stěhuje a co jen archivuje."
-      },
-      {
-        "title": "Příprava účtů",
-        "body": "Firemní účty, aliasy jako info@ nebo fakturace@, sdílené schránky a sdílené disky podle oddělení. Strukturu a práva schválíte vy, ještě než se cokoli přesune."
-      },
-      {
-        "title": "Migrace",
-        "body": "E-maily, kalendáře, kontakty a soubory se kopírují na nové účty. Původní schránky nerušíme a tým mezitím pracuje jako dřív."
-      },
-      {
-        "title": "Přepnutí",
-        "body": "V domluvený den přepneme doručování pošty na Google a dotáhneme zprávy, které mezitím přišly. Termín potvrzujete vy, obvykle volíme víkend."
-      },
-      {
-        "title": "Kontrola proti zdroji",
-        "body": "U každého uživatele porovnáme počty zpráv a složek se zdrojem. Rozdíly vysvětlíme v předávacím protokolu a tým krátce provedeme, kde co najde."
-      }
-    ]
-  },
-  "feed": {
-    "title": "Firemní účty pod dohledem, i když na ně zrovna nikdo nemyslí",
-    "intro": "Po přechodu můžou účty, sdílení a poštu hlídat agenti. Připraví a nahlásí, zapisují **jen po schválení** a každý krok je dohledatelný.",
-    "agents": [
-      {
-        "name": "Účty a práva",
-        "owner": "vedení firmy",
-        "level": "L2"
-      },
-      {
-        "name": "Hlídání sdílení",
-        "owner": "správce IT",
-        "level": "L1"
-      },
-      {
-        "name": "Pošta a doména",
-        "owner": "správce IT",
-        "level": "L1"
-      }
-    ],
-    "events": [
-      {
-        "who": "Účty a práva",
-        "text": "Nový kolega ve výrobě: účet a přístup k disku Výroba připraveny ke schválení",
-        "tone": "info"
-      },
-      {
-        "who": "Pošta a doména",
-        "text": "Doručování v pořádku, žádná odchozí zpráva neskončila jako nedoručená",
-        "tone": "ok"
-      },
-      {
-        "who": "Hlídání sdílení",
-        "text": "3 soubory z disku Obchod sdíleny mimo firmu, vlastník upozorněn",
-        "tone": "warn"
-      },
-      {
-        "who": "Pošta a doména",
-        "text": "14 nových poptávek na info@, žádná nečeká déle než 2 hodiny",
-        "tone": "ok"
-      },
-      {
-        "who": "Účty a práva",
-        "text": "Účet obchod3@ končí 31. 12., předání 126 souborů čeká na schválení",
-        "tone": "warn"
-      },
-      {
-        "who": "Účty a práva",
-        "text": "Přístup nového kolegy zřízen po schválení vedoucím výroby",
-        "tone": "ok"
-      },
-      {
-        "who": "Účty a práva",
-        "text": "2 licence bez přihlášení přes 60 dní, návrh na zrušení předán vedení",
-        "tone": "info"
-      }
-    ],
-    "kpis": [
-      {
-        "value": "38/38",
-        "label": "účtů na firemní doméně"
-      },
-      {
-        "value": "0",
-        "label": "firemních souborů na soukromých účtech"
-      },
-      {
-        "value": "14",
-        "label": "poptávek na info@ dnes"
-      },
-      {
-        "value": "2",
-        "label": "čekají na schválení"
-      }
-    ]
-  },
+  "sectionOrder": ["proofBar", "features", "process", "pains", "outcomes", "references", "guarantee", "midCta", "stack", "aiReady", "fit"],
   "features": {
-    "title": "Migrace na Google Workspace: co přestěhujeme a co dostanete navíc",
-    "intro": "Co přesně jde přenést, záleží na tom, odkud stěhujete. Údaje o nástrojích Googlu jsou z jeho dokumentace, stav k 14. 12. 2026.",
+    "kicker": "Co po přechodu zůstane vám",
+    "title": "Soupis na začátku, protokol na konci a tři výstupy mezi nimi",
     "items": [
       {
-        "title": "Z Microsoft 365",
-        "body": "Podle [dokumentace Googlu](https://knowledge.workspace.google.com/admin/migrate/whats-migrated-in-an-exchange-online-migration) se z Exchange Online přenesou e-maily, kalendáře, kontakty i úkoly. Data v Microsoft 365 zůstanou beze změny, jen se zkopírují. Soubory z OneDrivu a SharePointu Online jdou nástroji Googlu také."
+        "title": "Soupis schránek a dat",
+        "body": "Tabulka všech schránek, aliasů, sdílených kalendářů a míst, kde leží soubory. U každé položky stojí, odkud se stěhuje a jestli jde na nový účet, nebo jen do archivu."
       },
       {
-        "title": "Ze Seznamu, z hostingu a ze soukromých Gmailů",
-        "body": "Seznam Email i většina hostingových schránek [podporuje přístup přes IMAP](https://o-seznam.cz/napoveda/email/mohlo-by-se-hodit/postovni-programy-a-aplikace/) a odtud jde pošta na firemní účty. Kalendáře a kontakty se z IMAP a Gmailu [nástroji Googlu nepřenášejí](https://knowledge.workspace.google.com/admin/migrate/google-workspace-migration-product-matrix), proto je převádíme zvlášť."
+        "title": "Návrh sdílených disků a práv",
+        "body": "Disky Obchod, Účetnictví nebo Výroba a u každého, kdo do něj smí zapisovat a kdo jen číst. Návrh dostanete k odsouhlasení dřív, než se přesune první soubor."
       },
       {
-        "title": "Soubory a sdílené disky",
-        "body": "Soubory z OneDrivu, SharePointu, Dropboxu nebo ze serveru přesuneme na sdílené disky podle oddělení. Na sdíleném disku patří soubory firmě, takže když někdo odejde, zůstanou."
+        "title": "Firemní účty s přestěhovanými daty",
+        "body": "E-maily, kalendáře, kontakty a soubory na účtech s vaší doménou. Poptávkové formuláře a sdílené tabulky, které dnes patří někomu osobně, převedeme pod firmu."
       },
       {
-        "title": "Sdílené schránky a aliasy",
-        "body": "Adresy info@, objednavky@ nebo fakturace@ čte celý tým. Poptávka nečeká ve schránce jednoho člověka, který je zrovna nemocný."
+        "title": "Doména nastavená pro doručování",
+        "body": "Záznamy u domény, podle kterých cizí servery poznají, že zprávu z vaší adresy poslala opravdu vaše firma. Nabídky tak nekončí zákazníkům ve spamu."
       },
       {
-        "title": "Jednotné e-mailové podpisy",
-        "body": "Nové adresy rovnou se stejným e-mailovým podpisem pro celý tým: jméno, funkce a kontakty ve stejné podobě. Podepisování smluv na dálku řeší [elektronický podpis](/elektronicky-podpis/)."
-      },
-      {
-        "title": "Automatizace na firemních účtech",
-        "body": "Formuláře, tabulky a [automatizace](/automatizace/), které dnes běží pod soukromým účtem, přepojíme na firemní. Pak nezávisí na jednom člověku a jeho hesle."
-      },
-      {
-        "title": "Doména a DNS",
-        "body": "Nastavíme doménu tak, aby pošta chodila spolehlivě a nekončila u zákazníků ve spamu. Když u nás máte i [správu webu a hostingu](/sprava-webu-a-hostingu/), řešíme to v jednom."
+        "title": "Předávací protokol",
+        "body": "U každého uživatele počet zpráv a složek ve zdroji a v cíli. Kde se čísla liší, je napsané proč, třeba že koš a spam jsme podle dohody nestěhovali."
       }
-    ]
-  },
-  "ai": {
-    "title": "Workspace, AI a Second Brain: pořádek v účtech je podmínka",
-    "body": "Firemní účty, sdílené disky a jasná práva jsou předpoklad, aby [AI asistent](/ai-asistenti/) a [Second Brain](/second-brain/) mohli bezpečně číst dokumenty a poštu. Bez nich AI vidí jen to, co má zrovna přihlášený člověk.",
-    "items": [
-      {
-        "title": "Jedna platná verze",
-        "body": "Když ceník leží na sdíleném disku obchodu, a ne v příloze, AI odpovídá z platné verze. Ze tří kopií by nevěděla, která platí."
-      },
-      {
-        "title": "Práva podle rolí",
-        "body": "Obchodník vidí své klienty, účetní faktury, vedení celek. Second Brain hlídá, kdo se ptá, a každému ukáže jen to, k čemu má oprávnění."
-      },
-      {
-        "title": "Pošta, která patří firmě",
-        "body": "Komunikace s klienty na firemních účtech se dá napojit, třeba aby se e-maily ukládaly k obchodním případům v CRM. Ze soukromého Gmailu to bezpečně nejde."
-      },
-      {
-        "title": "Zápis jen po schválení, data v EU",
-        "body": "AI v dokumentech a poště hledá a připravuje návrhy. Do systémů zapisuje až po schválení člověkem a zpracování držíme v EU. Proč nevkládat firemní data do běžného chatu, rozebírá článek [ChatGPT ve firmě a firemní data](/blog/chatgpt-ve-firme-firemni-data/)."
-      }
-    ]
-  },
-  "systems": {
-    "title": "Odkud stěhujeme",
-    "items": [
-      "Microsoft 365",
-      "Exchange Online",
-      "Outlook a soubory PST",
-      "Seznam Email",
-      "IMAP schránky",
-      "hostingová pošta",
-      "soukromé účty Gmail",
-      "OneDrive",
-      "SharePoint",
-      "Dropbox",
-      "soubory ze serveru"
-    ]
-  },
-  "table": {
-    "title": "Licence Google Workspace: ceny Googlu k 14. 12. 2026",
-    "head": [
-      "Edice",
-      "Cena za uživatele a měsíc",
-      "Úložiště na uživatele"
-    ],
-    "rows": [
-      [
-        "Business Starter",
-        "6,80 €",
-        "30 GB"
-      ],
-      [
-        "Business Standard",
-        "13,60 €",
-        "2 TB"
-      ],
-      [
-        "Business Plus",
-        "21,10 €",
-        "5 TB"
-      ],
-      [
-        "Poznámka",
-        "Ceny bez DPH při ročním závazku podle [ceníku Googlu](https://workspace.google.com/intl/cs/pricing.html) k 14. 12. 2026. Google pro nové zákazníky vypisuje i úvodní slevy, aktuální podmínky ověřte na ceníku.",
-        "Licence si kupujete na svou firmu. S výběrem edice a nastavením pomůžeme."
-      ]
-    ]
-  },
-  "proof": {
-    "title": "Přechod jsme udělali i u sebe",
-    "body": "Vlastní firmu PackLabs jsme převedli ze samostatných účtů Gmail na Google Workspace s vlastní doménou. Soupis, příprava účtů, migrace a kontrola proti zdroji, tedy stejný postup, jakým provedeme vás."
-  },
-  "notFor": {
-    "title": "Kdy nás nepotřebujete",
-    "items": [
-      "Jste pár lidí a stěhujete jen poštu. Nástroj pro import dat je přímo v administraci Googlu a malou migraci zvládnete sami.",
-      "Máte Outlook se soubory PST a do dvaceti lidí. Google na to má [vlastní nástroj](https://knowledge.workspace.google.com/admin/migrate/google-workspace-migration-product-matrix), který převede e-maily, kalendář i kontakty.",
-      "Microsoft 365 vám vyhovuje. Přechod jen kvůli změně nedoporučíme. Stěhovat se vyplatí, když vás současný stav brzdí. Rozdíly mezi oběma balíky shrnuje článek [Google Workspace vs. Microsoft 365](/blog/google-workspace-vs-microsoft-365/)."
     ]
   },
   "process": {
-    "title": "Jak spolupráce probíhá",
+    "kicker": "Jak začneme",
+    "title": "Čtyři kroky přechodu a co po každém z nich máte",
+    "intro": "Samotný přenos dat dělají migrační nástroje Googlu. Na nás je plán, struktura účtů a kontrola, že z nástroje vyšlo všechno.",
     "steps": [
       {
-        "title": "30 minut na telefonu",
-        "body": "Řeknete nám, kde dnes máte poštu a soubory a kolik vás je. My řekneme, jestli nás potřebujete, nebo to zvládnete nástrojem Googlu sami. Bez závazku."
+        "title": "Soupis",
+        "body": "Projdeme, kde dnes máte poštu, kalendáře a soubory: Microsoft 365, Seznam, hosting, soukromé účty, server ve firmě. Vy rozhodnete, co se stěhuje a co se jen archivuje.",
+        "output": "Soupis schránek a dat a nabídka s cenou a navrženým dnem přepnutí"
       },
       {
-        "title": "Nabídka",
-        "body": "Po soupisu dostanete rozsah, cenu a termín přepnutí. Předem a písemně, rozhodujete se nad konkrétním plánem."
+        "title": "Příprava účtů",
+        "body": "Založíme firemní účty, aliasy jako fakturace@ nebo objednavky@ a sdílené disky. Ve starých schránkách se tím nic nemění.",
+        "output": "Odsouhlasená struktura účtů, aliasů a disků"
       },
       {
-        "title": "Přechod",
-        "body": "Přípravu účtů, migraci, přepnutí a kontrolu proti zdroji děláme podle postupu popsaného výše."
+        "title": "Kopírování a přepnutí",
+        "body": "Data se kopírují na pozadí, tým pracuje jako dřív. V domluvený den, nejlépe o víkendu, přesměrujeme doručování na Google a dotáhneme zprávy, které mezitím dorazily.",
+        "output": "Pošta chodí do Gmailu na vaší doméně"
       },
       {
         "title": "Kontrola a předání",
-        "body": "Doložíme porovnání se zdrojem, ukážeme týmu, kde co najde, a předáme přístupy. Účty, doména i data zůstávají vám."
+        "body": "Porovnáme každou schránku se zdrojem a týmu ukážeme, kde teď co najde.",
+        "output": "Předávací protokol a přístupy správce na vaší firmě"
       }
+    ]
+  },
+  "pains": {
+    "kicker": "Co řešíme",
+    "title": "Pošta patří lidem, ne firmě. Bolí to ve chvíli, kdy někdo odejde",
+    "items": [
+      {
+        "title": "Obchodník skončil a s ním roky korespondence",
+        "body": "Psal klientům ze soukromého Gmailu. Heslo firma nemá, takže dohodnuté slevy a termíny se teď zpětně dohledávají u zákazníků."
+      },
+      {
+        "title": "Poptávkový formulář visel na osobním účtu",
+        "body": "Formulář před lety založil kolega pod svým osobním účtem. Změnil si heslo, formulář ztratil oprávnění a dva týdny si toho nikdo nevšiml."
+      },
+      {
+        "title": "Adresa, kterou nikdo nečte",
+        "body": "Objednávky@ u hostingu přeposílá na člověka, který ve firmě rok nepracuje. Zákazník napíše, nedostane odpověď a objedná jinde."
+      },
+      {
+        "title": "Minulé stěhování nedopadlo",
+        "body": "Po posledním přechodu chyběla půlka složek a sdílený kalendář se nepřenesl vůbec. Od té doby se další pokus odkládá z roku na rok."
+      }
+    ]
+  },
+  "outcomes": {
+    "kicker": "Co to přinese",
+    "title": "Po přepnutí patří pošta i soubory firmě a máte to černé na bílém",
+    "items": [
+      {
+        "title": "Schránka i disk zůstanou firmě, když člověk odejde",
+        "body": "Poštu přesměrujete na kolegu, soubory leží na sdíleném disku oddělení. Nikdo nemusí shánět heslo k cizímu účtu."
+      },
+      {
+        "title": "Objednávka napsaná na firemní adresu se neztratí",
+        "body": "Sdílenou adresu čte víc lidí najednou, takže zpráva nečeká na kolegu, který je zrovna na dovolené."
+      },
+      {
+        "title": "Během stěhování se nezastaví provoz",
+        "body": "Objednávka poslaná v pátek večer před přepnutím čeká v pondělí v nové schránce. Nikdo z týmu kvůli stěhování nevynechá pracovní den."
+      },
+      {
+        "title": "Doložíte, že se nic neztratilo",
+        "body": "Protokol s počty zpráv za každého uživatele zůstane ve firemní dokumentaci. Když za půl roku někdo tvrdí, že mu při stěhování zmizela složka, otevřete protokol a je jasno."
+      }
+    ]
+  },
+  "references": {
+    "kicker": "Ověření",
+    "title": "Jak si přechod ověříte dřív, než zrušíte staré schránky",
+    "intro": "Google Workspace s firemní doménou používáme ve vlastní firmě PackLabs, kam jsme přešli ze samostatných Gmailů.",
+    "items": [],
+    "gapNote": "U vás rozhoduje předávací protokol: projdete ho dřív, než se zruší jediná stará schránka. Klientský přechod zatím jako referenci ukázat nemůžeme, a tak místo našeho slova dostanete čísla, která si přepočítáte."
+  },
+  "guarantee": {
+    "kicker": "Garance",
+    "title": "Na staré schránky nesáhneme, dokud čísla v protokolu nesedí",
+    "items": [
+      {
+        "title": "Zdroj zůstává beze změny",
+        "body": "Data se z Microsoft 365, Seznamu i hostingu jen kopírují. Původní schránky můžete po přepnutí ještě nějakou dobu nechat jako zálohu."
+      },
+      {
+        "title": "Den přepnutí určujete vy",
+        "body": "Rozsah, cenu a termín víte z nabídky po soupisu. Když termín koliduje s uzávěrkou nebo veletrhem, posuneme ho."
+      },
+      {
+        "title": "Účty, doména i licence jsou na vás",
+        "body": "Licence kupujete přímo od Googlu na svou firmu. Správcovský přístup nám po předání odeberete a nic dalšího po nás nezůstane."
+      }
+    ],
+    "risksLabel": "Co se nepřenese samo",
+    "risks": [
+      {
+        "title": "Ze Seznamu a z hostingu se přenese jen pošta",
+        "body": "Kalendáře a kontakty odtud nástroj Googlu nebere. Převádíme je zvlášť a v soupisu je máte vypsané."
+      },
+      {
+        "title": "Odkazy na soubory sdílené mimo firmu přestanou platit",
+        "body": "Po přesunu z OneDrivu mají soubory nové adresy. Seznam toho, co jste sdíleli se zákazníky a dodavateli, dostanete předem, abyste jim mohli poslat nové odkazy."
+      }
+    ]
+  },
+  "midCta": {
+    "text": "Z čeho se cena přechodu skládá a kdy malé firmě stačí nástroj Googlu bez cizí pomoci, rozebírá článek o nákladech.",
+    "button": "Číst, kolik přechod stojí",
+    "href": "/blog/kolik-stoji-prechod-na-google-workspace/"
+  },
+  "stack": {
+    "kicker": "Na čem stavíme",
+    "title": "Nástroje, přes které přechod běží",
+    "principles": ["vlastnictvi", "soubeh", "role", "prihlaseni"],
+    "items": [
+      {
+        "name": "Google Workspace",
+        "logo": "Gmail",
+        "body": "Gmail, Kalendář, Disk a sdílené disky pod jednou administrací. Partner Googlu nejsme a na licencích nevyděláváme.",
+        "badge": "licence kupujete vy"
+      },
+      {
+        "name": "Migrační nástroje Googlu",
+        "body": "Kopírují poštu z Exchange Online a z IMAP schránek a soubory z OneDrivu. Hlídáme, co z nich nevyjde, a převádíme to zvlášť.",
+        "badge": "používáme"
+      },
+      {
+        "name": "SPF, DKIM a DMARC",
+        "body": "Tři záznamy u domény: první říká, které servery smějí posílat poštu vaším jménem, druhý zprávy podepisuje a třetí určuje, co má příjemce udělat s podvrhem.",
+        "badge": "nastavujeme"
+      },
+      {
+        "name": "Microsoft 365, Seznam, hosting, soubory PST",
+        "body": "Zdroje, ze kterých umějí nástroje Googlu data převzít. Přístup do nich potřebujeme jen po dobu migrace, pak ho zrušíte.",
+        "badge": "zdroj"
+      }
+    ]
+  },
+  "aiReady": {
+    "kicker": "AI ready",
+    "title": "Firemní účty jsou podmínka, aby AI směla do pošty a dokumentů",
+    "body": "Bez nich vidí [AI asistent](/ai-asistenti/) jen to, co má v osobním účtu zrovna přihlášený člověk. Po přechodu ho můžeme připojit, ale nic se nezapne bez vaší žádosti.",
+    "can": [
+      {
+        "title": "Odpověď z platné verze ceníku",
+        "body": "Když ceník leží na sdíleném disku obchodu, asistent odpovídá z něj a ukáže soubor, ze kterého čerpal. Ze tří kopií v přílohách by nepoznal, která platí."
+      },
+      {
+        "title": "Kdo zákazníkovi odpověděl naposledy",
+        "body": "Ve sdílené schránce objednavky@ dohledá poslední odpověď zákazníkovi a co v ní stálo. Hledá jen tam, kam smí ten, kdo se ptá."
+      }
+    ],
+    "needsApproval": [
+      "Přesun souborů, přesměrování pošty a zrušení účtu provede správce, až to potvrdíte.",
+      "Do pošty asistent nahlédne, jen když mu to výslovně povolíte, a uvidí jen to, k čemu má přístup ten, kdo se ptá."
+    ],
+    "labels": {
+      "can": "Nabízíme po přechodu",
+      "needsApproval": "Co rozhoduje člověk",
+      "log": "Záznam",
+      "data": "Data"
+    },
+    "log": "Administrace Googlu zapisuje, kdo a kdy změnil účet, práva nebo sdílení, a záznam vidí váš správce.",
+    "data": "Pošta a soubory leží u Googlu pod účtem vaší firmy. Asistent poběží podle vaší volby na vašem serveru, nebo v EU.",
+    "status": "nabizime"
+  },
+  "fit": {
+    "kicker": "Pro koho",
+    "title": "Komu přechod uděláme a komu stačí nástroj Googlu",
+    "forLabel": "Stěhujte s námi, když",
+    "notForLabel": "Obejdete se bez nás, když",
+    "for": [
+      "Pošta je rozdělená mezi Seznam, hosting a soukromé Gmaily a chcete ji mít pod vlastní doménou.",
+      "Stěhujete z Microsoft 365 i se soubory na OneDrivu a SharePointu a sdílené složky se nesmí rozpadnout.",
+      "Poptávky a objednávky vám chodí e-mailem a den bez pošty si obchod nemůže dovolit."
+    ],
+    "notFor": [
+      "Jste pár lidí a stěhujete jen e-maily. Nástroj pro import je přímo v administraci Googlu a malou migraci zvládnete vlastními silami.",
+      "Máte Outlook se soubory PST a jste do dvaceti lidí. Google na to má [vlastní nástroj](https://knowledge.workspace.google.com/admin/migrate/google-workspace-migration-product-matrix) pro poštu, kalendář i kontakty.",
+      "Microsoft 365 vám vyhovuje. Stěhovat se kvůli změně samotné nevyplatí, srovnání obou balíků najdete v článku [Google Workspace vs. Microsoft 365](/blog/google-workspace-vs-microsoft-365/)."
     ]
   },
   "faq": [
     {
       "q": "Přijdeme při přechodu na Google Workspace o e-maily?",
-      "a": "Data se jen kopírují a původní schránky zůstávají, dokud kontrolu neodsouhlasíte. Na konci u každého uživatele porovnáme počty zpráv a složek se zdrojem. Když se něco nepřeneslo, najdete v předávacím protokolu co a proč."
+      "a": "Ne. Zprávy se kopírují a původní schránky zůstávají, dokud neodsouhlasíte protokol. Když se něco nepřeneslo, najdete v něm co a z jakého důvodu."
     },
     {
       "q": "Jak probíhá přechod z Microsoft 365 na Google Workspace?",
-      "a": "Nástroj Googlu zkopíruje z Exchange Online e-maily, kalendáře, kontakty i úkoly a data v Microsoft 365 nechá beze změny. Některé věci podle [dokumentace Googlu](https://knowledge.workspace.google.com/admin/migrate/whats-migrated-in-an-exchange-online-migration) nejdou, třeba úkoly z Planneru, a kalendáře místností se přenesou jen po namapování na místnosti v Googlu. To řešíme zvlášť a řekneme vám to předem."
+      "a": "Nástroj Googlu zkopíruje z Exchange Online e-maily, kalendáře, kontakty i úkoly a v Microsoft 365 nic nezmění. Podle [dokumentace Googlu](https://knowledge.workspace.google.com/admin/migrate/whats-migrated-in-an-exchange-online-migration) nejdou třeba úkoly z Planneru a kalendáře zasedaček se přenesou až po namapování na místnosti v Googlu. Co z toho se vás týká, uvidíte v soupisu."
     },
     {
-      "q": "Kdo při migraci uvidí naši poštu? A co GDPR?",
-      "a": "Před začátkem podepíšeme smlouvu o zpracování osobních údajů, jak ji pro zpracovatele vyžaduje [čl. 28 GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=cs). Migrace potřebuje účet správce. Používáme ho jen po dobu přechodu a po předání ho zrušíte. Původní schránky nerušíme, dokud výsledek kontroly neodsouhlasíte."
-    },
-    {
-      "q": "Jak probíhá migrace e-mailů ze Seznamu do Google Workspace?",
-      "a": "Seznam Email podporuje přístup přes IMAP, a [nástroj Googlu](https://knowledge.workspace.google.com/admin/migrate/import-email-with-the-data-import-tool) umí poštu z IMAP převzít, až 100 schránek najednou. Kalendáře a kontakty se tímto způsobem nepřenášejí, převádíme je zvlášť. Když jste měli adresy @seznam.cz, nové budou na vaší doméně a domluvíme, jak změnu oznámit zákazníkům."
+      "q": "Jak dostat poštu ze Seznamu do Google Workspace?",
+      "a": "Poštu ze Seznamu si [nástroj Googlu](https://knowledge.workspace.google.com/admin/migrate/import-email-with-the-data-import-tool) stáhne přímo, až ze 100 schránek naráz. Kalendáře a kontakty touto cestou nejdou, ty převádíme zvlášť. Když jste dosud psali z adres @seznam.cz, domluvíme i to, jak zákazníkům oznámit novou adresu."
     },
     {
       "q": "Musíme kvůli migraci přestat pracovat?",
-      "a": "Ne. Až do dne přepnutí pracujete ve staré schránce. Doručování pošty přepínáme v domluvený den, obvykle o víkendu, a zprávy z mezidobí dotáhneme."
+      "a": "Ne. Do dne přepnutí se pracuje ve staré schránce. Přepíná se o víkendu nebo v jiný den, který si vyberete, a v pondělí ráno už tým otevírá Gmail se vším, co mezitím přišlo."
     },
     {
-      "q": "Jak dlouho přechod na Google Workspace trvá?",
-      "a": "Záleží na počtu schránek, objemu dat a na tom, odkud stěhujete. Přenos běží na pozadí a tým mezitím pracuje ve staré schránce. Počítejte s tím, že čas zabere i soupis a návrh disků a práv, protože ty schvalujete vy. Termín přepnutí dostanete předem a písemně."
-    },
-    {
-      "q": "Co se stane se soubory, když někdo odejde?",
-      "a": "Soubory na sdíleném disku patří firmě, ne jednotlivci, takže zůstanou. Proto je při přechodu stěhujeme na sdílené disky podle oddělení. Firemní schránka navíc zůstává firmě, i když člověk odejde."
+      "q": "Kdo při migraci uvidí naši poštu? A co GDPR?",
+      "a": "Před začátkem podepíšeme smlouvu o zpracování osobních údajů podle [čl. 28 GDPR](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=cs). Migrace běží přes správcovský účet, který používáme jen po dobu přechodu. Po předání ho zrušíte."
     },
     {
       "q": "Kolik stojí Google Workspace a kolik přechod?",
-      "a": "Licence platíte Googlu, podle [ceníku](https://workspace.google.com/intl/cs/pricing.html) k 14. 12. 2026 od 6,80 € za uživatele a měsíc bez DPH při ročním závazku. Cenu přechodu dostanete od nás předem a písemně, podle počtu schránek a odkud stěhujete. Z čeho se skládá, rozebírá článek [kolik stojí přechod na Google Workspace](/blog/kolik-stoji-prechod-na-google-workspace/)."
+      "a": "Licence platíte Googlu, podle [ceníku](https://workspace.google.com/intl/cs/pricing.html) k 14. 12. 2026 začíná edice Business Starter na 6,80 € měsíčně za každého uživatele, bez DPH a s ročním závazkem. Cenu přechodu dostanete po soupisu, záleží hlavně na počtu schránek a na tom, odkud stěhujete. Rozpad nákladů popisuje článek [kolik stojí přechod na Google Workspace](/blog/kolik-stoji-prechod-na-google-workspace/)."
     },
     {
-      "q": "Jste partner Googlu a prodáváte licence?",
-      "a": "Ne, partner Googlu nejsme a licence neprodáváme. Kupujete si je přímo na svou firmu. Pomůžeme s výběrem edice, nastavením a migrací. Když vám bude stačit nástroj Googlu, řekneme vám to."
+      "q": "Co se stane se soubory, když někdo odejde?",
+      "a": "Na sdíleném disku patří soubory firmě, takže zůstanou na místě i po zrušení účtu. Proto je při přechodu stěhujeme z osobních disků na sdílené disky oddělení."
     }
   ],
   "related": {
-    "landings": [
-      "automatizace",
-      "elektronicky-podpis",
-      "sprava-webu-a-hostingu",
-      "second-brain"
-    ],
+    "landings": ["automatizace", "ai-asistenti", "sprava-webu-a-hostingu", "elektronicky-podpis"],
     "articles": [
       "google-workspace-vs-microsoft-365",
       "kolik-stoji-prechod-na-google-workspace",
@@ -410,8 +282,12 @@
     ]
   },
   "cta": {
-    "title": "Chcete firemní e-mail na vlastní doméně a poštu na jednom místě?",
-    "body": "Zavolejte nebo pošlete poptávku. Za 30 minut probereme, kde dnes máte poštu a soubory, ukážeme, jak jsme přechod udělali u sebe, a řekneme, jestli nás vůbec potřebujete. **Bez závazku.**",
-    "button": "Probrat náš přechod na Workspace"
+    "title": "Pošlete seznam schránek a míst, kde máte soubory",
+    "body": "Stačí počet lidí, odkud stěhujete a jestli používáte sdílené kalendáře. Odpovíme, co převezme nástroj Googlu, co je potřeba převést zvlášť a jak by vypadal soupis.",
+    "button": "Poslat seznam schránek",
+    "heroLink": {
+      "text": "Jak si přechod ověříte",
+      "href": "#reference"
+    }
   }
 }
