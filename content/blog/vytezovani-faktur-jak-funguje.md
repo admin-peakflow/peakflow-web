@@ -1,11 +1,11 @@
 ---
 title: "Vytěžování faktur: jak funguje a kdy se vyplatí"
 description: "Vytěžování faktur ruší opisování, ne kontrolu. Co umí, kde se plete, co zůstane účetní a jak si spočítat, od kolika faktur měsíčně se vyplatí."
-date: 2026-12-14
+date: 2026-12-16
 author: Tomáš Andrlík
 category: Automatizace
 service: vytezovani-faktur
-draft: true
+
 ---
 
 Vytěžování faktur funguje tak, že se z přijatého dokladu automaticky přečtou údaje (dodavatel, IČO, číslo faktury, částky po sazbách DPH, splatnost), porovnají se s objednávkou nebo smlouvou a faktura se připraví k zaúčtování. Účetní přestane opisovat a začne kontrolovat. Vyplatí se tam, kde chodí stovky faktur měsíčně a je s čím je porovnávat. Při pár desítkách faktur měsíčně vám obvykle stačí funkce, kterou už má váš účetní program.

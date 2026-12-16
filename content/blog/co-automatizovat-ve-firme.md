@@ -1,11 +1,11 @@
 ---
 title: "Co automatizovat ve firmě jako první: příklady a tři otázky"
 description: "Přepisování poptávek, faktur a čísel do reportu: příklady automatizace ve firmě, tři otázky pro výběr prvního procesu a co raději nechat lidem."
-date: 2026-12-14
+date: 2026-12-16
 author: Tomáš Andrlík
 category: Automatizace
 service: automatizace
-draft: true
+
 ---
 
 Ve firmě s obchodním týmem a back-office se nejdřív vyplatí automatizovat přepisování: poptávky z e-mailu do CRM, komunikaci s klientem k obchodnímu případu, přijaté faktury a čísla do pravidelného reportu. Jde o práci, která se opakuje podle pravidel, dělá ji víc lidí a data pro ni už někde leží. Rozhodování o klientech, výjimky a nabídky nebo smlouvy, které odcházejí zákazníkovi, nechte lidem.

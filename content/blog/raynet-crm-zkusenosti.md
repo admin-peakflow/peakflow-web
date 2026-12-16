@@ -1,11 +1,11 @@
 ---
 title: "Raynet CRM zkušenosti: co funguje, co ne a pro koho je"
 description: "Raynet CRM zkušenosti od týmu, který ho firmám zavádí: výhody, nevýhody, co vás po zavedení překvapí a jak poznat, že se hodí pro váš obchodní tým."
-date: 2026-12-14
+date: 2026-12-16
 author: Tomáš Andrlík
 category: CRM a Raynet
 service: raynet
-draft: true
+
 ---
 
 Raynet CRM je dobrá volba pro českou firmu, která prodává přes nabídky a obchodní případy a chce mít klienty, nabídky a aktivity na jednom místě. Od čtvrtého uživatele počítejte s tarifem Professional. Funguje přehled obchodu, aktivity, mobilní aplikace i česká podpora. Firmy po zavedení nejčastěji překvapí duplicitní firmy, prázdné zápisy, report, který se pořád skládá ručně, a to, že Raynet končí tam, kde začíná realizace zakázky.
