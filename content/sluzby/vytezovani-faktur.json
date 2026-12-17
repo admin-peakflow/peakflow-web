@@ -1,6 +1,6 @@
 {
   "slug": "vytezovani-faktur",
-  "draft": true,
+  "draft": false,
   "navTitle": "Vytěžování faktur",
   "title": "Vytěžování faktur s kontrolou proti objednávce",
   "description": "Vytěžování přijatých faktur: doklad z e-mailu se přečte, porovná s objednávkou a smlouvou a účetní dostane jen rozhodnutí. Nejdřív zkouška na vzorku.",
@@ -14,11 +14,26 @@
     "title": "Faktura 2026-0731 · Dopravce Alfa s.r.o.",
     "meta": "přečteno z PDF, porovnáno se smlouvou o přepravě",
     "rows": [
-      ["Přepravy za listopad", "45 000 Kč"],
-      ["Palivový příplatek na faktuře", "8 % · 3 600 Kč"],
-      ["Příplatek podle smlouvy", "6 % · 2 700 Kč"],
-      ["Rozdíl", "900 Kč navíc"],
-      ["Rozhodnutí účetní", "Schválit · Upravit · Vrátit"]
+      [
+        "Přepravy za listopad",
+        "45 000 Kč"
+      ],
+      [
+        "Palivový příplatek na faktuře",
+        "8 % · 3 600 Kč"
+      ],
+      [
+        "Příplatek podle smlouvy",
+        "6 % · 2 700 Kč"
+      ],
+      [
+        "Rozdíl",
+        "900 Kč navíc"
+      ],
+      [
+        "Rozhodnutí účetní",
+        "Schválit · Upravit · Vrátit"
+      ]
     ],
     "highlight": "Smlouva z března dovoluje palivový příplatek nejvýš 6 %. Návrh: vrátit dodavateli a požádat o opravu.",
     "sampleLabel": "ukázka s vymyšlenými daty"
@@ -108,11 +123,26 @@
         "title": "Faktura 2026-0418 · Kancelář Plus s.r.o.",
         "meta": "přečteno z PDF, porovnáno s objednávkou OBJ-0912",
         "rows": [
-          ["IČO a DIČ", "ověřeno v ARES a registru plátců DPH"],
-          ["Bankovní účet", "stejný jako na minulých fakturách"],
-          ["Položky", "4 ze 4 odpovídají objednávce"],
-          ["Základ · DPH 21 %", "12 400 Kč · 2 604 Kč"],
-          ["Středisko a předkontace", "návrh podle podobných faktur z minula"]
+          [
+            "IČO a DIČ",
+            "ověřeno v ARES a registru plátců DPH"
+          ],
+          [
+            "Bankovní účet",
+            "stejný jako na minulých fakturách"
+          ],
+          [
+            "Položky",
+            "4 ze 4 odpovídají objednávce"
+          ],
+          [
+            "Základ · DPH 21 %",
+            "12 400 Kč · 2 604 Kč"
+          ],
+          [
+            "Středisko a předkontace",
+            "návrh podle podobných faktur z minula"
+          ]
         ],
         "highlight": "Bez rozdílu. Čeká jen na potvrzení účetní.",
         "note": "Klik na částku otevře místo v PDF, odkud je přečtená."
@@ -121,10 +151,22 @@
         "title": "Koncept e-mailu dodavateli · faktura 2026-1177",
         "meta": "připraveno k odeslání, čeká na účetní",
         "rows": [
-          ["Komu", "Stavebniny Beta s.r.o., adresa z minulých faktur"],
-          ["Předmět", "Faktura 2026-1177: rozdíl v počtu kusů"],
-          ["Text", "Fakturujete 120 ks, dodací list DL-5531 potvrzuje převzetí 100 ks. Prosíme o opravný daňový doklad."],
-          ["Příloha", "faktura a podepsaný dodací list"]
+          [
+            "Komu",
+            "Stavebniny Beta s.r.o., adresa z minulých faktur"
+          ],
+          [
+            "Předmět",
+            "Faktura 2026-1177: rozdíl v počtu kusů"
+          ],
+          [
+            "Text",
+            "Fakturujete 120 ks, dodací list DL-5531 potvrzuje převzetí 100 ks. Prosíme o opravný daňový doklad."
+          ],
+          [
+            "Příloha",
+            "faktura a podepsaný dodací list"
+          ]
         ],
         "highlight": "Odešle ho účetní, až si text přečte."
       }
@@ -138,7 +180,10 @@
       {
         "key": "dreamy-data",
         "angle": "Zásoby na e-shopu se u Dreamy kontrolují proti skladu a účetní systém proti e-shopu. Rozdíly přijdou ráno v seznamu „Dnes řešit“ a opravuje je člověk, hlídač nikam nezapisuje.",
-        "numbers": ["dreamy-data.varianty", "dreamy-data.rano"],
+        "numbers": [
+          "dreamy-data.varianty",
+          "dreamy-data.rano"
+        ],
         "image": "/ukazky/dreamyapp-eshop-sklad.webp"
       }
     ]
@@ -199,7 +244,10 @@
         "body": "U sporné faktury nachystá e-mail s rozdílem a čísly dokladů."
       }
     ],
-    "needsApproval": ["Zápis faktury do účetního programu a odeslání e-mailu dodavateli.", "Uvolnění faktury k úhradě."],
+    "needsApproval": [
+      "Zápis faktury do účetního programu a odeslání e-mailu dodavateli.",
+      "Uvolnění faktury k úhradě."
+    ],
     "labels": {
       "can": "Co v nabídce dělá AI",
       "needsApproval": "Na co AI nesáhne",
@@ -213,7 +261,11 @@
   "stack": {
     "kicker": "Na čem stavíme",
     "title": "Do účetního programu jde návrh, ne hotový zápis",
-    "principles": ["role", "testy", "prihlaseni"],
+    "principles": [
+      "role",
+      "testy",
+      "prihlaseni"
+    ],
     "items": [
       {
         "name": "Claude",
@@ -293,7 +345,12 @@
     }
   ],
   "related": {
-    "landings": ["pohoda", "abra", "automatizace", "reporting"],
+    "landings": [
+      "pohoda",
+      "abra",
+      "automatizace",
+      "reporting"
+    ],
     "articles": [
       "vytezovani-faktur-jak-funguje",
       "automatizace-fakturace",
@@ -311,5 +368,17 @@
       "href": "#ukazka"
     }
   },
-  "sectionOrder": ["proofBar", "pains", "how", "outcomes", "sample", "references", "guarantee", "midCta", "aiReady", "stack", "fit"]
+  "sectionOrder": [
+    "proofBar",
+    "pains",
+    "how",
+    "outcomes",
+    "sample",
+    "references",
+    "guarantee",
+    "midCta",
+    "aiReady",
+    "stack",
+    "fit"
+  ]
 }

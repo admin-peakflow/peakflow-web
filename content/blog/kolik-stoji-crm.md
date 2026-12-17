@@ -1,11 +1,11 @@
 ---
 title: "Kolik stojí CRM: licence, zavedení a skryté náklady"
 description: "Kolik stojí CRM? Osm obchodníků zaplatí jen za licence Raynetu přes 230 000 Kč bez DPH za tři roky. K tomu zavedení, převod dat a zaškolení."
-date: 2026-12-14
+date: 2026-12-17
 author: Tomáš Andrlík
 category: Kolik to stojí
 service: crm
-draft: true
+
 ---
 
 Cena CRM se skládá z licencí, zavedení, převodu dat, zaškolení a provozu. V ceníku hotového CRM najdete jen licence a příplatky za doplňky: osm obchodníků na Raynetu Professional zaplatí za tři roky jen za licence 230 112 Kč bez DPH (roční platba, stav k 14. 12. 2026) a zbytek účtu se teprve přičítá. Nejdráž ale vyjde CRM, za které platíte a obchodníci do něj nic nezapisují.

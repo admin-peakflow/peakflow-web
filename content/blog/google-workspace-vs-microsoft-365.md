@@ -1,11 +1,11 @@
 ---
 title: "Google Workspace vs. Microsoft 365: co vybrat pro firmu"
 description: "Google Workspace, nebo Microsoft 365? Srovnání pro firmu: pošta, soubory, AI a ceny k 14. 12. 2026. Kdy zůstat u Microsoftu a kdy se přechod vyplatí."
-date: 2026-12-14
+date: 2026-12-17
 author: Tomáš Andrlík
 category: Nástroje
 service: google-workspace
-draft: true
+
 ---
 
 Google Workspace, nebo Microsoft 365? Pokud vaše firma stojí na Excelu s makry, Outlooku a souborech posílaných v příloze, Microsoft 365 je pro vás přirozenější. Když chcete pracovat ve sdílených dokumentech v prohlížeči a mít AI v ceně základní licence, vychází lépe Google Workspace. Cena za uživatele se u srovnatelných edic liší o 0,73 až 2,04 € měsíčně a ve všech třech úrovních je levnější Microsoft. O volbě proto rozhoduje hlavně to, jak váš tým pracuje.
