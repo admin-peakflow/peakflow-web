@@ -1,11 +1,11 @@
 ---
 title: "POHODA a automatizace: co zvládne sama a co jí doplnit"
 description: "Co POHODA umí automaticky už v základu, co jde propojit s e-shopem, CRM a bankou a kde se kolem ní dál přepisuje ručně. Stav podle výrobce k 12/2026."
-date: 2026-12-14
+date: 2026-12-18
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: pohoda
-draft: true
+
 ---
 
 POHODA sama umí víc, než většina firem využívá: stáhne a zaúčtuje bankovní výpisy, spáruje platby s fakturami, načte elektronické faktury a ve vyšších řadách pravidelně komunikuje s e-shopem. Končí tam, kde data vznikají jinde. Objednávky z e-shopu, vyhrané obchody z CRM a faktury dodavatelů v PDF do ní dál někdo opisuje. Tohle jde doplnit propojením a tam se dá ušetřit nejvíc.

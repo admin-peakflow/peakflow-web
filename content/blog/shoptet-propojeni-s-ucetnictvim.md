@@ -1,11 +1,11 @@
 ---
 title: "Propojení Shoptetu s účetnictvím: doplněk, nebo na míru?"
 description: "POHODA, ABRA Flexi i Money S3 mají pro Shoptet hotové doplňky v katalogu. Kdy stačí, kdy potřebujete propojení na míru a proč nejčastěji nesedí sklad."
-date: 2026-12-14
+date: 2026-12-18
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: shoptet
-draft: true
+
 ---
 
 Propojit Shoptet s účetnictvím jde hotovým doplňkem. Pro POHODU, ABRU Flexi i Money S3 je najdete přímo v katalogu Shoptetu a e-shopu s jedním skladem a jedním ceníkem obvykle stačí. Na míru se vyplatí stavět, až když máte víc skladů, B2B ceníky, vlastní závozy nebo vratky, které doplněk nepokryje, a hlavně až víte, který systém má u skladu poslední slovo.

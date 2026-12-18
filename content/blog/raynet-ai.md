@@ -1,11 +1,11 @@
 ---
 title: "Raynet AI: co umí AI v Raynetu a co asistent nad CRM"
 description: "Raynet AI shrne klienta a napíše e-mail. AI asistent nad Raynetem připraví obchodníkovi pondělní ráno. Co je v kterém tarifu a co musí schválit člověk."
-date: 2026-12-14
+date: 2026-12-18
 author: Tomáš Andrlík
 category: CRM a Raynet
 service: raynet
-draft: true
+
 ---
 
 Raynet AI je sada funkcí přímo v Raynetu: shrne historii klienta, učeše nadiktovaný zápis a napíše návrh e-mailu. AI asistent nad Raynetem jde dál. Projde celé CRM a v pondělí ráno obchodníkovi řekne, s kým má schůzky, které nabídky utichly a komu se ozvat. Rozhodnutí o klientovi a všechno, co odchází ven, zůstává člověku.

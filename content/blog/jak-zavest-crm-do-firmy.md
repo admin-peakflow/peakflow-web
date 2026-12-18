@@ -1,11 +1,11 @@
 ---
 title: "Jak zavést CRM do firmy, aby ho obchodníci opravdu používali"
 description: "Jak zavést CRM, aby neskončilo jako drahý adresář: co si ujasnit před výběrem, jak převést data, co vyžadovat první měsíc a jak poznat, že drží."
-date: 2026-12-14
+date: 2026-12-18
 author: Tomáš Andrlík
 category: CRM a Raynet
 service: raynet
-draft: true
+
 ---
 
 CRM zavedete tak, že nejdřív popíšete, jak u vás obchod opravdu běží, a teprve potom nastavujete systém. Do něj převedete jen data, která někdo použije, obchodníky zaškolíte na jejich vlastních klientech a první měsíc vedení samo pracuje jen z CRM. Samotné nastavení systému je otázka dnů až týdnů. Změna návyků trvá měsíce a rozhoduje o všem.
