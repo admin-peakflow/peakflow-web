@@ -1,11 +1,11 @@
 ---
 title: "Google Workspace cena: kolik stojí licence a přechod"
 description: "Google Workspace cena k 14. 12. 2026: licence od 6,80 € za uživatele měsíčně, výpočet pro vaši firmu, práce na migraci a co při přechodu zvládnete sami."
-date: 2026-12-14
+date: 2026-12-19
 author: Tomáš Andrlík
 category: Kolik to stojí
 service: google-workspace
-draft: true
+
 ---
 
 Google Workspace stojí podle ceníku Googlu k 14. 12. 2026 od 6,80 € do 21,10 € za uživatele a měsíc bez DPH při ročním závazku. To je ta část účtu, se kterou nic neuděláte. Druhá část je přechod: soupis schránek, příprava účtů, přenos dat, přepnutí a kontrola. Tam rozhoduje, odkud stěhujete, kolik vás je a kolik práce si uděláte sami.

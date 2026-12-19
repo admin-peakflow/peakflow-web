@@ -1,11 +1,11 @@
 ---
 title: "POHODA vs Money vs ABRA: srovnání pro rostoucí firmu"
 description: "POHODA, Money, nebo ABRA? Srovnání podle toho, jak snesou růst firmy: víc lidí, sklad, e-shop a propojení s CRM. Ceny z ceníků výrobců k prosinci 2026."
-date: 2026-12-14
+date: 2026-12-19
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: propojeni-systemu
-draft: true
+
 ---
 
 POHODA, Money S3 a ABRA Flexi jsou účetní programy pro malé a menší firmy a v účetnictví umí totéž. Rozdíl mezi nimi je hlavně v tom, jak snesou víc lidí, víc skladů a napojení na e-shop nebo CRM. Pro středně velkou firmu se skladem, výrobou a vlastními procesy mají výrobci větší systémy: Money ERP (dříve Money S4 a S5) a ABRA Gen. Změnit systém přitom často není potřeba. Mnohdy stačí přestat data mezi systémy přepisovat ručně.

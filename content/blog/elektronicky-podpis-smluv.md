@@ -1,11 +1,11 @@
 ---
 title: "Elektronický podpis smlouvy: kdy stačí prostý a kdy ne"
 description: "Elektronický podpis smlouvy většinou platí i bez certifikátu. Kdy stačí prostý podpis, kdy zákon chce uznávaný a jak prokážete, kdo podepsal."
-date: 2026-12-14
+date: 2026-12-19
 author: Tomáš Andrlík
 category: Automatizace
 service: elektronicky-podpis
-draft: true
+
 ---
 
 Elektronický podpis smlouvy je ve většině obchodních vztahů platný, i když jde o obyčejný prostý podpis přes odkaz v e-mailu nebo prstem na displeji. Evropské nařízení eIDAS výslovně říká, že podpisu nelze upřít právní účinky jen proto, že je elektronický. Víc než prostý podpis chce zákon hlavně u podání úřadům a u některých pracovněprávních písemností. A kde je předepsaný úředně ověřený podpis, tam podpis přes odkaz nestačí vůbec.

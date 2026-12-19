@@ -1,11 +1,11 @@
 ---
 title: "Automatizace obchodu: od poptávky po follow-up bez přepisování"
 description: "Automatizace obchodu krok za krokem: poptávka, zápis po schůzce, nabídka, follow-up a předání realizaci. Co jde s jakýmkoli CRM a co nechat lidem."
-date: 2026-12-14
+date: 2026-12-19
 author: Tomáš Andrlík
 category: Automatizace
 service: automatizace
-draft: true
+
 ---
 
 Automatizace obchodu znamená, že data mezi jednotlivými kroky obchodního procesu putují sama: poptávka se založí v CRM, ze zápisu po schůzce vzniknou úkoly, nabídka se poskládá z údajů, které už máte, a follow-up se připomene bez hlídání. Funguje to s Raynetem, s jiným CRM i ve firmě, která CRM teprve zavádí. Vztah s klientem, vyjednávání a rozhodnutí o slevě zůstávají obchodníkovi.
