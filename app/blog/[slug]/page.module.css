@@ -164,6 +164,8 @@
 .prose :global(.box-tip) { border-left: 3px solid var(--teal); border-radius: 0 16px 16px 0; }
 .prose :global(.box-pozor) { background: var(--warn-bg); border-color: var(--warn-border); }
 .prose :global(.box-pozor .boxTitle) { color: var(--warn-text); }
+.prose :global(.box-zdroje), .prose :global(.box-ai) { background: transparent; font-size: .92em; }
+.prose :global(.box-zdroje .boxTitle), .prose :global(.box-ai .boxTitle) { color: var(--text-slate, inherit); }
 .prose :global(.box-vypocet) { background: var(--bg); font-variant-numeric: tabular-nums; }
 .prose :global(.box-kroky) ol { list-style: none; counter-reset: krok; padding-left: 0; }
 .prose :global(.box-kroky) ol > li {

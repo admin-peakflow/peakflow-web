@@ -29,6 +29,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: p.description,
       url: `${site.url}/blog/${p.slug}/`,
       publishedTime: p.date,
+      modifiedTime: p.updated,
       authors: [p.author],
     },
   };
@@ -55,10 +56,14 @@ export default async function PostPage({ params }: Props) {
       headline: p.title,
       description: p.description,
       datePublished: p.date,
+      dateModified: p.updated,
       url: `${site.url}/blog/${p.slug}/`,
       inLanguage: "cs",
       author: { "@type": "Person", name: p.author },
       publisher: { "@type": "Organization", name: site.legalName, url: site.url },
+      ...(p.citations.length > 0
+        ? { citation: p.citations.map((c) => ({ "@type": "CreativeWork", name: c.name, url: c.url })) }
+        : {}),
     },
     {
       "@context": "https://schema.org",
@@ -95,7 +100,13 @@ export default async function PostPage({ params }: Props) {
           </nav>
           <h1 className={styles.h1}>{p.title}</h1>
           <p className={styles.meta}>
-            {p.author} · <time dateTime={p.date}>{formatDate(p.date)}</time> · {p.readingMinutes} min čtení
+            {p.author} · <time dateTime={p.date}>{formatDate(p.date)}</time>
+            {p.updated !== p.date && (
+              <>
+                {" "}· Aktualizováno <time dateTime={p.updated}>{formatDate(p.updated)}</time>
+              </>
+            )}{" "}
+            · {p.readingMinutes} min čtení
           </p>
         </div>
       </section>
@@ -114,7 +125,15 @@ export default async function PostPage({ params }: Props) {
           </aside>
         )}
 
-        <article className={styles.prose} dangerouslySetInnerHTML={{ __html: p.html }} />
+        <article className={styles.prose}>
+          <div dangerouslySetInnerHTML={{ __html: p.html }} />
+          {p.aiNote && (
+            <aside className="box box-ai" aria-label="Jak článek vznikl">
+              <p className="boxTitle">Jak článek vznikl</p>
+              <p dangerouslySetInnerHTML={{ __html: p.aiNote }} />
+            </aside>
+          )}
+        </article>
       </main>
 
       {service && (

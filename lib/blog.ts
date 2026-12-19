@@ -5,6 +5,9 @@
  * Frontmatter (jednoduché `klíč: hodnota`, bez vnořování):
  *   title, description, date (RRRR-MM-DD), author, category
  *   service: <slug>  → nad výzvou karta „Související služba“ (landing z content/sluzby/)
+ *   updated (RRRR-MM-DD): poslední věcná úprava → „Aktualizováno“ a dateModified
+ *   ai: jedna věta o tom, které části připravila AI a které člověk
+ *       (inline markdown povolen) → box „Jak článek vznikl“ na konci článku
  *   draft: true  → článek se nevykreslí ani neobjeví v sitemapě
  *                  (náhled konceptů: BLOG_DRAFTS=1 npm run build — nikdy nenasazovat)
  *
@@ -22,7 +25,13 @@ export type Post = {
   title: string;
   description: string;
   date: string;
+  /** Datum poslední věcné úpravy; bez něj = date. */
+  updated: string;
   author: string;
+  /** Poznámka o podílu AI (HTML z inline markdownu), nebo null. */
+  aiNote: string | null;
+  /** Všechny odkazy z bloků :::zdroje (pro schema.org citation). */
+  citations: { url: string; name: string }[];
   category: string;
   readingMinutes: number;
   html: string;
@@ -99,10 +108,12 @@ const BLOCKS: Record<string, string> = {
   kroky: "Postup",
   vypocet: "Výpočet",
   banner: "Doporučujeme",
+  zdroje: "Zdroje k této části",
 };
 
 function render(body: string) {
   const headings: Post["headings"] = [];
+  const citations: Post["citations"] = [];
   const used = new Set<string>();
   const marked = new Marked({ gfm: true });
   marked.use({
@@ -124,6 +135,13 @@ function render(body: string) {
         },
         renderer(token) {
           const inner = this.parser.parse(token.tokens ?? []);
+          if (token.kind === "zdroje") {
+            // Seznam zdrojů za sekcí: [název](url) — vydavatel, datum. Sbíráme je i pro schema citation.
+            for (const m of (token.raw as string).matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g)) {
+              if (!citations.some((c) => c.url === m[2])) citations.push({ name: m[1], url: m[2] });
+            }
+            return `<aside class="box box-zdroje" aria-label="${token.title}"><p class="boxTitle">${token.title}</p>${inner}</aside>\n`;
+          }
           return `<aside class="box box-${token.kind}"><p class="boxTitle">${token.title}</p>${inner}</aside>\n`;
         },
       },
@@ -161,7 +179,7 @@ function render(body: string) {
     .replace(/<table class="tableCards">/g, '<div class="tableWrap tableWrapCards"><table class="tableCards">')
     .replace(/<table>/g, '<div class="tableWrap"><table>')
     .replace(/<\/table>/g, "</table></div>");
-  return { html, headings };
+  return { html, headings, citations, inline: (md: string) => marked.parseInline(md, { async: false }) as string };
 }
 
 function labelTables(html: string): string {
@@ -194,13 +212,19 @@ function load(slug: string): (Post & { draft: boolean }) | null {
     if (!data[key]) throw new Error(`${slug}.md: chybí ${key}`);
   }
   const words = body.split(/\s+/).filter(Boolean).length;
-  const { html, headings } = render(body);
+  const { html, headings, citations, inline } = render(body);
+  for (const key of ["date", "updated"]) {
+    if (data[key] && !/^\d{4}-\d{2}-\d{2}$/.test(data[key])) throw new Error(`${slug}.md: ${key} není RRRR-MM-DD`);
+  }
   return {
     slug,
     title: data.title,
     description: data.description,
     date: data.date,
+    updated: data.updated && data.updated > data.date ? data.updated : data.date,
     author: data.author || "PeakFlow",
+    aiNote: data.ai ? inline(data.ai) : null,
+    citations,
     category: data.category || "Blog",
     readingMinutes: Math.max(1, Math.round(words / 200)),
     html,
