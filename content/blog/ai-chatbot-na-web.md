@@ -1,11 +1,11 @@
 ---
 title: "AI chatbot na web: co zvládne a kdy se firmě vyplatí"
 description: "Co umí AI chatbot na webu a e-shopu, z čeho odpovídá, jak předá poptávku do CRM a kde firmě uškodí. A kdy vám místo něj stačí stránka s otázkami."
-date: 2026-12-14
+date: 2026-12-20
 author: Tomáš Andrlík
 category: AI ve firmě
 service: ai-asistenti
-draft: true
+
 ---
 
 AI chatbot na web zvládne odpovídat na opakované otázky zákazníků z vašich podkladů, i v noci a o víkendu, a z rozhovoru rovnou založit poptávku v CRM. Vyplatí se, když se zákazníci ptají často a na podobné věci a když máte sepsané, co mají slyšet. Bez podkladů odpovídá obecně, nebo si odpověď domyslí, a za to, co napíše, ručíte vy.

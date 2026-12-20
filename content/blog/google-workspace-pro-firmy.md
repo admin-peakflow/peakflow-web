@@ -1,11 +1,11 @@
 ---
 title: "Google Workspace pro firmy: co umí a jak ho využít naplno"
 description: "Platíte Google Workspace a používáte jen Gmail? Co dalšího v licenci je: sdílené disky, schránky, schvalování a AI. A kde začít, aby na tom šlo stavět."
-date: 2026-12-14
+date: 2026-12-20
 author: Tomáš Andrlík
 category: Nástroje
 service: google-workspace
-draft: true
+
 ---
 
 Google Workspace pro firmy není jen firemní Gmail. V licenci máte i sdílené disky, kalendáře, formuláře, tabulky, videohovory, AI asistenta a od vyšších edic také schvalování dokumentů a elektronický podpis. Většina firem z toho ale používá jen poštu. Nejvíc přitom získáte, když nejdřív uděláte pořádek v účtech a souborech, protože na něm stojí všechno ostatní, včetně automatizací a AI.

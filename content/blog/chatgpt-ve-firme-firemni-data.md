@@ -1,11 +1,11 @@
 ---
 title: "ChatGPT ve firmě: co smí zaměstnanci vkládat a co ne"
 description: "Lidé ve firmě ChatGPT používají, i když to nevíte. Co do něj smí vložit, co nikdy, co říká GDPR a sedm pravidel pro zaměstnance na jednu stránku."
-date: 2026-12-14
+date: 2026-12-20
 author: Tomáš Andrlík
 category: Data a GDPR
 service: second-brain
-draft: true
+
 ---
 
 Do ChatGPT a jiných AI chatů smí zaměstnanci bez omezení vkládat veřejné a obecné texty, interní dokumenty jen na firemním účtu. Osobní údaje zákazníků a kolegů, mzdy, zdravotní údaje, hesla a cizí obchodní tajemství nepatří do chatu vůbec, ani do firemního. Zákaz to nevyřeší, lidé AI používají dál, jen potichu. Funguje firemní účet a jedna stránka pravidel.

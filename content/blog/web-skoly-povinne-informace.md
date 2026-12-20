@@ -1,11 +1,11 @@
 ---
 title: "Web školy a školky: povinné informace a přístupnost"
 description: "Co musí mít škola a školka na webu, koho se týká zákon o přístupnosti a jak poznat, že web dosluhuje. Kontrolní seznam pro ředitele s odkazy na předpisy."
-date: 2026-12-14
+date: 2026-12-20
 author: Tomáš Andrlík
 category: Weby a hosting
 service: weby-pro-instituce
-draft: true
+
 ---
 
 Na webu školy musí být hlavně to, co ukládá školský zákon (školní vzdělávací program, školní řád, u základních a středních škol výroční zpráva) a co ukládá zákon o svobodném přístupu k informacím, pokud je škola veřejnou institucí. Na tenhle povinný obsah se vztahuje zákon o přístupnosti, a to i u soukromých škol, a k webu patří prohlášení o přístupnosti. Níže je kontrolní seznam pro ředitele, který není technik. U každého bodu je odkaz na předpis nebo úřad. Vychází ze znění předpisů k 14. 12. 2026 a nenahrazuje právní radu.
