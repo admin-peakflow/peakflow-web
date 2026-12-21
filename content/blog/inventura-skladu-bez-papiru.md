@@ -1,11 +1,11 @@
 ---
 title: "Inventura skladu bez papíru: průběžně, čtečkou a bez odstávky"
 description: "Jak udělat inventuru skladu, aby netrvala celý víkend: průběžná inventura, sken čtečkou nebo telefonem, schvalování rozdílů a co umí POHODA, Money a ABRA."
-date: 2026-12-14
+date: 2026-12-21
 author: Tomáš Andrlík
 category: Provoz a výroba
 service: sklad
-draft: true
+
 ---
 
 Inventura skladu nemusí znamenat zavřený sklad, papírové soupisy a víkend počítání. Zákon o účetnictví u zásob vedených po druzích nebo místech uložení dovoluje průběžnou inventarizaci, takže sklad můžete počítat po částech během roku. Když se počítá skenem rovnou do účetního programu a rozdíly před zaúčtováním někdo schválí, z roční akce se stane krátká týdenní rutina.

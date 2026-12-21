@@ -1,6 +1,6 @@
 {
   "slug": "migrace-dat",
-  "draft": true,
+  "draft": false,
   "navTitle": "Migrace dat",
   "title": "Migrace dat do nového systému se zkušebním převodem",
   "description": "Migrace dat při změně účetního programu, CRM nebo ERP. Adresář uklidíme, převod zkusíme nanečisto a protokolem doložíme, že počty, saldo i sklad sedí.",
@@ -11,10 +11,24 @@
   "lead": "Měníte účetní program, CRM nebo ERP a nechcete po přepnutí dohledávat, co chybí. Nový systém proto nejdřív běží vedle starého a porovná se s ním. U Dreamy se takhle s původním nástrojem shoduje 6 866 položek feedu.",
   "heroVisual": {
     "kind": "numbers",
-    "items": ["dreamy-feed.polozky", "dreamy-data.varianty"],
+    "items": [
+      "dreamy-feed.polozky",
+      "dreamy-data.varianty"
+    ],
     "note": "Obě čísla jsou z Dreamy a ukazují postup, který používáme i při migraci: dva zdroje porovnat záznam po záznamu. Feed se porovnává s placeným nástrojem, vedle kterého zatím jede, zásoby e-shopu se skladem."
   },
-  "sectionOrder": ["features", "process", "pains", "outcomes", "references", "guarantee", "midCta", "stack", "aiReady", "fit"],
+  "sectionOrder": [
+    "features",
+    "process",
+    "pains",
+    "outcomes",
+    "references",
+    "guarantee",
+    "midCta",
+    "stack",
+    "aiReady",
+    "fit"
+  ],
   "features": {
     "kicker": "Co dostanete do ruky",
     "title": "Pět výstupů, ze kterých je vidět, co se stěhuje a jestli to dorazilo",
@@ -116,7 +130,9 @@
       {
         "key": "dreamy-feed",
         "angle": "Vlastní feed pro srovnávače jede vedle placeného nástroje, dokud se s ním neshoduje každá položka. Teprve potom se přepíná.",
-        "numbers": ["dreamy-feed.polozky"]
+        "numbers": [
+          "dreamy-feed.polozky"
+        ]
       },
       {
         "key": "ecoterm-crm",
@@ -169,7 +185,12 @@
   "stack": {
     "kicker": "Na čem stavíme",
     "title": "Odkud data bereme, kde je ověřujeme a čím je porovnáváme",
-    "principles": ["soubeh", "jenCteni", "vlastnictvi", "log"],
+    "principles": [
+      "soubeh",
+      "jenCteni",
+      "vlastnictvi",
+      "log"
+    ],
     "items": [
       {
         "name": "Python a SQL",
@@ -262,7 +283,12 @@
     }
   ],
   "related": {
-    "landings": ["propojeni-systemu", "crm", "pohoda", "google-workspace"],
+    "landings": [
+      "propojeni-systemu",
+      "crm",
+      "pohoda",
+      "google-workspace"
+    ],
     "articles": [
       "duplicity-v-crm-cisteni-dat",
       "pohoda-money-abra-srovnani",

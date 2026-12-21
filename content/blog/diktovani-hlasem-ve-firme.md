@@ -1,11 +1,11 @@
 ---
 title: "Diktování hlasem ve firmě: zápisy, e-maily a CRM bez přepisování"
 description: "Zápis po schůzce, e-mail, poznámka do CRM: kde diktování hlasem vrací firmě nejvíc času, jak funguje česky, co ohlídat u dat a jak ho zavést v týmu."
-date: 2026-12-14
+date: 2026-12-21
 author: Tomáš Andrlík
 category: Nástroje
 service: ai-asistenti
-draft: true
+
 ---
 
 Diktování hlasem šetří ve firmě nejvíc času tam, kde se dnes hodně píše a málo přemýšlí nad formulací: zápis po schůzce, běžný e-mail, poznámka do CRM, delší zadání pro kolegu nebo pro AI. Česky to funguje, jen je potřeba nastavit jazyk a naučit nástroj jména vašich klientů. Než diktování pustíte do celého týmu, vyjasněte si, kde se firemní data zpracovávají a co se s nimi děje.

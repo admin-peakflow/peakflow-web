@@ -1,11 +1,11 @@
 ---
 title: "E-faktura: od kdy je povinná v Česku, na Slovensku a v EU"
 description: "Je e-faktura povinná a od kdy? Co platí pro českou firmu doma, na Slovensku od 1. 1. 2027 a v EU od roku 2030. A kdy kvůli ní nemusíte měnit vůbec nic."
-date: 2026-12-15
+date: 2026-12-21
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: vytezovani-faktur
-draft: true
+
 ---
 
 E-faktura mezi firmami v Česku povinná není a termín nikdo nevyhlásil. Na Slovensku platí od 1. 1. 2027 pro tamní plátce DPH, v celé EU přijde u přeshraničních obchodů mezi firmami od 1. 7. 2030. Kdo fakturuje jen v Česku, zatím nemusí měnit nic.
