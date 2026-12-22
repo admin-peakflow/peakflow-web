@@ -1,11 +1,11 @@
 ---
 title: "Rozpis směn podle zákoníku práce: lhůty, limity a co hlídat"
 description: "Kolik dní předem musí lidé znát rozpis směn, jak dlouhá smí být směna, kolik odpočinku dát a co platí u DPP a DPČ. S paragrafy, ověřeno 15. 12. 2026."
-date: 2026-12-15
+date: 2026-12-22
 author: Tomáš Andrlík
 category: Provoz a výroba
 service: planovani-smen
-draft: true
+
 ---
 
 Rozpis směn musí být podle zákoníku práce písemný a lidé ho musí znát nejpozději 2 týdny předem, u konta pracovní doby 1 týden a u dohod (DPP, DPČ) 3 dny, pokud se se zaměstnancem nedohodnete jinak. Směna smí mít nejvýš 12 hodin, přestávka přijde nejpozději po 6 hodinách práce a mezi směnami musí být zpravidla aspoň 11 hodin odpočinku. Níž najdete tahák s paragrafy a rozdělení na to, co může hlídat systém a co zůstává na vedoucím.

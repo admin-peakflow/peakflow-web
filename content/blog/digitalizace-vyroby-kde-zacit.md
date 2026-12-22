@@ -1,11 +1,11 @@
 ---
 title: "Digitalizace výroby v menší firmě: kde začít a co počká"
 description: "Digitalizace výroby v menší firmě nezačíná roboty. Zakázky, materiál, hlášení práce, kontroly a směny: v jakém pořadí začít a co si předem spočítat."
-date: 2026-12-14
+date: 2026-12-22
 author: Tomáš Andrlík
 category: Provoz a výroba
 service: pro-vyrobni-firmy
-draft: true
+
 ---
 
 Digitalizace výroby v menší firmě začíná u papírů a tabulek kolem výroby, ne u robotů a senzorů. Nejvíc času se ztrácí mezi zakázkou, materiálem, hlášením hotové práce, kontrolou a expedicí, protože se tam stejný údaj píše několikrát. Začněte tím místem, kde se dnes nejvíc přepisuje, a stroje nechte na později.

@@ -1,11 +1,11 @@
 ---
 title: "Přechod na jiný účetní program: co převést a kdy přepnout"
 description: "Co se při změně účetního programu převede a co zůstane v archivu, kdy přepnout a jak ověřit saldo a sklad dřív, než zákazníkům odejdou špatné upomínky."
-date: 2026-12-15
+date: 2026-12-22
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: migrace-dat
-draft: true
+
 ---
 
 Při přechodu na jiný účetní program se obvykle převádí adresář, skladové karty, ceník, neuhrazené faktury a počáteční stavy. Starší roky a část dokladů zůstávají ve starém programu, který si necháte jako archiv. Nejlépe se přepíná k začátku účetního období, a když to nejde, aspoň k prvnímu dni měsíce. Hotovo je teprve ve chvíli, kdy vám s účetní sedí saldo, stav skladu a počty záznamů ve starém i novém programu.

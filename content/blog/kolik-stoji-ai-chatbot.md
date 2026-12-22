@@ -1,11 +1,11 @@
 ---
 title: "Kolik stojí AI chatbot a AI asistent: z čeho se cena skládá"
 description: "Kolik stojí AI chatbot na web a firemní AI asistent: co platíte jednou, co měsíčně a kolik dotazů musí vyřídit, aby se vrátil. S cenami hotových služeb."
-date: 2026-12-14
+date: 2026-12-22
 author: Tomáš Andrlík
 category: Kolik to stojí
 service: ai-asistenti
-draft: true
+
 ---
 
 AI chatbot stojí od necelého dolaru za vyřešenou konverzaci u hotové služby, přes licenci kolem 18 eur měsíčně za uživatele u AI v kancelářském balíku, až po jednorázovou stavbu na míru, kde provoz AI v našem příkladu vychází kolem 70 haléřů za rozhovor. Rozpočet má tři části: jednorázovou (podklady, stavba, napojení na CRM nebo e-shop), měsíční provoz a údržbu podkladů, na kterou se zapomíná nejčastěji. Jestli se vyplatí, spočítáte z počtu dotazů, které asistent měsíčně vyřídí místo člověka.
