@@ -1,11 +1,11 @@
 ---
 title: "Propojení Money S3 s e-shopem: co umí konektor a kdy nestačí"
 description: "Money S3 propojí s e-shopem konektor za 3 990 Kč ročně bez DPH, výměnu dat ale spouštíte ručně. Co doplnit a kdy přejít na Money ERP. Stav k 14. 12. 2026."
-date: 2026-12-14
+date: 2026-12-23
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: propojeni-systemu
-draft: true
+
 ---
 
 Money S3 se s e-shopem propojí modulem E-shop konektor od výrobce: zboží, ceny a zásoby jdou z Money na e-shop, objednávky a zákazníci zpátky do Money. Jenže v základu se výměna dat spouští ručně tlačítkem. Aby běžela sama, potřebujete další modul, a co konektor nepokryje (CRM, druhý systém, vlastní pravidla), se doplňuje na míru.

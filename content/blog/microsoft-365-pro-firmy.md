@@ -1,11 +1,11 @@
 ---
 title: "Microsoft 365 pro firmy: co umí kromě Wordu a Outlooku"
 description: "Platíte Microsoft 365 a používáte jen poštu a Word? Co je v tarifech Business v ceně, kolik stojí (ceník k 14. 12. 2026) a čím začít, než přijde AI."
-date: 2026-12-14
+date: 2026-12-23
 author: Tomáš Andrlík
 category: Nástroje
 service: automatizace
-draft: true
+
 ---
 
 Microsoft 365 pro firmy je víc než Word, Excel a Outlook. Už v nejlevnějším tarifu Business máte týmové weby na SharePointu, Teams, formuláře, rezervace schůzek, plánování úkolů, AI chat a jednoduché automatizace. Většina firem z toho používá poštu a dokumenty v přílohách. Nejvíc z licence dostanete, když nejdřív uklidíte soubory a účty, protože na nich stojí automatizace i AI.

@@ -1,11 +1,11 @@
 ---
 title: "Raynet a POHODA: jak propojit CRM s fakturací a úhradami"
 description: "Propojení Raynetu s POHODOU bez opisování faktur: co si mají systémy předávat, kdy stačí doplněk zdarma a proč obchodník pořád nevidí, kdo zaplatil."
-date: 2026-12-14
+date: 2026-12-23
 author: Tomáš Andrlík
 category: CRM a Raynet
 service: raynet
-draft: true
+
 ---
 
 Propojení Raynetu s POHODOU má jediný úkol: aby se nic nepsalo dvakrát. Vyhraný obchod jde z Raynetu do POHODY jako podklad pro fakturu a zpátky do Raynetu se vrací, co je vyfakturované a zaplacené. Jestli vám na to stačí hotový doplněk, nebo potřebujete propojení na míru, rozhodují zálohy, dobropisy, číselné řady a stav vašeho adresáře.

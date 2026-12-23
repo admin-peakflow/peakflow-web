@@ -1,11 +1,11 @@
 ---
 title: "Kolik stojí skladový systém: modul, WMS, nebo na míru"
 description: "Sklad často už platíte v účetním programu. Kdy stačí modul, kdy má smysl WMS a co stojí čtečky, štítky, zavedení a napojení. S výpočtem pro váš sklad."
-date: 2026-12-14
+date: 2026-12-23
 author: Tomáš Andrlík
 category: Kolik to stojí
 service: sklad
-draft: true
+
 ---
 
 Kolik stojí skladový systém, záleží hlavně na tom, co už platíte. Sklad bývá součástí licence účetního programu, takže první položka rozpočtu často vychází nula a peníze jdou do čteček, štítků, zavedení a napojení na e-shop. Krabicový skladový systém (WMS) nebo řešení na míru se vyplatí až ve chvíli, kdy vás nepořádek ve skladu stojí ročně víc než jejich pořízení a provoz.
