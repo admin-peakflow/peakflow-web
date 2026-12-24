@@ -1,11 +1,11 @@
 ---
 title: "DPP elektronicky: jak uzavřít dohodu online a stihnout přihlášku"
 description: "DPP jde uzavřít elektronicky. Co musí firma splnit, kam poslat vyhotovení, jak běží 7 dní na odstoupení a kdy přihlásit brigádníka na ČSSZ před nástupem."
-date: 2026-12-14
+date: 2026-12-24
 author: Tomáš Andrlík
 category: Automatizace
 service: nabor-a-onboarding
-draft: true
+
 ---
 
 Dohodu o provedení práce jde uzavřít elektronicky. Zákoník práce to výslovně dovoluje, ale firma pak musí poslat podepsané vyhotovení na soukromý e-mail brigádníka a počítat s tím, že od dohody může do 7 dnů odstoupit. A protože se od července 2026 přihlašuje na ČSSZ před nástupem i brigádník na DPP, musí být dohoda hotová o pár dní dřív, než člověk přijde na první směnu.

@@ -1,11 +1,11 @@
 ---
 title: "Evidence šarží a expirací ve skladu: jak vydávat podle FEFO"
 description: "Evidence šarží a expirací ve skladu: zápis při příjmu, výdej podle FEFO, co umí POHODA, Money S3 a ABRA a kolik vás stojí zboží propadlé v regálu."
-date: 2026-12-15
+date: 2026-12-24
 author: Tomáš Andrlík
 category: Provoz a výroba
 service: sklad
-draft: true
+
 ---
 
 Evidence šarží stojí na jedné věci: šarže a datum expirace se zapíšou už při příjmu, jinak je později nic nedohledá. Když je zápis na příjmu, může sklad vydávat podle FEFO, tedy nejdřív to, co nejdřív propadne, a každý týden ukázat, co v regálu brzy expiruje. POHODA, Money S3 i ABRA šarže a expirace umí. Ve většině firem ale vázne zápis a pravidelný pohled do přehledu, ne program.

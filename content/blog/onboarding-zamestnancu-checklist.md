@@ -1,11 +1,11 @@
 ---
 title: "Onboarding zaměstnanců: checklist od podpisu smlouvy po 90. den"
 description: "Onboarding zaměstnanců krok za krokem: co stihnout před nástupem, první den a do 90. dne, kdo to dělá a co jde předat systému. Včetně přihlášky na ČSSZ."
-date: 2026-12-14
+date: 2026-12-24
 author: Tomáš Andrlík
 category: Automatizace
 service: nabor-a-onboarding
-draft: true
+
 ---
 
 Onboarding zaměstnanců má čtyři úseky. Nástup nového zaměstnance se připravuje předem (smlouva, údaje pro mzdy, přihláška na ČSSZ), pak přijde první den (účty, vybavení, školení BOZP), prvních 90 dní (úkoly a zpětná vazba od vedoucího) a nakonec odchod. U každého kroku níže najdete, kdo ho dělá, dokdy a jestli ho může připravit systém. Zákonné povinnosti odkazují přímo na zákon nebo úřad.

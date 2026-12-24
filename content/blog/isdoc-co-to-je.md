@@ -1,11 +1,11 @@
 ---
 title: "ISDOC: co to je a jak s ním přestat přepisovat faktury"
 description: "Co je ISDOC, jak poznáte, že vám už chodí v PDF, co s ním umí POHODA, Money a ABRA a kdy stačí místo vytěžování. Faktury se načtou samy, bez přepisování."
-date: 2026-12-15
+date: 2026-12-24
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: vytezovani-faktur
-draft: true
+
 ---
 
 ISDOC je český formát elektronické faktury: soubor, ve kterém jsou údaje z faktury uložené jako data, takže je účetní program načte sám a nikdo nic neopisuje. Často ho už dostáváte schovaný v PDF od dodavatele, jen ho nikdo nenačítá. Stačí ho začít používat a u části faktur přepisování skončí bez jakékoli AI.
