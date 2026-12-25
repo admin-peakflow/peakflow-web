@@ -1,11 +1,11 @@
 ---
 title: "Make vs Power Automate: kdy stačí a kdy chtít řešení na míru"
 description: "Make, Power Automate, nebo Zapier? Co stojí podle veřejných ceníků, kde narážejí, když firma roste, a podle čeho poznat, že je čas na řešení na míru."
-date: 2026-12-14
+date: 2026-12-25
 author: Tomáš Andrlík
 category: Nástroje
 service: automatizace
-draft: true
+
 ---
 
 Hotový nástroj typu Make, Power Automate nebo Zapier firmě stačí, když automatizace propojuje pár běžných aplikací, běží podle jasných pravidel a ve firmě je někdo, kdo ji bude hlídat. Řešení na míru se vyplatí tam, kde automatizace drží důležitý proces, musí si poradit s výjimkami a nesmí přestat fungovat ve chvíli, kdy odejde člověk, který ji naklikal. Rozhoduje méně cena licence a víc to, kdo ponese odpovědnost, až se něco pokazí.

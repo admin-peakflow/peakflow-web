@@ -1,11 +1,11 @@
 ---
 title: "Docházkový systém pro firmu: čipy, aplikace, nebo telefon?"
 description: "Docházkový systém vyberte podle provozu: terminál s čipy, aplikace v mobilu, nebo docházka u zakázek. Co chce zákoník práce a jak dostat hodiny do mezd."
-date: 2026-12-14
+date: 2026-12-25
 author: Tomáš Andrlík
 category: Provoz a výroba
 service: planovani-smen
-draft: true
+
 ---
 
 Docházkový systém vybírejte podle provozu a podle toho, kam mají hodiny dál putovat. Terminál s čipy se hodí do jedné haly s pevnými směnami. Samostatná docházková aplikace v mobilu tam, kde lidé začínají práci jinde než ve firmě. A docházka jako součást provozního systému tam, kde z hodin potřebujete i mzdy, zakázky a směny. Čím si lidé pípnou, je až druhá otázka.

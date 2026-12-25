@@ -1,11 +1,11 @@
 ---
 title: "Automatické prodloužení smlouvy: jak uhlídat výpovědní lhůty"
 description: "Hlídáte konec smlouvy? To je špatné datum. Jak spočítat poslední den pro výpověď, co si u smluv zapsat a kdy přehled v Excelu přestává stačit."
-date: 2026-12-14
+date: 2026-12-25
 author: Tomáš Andrlík
 category: Automatizace
 service: evidence-smluv
-draft: true
+
 ---
 
 Automatické prodloužení smlouvy uhlídáte jen tehdy, když nehlídáte konec smlouvy, ale poslední den, kdy musí výpověď dojít druhé straně. Ten den ve smlouvě obvykle napsaný není, musíte si ho dopočítat a odečíst ještě čas na doručení. Do dvou desítek smluv to zvládne dobře nastavená tabulka se sdíleným kalendářem, nad tím se vyplatí evidence, která termíny hlídá sama.

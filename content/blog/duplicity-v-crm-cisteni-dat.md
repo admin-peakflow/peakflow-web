@@ -1,11 +1,11 @@
 ---
 title: "Duplicity v CRM a adresáři: čištění dat krok za krokem"
 description: "Stejná firma v CRM třikrát? Podle čeho duplicity párovat, co neslučovat naslepo, jak ověřit IČO v ARES a plátce DPH a jak zabránit návratu nepořádku."
-date: 2026-12-15
+date: 2026-12-25
 author: Tomáš Andrlík
 category: Data a GDPR
 service: migrace-dat
-draft: true
+
 ---
 
 Čištění dat v CRM a účetním adresáři začíná párováním podle IČO, teprve potom podle e-mailu, telefonu a adresy. Údaje pak ověříte ve veřejných rejstřících a sporné dvojice před sloučením projde člověk. A aby se nepořádek nevrátil, potřebujete pravidla zadávání a pravidelnou kontrolu, ne jednorázovou brigádu.
