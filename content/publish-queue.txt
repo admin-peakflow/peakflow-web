@@ -107,3 +107,4 @@ blog/web-ordinace-povinne-informace
 blog/prechod-na-shoptet
 blog/automatizace-zakaznicke-podpory
 blog/mapovani-procesu
+blog/planovani-vyroby
