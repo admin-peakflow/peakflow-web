@@ -1,11 +1,11 @@
 ---
 title: "Kontrolní list ve výrobě: z papíru do telefonu u linky"
 description: "Papírový kontrolní list ve výrobě se dopisuje na konci směny. Co má mít digitální list u linky, jak nastavit limity a upozornění a co z toho má audit."
-date: 2026-12-14
+date: 2026-12-26
 author: Tomáš Andrlík
 category: Provoz a výroba
 service: kontrola-kvality
-draft: true
+
 ---
 
 Kontrolní list ve výrobě převedete do telefonu tak, že papírový formulář přepíšete na pár polí s limity, které pracovník vyplní přímo u stroje. Hodnota mimo toleranci se ozve hned, čas a autor se zapíšou samy a před auditem nic nehledáte v šanonech. Je to nejmenší první krok v kvalitě a dá se začít jednou linkou.

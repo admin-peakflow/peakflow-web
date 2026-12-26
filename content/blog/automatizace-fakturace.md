@@ -1,11 +1,11 @@
 ---
 title: "Automatizace fakturace: vystavení, upomínky a párování plateb"
 description: "Od hotové práce po zaplacenou fakturu: vystavení ze zakázky, odeslání, párování plateb a upomínky. Co umí POHODA, Money a ABRA samy a co doplnit."
-date: 2026-12-15
+date: 2026-12-26
 author: Tomáš Andrlík
 category: Automatizace
 service: automatizace
-draft: true
+
 ---
 
 Automatizace fakturace na straně vydaných faktur znamená, že faktura vznikne z dat zakázky, sama odejde odběrateli, platba se k ní sama spáruje a na nezaplacenou přijde upomínka bez toho, aby ji někdo hlídal v tabulce. Velkou část z toho umí účetní programy samy, jen ji firmy často nemají zapnutou. Doplňuje se hlavně to, co leží mimo účetnictví: hotová práce, která se do faktury nedostane včas, a informace o zaplacení, která se nedostane zpátky k obchodu.

@@ -1,11 +1,11 @@
 ---
 title: "Sledovatelnost potravin: jak dohledat šarži krok zpět a vpřed"
 description: "Sledovatelnost potravin: co chce článek 18, kde se šarže ve výrobě ztrácí a jak cvičným stažením zjistit, jestli ji dohledáte za minuty, nebo za dny."
-date: 2026-12-14
+date: 2026-12-26
 author: Tomáš Andrlík
 category: Provoz a výroba
 service: kontrola-kvality
-draft: true
+
 ---
 
 Sledovatelnost potravin (říká se jí i dohledatelnost) znamená, že u každé šarže víte, od koho jste suroviny dostali (krok zpět) a komu jste výrobek dodali (krok vpřed). Evropské nařízení to po výrobcích i balírnách chce od roku 2005. Jestli dohledání zabere deset minut, nebo dva dny, ale nerozhoduje předpis. Rozhoduje to, jestli se šarže zapisuje na příjmu, ve výrobě i na expedici, a hlavně jestli mezi těmi zápisy existuje vazba.

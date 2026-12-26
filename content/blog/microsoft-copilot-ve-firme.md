@@ -1,11 +1,11 @@
 ---
 title: "Microsoft Copilot pro firmy: co umí, kolik stojí a kdy nestačí"
 description: "Microsoft Copilot pro firmy: co umí v Outlooku, Wordu a Teams, cena 18,20 € za uživatele měsíčně, co si předem uklidit v právech a kdy vám stačit nebude."
-date: 2026-12-14
+date: 2026-12-26
 author: Tomáš Andrlík
 category: AI ve firmě
 service: ai-asistenti
-draft: true
+
 ---
 
 Microsoft 365 Copilot je AI asistent přímo v Outlooku, Wordu, Excelu, PowerPointu a Teams, který pracuje s vaší poštou, soubory a schůzkami. Podle ceníku Microsoftu stojí 18,20 € bez DPH za uživatele a měsíc při roční smlouvě. Dobře slouží tam, kde práce žije v Microsoft 365. Na CRM, účetnictví nebo ERP mimo Microsoft sám nedosáhne a s nepořádkem v právech k souborům vám nepomůže, spíš ho zviditelní.
