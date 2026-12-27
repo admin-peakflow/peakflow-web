@@ -1,11 +1,11 @@
 ---
 title: "Firemní e-mailový podpis: jednotně v Gmailu i Outlooku"
 description: "Jak nasadit firemní e-mailový podpis v Google Workspace a Microsoft 365, co do něj patří ze zákona, proč se rozpadá na mobilu a kdy stačí šablona."
-date: 2026-12-14
+date: 2026-12-27
 author: Tomáš Andrlík
 category: Nástroje
 service: google-workspace
-draft: true
+
 ---
 
 Firemní e-mailový podpis jde v Google Workspace i Microsoft 365 nastavit centrálně, takže ho lidé nemusí vkládat ručně a změna loga nebo adresy se udělá na jednom místě. Ani jeden systém to ale neumí dokonale: Google přidá jednotnou patičku jen jako text bez HTML, Microsoft přidá podpis až na serveru a obrázek do něj jde dát jen odkazem. A když jste tři, je nejrychlejší šablona, kterou si každý vloží sám.

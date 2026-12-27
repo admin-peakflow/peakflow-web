@@ -1,11 +1,11 @@
 ---
 title: "Raynet reporty: co umí vestavěné přehledy a kdy nestačí"
 description: "Co ukážou vestavěné reporty a analýzy v Raynetu, proč čísla nesedí s účetnictvím a kdy už potřebujete jeden přehled nad CRM, účetnictvím a e-shopem."
-date: 2026-12-14
+date: 2026-12-27
 author: Tomáš Andrlík
 category: CRM a Raynet
 service: reporting
-draft: true
+
 ---
 
 Raynet reporty pokryjí většinu toho, co obchodní ředitel potřebuje vědět o obchodu: pipeline, odhad prodeje, výkon obchodníků, aktivity i ziskovost obchodních případů. Končí tam, kde začínají data z jiných systémů. Úhrady, skutečnou marži z účetnictví ani objednávky z e-shopu v nich neuvidíte, a pokud je chcete vedle čísel z CRM, potřebujete přehled nad víc systémy.

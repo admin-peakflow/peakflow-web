@@ -1,11 +1,11 @@
 ---
 title: "Předávací protokol elektronicky: podpis zákazníka v telefonu"
 description: "Papírový protokol se vrací po týdnu a faktura čeká. Jak ho nahradit podpisem na displeji, co v něm má být a jak z něj vznikne podklad k faktuře ten samý den."
-date: 2026-12-14
+date: 2026-12-27
 author: Tomáš Andrlík
 category: Automatizace
 service: pro-montazni-firmy
-draft: true
+
 ---
 
 Předávací protokol elektronicky znamená, že technik ho vyplní v telefonu nebo tabletu přímo u zákazníka, zákazník podepíše prstem na displeji a protokol je u zakázky dřív, než technik nastartuje auto. Zákazník dostane kopii e-mailem a kancelář může fakturovat ještě ten den. U běžných předávacích a servisních protokolů takový podpis obvykle stačí. Kde nestačí, řekneme taky.

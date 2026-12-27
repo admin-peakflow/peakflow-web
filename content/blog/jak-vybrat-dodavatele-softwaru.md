@@ -1,11 +1,11 @@
 ---
 title: "Jak vybrat dodavatele softwaru: na co se ptát před podpisem"
 description: "Jak vybrat dodavatele softwaru na míru a nenechat se zamknout: komu patří kód a data, co znamená hotovo a co si odnesete, když spolupráce skončí."
-date: 2026-12-14
+date: 2026-12-27
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: erp
-draft: true
+
 ---
 
 Dodavatele softwaru na míru nevybírejte podle prezentace, ale podle odpovědí na pár nepříjemných otázek: komu bude patřit kód a data, co přesně znamená „hotovo“, jak se platí, kdo bude systém opravovat a co se stane, když spolupráce skončí. Kdo na ně odpoví konkrétně a písemně, je dobrý kandidát. Kdo uhýbá, toho za rok budete řešit vy.
