@@ -1,6 +1,6 @@
 {
   "slug": "pro-vyrobce-potravin",
-  "draft": true,
+  "draft": false,
   "navTitle": "Pro výrobce potravin",
   "title": "Software pro výrobce potravin z vlastní balírny",
   "description": "Software pro výrobce potravin, který sami používáme v balírně PackLabs: hygienické kontroly a příjem materiálu v telefonu. Šarže dál vede váš účetní program.",
@@ -14,11 +14,26 @@
     "title": "Kontroly HACCP · úterý 8. 12.",
     "meta": "zapsáno v telefonu u linky a ve skladu",
     "rows": [
-      ["Sanitace linky 2 po ranní směně", "13:52 · potvrdila vedoucí směny"],
-      ["Chladicí box 1", "3,4 °C v 9:00 · v limitu"],
-      ["Chladicí box 3", "7,8 °C v 11:00 · nad limitem"],
-      ["Příjem mouky, dodací list", "fotka uložena · šarže M-1187"],
-      ["Lapače škůdců", "týdenní kontrola, lhůta zítra"]
+      [
+        "Sanitace linky 2 po ranní směně",
+        "13:52 · potvrdila vedoucí směny"
+      ],
+      [
+        "Chladicí box 1",
+        "3,4 °C v 9:00 · v limitu"
+      ],
+      [
+        "Chladicí box 3",
+        "7,8 °C v 11:00 · nad limitem"
+      ],
+      [
+        "Příjem mouky, dodací list",
+        "fotka uložena · šarže M-1187"
+      ],
+      [
+        "Lapače škůdců",
+        "týdenní kontrola, lhůta zítra"
+      ]
     ],
     "highlight": "Box 3 má limit 5 °C. Záznam čeká na nápravné opatření a podpis vedoucí směny.",
     "sampleLabel": "ukázka s vymyšlenými daty"
@@ -32,7 +47,9 @@
       {
         "key": "packlabs-app",
         "angle": "Stejnou aplikací si lidé v balírně zapisují docházku a příjem materiálu. Na obrázku je obrazovka Kontroly se třemi úkoly: úklid po směně, týdenní obchůzka lapačů a denní teplota ve skladu.",
-        "numbers": ["packlabs-app.oblasti"],
+        "numbers": [
+          "packlabs-app.oblasti"
+        ],
         "image": "/aplikace/packlabsapp-v2-kontroly.webp"
       }
     ],
@@ -178,7 +195,11 @@
   "stack": {
     "kicker": "Na čem stavíme",
     "title": "Na čem PackLabsApp běží a kam se napojí",
-    "principles": ["log", "role", "zalohy"],
+    "principles": [
+      "log",
+      "role",
+      "zalohy"
+    ],
     "items": [
       {
         "name": "Cloudflare (Workers a D1)",
@@ -269,7 +290,12 @@
     }
   ],
   "related": {
-    "landings": ["kontrola-kvality", "sklad", "planovani-smen", "pro-vyrobni-firmy"],
+    "landings": [
+      "kontrola-kvality",
+      "sklad",
+      "planovani-smen",
+      "pro-vyrobni-firmy"
+    ],
     "articles": [
       "sledovatelnost-potravin-sarze",
       "sarze-a-expirace-ve-skladu",

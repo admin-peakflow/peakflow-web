@@ -1,11 +1,11 @@
 ---
 title: "8D report a evidence neshod bez Excelu a hledání v e-mailech"
 description: "Fotka v telefonu mistra, šarže na papíře, opatření bez jména. Jaká data musí vzniknout u stroje, aby 8D report pro zákazníka nevznikal týden."
-date: 2026-12-14
+date: 2026-12-28
 author: Tomáš Andrlík
 category: Provoz a výroba
 service: kontrola-kvality
-draft: true
+
 ---
 
 8D report se skládá týden hlavně proto, že podklady k němu leží každý jinde: fotka v telefonu mistra, množství v e-mailu, šarže na papírovém štítku, opatření v zápisu z porady. Když se neshoda zapíše u stroje i s fotkou, množstvím a šarží a každé opatření dostane vlastníka a termín, je report z velké části hotový dřív, než si ho zákazník vyžádá.

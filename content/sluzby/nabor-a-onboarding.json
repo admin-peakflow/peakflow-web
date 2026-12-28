@@ -1,6 +1,6 @@
 {
   "slug": "nabor-a-onboarding",
-  "draft": true,
+  "draft": false,
   "navTitle": "Nábor a onboarding",
   "title": "Nábor a onboarding zaměstnanců bez opisování údajů",
   "description": "Nábor a onboarding zaměstnanců: dohoda o provedení práce vznikne z přihlášky, školení BOZP nováček podepíše v telefonu, i ukrajinsky. O lidech rozhodujete vy.",
@@ -116,11 +116,26 @@
         "title": "Dohoda o provedení práce · koncept",
         "meta": "vyplněno z přihlášky 9. 12., vzor od vašeho advokáta",
         "rows": [
-          ["Zaměstnanec", "Olena Kovalenko, nar. 14. 3. 1994"],
-          ["Druh práce", "balení a kompletace zboží"],
-          ["Rozsah", "nejvýše 300 hodin v kalendářním roce"],
-          ["Odměna", "190 Kč za hodinu"],
-          ["Vyhotovení odeslat na", "soukromý e-mail uvedený v přihlášce"]
+          [
+            "Zaměstnanec",
+            "Olena Kovalenko, nar. 14. 3. 1994"
+          ],
+          [
+            "Druh práce",
+            "balení a kompletace zboží"
+          ],
+          [
+            "Rozsah",
+            "nejvýše 300 hodin v kalendářním roce"
+          ],
+          [
+            "Odměna",
+            "190 Kč za hodinu"
+          ],
+          [
+            "Vyhotovení odeslat na",
+            "soukromý e-mail uvedený v přihlášce"
+          ]
         ],
         "highlight": "Chybí číslo zdravotní pojišťovny. Uchazečka dostala výzvu k doplnění, dohoda zatím k podpisu neodešla."
       },
@@ -128,9 +143,18 @@
         "title": "Záznam o proškolení",
         "meta": "Olena Kovalenko · rozhraní v ukrajinštině",
         "rows": [
-          ["Školení BOZP pro balírnu", "podepsáno prstem 15. 12. v 7:12"],
-          ["Provozní řád a hygiena", "podepsáno prstem 15. 12. v 7:20"],
-          ["Obsluha páskovačky", "čeká, proškolí vedoucí směny"]
+          [
+            "Školení BOZP pro balírnu",
+            "podepsáno prstem 15. 12. v 7:12"
+          ],
+          [
+            "Provozní řád a hygiena",
+            "podepsáno prstem 15. 12. v 7:20"
+          ],
+          [
+            "Obsluha páskovačky",
+            "čeká, proškolí vedoucí směny"
+          ]
         ],
         "highlight": "Na páskovačku smí až po podpisu posledního školení. Vedoucí směny to vidí u jejího jména."
       }
@@ -144,7 +168,9 @@
       {
         "key": "packlabs-app",
         "angle": "V PackLabsApp má provoz docházku i směny. Nováček v ní podepíše školení BOZP na displeji a jazyk si přepne na ukrajinštinu.",
-        "numbers": ["packlabs-app.jazyky"],
+        "numbers": [
+          "packlabs-app.jazyky"
+        ],
         "image": "/aplikace/packlabsapp-v2-dnes.webp"
       },
       {
@@ -201,7 +227,11 @@
     "kicker": "Na čem stavíme",
     "title": "Pod náborem zůstanou vaše nástroje",
     "intro": "Nový program pro personalistiku nekupujete. Nábor postavíme nad e-mailem, kalendářem a mzdovým programem, které už máte. Přihlášku na úřady dál podává účetní.",
-    "principles": ["role", "log", "vlastnictvi"],
+    "principles": [
+      "role",
+      "log",
+      "vlastnictvi"
+    ],
     "items": [
       {
         "name": "Provozní aplikace v telefonu",
@@ -282,7 +312,12 @@
     }
   ],
   "related": {
-    "landings": ["planovani-smen", "elektronicky-podpis", "ai-asistenti", "sprava-google-workspace"],
+    "landings": [
+      "planovani-smen",
+      "elektronicky-podpis",
+      "ai-asistenti",
+      "sprava-google-workspace"
+    ],
     "articles": [
       "onboarding-zamestnancu-checklist",
       "dpp-elektronicky",
