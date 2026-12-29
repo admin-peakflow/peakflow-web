@@ -23,10 +23,10 @@ export const contact: {
 } = {
   email: "info@peakflow.cz",
   phone: "+420 732 854 316",
-  // Rezervační stránka z Google Kalendáře (Plán schůzek). Až bude, doplnit sem,
-  // nebo nastavit NEXT_PUBLIC_BOOKING_URL a nasadit. Na /kontakt/ se pak
-  // rezervace ukáže jako hlavní cesta a formulář jako záloha.
-  bookingUrl: process.env.NEXT_PUBLIC_BOOKING_URL?.trim() || null,
+  // Rezervační stránka z Google Kalendáře (rozpis schůzek „Úvodní hovor s PeakFlow“,
+  // účet admin@peakflow.cz, PF-1030). NEXT_PUBLIC_BOOKING_URL ji přepíše.
+  bookingUrl:
+    process.env.NEXT_PUBLIC_BOOKING_URL?.trim() || "https://calendar.app.google/YhZLfwfisaKBEFaX8",
 };
 
 /**
