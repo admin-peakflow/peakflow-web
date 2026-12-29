@@ -1,11 +1,11 @@
 ---
 title: "Raynet alternativa: jaká CRM zvážit a kdy u Raynetu zůstat"
 description: "Raynet alternativa: eWay-CRM, Pipedrive, HubSpot, nebo CRM na míru? Ceny k 14. 12. 2026, pět kritérií a upřímně i to, kdy se odchod od Raynetu nevyplatí."
-date: 2026-12-14
+date: 2026-12-29
 author: Tomáš Andrlík
 category: CRM a Raynet
 service: crm
-draft: true
+
 ---
 
 Alternativ k Raynet CRM je několik: české eWay-CRM, zahraniční Pipedrive nebo HubSpot a pro firmy s neobvyklým procesem i CRM na míru. Která dává smysl, záleží na tom, proč od Raynetu chcete odejít. Když je důvodem cena nebo jedna chybějící funkce, změna se často nevyplatí a lepší je Raynet doplnit.

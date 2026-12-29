@@ -1,11 +1,11 @@
 ---
 title: "Inventarizace majetku: jak evidovat firemní majetek a nehledat ho"
 description: "Kdo má který notebook, vrtačku nebo auto? Jak vést evidenci majetku, předávat věci proti podpisu a udělat inventarizaci telefonem. A kdy stačí tabulka."
-date: 2026-12-14
+date: 2026-12-29
 author: Tomáš Andrlík
 category: Provoz a výroba
 service: aplikace-na-miru
-draft: true
+
 ---
 
 Inventarizace majetku se obejde bez dvou dnů obvolávání, když u každého notebooku, vrtačky i auta víte, kde je a kdo ho má. K tomu stačí jeden záznam, štítek s kódem a jméno odpovědného člověka. Roční inventura pak není obcházení kanceláří se seznamem v ruce. Načtete štítek telefonem, potvrdíte stav a jdete dál.

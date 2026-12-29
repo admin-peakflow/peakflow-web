@@ -1,11 +1,11 @@
 ---
 title: "Podklady pro účetní uzávěrku bez lednové honičky"
 description: "Co účetní k roční uzávěrce potřebuje od firmy, proč se podklady v lednu dohledávají týdny a které jde připravovat průběžně: doklady, platby, inventury."
-date: 2026-12-14
+date: 2026-12-29
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: vytezovani-faktur
-draft: true
+
 ---
 
 Podklady pro účetní uzávěrku jsou hlavně kompletní doklady za celý rok, spárované platby, výsledky inventur a odpovědi na otázky, které umí dát jen firma. Lednová honička vzniká tím, že se tohle všechno sbírá najednou na konci roku. Většinu dokladů a párování jde přitom připravovat průběžně, takže v lednu zbydou jen výjimky a rozhodnutí.

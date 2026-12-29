@@ -1,11 +1,11 @@
 ---
 title: "Plán digitalizace firmy na rok 2027: tři procesy a rozpočet"
 description: "Plán digitalizace firmy na rok 2027 na jednu stránku: tři procesy, jeden na čtvrtletí, vlastník, strop rozpočtu z vašich čísel a jasné hotovo."
-date: 2026-12-14
+date: 2026-12-29
 author: Tomáš Andrlík
 category: Automatizace
 service: analyza-procesu
-draft: true
+
 ---
 
 Plán digitalizace firmy na rok 2027 se vejde na jednu stránku: seznam toho, co se v roce 2026 dělalo ručně, tři vybrané procesy, jeden na každé z prvních tří čtvrtletí, a čtvrté čtvrtletí jako rezerva. Ke každému procesu patří jméno člověka, který za něj odpovídá, rozpočet spočítaný z vašich hodin a předem sepsané kritérium, podle kterého poznáte, že je hotovo. Leden je na to dobrý čas jen proto, že máte čerstvá čísla za celý rok.
