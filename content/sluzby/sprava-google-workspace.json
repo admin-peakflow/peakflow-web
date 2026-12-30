@@ -1,6 +1,6 @@
 {
   "slug": "sprava-google-workspace",
-  "draft": true,
+  "draft": false,
   "navTitle": "Správa Google Workspace",
   "title": "Správa Google Workspace pro firmy: účty, práva, licence",
   "description": "Správa Google Workspace: soupis účtů a licencí, odchod zaměstnance podle kontrolního listu, sdílené disky, dvoufázové ověření a pošta, která nekončí ve spamu.",
@@ -14,17 +14,44 @@
     "title": "Odchod zaměstnance · kontrolní list",
     "meta": "obchodník, poslední den pátek 18. 12.",
     "rows": [
-      ["Účet", "zablokovat v pátek v 17:00, odhlásit ze 3 zařízení"],
-      ["Pošta", "přesměrovat na vedoucí obchodu, starou poštu převést do archivu firmy"],
-      ["Soubory", "412 souborů z Mého disku převést na sdílený disk Obchod"],
-      ["Formuláře", "poptávkový formulář a tabulku objednávek převést pod firemní účet"],
-      ["Licence", "uvolnit po převodu dat, roční obnovení je za 41 dní"]
+      [
+        "Účet",
+        "zablokovat v pátek v 17:00, odhlásit ze 3 zařízení"
+      ],
+      [
+        "Pošta",
+        "přesměrovat na vedoucí obchodu, starou poštu převést do archivu firmy"
+      ],
+      [
+        "Soubory",
+        "412 souborů z Mého disku převést na sdílený disk Obchod"
+      ],
+      [
+        "Formuláře",
+        "poptávkový formulář a tabulku objednávek převést pod firemní účet"
+      ],
+      [
+        "Licence",
+        "uvolnit po převodu dat, roční obnovení je za 41 dní"
+      ]
     ],
     "highlight": "Čeká na vedoucí obchodu: 37 jeho souborů otevře kdokoli s odkazem, mezi nimi ceník pro velkoodběratele. Označí, co má zůstat sdílené.",
     "sampleLabel": "ukázka s vymyšlenými daty"
   },
   "sampleLabel": "ukázka s vymyšlenými daty",
-  "sectionOrder": ["proofBar", "features", "process", "pains", "outcomes", "references", "guarantee", "midCta", "stack", "aiReady", "fit"],
+  "sectionOrder": [
+    "proofBar",
+    "features",
+    "process",
+    "pains",
+    "outcomes",
+    "references",
+    "guarantee",
+    "midCta",
+    "stack",
+    "aiReady",
+    "fit"
+  ],
   "proofBar": {
     "note": "Workspace na firemní doméně máme i ve vlastní firmě PackLabs. Účty, sdílené disky a práva si tam spravujeme sami."
   },
@@ -173,7 +200,11 @@
   "stack": {
     "kicker": "Na čem stavíme",
     "title": "Administrace Googlu a záznamy vaší domény",
-    "principles": ["prihlaseni", "role", "log"],
+    "principles": [
+      "prihlaseni",
+      "role",
+      "log"
+    ],
     "items": [
       {
         "name": "Administrátorská konzole Google Workspace",
@@ -268,7 +299,12 @@
     }
   ],
   "related": {
-    "landings": ["google-workspace", "nabor-a-onboarding", "ai-asistenti", "sprava-webu-a-hostingu"],
+    "landings": [
+      "google-workspace",
+      "nabor-a-onboarding",
+      "ai-asistenti",
+      "sprava-webu-a-hostingu"
+    ],
     "articles": [
       "sdilene-disky-google-workspace",
       "gemini-v-google-workspace",

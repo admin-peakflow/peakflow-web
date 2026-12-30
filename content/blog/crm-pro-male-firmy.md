@@ -1,11 +1,11 @@
 ---
 title: "CRM pro malé firmy: kdy stačí tabulka a kdy už ne"
 description: "Potřebuje firma do deseti lidí CRM? Pět signálů, že tabulka nestačí, co má malé CRM umět, kde mají strop verze zdarma a jaký tarif stačí malému týmu."
-date: 2026-12-14
+date: 2026-12-30
 author: Tomáš Andrlík
 category: CRM a Raynet
 service: raynet
-draft: true
+
 ---
 
 CRM pro malé firmy má smysl až ve chvíli, kdy se zákazníci začnou ztrácet mezi lidmi, e-maily a hlavou majitele. Do té doby firmě do deseti lidí s jedním nebo dvěma obchodníky často stačí dobře vedená tabulka a sdílený kalendář. A když už CRM, tak co nejmenší: jeden tarif, pár polí, žádné funkce do zásoby.

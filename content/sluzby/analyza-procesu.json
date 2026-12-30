@@ -1,6 +1,6 @@
 {
   "slug": "analyza-procesu",
-  "draft": true,
+  "draft": false,
   "navTitle": "Analýza procesů",
   "title": "Analýza firemních procesů a katalog automatizací",
   "description": "Analýza firemních procesů: po rozhovorech s vašimi lidmi dostanete katalog automatizací seřazený podle přínosu a s předpoklady u každého odhadu. Patří vám.",
@@ -14,18 +14,48 @@
     "title": "Katalog automatizací · položka 1 ze 14",
     "meta": "obchod a back-office, seřazeno podle přínosu",
     "rows": [
-      ["Proces", "Poptávka z webu a ze schránky info@ do CRM"],
-      ["Jak to běží dnes", "Čtyři obchodníci poptávky ručně opisují, část v CRM nikdy neskončí"],
-      ["Návrh", "Poptávka se v CRM založí jako lead se zdrojem a obchodníkovi přijde upozornění"],
-      ["Zůstává člověku", "První telefonát a rozhodnutí, jestli zakázku vzít"],
-      ["Předpoklady odhadu", "312 poptávek za 90 dní podle exportu z CRM, ručně se opisují 2 z 5"],
-      ["Náročnost", "Malá: propojí se dva systémy, které už máte"]
+      [
+        "Proces",
+        "Poptávka z webu a ze schránky info@ do CRM"
+      ],
+      [
+        "Jak to běží dnes",
+        "Čtyři obchodníci poptávky ručně opisují, část v CRM nikdy neskončí"
+      ],
+      [
+        "Návrh",
+        "Poptávka se v CRM založí jako lead se zdrojem a obchodníkovi přijde upozornění"
+      ],
+      [
+        "Zůstává člověku",
+        "První telefonát a rozhodnutí, jestli zakázku vzít"
+      ],
+      [
+        "Předpoklady odhadu",
+        "312 poptávek za 90 dní podle exportu z CRM, ručně se opisují 2 z 5"
+      ],
+      [
+        "Náročnost",
+        "Malá: propojí se dva systémy, které už máte"
+      ]
     ],
     "highlight": "Doporučení: začít touto položkou. Navazuje na ni položka 4, připomínky k odeslaným nabídkám.",
     "sampleLabel": "ukázka s vymyšlenými daty"
   },
   "sampleLabel": "ukázka s vymyšlenými daty",
-  "sectionOrder": ["proofBar", "features", "process", "pains", "outcomes", "references", "guarantee", "midCta", "stack", "aiReady", "fit"],
+  "sectionOrder": [
+    "proofBar",
+    "features",
+    "process",
+    "pains",
+    "outcomes",
+    "references",
+    "guarantee",
+    "midCta",
+    "stack",
+    "aiReady",
+    "fit"
+  ],
   "proofBar": {
     "note": "Než začneme, znáte cenu, den odevzdání katalogu i jména lidí, se kterými si sedneme."
   },
@@ -180,7 +210,11 @@
     "kicker": "Jak s daty pracujeme",
     "title": "Žádný nový software, jen rozhovory a čísla z vašich programů",
     "intro": "Na analýzu nic neinstalujeme. Vystačíme s tím, co vaši lidé řeknou a co je vidět v exportech.",
-    "principles": ["jenCteni", "vlastnictvi", "role"],
+    "principles": [
+      "jenCteni",
+      "vlastnictvi",
+      "role"
+    ],
     "items": [
       {
         "name": "Rozhovory u stolu",
@@ -281,8 +315,17 @@
     }
   ],
   "related": {
-    "landings": ["automatizace", "second-brain", "crm", "erp"],
-    "articles": ["co-automatizovat-ve-firme", "kolik-stoji-automatizace", "jak-vybrat-dodavatele-softwaru"]
+    "landings": [
+      "automatizace",
+      "second-brain",
+      "crm",
+      "erp"
+    ],
+    "articles": [
+      "co-automatizovat-ve-firme",
+      "kolik-stoji-automatizace",
+      "jak-vybrat-dodavatele-softwaru"
+    ]
   },
   "cta": {
     "title": "Napište, v čem dnes pracujete a kde se nejvíc opisuje",

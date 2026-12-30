@@ -1,11 +1,11 @@
 ---
 title: "Import dat do Raynetu: z Excelu a starého CRM bez duplicit"
 description: "Co jde do Raynetu nahrát z Excelu a co ne, jak připravit firmy a kontakty, vyhnout se duplicitám a po importu ověřit, že nic nechybí. Ověřeno 12/2026."
-date: 2026-12-15
+date: 2026-12-30
 author: Tomáš Andrlík
 category: CRM a Raynet
 service: raynet
-draft: true
+
 ---
 
 Import dat do Raynetu zvládnete z Excelu přes šablony XLSX, které Raynet nabízí pro klienty a osoby, leady a produkty. Obchodní případy, e-maily a přílohy přes šablonu nepřenesete. Aby import nenadělal duplicity, připravte tabulku s jednou firmou na řádek a IČO jako klíčem, pusťte nejdřív malý vzorek a po importu porovnejte počty se zdrojem.
