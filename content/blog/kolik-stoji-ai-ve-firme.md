@@ -1,11 +1,11 @@
 ---
 title: "Kolik stojí AI ve firmě: předplatné, provoz a čas lidí"
 description: "Kolik stojí AI ve firmě: ChatGPT od 21 €, Claude od 20 USD, Copilot 18,20 € na uživatele (k 14. 12. 2026) a proč licence nejsou největší položka."
-date: 2026-12-14
+date: 2026-12-31
 author: Tomáš Andrlík
 category: Kolik to stojí
 service: second-brain
-draft: true
+
 ---
 
 AI ve firmě stojí tři druhy peněz. Předplatné na uživatele: ChatGPT Business od 21 €, Claude Team od 20 USD a Microsoft 365 Copilot Business 18,20 € za člověka a měsíc (k 14. 12. 2026), Gemini je v ceně Google Workspace Business. Platbu za spotřebu u vlastních asistentů a automatizací. A čas vašich lidí na zavedení, pravidla a kontrolu. V našem příkladu pro firmu s 20 lidmi vyjde nejdráž třetí položka, i když ji nikdo nefakturuje.

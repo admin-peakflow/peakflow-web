@@ -1,11 +1,11 @@
 ---
 title: "Smlouva o dílo na software: co v ní má být, než podepíšete"
 description: "Smlouva o dílo na software očima objednatele: osm věcí, které v ní musí být. Akceptace, změny a cena, záruka, práva ke kódu, data a ukončení."
-date: 2026-12-14
+date: 2026-12-31
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: erp
-draft: true
+
 ---
 
 Smlouva o dílo na software (často se jmenuje smlouva na vývoj softwaru nebo smlouva o vývoji aplikace) má objednateli dát odpověď na osm otázek: co přesně se dodává, po jakých etapách, podle čeho se pozná, že je to hotové, kolik to stojí a co se stane se změnami, kdo opravuje chyby, komu patří kód a data a co dostanete do ruky, když spolupráce skončí. Kde smlouva mlčí, rozhoduje zákon, a ten byl psaný spíš pro opravu střechy než pro informační systém. Tenhle článek není vzor ani právní rada. Je to mapa, podle které smlouvu přečtete dřív, než ji dáte právníkovi.

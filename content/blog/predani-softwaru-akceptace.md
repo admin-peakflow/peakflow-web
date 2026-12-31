@@ -1,11 +1,11 @@
 ---
 title: "Akceptace softwaru: co otestovat, než podepíšete protokol"
 description: "Jak převzít software na míru: kdo testuje a podle čeho, co do akceptačního protokolu, jak dlouhý má být zkušební provoz a co hlídat v servisní smlouvě."
-date: 2026-12-14
+date: 2026-12-31
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: erp
-draft: true
+
 ---
 
 Akceptace softwaru je převzetí systému objednatelem: otestujete, že dělá, co má, a podepíšete akceptační protokol. Dobře dopadne, když máte předem sepsané, podle čeho se testuje, když testují lidé, kteří se systémem budou pracovat, a když výsledky porovnáte s tím, co ve firmě funguje dnes. Po podpisu protokolu přichází zkušební provoz a servisní smlouva, které rozhodnou, jestli se chyby opraví rychle, nebo se o ně budete přetahovat.

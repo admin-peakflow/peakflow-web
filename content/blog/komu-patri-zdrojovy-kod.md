@@ -1,11 +1,11 @@
 ---
 title: "Komu patří zdrojový kód a data? Jak nezůstat závislí na dodavateli"
 description: "Kód je váš, ale máte ho v ruce? Licence, přístupy k doméně a hostingu, export dat. Čtyři otázky, podle kterých poznáte závislost na dodavateli softwaru."
-date: 2026-12-14
+date: 2026-12-31
 author: Tomáš Andrlík
 category: ERP a propojení systémů
 service: crm
-draft: true
+
 ---
 
 Věta „kód je váš“ v nabídce sama o sobě nic nezaručuje. Vlastnictví zdrojového kódu má v praxi čtyři vrstvy: práva ke kódu podle smlouvy, kód fyzicky ve vašich rukou, přístupy k doméně, hostingu a účtům na jméno vaší firmy a data, která dostanete celá v čitelném formátu. Kde chybí jediná z nich, jste na dodavateli závislí, i když vám formálně „všechno patří“.
