@@ -1,11 +1,11 @@
 ---
 title: "AI a GDPR: co vyřešit, než pustíte AI k datům zákazníků"
 description: "Chcete AI napojit na CRM, e-maily nebo objednávky? Šest otázek k GDPR, které si zodpovězte předem: právní základ, zpracovatel, trénink modelu, DPIA."
-date: 2026-12-14
+date: 2027-01-01
 author: Tomáš Andrlík
 category: Data a GDPR
 service: second-brain
-draft: true
+
 ---
 
 AI smí pracovat s daty zákazníků, ale GDPR se na ni vztahuje stejně jako na každý jiný systém. Než ji napojíte na CRM, poštu nebo objednávky, potřebujete mít zodpovězeno šest otázek: k čemu ji používáte a na jakém právním základě, kdo je zpracovatel a kde data leží, jestli se na nich model učí, kdo co uvidí, jestli je potřeba posouzení vlivu a co řeknete lidem. Většina z toho je otázka pečlivosti, ne velkého projektu. Kdo to přeskočí, řeší to pak zpětně a dráž.

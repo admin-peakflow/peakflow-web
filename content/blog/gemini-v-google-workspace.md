@@ -1,11 +1,11 @@
 ---
 title: "Gemini v Google Workspace: co umí ve firmě a kdy nestačí"
 description: "Gemini v Google Workspace: co umí v Gmailu, Dokumentech a Meetu, ve které edici ho máte, co vidí z vašich dat, jak je na tom s češtinou a kde končí."
-date: 2026-12-14
+date: 2027-01-01
 author: Tomáš Andrlík
 category: Nástroje
 service: sprava-google-workspace
-draft: true
+
 ---
 
 Gemini v Google Workspace je AI asistent pro firmy přímo v Gmailu, Dokumentech, Tabulkách, na Disku a v Meetu: shrne poštu, připraví koncept textu, sepíše zápis ze schůzky a odpovídá nad dokumenty, ke kterým máte přístup. V Gmailu ho má každá edice Business, v ostatních aplikacích je od Business Standard. Do CRM, účetnictví ani ERP nevidí a nepořádek ve sdílení souborů neopraví, spíš ho zviditelní.

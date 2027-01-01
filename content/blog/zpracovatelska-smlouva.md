@@ -1,11 +1,11 @@
 ---
 title: "Zpracovatelská smlouva: kdy ji potřebujete s dodavatelem softwaru"
 description: "Zpracovatelská smlouva s dodavatelem CRM, hostingu nebo AI: kdy ji podle čl. 28 GDPR musíte mít, co v ní číst a na co se zeptat, než mu svěříte data."
-date: 2026-12-14
+date: 2027-01-01
 author: Tomáš Andrlík
 category: Data a GDPR
 service: propojeni-systemu
-draft: true
+
 ---
 
 Zpracovatelskou smlouvu (smlouvu o zpracování osobních údajů) potřebujete s každým dodavatelem, který s osobními údaji vašich zákazníků nebo zaměstnanců pracuje pro vás: s provozovatelem CRM, cloudového účetnictví, hostingu e-shopu nebo s firmou, která vám staví automatizace nad ostrými daty. Nemusí to být samostatný dokument, ale náležitosti z [čl. 28 GDPR](https://eur-lex.europa.eu/legal-content/CS/TXT/HTML/?uri=CELEX:32016R0679) v něm být musí. U krabicového softwaru ji obvykle najdete v obchodních podmínkách, u řešení na míru si ji musíte vyžádat sami.

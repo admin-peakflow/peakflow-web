@@ -1,11 +1,11 @@
 ---
 title: "AI Act: povinnosti firem, které AI jen používají"
 description: "Používáte ve firmě ChatGPT, chatbota nebo AI v náboru? Co po vás AI Act chce už dnes, co až od prosince 2027 a co vyřešíte za jedno odpoledne."
-date: 2026-12-14
+date: 2027-01-01
 author: Tomáš Andrlík
 category: Data a GDPR
 service: ai-asistenti
-draft: true
+
 ---
 
 Firma, která AI nevyvíjí, ale používá ji v obchodu, podpoře nebo náboru, má podle AI Actu už dnes tři povinnosti: podporovat AI gramotnost svých lidí, nepoužívat zakázané praktiky a říct lidem, že mluví s chatbotem nebo vidí deepfake. Těžší pravidla přijdou až s vysoce rizikovými systémy, typicky při výběru a hodnocení lidí. Ty se po novele z roku 2026 posunuly na 2. 12. 2027.
