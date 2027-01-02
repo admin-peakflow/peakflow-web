@@ -1,11 +1,11 @@
 ---
 title: "Co musí být na webu ordinace a co lékař psát nesmí"
 description: "Co musí být na webu ordinace: hodiny, zástupy, ceník nehrazených výkonů. Kde končí informace a začíná reklama a proč se formulář nemá ptát na zdraví."
-date: 2026-12-14
+date: 2027-01-02
 author: Tomáš Andrlík
 category: Weby a hosting
 service: weby-pro-instituce
-draft: true
+
 ---
 
 Zákon o zdravotních službách web výslovně nežádá. Ukládá ale zpřístupnit pacientům ordinační dobu, ceník nehrazených výkonů a informaci o zástupu, a na webu to pacient hledá nejdřív. Psát nesmíte to, co je propagace: stavovské předpisy ČLK i ČSK připouštějí věcné informace o praxi, vychvalování a nábor pacientů ne. Kontrolní seznam níže vychází z předpisů ve znění k 15. 12. 2026 a právní radu nenahrazuje.

@@ -1,11 +1,11 @@
 ---
 title: "Odchod zaměstnance: co s e-mailem, soubory a přístupy"
 description: "Odchod zaměstnance krok za krokem: předání agendy, soubory, odebrání přístupů a firemní e-mail. Co se schránkou smíte, co už ne a kdy ji zrušit."
-date: 2026-12-14
+date: 2027-01-02
 author: Tomáš Andrlík
 category: Automatizace
 service: sprava-google-workspace
-draft: true
+
 ---
 
 Při odchodu zaměstnance se jeho firemní e-mail v poslední den zablokuje, nastaví se automatická odpověď s novým kontaktem a schránka se po rozumné době zruší. Soubory mají být v tu chvíli už na sdílených discích a přístupy do všech systémů zavřené. Níže najdete kroky v pořadí, kdo je dělá a kde končí to, co firma s poštou bývalého kolegy smí.

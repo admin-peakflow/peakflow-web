@@ -1,11 +1,11 @@
 ---
 title: "Sdílený disk Google: jak nastavit strukturu a práva ve firmě"
 description: "Soubory na Mém disku patří člověku, ne firmě. Jak ve firmě rozdělit sdílené disky Google, komu dát jakou roli a jak přestěhovat data bez ztráty přístupů."
-date: 2026-12-14
+date: 2027-01-02
 author: Tomáš Andrlík
 category: Nástroje
 service: sprava-google-workspace
-draft: true
+
 ---
 
 Sdílený disk Google patří firmě, Můj disk patří jednomu člověku. Proto má všechno, s čím pracuje tým, ležet na sdílených discích: obvykle jeden disk na oddělení nebo velký okruh práce, s malým počtem správců a rolemi podle toho, kdo má soubory měnit a kdo je jen číst. Soubory z osobních disků se dají přestěhovat, ale ne každý soubor se přesune sám a část lidí může přijít o přístup, pokud to nikdo nepohlídá.

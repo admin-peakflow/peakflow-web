@@ -1,11 +1,11 @@
 ---
 title: "SPF, DKIM a DMARC: proč firemní e-maily padají do spamu"
 description: "Tři záznamy u domény rozhodují, jestli vaše nabídky a faktury dojdou. Co znamenají SPF, DKIM a DMARC, jak poznat chybu a komu nastavení zadat."
-date: 2026-12-14
+date: 2027-01-02
 author: Tomáš Andrlík
 category: Nástroje
 service: sprava-google-workspace
-draft: true
+
 ---
 
 Když firemní e-maily padají do spamu, první věc ke kontrole jsou SPF, DKIM a DMARC. Jsou to tři krátké záznamy u domény, podle kterých Gmail, Outlook nebo Seznam poznají, že zpráva od vás opravdu přišla od vás. Když chybí nebo jsou špatně, nabídka skončí ve spamu a vy se to dozvíte, až když zákazník řekne, že nic nedostal.
